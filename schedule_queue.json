@@ -788,10 +788,15 @@
         "heat_score": 48504257,
         "scheduled_time": "2026-11-28 13:00:00 PST",
         "iso_time": "2026-11-28T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most developers are using AI all wrong. You're copy-pasting code between chat boxes like an unpaid intern.\n\nMeet OpenBot: the local-first desktop workspace that turns single founders into a 10-person dev team.\n\nBefore: Switch tabs, beg Claude to fix a bug, paste back into Cursor, repeat until burnout.\nNow: Spin up dedicated persistent workspaces where Claude Code, Grok CLI, Devin, and Codex collaborate directly with zero babysitting.\n\nWhat it unlocks:\n• Agent-to-agent messaging & task queues\n• Embedded browser control with full execution\n• Shared files & zero per-action prompt fatigue\n• 100% local-first data control\n\nExtreme leverage is no longer a buzzword. It's software running software.\n\nStar the repo: https://github.com/nightly-labs/openbot\n\n#AI #DevTools #Solopreneur #OpenSource"
+        "content": "Most developers are using AI all wrong. You're copy-pasting code between chat boxes like an unpaid intern.\n\nMeet OpenBot: the local-first desktop workspace that turns single founders into a 10-person dev team.\n\nBefore: Switch tabs, beg Claude to fix a bug, paste back into Cursor, repeat until burnout.\nNow: Spin up dedicated persistent workspaces where Claude Code, Grok CLI, Devin, and Codex collaborate directly with zero babysitting.\n\nWhat it unlocks:\n• Agent-to-agent messaging & task queues\n• Embedded browser control with full execution\n• Shared files & zero per-action prompt fatigue\n• 100% local-first data control\n\nExtreme leverage is no longer a buzzword. It's software running software.\n\nStar the repo: https://github.com/nightly-labs/openbot\n\n#AI #DevTools #Solopreneur #OpenSource",
+        "thread_ids": [
+          "2126783263415177408"
+        ],
+        "tweet_url": "https://x.com/i/status/2126783263415177408",
+        "posted_at": "2026-11-28T21:00:20.030042+00:00"
       },
       {
         "repo": "floci-io/floci",

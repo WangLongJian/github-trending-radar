@@ -770,10 +770,15 @@
         "heat_score": 50132061,
         "scheduled_time": "2026-11-28 09:00:00 PST",
         "iso_time": "2026-11-28T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop paying $200/yr for Mac micro-utilities.\n\nThe modern developer stack is bloated with $5/month menu bar apps that eat your RAM and leak your telemetry.\n\nVorssaint just dropped an open-source atomic bomb on the entire Mac utility market (32k+ ⭐, +501 today).\n\nBefore:\n❌ CleanShot subscription\n❌ Magnet/Rectangle config hell\n❌ 14 background daemons eating 4GB RAM\n❌ $150+ in silent SaaS recurring charges\n\nAfter:\n✅ ONE native menu bar icon\n✅ Replaces a dozen paid utilities\n✅ Modular architecture: install only what you use\n✅ 100% free, private, Apple Silicon native\n\nPure extreme leverage for solo builders.\n\nRepo: https://github.com/vorssaint/vorssaint-utils\n\n#macOS #OpenSource #DevTools #IndieHacker #BuildInPublic"
+        "content": "Stop paying $200/yr for Mac micro-utilities.\n\nThe modern developer stack is bloated with $5/month menu bar apps that eat your RAM and leak your telemetry.\n\nVorssaint just dropped an open-source atomic bomb on the entire Mac utility market (32k+ ⭐, +501 today).\n\nBefore:\n❌ CleanShot subscription\n❌ Magnet/Rectangle config hell\n❌ 14 background daemons eating 4GB RAM\n❌ $150+ in silent SaaS recurring charges\n\nAfter:\n✅ ONE native menu bar icon\n✅ Replaces a dozen paid utilities\n✅ Modular architecture: install only what you use\n✅ 100% free, private, Apple Silicon native\n\nPure extreme leverage for solo builders.\n\nRepo: https://github.com/vorssaint/vorssaint-utils\n\n#macOS #OpenSource #DevTools #IndieHacker #BuildInPublic",
+        "thread_ids": [
+          "2126722875227017666"
+        ],
+        "tweet_url": "https://x.com/i/status/2126722875227017666",
+        "posted_at": "2026-11-28T17:00:22.490263+00:00"
       },
       {
         "repo": "nightly-labs/openbot",

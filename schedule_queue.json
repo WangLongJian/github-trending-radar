@@ -806,10 +806,15 @@
         "heat_score": 48229060,
         "scheduled_time": "2026-11-28 17:00:00 PST",
         "iso_time": "2026-11-28T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Local cloud testing used to be pure misery:\n\nBefore:\n❌ Burn $500/mo on AWS dev sandboxes\n❌ LocalStack locking core features behind $35/mo paywalls\n❌ Nightmare IAM credentials just to test a Lambda function\n\nNow (Floci changed everything):\n✅ 100% Free & MIT open-source\n✅ No account, no API keys, zero feature gates\n✅ Run entire AWS mock environments locally\n✅ Lightweight & ultra-fast startup\n\nIf you're building as a solopreneur or running a lean software factory, your dev environment shouldn't cost as much as your production cluster.\n\nOne command to rule them all:\n`docker compose up`\n\nStar it before your next sprint: https://github.com/floci-io/floci\n\n#DevOps #AWS #CloudComputing #Docker #OpenSource #SoloFounder"
+        "content": "Local cloud testing used to be pure misery:\n\nBefore:\n❌ Burn $500/mo on AWS dev sandboxes\n❌ LocalStack locking core features behind $35/mo paywalls\n❌ Nightmare IAM credentials just to test a Lambda function\n\nNow (Floci changed everything):\n✅ 100% Free & MIT open-source\n✅ No account, no API keys, zero feature gates\n✅ Run entire AWS mock environments locally\n✅ Lightweight & ultra-fast startup\n\nIf you're building as a solopreneur or running a lean software factory, your dev environment shouldn't cost as much as your production cluster.\n\nOne command to rule them all:\n`docker compose up`\n\nStar it before your next sprint: https://github.com/floci-io/floci\n\n#DevOps #AWS #CloudComputing #Docker #OpenSource #SoloFounder",
+        "thread_ids": [
+          "2126843643315310629"
+        ],
+        "tweet_url": "https://x.com/i/status/2126843643315310629",
+        "posted_at": "2026-11-29T01:00:16.077025+00:00"
       },
       {
         "repo": "addyosmani/agent-skills",
@@ -2155,8 +2160,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-11-29 09:00:00 CST",
-        "iso_time": "2026-11-29T09:00:00+08:00",
+        "scheduled_time": "2026-11-29 13:00:00 CST",
+        "iso_time": "2026-11-29T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2168,8 +2173,8 @@
           "用顶级工具击碎效率瓶颈，把省下的时间拿去搞钱和迭代业务。赶紧收藏 Star 备用，别再做低效体力活！\n\n#人工智能 #独立开发 #生产力工具 #开源"
         ],
         "content": "你还在手动复制粘贴、或者写几十行脚本洗数据喂给大模型？认知差就在这里。\n\n普通人建知识库：格式混乱、表格错位、图片音频全丢，AI回答全是幻觉；\n顶级玩家用杠杆：直接用微软开源的神器【MarkItDown】，近20万星的杀手级工具。\n\n它的作用极其纯粹：把现实世界所有格式，全自动压榨成最适合LLM吸收的干净Markdown。\n\n支持格式极其残暴：\n• PDF、Word、PPT、Excel 结构化无损保留\n• 图片自动提取 EXIF 与视觉描述\n• 音频直接完成语音转录\n• 网页、YouTube 链接、压缩包一键解析\n\n一行 Python 代码就能跑，根本不需要搭建复杂基础设施。一人公司和独立开发者做 RAG、智能体知识库的绝对神器。别再做无意义的搬砖体力活，用巨头的轮子武装自己！\n\n🔗 https://github.com/microsoft/markitdown\n\n#人工智能 #独立开发 #生产力工具 #搞钱 #知识库",
-        "fail_count": 1,
-        "last_error_at": "2026-11-28T13:00:34.642511+00:00"
+        "fail_count": 2,
+        "last_error_at": "2026-11-29T01:00:42.261607+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2177,8 +2182,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-11-29 13:00:00 CST",
-        "iso_time": "2026-11-29T13:00:00+08:00",
+        "scheduled_time": "2026-11-29 17:00:00 CST",
+        "iso_time": "2026-11-29T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2197,8 +2202,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-11-29 17:00:00 CST",
-        "iso_time": "2026-11-29T17:00:00+08:00",
+        "scheduled_time": "2026-11-29 21:00:00 CST",
+        "iso_time": "2026-11-29T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2217,8 +2222,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-11-29 21:00:00 CST",
-        "iso_time": "2026-11-29T21:00:00+08:00",
+        "scheduled_time": "2026-11-30 09:00:00 CST",
+        "iso_time": "2026-11-30T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

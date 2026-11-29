@@ -842,10 +842,15 @@
         "heat_score": 45617502,
         "scheduled_time": "2026-11-29 09:00:00 PST",
         "iso_time": "2026-11-29T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Physical AI is the next trillion-dollar unlock—and Google DeepMind already handed us the keys.\n\nBefore:\n❌ Burn millions renting robotic test labs\n❌ Weeks debugging real-world hardware collisions\n❌ Clunky physics engines dragging FPS to zero\n\nNow with MuJoCo:\n✅ Extreme simulation speed with preallocated memory\n✅ Flawless multi-joint contact dynamics\n✅ Native C API + interactive rendering engine\n✅ The real gold standard behind DeepMind & OpenAI robotics\n\nSolo builders are training embodied AI agents inside virtual physics rigs before touching silicon.\n\nStop building toys. Start shipping embodied intelligence.\n\n🔗 https://github.com/google-deepmind/mujoco\n\n#Robotics #MachineLearning #OpenSource #DeepMind #DevLeverage"
+        "content": "Physical AI is the next trillion-dollar unlock—and Google DeepMind already handed us the keys.\n\nBefore:\n❌ Burn millions renting robotic test labs\n❌ Weeks debugging real-world hardware collisions\n❌ Clunky physics engines dragging FPS to zero\n\nNow with MuJoCo:\n✅ Extreme simulation speed with preallocated memory\n✅ Flawless multi-joint contact dynamics\n✅ Native C API + interactive rendering engine\n✅ The real gold standard behind DeepMind & OpenAI robotics\n\nSolo builders are training embodied AI agents inside virtual physics rigs before touching silicon.\n\nStop building toys. Start shipping embodied intelligence.\n\n🔗 https://github.com/google-deepmind/mujoco\n\n#Robotics #MachineLearning #OpenSource #DeepMind #DevLeverage",
+        "thread_ids": [
+          "2127085262224470228"
+        ],
+        "tweet_url": "https://x.com/i/status/2127085262224470228",
+        "posted_at": "2026-11-29T17:00:22.422836+00:00"
       },
       {
         "repo": "microsoft/markitdown",

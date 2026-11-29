@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 390,
+    "backlog_count": 395,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -846,13 +846,65 @@
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Physical AI is the next trillion-dollar unlock—and Google DeepMind already handed us the keys.\n\nBefore:\n❌ Burn millions renting robotic test labs\n❌ Weeks debugging real-world hardware collisions\n❌ Clunky physics engines dragging FPS to zero\n\nNow with MuJoCo:\n✅ Extreme simulation speed with preallocated memory\n✅ Flawless multi-joint contact dynamics\n✅ Native C API + interactive rendering engine\n✅ The real gold standard behind DeepMind & OpenAI robotics\n\nSolo builders are training embodied AI agents inside virtual physics rigs before touching silicon.\n\nStop building toys. Start shipping embodied intelligence.\n\n🔗 https://github.com/google-deepmind/mujoco\n\n#Robotics #MachineLearning #OpenSource #DeepMind #DevLeverage"
+      },
+      {
+        "repo": "microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown",
+        "stars": 197111,
+        "stars_today": "434 stars today",
+        "heat_score": 43597111,
+        "scheduled_time": "2026-11-29 13:00:00 PST",
+        "iso_time": "2026-11-29T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop feeding garbage formatting into your LLMs. You're wasting tokens and killing your context window.\n\nMicrosoft silently dropped the ultimate cheat code for AI builders: MarkItDown.\n\nBefore: Spending hours fighting unstructured PDFs, messy Word docs, unparsed Excel tables, and complex audio transcriptions just to build a simple RAG pipeline.\n\nAfter: A single line of Python converts literally everything into clean, structured Markdown preserving headers, tables, and links perfectly.\n\nWhat it eats for breakfast:\n• PDFs & Office (Word, PPT, Excel)\n• Images (captions + EXIF)\n• Audio (built-in speech transcription)\n• Raw ZIPs & YouTube URLs\n• HTML, CSV, JSON, ePub\n\nThis is pure solo-founder leverage. One utility turns any chaotic data dump into clean fuel for your agents.\n\nBuild faster: https://github.com/microsoft/markitdown\n\n#AI #Python #OpenSource #RAG #BuildInPublic"
+      },
+      {
+        "repo": "XiaoYouChR/Ghost-Downloader-3",
+        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "stars": 12233,
+        "stars_today": "432 stars today",
+        "heat_score": 43212233,
+        "scheduled_time": "2026-11-29 17:00:00 PST",
+        "iso_time": "2026-11-29T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most engineers waste 10+ hours a month maintaining brittle scrapers, yt-dlp forks, and broken media extractors.\n\nGhost Downloader 3 literally kills the entire downloader stack.\n\nBefore:\n❌ Juggling IDM, browser extensions & CLI hacks\n❌ Constant IP bans and rate-limits\n❌ Zero unified queue management\n\nAfter:\n✅ \"The only downloader you need\" — unified architecture\n✅ Built-in proxy pool & geo-bypass support\n✅ Rock-solid multi-threaded acceleration\n✅ 12,000+ GitHub stars (400+ today alone)\n\nPure unadulterated builder leverage. Stop reinventing media pipelines.\n\n🔗 https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#OpenSource #DeveloperTools #BuildInPublic #SoftwareEngineering"
+      },
+      {
+        "repo": "p-e-w/heretic",
+        "url": "https://github.com/p-e-w/heretic",
+        "stars": 38299,
+        "stars_today": "420 stars today",
+        "heat_score": 42038299,
+        "scheduled_time": "2026-11-29 21:00:00 PST",
+        "iso_time": "2026-11-29T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most devs think uncensoring or fixing an LLM requires millions in compute and weeks of RLHF.\n\nThey're wrong.\n\nHeretic just blew open the ultimate local AI moat: Training-free model modification.\n\nInstead of burning GPU clusters, you can now surgically edit weights right on your local gaming rig in a single afternoon:\n\n• Strip corporate censorship & guardrails\n• Kill repetitive AI slop\n• Reduce nauseating sycophancy (\"You're totally right!\")\n• Zero dataset collection, zero fine-tuning cycles\n\nThis is raw leverage for solo founders building uncensored local workflows.\n\nCheck the repo before it gets scrubbed: https://github.com/p-e-w/heretic\n\n#OpenSource #LocalLLM #MachineLearning #BuildInPublic"
+      },
+      {
+        "repo": "kornia/kornia",
+        "url": "https://github.com/kornia/kornia",
+        "stars": 12238,
+        "stars_today": "412 stars today",
+        "heat_score": 41212238,
+        "scheduled_time": "2026-11-30 09:00:00 PST",
+        "iso_time": "2026-11-30T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "OpenCV is quietly killing your vision AI performance.\n\nMost devs are still stuck converting PyTorch tensors to NumPy, running operations on the CPU, and copying back. It's an architectural bottleneck that wastes 80% of your compute.\n\nEnter Kornia (@kornia_org): OpenCV reimagined for the PyTorch era.\n\nEverything runs natively on GPU. Everything is differentiable. Backprop directly through your geometric vision ops.\n\nWhat this unlocks for solo founders & builders:\n✅ Differentiable image processing & warping\n✅ Native 3D geometry & spatial AI algorithms\n✅ Real-time augmentation pipelines with zero CPU overhead\n✅ Instant multi-GPU scaling\n\nIf you're building robotics, Spatial AI, or next-gen vision models, this is 10x leverage in a single library.\n\n⭐️ 12k+ stars and accelerating fast.\n🔗 https://github.com/kornia/kornia\n\n#AI #ComputerVision #PyTorch #MachineLearning #BuildInPublic"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 386,
+    "backlog_count": 394,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2165,21 +2217,19 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-11-29 13:00:00 CST",
-        "iso_time": "2026-11-29T13:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-11-29 17:00:00 CST",
+        "iso_time": "2026-11-29T17:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "普通人还在手动复制清洗数据，顶尖玩家早已全自动化。微软悄悄开源的 MarkItDown 彻底打爆了知识库与 RAG 解析痛点。一站式把所有文件榨成极简 Markdown：https://github.com/microsoft/markitdown 🧵",
-          "痛点太真实了：把 PDF、PPT、Excel 塞给大模型，格式乱飞、表格错位、上下文全炸。你以为是模型笨，其实是输入的数据太脏。格式不对，再强的 AI 也是人工智障。",
-          "MarkItDown 支持极其硬核：不仅秒吞 Word/PPT/PDF/Excel，连图片自动识别、录音转写、YouTube 视频甚至 ZIP 压缩包都能全自动解构，直接转成最适配 LLM 的 Markdown 格式。",
-          "上手门槛低到发指：不用搞复杂的微服务，轻量级 Python 库开箱即用。不管做一人公司产品、本地知识库、还是自动化工作流，都能省下几天写爬虫解析器的垃圾时间。",
-          "用顶级工具击碎效率瓶颈，把省下的时间拿去搞钱和迭代业务。赶紧收藏 Star 备用，别再做低效体力活！\n\n#人工智能 #独立开发 #生产力工具 #开源"
+          "大模型时代最大的信息差：喂脏数据等于在烧钱！微软开源神器 MarkItDown，能把所有格式无损洗成大模型最爱的 Markdown，彻底拯救你的 AI 管道：https://github.com/microsoft/markitdown 🧵",
+          "普通人做 AI 知识库：直接塞乱七八糟的 PDF 和 Word，结果格式错乱、token 爆仓、AI 开始胡说八道。真正懂行的人：入库前必须彻底结构化清洗，只留高价值语义。",
+          "MarkItDown 强在全格式通吃！不止 PDF 和 Office 三件套，它甚至支持图片提取 EXIF、音频语音转写、YouTube 链接解析，连 ZIP 压缩包都能深度遍历提取。",
+          "极简门槛，无需折腾复杂的商业 OCR 服务。Python 一行代码搞定解析，文档的表格、层级标题、超链接全部完美保留，给你的 AI Agent 提供最纯净的燃料。",
+          "一人公司和技术破局的核心就是极度放大杠杆，把琐碎重复的脏活交给顶级工具。建议立即收藏并集成进你的工作流！\n\n#人工智能 #开源项目 #独立开发"
         ],
-        "content": "你还在手动复制粘贴、或者写几十行脚本洗数据喂给大模型？认知差就在这里。\n\n普通人建知识库：格式混乱、表格错位、图片音频全丢，AI回答全是幻觉；\n顶级玩家用杠杆：直接用微软开源的神器【MarkItDown】，近20万星的杀手级工具。\n\n它的作用极其纯粹：把现实世界所有格式，全自动压榨成最适合LLM吸收的干净Markdown。\n\n支持格式极其残暴：\n• PDF、Word、PPT、Excel 结构化无损保留\n• 图片自动提取 EXIF 与视觉描述\n• 音频直接完成语音转录\n• 网页、YouTube 链接、压缩包一键解析\n\n一行 Python 代码就能跑，根本不需要搭建复杂基础设施。一人公司和独立开发者做 RAG、智能体知识库的绝对神器。别再做无意义的搬砖体力活，用巨头的轮子武装自己！\n\n🔗 https://github.com/microsoft/markitdown\n\n#人工智能 #独立开发 #生产力工具 #搞钱 #知识库",
-        "fail_count": 3,
-        "last_error_at": "2026-11-29T05:00:48.834506+00:00"
+        "content": "绝大多数做 AI 知识库和 RAG 的人，都在犯一个致命错误：直接把杂乱无章的 PDF、Word、Excel 硬塞给大模型，导致 token 爆仓、回答全是幻觉！\n\n顶级的一人公司操盘手，早就用上微软刚开源的王炸神级工具了——MarkItDown。\n\n它只有一个核心使命：把世界上所有混乱格式的文件，无损提炼成大模型最爱的清晰 Markdown 结构。\n\n看看这恐怖的吞吐能力：\n• PDF、Word、PPT 完整保留标题层级与排版\n• Excel 复杂数据直接转成干净 Markdown 表格\n• 图片自动提取 EXIF + 生成 Caption 说明\n• 音频录音和 YouTube 视频链接直接提取文字\n• 就连 ZIP 压缩包都能自动解构遍历！\n\n零门槛 Python 原生调用，彻底干掉过去昂贵且臃肿的 OCR 第三方服务，一行代码解决所有数据清洗难题。技术认知差就是你的利润差，赶紧给你的 AI 管道换上十倍加速引擎！\n\n项目地址：https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2187,8 +2237,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-11-29 17:00:00 CST",
-        "iso_time": "2026-11-29T17:00:00+08:00",
+        "scheduled_time": "2026-11-29 21:00:00 CST",
+        "iso_time": "2026-11-29T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2207,8 +2257,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-11-29 21:00:00 CST",
-        "iso_time": "2026-11-29T21:00:00+08:00",
+        "scheduled_time": "2026-11-30 09:00:00 CST",
+        "iso_time": "2026-11-30T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2227,8 +2277,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-11-30 09:00:00 CST",
-        "iso_time": "2026-11-30T09:00:00+08:00",
+        "scheduled_time": "2026-11-30 13:00:00 CST",
+        "iso_time": "2026-11-30T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2240,6 +2290,26 @@
           "认知差就是生产力。别再花几个月自研轮子，把精力留给产品落地和搞钱！赶紧去GitHub点星收藏起来。 #人工智能 #开源项目 #计算机视觉 #独立开发"
         ],
         "content": "做视觉AI最让人崩溃的，不是调参，而是把OpenCV切回CPU处理图像，再转成Tensor塞回GPU——显存被挤爆，速度慢成PPT。\n\n顶级的空间AI团队早已换上10倍杠杆工具：Kornia！\n\n它就是“PyTorch 原生版的高阶 OpenCV”：\n\n1️⃣ 彻底打通GPU：所有图像几何变换、边缘检测全在显卡上跑，没有格式转换内耗。\n2️⃣ 100% 可微：相机位姿、图像仿射、透视变换都能直接进行梯度回传，端到端训练无缝衔接。\n3️⃣ 空间智能标配：从3D点云、立体匹配到SLAM，空间计算底层逻辑直接封装好给你用。\n\n不要再拿20年前的轮子死磕2025年的AI。一人跑通工业级空间感知，省下数月自研轮子成本。\n\n项目直达：https://github.com/kornia/kornia\n\n#人工智能 #开源项目 #计算机视觉 #PyTorch #独立开发"
+      },
+      {
+        "repo": "vectorize-io/hindsight",
+        "url": "https://github.com/vectorize-io/hindsight",
+        "stars": 56711,
+        "stars_today": "411 stars today",
+        "heat_score": 41156711,
+        "scheduled_time": "2026-11-30 17:00:00 CST",
+        "iso_time": "2026-11-30T17:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "别再傻傻烧钱拉大上下文了！开源狂揽5.6W星的 Hindsight 彻底解决了AI“金鱼脑”问题。它不是死记硬背，而是让Agent像老员工一样越用越聪明：https://github.com/vectorize-io/hindsight 🧵",
+          "普通人的做法：每次对话全量灌入历史记录。结果是Token费爆炸、AI疯狂产生幻觉，系统越跑越慢，做出来的就是纯纯的AI垃圾。",
+          "顶级的搞法：接入 Hindsight 记忆引擎。它会自动提炼任务教训与经验，只在关键节点注入高价值记忆。上下文极度精简，执行效率提升10倍。",
+          "门槛低到离谱：提供标准的 Python 和 TypeScript SDK，主流 Agent 框架只需几行代码就能接入，无需重写底层业务逻辑。",
+          "一人公司要拿结果，拼的就是这种极端杠杆工具。用自进化的Agent替你打工，赶紧去GitHub标星收藏！\n\n#开源神器 #AI破局 #独立开发"
+        ],
+        "content": "绝大多数做AI应用的人，都在犯一个致命且昂贵的错误：无脑拉大上下文窗口。\n\n每次会话都全量塞历史记录，不仅让模型陷入幻觉、输出垃圾，更让Token账单飞速飙升。\n\n刚刚斩获5.6万星的爆火开源项目 Hindsight，直接击碎了这个技术认知差！它不是死记硬背的向量检索，而是让智能体真正具备“能从错误中自我学习”的长期进化记忆。\n\n普通做法 vs 顶级杠杆：\n❌ 普通人：上下文无限堆叠，越跑越卡，每次重头教AI\n✅ 顶级搞法：接入Hindsight，智能体自主提炼经验沉淀为知识，越用越聪明\n\n核心超能力：\n🔹 动态提取关键事实与推理教训\n🔹 跨会话记忆，像真人老员工一样懂你\n🔹 支持Python/TS，几行代码无缝接入主流Agent框架\n\n一人公司想要搞钱，拼的不是堆算力，而是这种极度降本增效的认知差工具。开源免费，现在就能跑！\n\n源码：https://github.com/vectorize-io/hindsight\n\n#AI破局 #开源神器 #一人公司 #Agent记忆"
       }
     ]
   }

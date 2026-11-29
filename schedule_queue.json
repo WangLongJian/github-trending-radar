@@ -824,10 +824,15 @@
         "heat_score": 46615397,
         "scheduled_time": "2026-11-28 21:00:00 PST",
         "iso_time": "2026-11-28T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most devs use AI coding agents like slot machines: prompt, pray, debug 200 lines of hallucinated spaghetti. Stop doing this.\n\nAddy Osmani just dropped the ultimate blueprint: Agent Skills.\n\nIt embeds the exact workflows of L7 senior engineers directly into your agents across the entire dev lifecycle:\n\n• /spec — Refines architecture before touching code\n• /plan — Breaks projects into atomic, non-destructive tasks\n• /build — Ships incrementally slice by slice\n• /test & /review — Automatic QA gates\n• /ship — Production-ready release verification\n\nBefore: 100 wasted prompts & broken builds.\nAfter: A full-blown autonomous software factory on your laptop.\n\nPure alpha for solo founders and technical operators.\n\nCheck it out: https://github.com/addyosmani/agent-skills\n\n#AI #SoftwareEngineering #Cursor #BuildInPublic #DevTools"
+        "content": "Most devs use AI coding agents like slot machines: prompt, pray, debug 200 lines of hallucinated spaghetti. Stop doing this.\n\nAddy Osmani just dropped the ultimate blueprint: Agent Skills.\n\nIt embeds the exact workflows of L7 senior engineers directly into your agents across the entire dev lifecycle:\n\n• /spec — Refines architecture before touching code\n• /plan — Breaks projects into atomic, non-destructive tasks\n• /build — Ships incrementally slice by slice\n• /test & /review — Automatic QA gates\n• /ship — Production-ready release verification\n\nBefore: 100 wasted prompts & broken builds.\nAfter: A full-blown autonomous software factory on your laptop.\n\nPure alpha for solo founders and technical operators.\n\nCheck it out: https://github.com/addyosmani/agent-skills\n\n#AI #SoftwareEngineering #Cursor #BuildInPublic #DevTools",
+        "thread_ids": [
+          "2126904068547510287"
+        ],
+        "tweet_url": "https://x.com/i/status/2126904068547510287",
+        "posted_at": "2026-11-29T05:00:22.527963+00:00"
       },
       {
         "repo": "google-deepmind/mujoco",
@@ -2162,7 +2167,7 @@
         "heat_score": 43597111,
         "scheduled_time": "2026-11-29 13:00:00 CST",
         "iso_time": "2026-11-29T13:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2173,8 +2178,8 @@
           "用顶级工具击碎效率瓶颈，把省下的时间拿去搞钱和迭代业务。赶紧收藏 Star 备用，别再做低效体力活！\n\n#人工智能 #独立开发 #生产力工具 #开源"
         ],
         "content": "你还在手动复制粘贴、或者写几十行脚本洗数据喂给大模型？认知差就在这里。\n\n普通人建知识库：格式混乱、表格错位、图片音频全丢，AI回答全是幻觉；\n顶级玩家用杠杆：直接用微软开源的神器【MarkItDown】，近20万星的杀手级工具。\n\n它的作用极其纯粹：把现实世界所有格式，全自动压榨成最适合LLM吸收的干净Markdown。\n\n支持格式极其残暴：\n• PDF、Word、PPT、Excel 结构化无损保留\n• 图片自动提取 EXIF 与视觉描述\n• 音频直接完成语音转录\n• 网页、YouTube 链接、压缩包一键解析\n\n一行 Python 代码就能跑，根本不需要搭建复杂基础设施。一人公司和独立开发者做 RAG、智能体知识库的绝对神器。别再做无意义的搬砖体力活，用巨头的轮子武装自己！\n\n🔗 https://github.com/microsoft/markitdown\n\n#人工智能 #独立开发 #生产力工具 #搞钱 #知识库",
-        "fail_count": 2,
-        "last_error_at": "2026-11-29T01:00:42.261607+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-11-29T05:00:48.834506+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",

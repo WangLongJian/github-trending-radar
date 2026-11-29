@@ -860,10 +860,15 @@
         "heat_score": 43597111,
         "scheduled_time": "2026-11-29 13:00:00 PST",
         "iso_time": "2026-11-29T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop feeding garbage formatting into your LLMs. You're wasting tokens and killing your context window.\n\nMicrosoft silently dropped the ultimate cheat code for AI builders: MarkItDown.\n\nBefore: Spending hours fighting unstructured PDFs, messy Word docs, unparsed Excel tables, and complex audio transcriptions just to build a simple RAG pipeline.\n\nAfter: A single line of Python converts literally everything into clean, structured Markdown preserving headers, tables, and links perfectly.\n\nWhat it eats for breakfast:\n• PDFs & Office (Word, PPT, Excel)\n• Images (captions + EXIF)\n• Audio (built-in speech transcription)\n• Raw ZIPs & YouTube URLs\n• HTML, CSV, JSON, ePub\n\nThis is pure solo-founder leverage. One utility turns any chaotic data dump into clean fuel for your agents.\n\nBuild faster: https://github.com/microsoft/markitdown\n\n#AI #Python #OpenSource #RAG #BuildInPublic"
+        "content": "Stop feeding garbage formatting into your LLMs. You're wasting tokens and killing your context window.\n\nMicrosoft silently dropped the ultimate cheat code for AI builders: MarkItDown.\n\nBefore: Spending hours fighting unstructured PDFs, messy Word docs, unparsed Excel tables, and complex audio transcriptions just to build a simple RAG pipeline.\n\nAfter: A single line of Python converts literally everything into clean, structured Markdown preserving headers, tables, and links perfectly.\n\nWhat it eats for breakfast:\n• PDFs & Office (Word, PPT, Excel)\n• Images (captions + EXIF)\n• Audio (built-in speech transcription)\n• Raw ZIPs & YouTube URLs\n• HTML, CSV, JSON, ePub\n\nThis is pure solo-founder leverage. One utility turns any chaotic data dump into clean fuel for your agents.\n\nBuild faster: https://github.com/microsoft/markitdown\n\n#AI #Python #OpenSource #RAG #BuildInPublic",
+        "thread_ids": [
+          "2127145658184540556"
+        ],
+        "tweet_url": "https://x.com/i/status/2127145658184540556",
+        "posted_at": "2026-11-29T21:00:22.206287+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",

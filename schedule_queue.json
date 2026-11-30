@@ -896,10 +896,15 @@
         "heat_score": 42038299,
         "scheduled_time": "2026-11-29 21:00:00 PST",
         "iso_time": "2026-11-29T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most devs think uncensoring or fixing an LLM requires millions in compute and weeks of RLHF.\n\nThey're wrong.\n\nHeretic just blew open the ultimate local AI moat: Training-free model modification.\n\nInstead of burning GPU clusters, you can now surgically edit weights right on your local gaming rig in a single afternoon:\n\n• Strip corporate censorship & guardrails\n• Kill repetitive AI slop\n• Reduce nauseating sycophancy (\"You're totally right!\")\n• Zero dataset collection, zero fine-tuning cycles\n\nThis is raw leverage for solo founders building uncensored local workflows.\n\nCheck the repo before it gets scrubbed: https://github.com/p-e-w/heretic\n\n#OpenSource #LocalLLM #MachineLearning #BuildInPublic"
+        "content": "Most devs think uncensoring or fixing an LLM requires millions in compute and weeks of RLHF.\n\nThey're wrong.\n\nHeretic just blew open the ultimate local AI moat: Training-free model modification.\n\nInstead of burning GPU clusters, you can now surgically edit weights right on your local gaming rig in a single afternoon:\n\n• Strip corporate censorship & guardrails\n• Kill repetitive AI slop\n• Reduce nauseating sycophancy (\"You're totally right!\")\n• Zero dataset collection, zero fine-tuning cycles\n\nThis is raw leverage for solo founders building uncensored local workflows.\n\nCheck the repo before it gets scrubbed: https://github.com/p-e-w/heretic\n\n#OpenSource #LocalLLM #MachineLearning #BuildInPublic",
+        "thread_ids": [
+          "2127266453149864190"
+        ],
+        "tweet_url": "https://x.com/i/status/2127266453149864190",
+        "posted_at": "2026-11-30T05:00:21.755775+00:00"
       },
       {
         "repo": "kornia/kornia",
@@ -2254,8 +2259,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-11-30 13:00:00 CST",
-        "iso_time": "2026-11-30T13:00:00+08:00",
+        "scheduled_time": "2026-11-30 17:00:00 CST",
+        "iso_time": "2026-11-30T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2266,7 +2271,9 @@
           "零门槛上手，无流氓弹窗，完全免费开源。一人公司和数字游民最宝贵的就是注意力，别再把精力消耗在等进度条和折腾失效工具上。",
           "立刻武装你的素材收割效率，把省下来的时间拿去赚钱。觉得有用请转发收藏，技术永远是拉开差距的最大杠杆。\n\n#出海搞钱 #独立开发 #开源神器 #生产力工具"
         ],
-        "content": "说实话，90%搞自媒体和出海创业的人，每天都在最底层的脏活上浪费大量生命。\n\n找素材卡顿、被网站限速、换了三四个插件全是弹窗广告甚至病毒…认知差就在这里：顶级高手都在用开源基建建立「信息收割机」，普通人还在四处求资源。\n\n开源界刚爆火的 Ghost Downloader 3（斩获 1.2w+ 星），号称“下载器的集大成者”。它直接把复杂的多线程加速、代理轮换、跨平台音视频抓取封死在一个极简工具里。\n\n核心爽点：\n• 聚合解析：各大主流视频平台一键无损提取\n• 满速破防：多线程并发，直接拉满带宽上限\n• 纯净开源：无流氓插件、无捆绑付费，开箱即用\n\n一人公司最宝贵的资产是时间，别再把精力浪费在等进度条上。\n\n项目地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#出海搞钱 #独立开发 #开源神器 #生产力工具"
+        "content": "说实话，90%搞自媒体和出海创业的人，每天都在最底层的脏活上浪费大量生命。\n\n找素材卡顿、被网站限速、换了三四个插件全是弹窗广告甚至病毒…认知差就在这里：顶级高手都在用开源基建建立「信息收割机」，普通人还在四处求资源。\n\n开源界刚爆火的 Ghost Downloader 3（斩获 1.2w+ 星），号称“下载器的集大成者”。它直接把复杂的多线程加速、代理轮换、跨平台音视频抓取封死在一个极简工具里。\n\n核心爽点：\n• 聚合解析：各大主流视频平台一键无损提取\n• 满速破防：多线程并发，直接拉满带宽上限\n• 纯净开源：无流氓插件、无捆绑付费，开箱即用\n\n一人公司最宝贵的资产是时间，别再把精力浪费在等进度条上。\n\n项目地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#出海搞钱 #独立开发 #开源神器 #生产力工具",
+        "fail_count": 1,
+        "last_error_at": "2026-11-30T05:00:47.953236+00:00"
       },
       {
         "repo": "p-e-w/heretic",
@@ -2274,8 +2281,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-11-30 17:00:00 CST",
-        "iso_time": "2026-11-30T17:00:00+08:00",
+        "scheduled_time": "2026-11-30 21:00:00 CST",
+        "iso_time": "2026-11-30T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2294,8 +2301,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-11-30 21:00:00 CST",
-        "iso_time": "2026-11-30T21:00:00+08:00",
+        "scheduled_time": "2026-12-01 09:00:00 CST",
+        "iso_time": "2026-12-01T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2314,8 +2321,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-01 09:00:00 CST",
-        "iso_time": "2026-12-01T09:00:00+08:00",
+        "scheduled_time": "2026-12-01 13:00:00 CST",
+        "iso_time": "2026-12-01T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

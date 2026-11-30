@@ -878,10 +878,15 @@
         "heat_score": 43212233,
         "scheduled_time": "2026-11-29 17:00:00 PST",
         "iso_time": "2026-11-29T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most engineers waste 10+ hours a month maintaining brittle scrapers, yt-dlp forks, and broken media extractors.\n\nGhost Downloader 3 literally kills the entire downloader stack.\n\nBefore:\n❌ Juggling IDM, browser extensions & CLI hacks\n❌ Constant IP bans and rate-limits\n❌ Zero unified queue management\n\nAfter:\n✅ \"The only downloader you need\" — unified architecture\n✅ Built-in proxy pool & geo-bypass support\n✅ Rock-solid multi-threaded acceleration\n✅ 12,000+ GitHub stars (400+ today alone)\n\nPure unadulterated builder leverage. Stop reinventing media pipelines.\n\n🔗 https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#OpenSource #DeveloperTools #BuildInPublic #SoftwareEngineering"
+        "content": "Most engineers waste 10+ hours a month maintaining brittle scrapers, yt-dlp forks, and broken media extractors.\n\nGhost Downloader 3 literally kills the entire downloader stack.\n\nBefore:\n❌ Juggling IDM, browser extensions & CLI hacks\n❌ Constant IP bans and rate-limits\n❌ Zero unified queue management\n\nAfter:\n✅ \"The only downloader you need\" — unified architecture\n✅ Built-in proxy pool & geo-bypass support\n✅ Rock-solid multi-threaded acceleration\n✅ 12,000+ GitHub stars (400+ today alone)\n\nPure unadulterated builder leverage. Stop reinventing media pipelines.\n\n🔗 https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#OpenSource #DeveloperTools #BuildInPublic #SoftwareEngineering",
+        "thread_ids": [
+          "2127206027523506330"
+        ],
+        "tweet_url": "https://x.com/i/status/2127206027523506330",
+        "posted_at": "2026-11-30T01:00:15.224771+00:00"
       },
       {
         "repo": "p-e-w/heretic",
@@ -2229,7 +2234,7 @@
         "heat_score": 43597111,
         "scheduled_time": "2026-11-30 09:00:00 CST",
         "iso_time": "2026-11-30T09:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2240,8 +2245,8 @@
           "一人公司和技术破局的核心就是极度放大杠杆，把琐碎重复的脏活交给顶级工具。建议立即收藏并集成进你的工作流！\n\n#人工智能 #开源项目 #独立开发"
         ],
         "content": "绝大多数做 AI 知识库和 RAG 的人，都在犯一个致命错误：直接把杂乱无章的 PDF、Word、Excel 硬塞给大模型，导致 token 爆仓、回答全是幻觉！\n\n顶级的一人公司操盘手，早就用上微软刚开源的王炸神级工具了——MarkItDown。\n\n它只有一个核心使命：把世界上所有混乱格式的文件，无损提炼成大模型最爱的清晰 Markdown 结构。\n\n看看这恐怖的吞吐能力：\n• PDF、Word、PPT 完整保留标题层级与排版\n• Excel 复杂数据直接转成干净 Markdown 表格\n• 图片自动提取 EXIF + 生成 Caption 说明\n• 音频录音和 YouTube 视频链接直接提取文字\n• 就连 ZIP 压缩包都能自动解构遍历！\n\n零门槛 Python 原生调用，彻底干掉过去昂贵且臃肿的 OCR 第三方服务，一行代码解决所有数据清洗难题。技术认知差就是你的利润差，赶紧给你的 AI 管道换上十倍加速引擎！\n\n项目地址：https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具",
-        "fail_count": 2,
-        "last_error_at": "2026-11-29T13:00:38.260383+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-11-30T01:00:42.447829+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",

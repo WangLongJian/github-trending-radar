@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 395,
+    "backlog_count": 398,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -918,13 +918,65 @@
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "OpenCV is quietly killing your vision AI performance.\n\nMost devs are still stuck converting PyTorch tensors to NumPy, running operations on the CPU, and copying back. It's an architectural bottleneck that wastes 80% of your compute.\n\nEnter Kornia (@kornia_org): OpenCV reimagined for the PyTorch era.\n\nEverything runs natively on GPU. Everything is differentiable. Backprop directly through your geometric vision ops.\n\nWhat this unlocks for solo founders & builders:\n✅ Differentiable image processing & warping\n✅ Native 3D geometry & spatial AI algorithms\n✅ Real-time augmentation pipelines with zero CPU overhead\n✅ Instant multi-GPU scaling\n\nIf you're building robotics, Spatial AI, or next-gen vision models, this is 10x leverage in a single library.\n\n⭐️ 12k+ stars and accelerating fast.\n🔗 https://github.com/kornia/kornia\n\n#AI #ComputerVision #PyTorch #MachineLearning #BuildInPublic"
+      },
+      {
+        "repo": "vectorize-io/hindsight",
+        "url": "https://github.com/vectorize-io/hindsight",
+        "stars": 56711,
+        "stars_today": "411 stars today",
+        "heat_score": 41156711,
+        "scheduled_time": "2026-11-30 13:00:00 PST",
+        "iso_time": "2026-11-30T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The dirty secret of building AI agents? They don't get smarter—they just get expensive.\n\nEvery startup is stuffing 128k context windows with messy chat histories, praying the LLM remembers last week's edge case. It's slow, burns cash, and kills reliability.\n\nMeet Hindsight: Agent memory that actually learns.\n\nInstead of static vector search or bloated session state, it treats memory like human experience:\n\n• Self-evolving: Updates beliefs & corrections over time\n• Seamless integration: Drop-in SDK for Python & Node.js\n• Drastic cost reduction: Stop passing 50k tokens of context\n• Production-ready: Backed by real research benchmarks\n\nIf you're building autonomous agents in 2025 without self-improving memory, you're building yesterday's toy.\n\nStop rebuilding the wheel. Grab the open-source repo:\nhttps://github.com/vectorize-io/hindsight\n\n#AI #DevTools #OpenSource #SoftwareEngineering #Solopreneur"
+      },
+      {
+        "repo": "anomalyco/hex",
+        "url": "https://github.com/anomalyco/hex",
+        "stars": 4768,
+        "stars_today": "410 stars today",
+        "heat_score": 41004768,
+        "scheduled_time": "2026-11-30 17:00:00 PST",
+        "iso_time": "2026-11-30T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Typing is officially the biggest bottleneck in your software factory.\n\nWhile average devs burn 4 hours a day clacking away at 65 WPM, elite solo founders speak at 180 WPM directly into their IDE.\n\nMeet Hex: The open-source, 100% local voice dictation engine that pastes directly wherever your cursor is.\n\nNo cloud subscriptions. No latency. Zero privacy leaks.\n\nWhy this is pure leverage:\n⚡️ Hold shortcut -> speak -> instant auto-paste\n🔒 100% offline: Whisper & Qwen3-ASR run locally\n🛠 Custom pipeline: auto-format, word replacement & custom scripts\n💻 Cross-platform: macOS, Windows, Linux\n🎥 Bonus 'Annotate': Record screen while drawing & talking\n\n4,700+ stars in days. Install it once, never touch repetitive typing again:\nhttps://github.com/anomalyco/hex\n\n#buildinpublic #solopreneur #developer #opensource #productivity"
+      },
+      {
+        "repo": "blader/humanizer",
+        "url": "https://github.com/blader/humanizer",
+        "stars": 64533,
+        "stars_today": "407 stars today",
+        "heat_score": 40764533,
+        "scheduled_time": "2026-11-30 21:00:00 PST",
+        "iso_time": "2026-11-30T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The #1 tell of a rookie founder? Posting robotic AI slop.\n\nEveryone spots \"delve\", \"thrilled to announce\", and \"let that sink in\" from a mile away. It instantly destroys your credibility.\n\nThat's why 64k+ developers are starring Humanizer.\n\nIt’s an agent skill built on Wikipedia’s actual editor guidelines for catching AI text. It rewrites your drafts to sound authentically human without changing the core message.\n\nBefore:\n\"I'm thrilled to announce... It's not just a feature; it's a whole new way to collaborate. Let that sink in.\"\n\nAfter:\n\"Shared drafts are out today. Our team got sick of final_v7.docx. Now two people can edit at once.\"\n\nFeatures:\n✅ Zero fluff, pure substance\n✅ Plug & play via skills.sh\n✅ Integrates with Claude Code & Codex\n\nStop sounding like a bot:\nhttps://github.com/blader/humanizer\n\n#AI #BuildInPublic #SoftwareEngineering"
+      },
+      {
+        "repo": "cheaper-inference/OmniRoute",
+        "url": "https://github.com/cheaper-inference/OmniRoute",
+        "stars": 84058,
+        "stars_today": "402 stars today",
+        "heat_score": 40284058,
+        "scheduled_time": "2026-12-01 09:00:00 PST",
+        "iso_time": "2026-12-01T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Solo founders are quietly building software factories for $0. The secret? They stopped paying retail API prices.\n\nMeet OmniRoute: an open-source AI gateway that aggregates 375+ providers (150+ completely free tiers) through a single endpoint.\n\nBefore:\n❌ Juggling 20 SDKs and hitting rate limits in Cursor\n❌ Burning $300-$800/mo on raw token bills\n❌ Broken workflows when an API goes down\n\nAfter:\n✅ ~1.62B free tokens/mo automatically routed\n✅ Auto-fallback across Kimi, Claude, GPT, DeepSeek\n✅ RTK + Caveman compression cutting prompt tokens by up to 95%\n✅ Plug-and-play with Cursor, Claude Code, Cline, Codex\n\nExtreme leverage for 1-person software companies. Never run out of tokens again.\n\n🔗 https://github.com/cheaper-inference/OmniRoute\n\n#DeveloperTools #AI #OpenSource #Solopreneur"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 394,
+    "backlog_count": 401,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2237,21 +2289,18 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-11-30 09:00:00 CST",
-        "iso_time": "2026-11-30T09:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-11-30 21:00:00 CST",
+        "iso_time": "2026-11-30T21:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "大模型时代最大的信息差：喂脏数据等于在烧钱！微软开源神器 MarkItDown，能把所有格式无损洗成大模型最爱的 Markdown，彻底拯救你的 AI 管道：https://github.com/microsoft/markitdown 🧵",
-          "普通人做 AI 知识库：直接塞乱七八糟的 PDF 和 Word，结果格式错乱、token 爆仓、AI 开始胡说八道。真正懂行的人：入库前必须彻底结构化清洗，只留高价值语义。",
-          "MarkItDown 强在全格式通吃！不止 PDF 和 Office 三件套，它甚至支持图片提取 EXIF、音频语音转写、YouTube 链接解析，连 ZIP 压缩包都能深度遍历提取。",
-          "极简门槛，无需折腾复杂的商业 OCR 服务。Python 一行代码搞定解析，文档的表格、层级标题、超链接全部完美保留，给你的 AI Agent 提供最纯净的燃料。",
-          "一人公司和技术破局的核心就是极度放大杠杆，把琐碎重复的脏活交给顶级工具。建议立即收藏并集成进你的工作流！\n\n#人工智能 #开源项目 #独立开发"
+          "普通人还在手动复制粘贴清洗文档，顶尖的AI玩家已经用一行代码扫平所有数据格式。\n\n微软开源的 MarkItDown 能把几乎所有文件一键转成纯净 Markdown，给大模型当燃料：\nhttps://github.com/microsoft/markitdown 🧵",
+          "做知识库和RAG最大的坑就是数据脏。过去搞定PDF、PPT、Excel要装七八个恶心依赖，解析出来的表格全错乱，Token烧得飞起，回答还天天幻觉。这种低效脏活，今天正式被微软终结。",
+          "MarkItDown 能吃下什么？\n不仅支持 Office 全家桶并完美保留表格，连音频都能自动转写文字，图片自动提取描述，甚至直接丢一个 YouTube 链接或 ZIP 压缩包，它都能全部抽丝剥茧变成结构化文本。",
+          "上手没有任何门槛，几行 Python 代码直接跑通，轻量极速，绝不绑架你的架构。一人公司想要快速搭出高质量智能体，省下的全是真金白银的研发时间。\n\n趁早用起来击碎信息差！\n\n#AI破局 #独立开发 #开源神器"
         ],
-        "content": "绝大多数做 AI 知识库和 RAG 的人，都在犯一个致命错误：直接把杂乱无章的 PDF、Word、Excel 硬塞给大模型，导致 token 爆仓、回答全是幻觉！\n\n顶级的一人公司操盘手，早就用上微软刚开源的王炸神级工具了——MarkItDown。\n\n它只有一个核心使命：把世界上所有混乱格式的文件，无损提炼成大模型最爱的清晰 Markdown 结构。\n\n看看这恐怖的吞吐能力：\n• PDF、Word、PPT 完整保留标题层级与排版\n• Excel 复杂数据直接转成干净 Markdown 表格\n• 图片自动提取 EXIF + 生成 Caption 说明\n• 音频录音和 YouTube 视频链接直接提取文字\n• 就连 ZIP 压缩包都能自动解构遍历！\n\n零门槛 Python 原生调用，彻底干掉过去昂贵且臃肿的 OCR 第三方服务，一行代码解决所有数据清洗难题。技术认知差就是你的利润差，赶紧给你的 AI 管道换上十倍加速引擎！\n\n项目地址：https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具",
-        "fail_count": 3,
-        "last_error_at": "2026-11-30T01:00:42.447829+00:00"
+        "content": "认知差拉开10倍效率：普通人还在手动清洗乱七八糟的文档喂大模型，顶尖的一人公司已经用一行代码扫平一切阻碍了。\n\n微软开源的 MarkItDown，堪称知识库/RAG落地的降维打击神器。\n\n传统痛点：\n为了搞定PDF、PPT、Excel和音频，你得装七八个恶心的依赖库，解析出来的表格错乱、结构全毁，Token消耗翻倍，模型直接胡言乱语。\n\nMarkItDown 怎么破局？\n极简轻量，把你能想到的所有格式统统榨干成结构化 Markdown：\n• Office全家桶（保留完美表格与层级）\n• 语音直接听写转文本\n• 图片自动提取元数据与描述\n• 甚至连 YouTube 链接、ZIP压缩包都能自动拆解\n\nPython pip直接安装，不用复杂部署。省下清洗数据的几天，你的AI产品今天就能上线搞钱。\n\n源码直达：https://github.com/microsoft/markitdown\n\n#AI破局 #开源神器 #独立开发 #大模型 #效率工具"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2259,8 +2308,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-11-30 21:00:00 CST",
-        "iso_time": "2026-11-30T21:00:00+08:00",
+        "scheduled_time": "2026-12-01 09:00:00 CST",
+        "iso_time": "2026-12-01T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2281,8 +2330,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-01 09:00:00 CST",
-        "iso_time": "2026-12-01T09:00:00+08:00",
+        "scheduled_time": "2026-12-01 13:00:00 CST",
+        "iso_time": "2026-12-01T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2301,8 +2350,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-01 13:00:00 CST",
-        "iso_time": "2026-12-01T13:00:00+08:00",
+        "scheduled_time": "2026-12-01 17:00:00 CST",
+        "iso_time": "2026-12-01T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2321,8 +2370,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-01 17:00:00 CST",
-        "iso_time": "2026-12-01T17:00:00+08:00",
+        "scheduled_time": "2026-12-01 21:00:00 CST",
+        "iso_time": "2026-12-01T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

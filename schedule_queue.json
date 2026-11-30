@@ -932,10 +932,15 @@
         "heat_score": 41156711,
         "scheduled_time": "2026-11-30 13:00:00 PST",
         "iso_time": "2026-11-30T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The dirty secret of building AI agents? They don't get smarter—they just get expensive.\n\nEvery startup is stuffing 128k context windows with messy chat histories, praying the LLM remembers last week's edge case. It's slow, burns cash, and kills reliability.\n\nMeet Hindsight: Agent memory that actually learns.\n\nInstead of static vector search or bloated session state, it treats memory like human experience:\n\n• Self-evolving: Updates beliefs & corrections over time\n• Seamless integration: Drop-in SDK for Python & Node.js\n• Drastic cost reduction: Stop passing 50k tokens of context\n• Production-ready: Backed by real research benchmarks\n\nIf you're building autonomous agents in 2025 without self-improving memory, you're building yesterday's toy.\n\nStop rebuilding the wheel. Grab the open-source repo:\nhttps://github.com/vectorize-io/hindsight\n\n#AI #DevTools #OpenSource #SoftwareEngineering #Solopreneur"
+        "content": "The dirty secret of building AI agents? They don't get smarter—they just get expensive.\n\nEvery startup is stuffing 128k context windows with messy chat histories, praying the LLM remembers last week's edge case. It's slow, burns cash, and kills reliability.\n\nMeet Hindsight: Agent memory that actually learns.\n\nInstead of static vector search or bloated session state, it treats memory like human experience:\n\n• Self-evolving: Updates beliefs & corrections over time\n• Seamless integration: Drop-in SDK for Python & Node.js\n• Drastic cost reduction: Stop passing 50k tokens of context\n• Production-ready: Backed by real research benchmarks\n\nIf you're building autonomous agents in 2025 without self-improving memory, you're building yesterday's toy.\n\nStop rebuilding the wheel. Grab the open-source repo:\nhttps://github.com/vectorize-io/hindsight\n\n#AI #DevTools #OpenSource #SoftwareEngineering #Solopreneur",
+        "thread_ids": [
+          "2127508049644695801"
+        ],
+        "tweet_url": "https://x.com/i/status/2127508049644695801",
+        "posted_at": "2026-11-30T21:00:22.874770+00:00"
       },
       {
         "repo": "anomalyco/hex",

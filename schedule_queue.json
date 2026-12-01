@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 398,
+    "backlog_count": 405,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -995,13 +995,78 @@
         ],
         "tweet_url": "https://x.com/i/status/2127810034046525616",
         "posted_at": "2026-12-01T17:00:21.503343+00:00"
+      },
+      {
+        "repo": "paperclipai/paperclip",
+        "url": "https://github.com/paperclipai/paperclip",
+        "stars": 109610,
+        "stars_today": "401 stars today",
+        "heat_score": 40209610,
+        "scheduled_time": "2026-12-01 13:00:00 PST",
+        "iso_time": "2026-12-01T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most founders are still playing with raw prompts. The top 1% are building agentic workforces.\n\nMeet Paperclip — the open-source management layer turning chaos into an automated enterprise.\n\nBefore:\n❌ 14 disjointed scripts\n❌ Terminal windows crashing silently\n❌ Zero visibility into agent spending & context\n\nAfter:\n✅ Beautiful native desktop app\n✅ Orchestrate, monitor & assign complex multi-agent workflows\n✅ Complete team-wide observability & security\n\nIf you want the ultimate leverage as a solo dev, stop writing glue code and deploy a command center.\n\nOver 109k stars on GitHub for a reason.\n\n🔗 https://github.com/paperclipai/paperclip\n\n#AI #DevTools #OpenSource #SoftwareEngineering #BuildInPublic"
+      },
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "stars": 60075,
+        "stars_today": "389 stars today",
+        "heat_score": 38960075,
+        "scheduled_time": "2026-12-01 17:00:00 PST",
+        "iso_time": "2026-12-01T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop building GUI wrappers for AI agents. You are fighting the wrong battle.\n\nGUI was invented for human eyeballs and thumbs. AI agents don't want menus, buttons, or mouse clicks—they want fast, deterministic command-line execution.\n\nCLI-Anything just cracked this wide open (60K+ stars on GitHub):\n\nBefore:\n❌ Spend weeks writing fragile API connectors\n❌ Break whenever software UI updates\n❌ Agents hallucinating clicks on screen coords\n\nAfter:\n✅ Convert ANY legacy/modern software into Agent-Native CLI\n✅ Instant programmatic control for Claude, GPT-4, and local LLMs\n✅ Turn any existing enterprise tool into an autonomous AI worker\n\nThis is how solo builders run 10-person software factories in 2025. Absolute leverage.\n\nRepo: https://github.com/HKUDS/CLI-Anything\n\n#AI #BuildInPublic #SoftwareEngineering #Automation #OpenSource"
+      },
+      {
+        "repo": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "stars": 42152,
+        "stars_today": "387 stars today",
+        "heat_score": 38742152,
+        "scheduled_time": "2026-12-01 21:00:00 PST",
+        "iso_time": "2026-12-01T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Closed-source voice APIs are dead. You just haven't looked at GitHub today.\n\nWhile creators bleed hundreds every month on restrictive TTS tokens, OpenBMB open-sourced VoxCPM2—and it blows conventional audio generation out of the water.\n\nTraditional TTS vs VoxCPM2:\n❌ Clunky tokenizers flattening human emotion\n❌ Robotic artifacting on foreign accents\n❌ Expensive enterprise paywalls for decent cloning\n\nVoxCPM2 delivers:\n⚡️ Tokenizer-free pipeline: Preserves real breathing, pacing & pitch micro-variations\n⚡️ True-to-life voice cloning in seconds\n⚡️ Multi-lingual fluency without accent bleed\n⚡️ Creative voice design for games, agents & video\n\nOne solo dev can now spin up an automated multilingual content studio overnight for zero API cost.\n\nStar it before they put up a cloud paywall: https://github.com/OpenBMB/VoxCPM #AI #OpenSource #BuildInPublic"
+      },
+      {
+        "repo": "jamiepine/voicebox",
+        "url": "https://github.com/jamiepine/voicebox",
+        "stars": 60029,
+        "stars_today": "378 stars today",
+        "heat_score": 37860029,
+        "scheduled_time": "2026-12-02 09:00:00 PST",
+        "iso_time": "2026-12-02T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop lighting money on fire with ElevenLabs and cloud voice APIs.\n\nThe entire voice stack just went 100% local and open-source.\n\nMeet Voicebox (60k+ stars on GitHub).\n\nBefore:\n- $99/mo subscriptions with strict character caps\n- Sending proprietary audio to cloud endpoints\n- Clunky integrations across multiple audio tools\n\nNow with Voicebox on your machine:\n✅ Instant voice cloning in seconds\n✅ System-wide speech-to-text dictation into ANY app\n✅ Conversational voice agents with zero cloud lag\n✅ 100% offline privacy, zero API bills forever\n\nThis is peak solopreneur leverage. A full voice production studio and conversational agent pipeline running right on your laptop.\n\nClone, dictate, build:\nhttps://github.com/jamiepine/voicebox\n\n#AI #OpenSource #BuildInPublic #IndieHacker #TechAlpha"
+      },
+      {
+        "repo": "shadcn/improve",
+        "url": "https://github.com/shadcn/improve",
+        "stars": 11205,
+        "stars_today": "361 stars today",
+        "heat_score": 36111205,
+        "scheduled_time": "2026-12-02 13:00:00 PST",
+        "iso_time": "2026-12-02T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most devs are using AI completely backwards.\n\nYou're burning expensive Opus/O1 tokens to write boilerplate, then complaining when context limits melt your wallet.\n\n@shadcn just cracked the code with 'improve'.\n\nThe architecture is brilliant:\n1. Elite Model (Opus/O1): Audits codebase, diagnoses bottlenecks, writes airtight markdown specs.\n2. Cheap Model (Haiku/Flash): Reads specs, writes code, runs tests, ships PRs.\n\nThe skill never writes code. The plan IS the product.\n\n🔥 What it can do:\n• `/improve deep` - Full architectural audit\n• `/improve security` - Precision vulnerability check\n• `/improve next` - Strategic feature roadmap\n\nPure asymmetric leverage for solopreneurs building software factories.\n\n🔗 https://github.com/shadcn/improve\n\n#AI #DevTools #BuildInPublic #SoftwareEngineering"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 401,
+    "backlog_count": 413,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2314,20 +2379,19 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-01 17:00:00 CST",
-        "iso_time": "2026-12-01T17:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-02 09:00:00 CST",
+        "iso_time": "2026-12-02T09:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "普通人还在手动复制粘贴清洗文档，顶尖的AI玩家已经用一行代码扫平所有数据格式。\n\n微软开源的 MarkItDown 能把几乎所有文件一键转成纯净 Markdown，给大模型当燃料：\nhttps://github.com/microsoft/markitdown 🧵",
-          "做知识库和RAG最大的坑就是数据脏。过去搞定PDF、PPT、Excel要装七八个恶心依赖，解析出来的表格全错乱，Token烧得飞起，回答还天天幻觉。这种低效脏活，今天正式被微软终结。",
-          "MarkItDown 能吃下什么？\n不仅支持 Office 全家桶并完美保留表格，连音频都能自动转写文字，图片自动提取描述，甚至直接丢一个 YouTube 链接或 ZIP 压缩包，它都能全部抽丝剥茧变成结构化文本。",
-          "上手没有任何门槛，几行 Python 代码直接跑通，轻量极速，绝不绑架你的架构。一人公司想要快速搭出高质量智能体，省下的全是真金白银的研发时间。\n\n趁早用起来击碎信息差！\n\n#AI破局 #独立开发 #开源神器"
+          "普通人还在复制粘贴，顶级黑客已经用微软官方神器自动化搞钱了。微软刚开源的 MarkItDown，能把几乎所有文件一键转成大模型最爱的 Markdown：https://github.com/microsoft/markitdown 🧵",
+          "为什么你做知识库效果差？因为喂给大模型的数据全是垃圾！复杂的排版、错位的PDF表格直接把AI干懵。Markdown才是LLM原生理解力最高、消耗Token最少的数据格式。",
+          "MarkItDown最离谱的是通杀一切：\n• Word、Excel复杂表格、PPT完美保留结构\n• 扫描PDF和EPub轻松解析\n• 更夸张的是连音频听写、图片OCR、YouTube视频都支持！",
+          "完全没有任何上手门槛！不需要接入五花八门的服务商API，一行Python命令就能批量跑通，把杂乱文件全洗成纯净文本。这才是真正的十倍开发杠杆。",
+          "搭建知识库、做企业AI Agent、搞一人公司的朋友，赶紧把这个库加进你的收藏夹，效率直接起飞！\n\n#AI工具 #独立开发 #效率神器 #大模型"
         ],
-        "content": "认知差拉开10倍效率：普通人还在手动清洗乱七八糟的文档喂大模型，顶尖的一人公司已经用一行代码扫平一切阻碍了。\n\n微软开源的 MarkItDown，堪称知识库/RAG落地的降维打击神器。\n\n传统痛点：\n为了搞定PDF、PPT、Excel和音频，你得装七八个恶心的依赖库，解析出来的表格错乱、结构全毁，Token消耗翻倍，模型直接胡言乱语。\n\nMarkItDown 怎么破局？\n极简轻量，把你能想到的所有格式统统榨干成结构化 Markdown：\n• Office全家桶（保留完美表格与层级）\n• 语音直接听写转文本\n• 图片自动提取元数据与描述\n• 甚至连 YouTube 链接、ZIP压缩包都能自动拆解\n\nPython pip直接安装，不用复杂部署。省下清洗数据的几天，你的AI产品今天就能上线搞钱。\n\n源码直达：https://github.com/microsoft/markitdown\n\n#AI破局 #开源神器 #独立开发 #大模型 #效率工具",
-        "fail_count": 3,
-        "last_error_at": "2026-12-01T09:00:35.317533+00:00"
+        "content": "这就是高手和普通人的认知差距！\n\n普通人做知识库/Agent，还在手动复制粘贴、被复杂的PDF解析库折磨得头秃；\n顶级玩家早就用微软新开源的 MarkItDown 跑通自动化流水线了。\n\n大模型吃格式极其挑剔，喂杂乱的文档等于喂垃圾，而 Markdown 才是 LLM 的原生语言。\n\nMarkItDown 直接把数据预处理门槛砸平：\n- Office四件套：Word、Excel表格、PPT完美保留结构\n- 复杂格式：PDF、EPub、网页无缝转化\n- 多媒体通杀：音频自动转录文字，图片自动打标提取\n- 懒人神器：丢进一个 ZIP 压缩包或 YouTube 链接直接解析\n\n零门槛 Python 调用，几行代码就能搭建极简数字资产解析流。一人公司的生产力杠杆，从干掉垃圾脏数据开始！\n\n源码：https://github.com/microsoft/markitdown\n\n#独立开发 #AI工具 #一人公司 #知识库 #效率神器"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2335,21 +2399,19 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-01 21:00:00 CST",
-        "iso_time": "2026-12-01T21:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-02 13:00:00 CST",
+        "iso_time": "2026-12-02T13:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "说实话，90%搞自媒体和出海创业的人，每天都在最底层的脏活上浪费时间。Ghost-Downloader-3（1.2万星）被誉为下载器的集大成者，彻底统一所有下载需求：https://github.com/XiaoYouChR/Ghost-Downloader-3 🧵",
-          "普通人的做法：装五六个满屏广告的浏览器插件，下个高清素材被限速几十KB，还要到处求解析接口。顶级选手的做法：一套开源多线程流水线，直接拉满带宽上限秒杀全网资源。",
-          "这个神器最狠的地方在于它把多线程加速、代理路由和音视频一键解析全部打通。主流媒体平台内容无损提取，跨国网络直接调用代理穿透，真正实现全平台免翻车下载。",
-          "零门槛上手，无流氓弹窗，完全免费开源。一人公司和数字游民最宝贵的就是注意力，别再把精力消耗在等进度条和折腾失效工具上。",
-          "立刻武装你的素材收割效率，把省下来的时间拿去赚钱。觉得有用请转发收藏，技术永远是拉开差距的最大杠杆。\n\n#出海搞钱 #独立开发 #开源神器 #生产力工具"
+          "90%的人还在忍受各种流氓下载插件和限速软件。Ghost-Downloader-3（幽灵下载器3）横空出世，号称“下载器的集大成者”，直接打爆同类工具，GitHub狂揽1.2万星！\nhttps://github.com/XiaoYouChR/Ghost-Downloader-3 🧵",
+          "痛点太真实了：普通人下个素材，浏览器装了五六个扩展，视频下不全，网盘被限速，电脑还被植入一堆弹窗后台。效率全被这些垃圾工具吃掉了。",
+          "而高手早就在用聚合方案。Ghost-Downloader-3 把全协议、多源解析和加速打包在一起，甚至支持原生代理路由，全网资源轻松跑满带宽，极客感拉满。",
+          "没有任何上手门槛，开箱即用。无论你是搞自媒体批量抓对标素材，还是做独立开发收集语料，这都是帮你节省海量时间的纯血利器。",
+          "告别流氓软件，效率才是搞钱的第一生产力。赶紧先 Star 收藏备用，别等要下载大文件时再干着急！\n\n#效率工具 #开源项目 #生产力提升 #独立开发"
         ],
-        "content": "说实话，90%搞自媒体和出海创业的人，每天都在最底层的脏活上浪费大量生命。\n\n找素材卡顿、被网站限速、换了三四个插件全是弹窗广告甚至病毒…认知差就在这里：顶级高手都在用开源基建建立「信息收割机」，普通人还在四处求资源。\n\n开源界刚爆火的 Ghost Downloader 3（斩获 1.2w+ 星），号称“下载器的集大成者”。它直接把复杂的多线程加速、代理轮换、跨平台音视频抓取封死在一个极简工具里。\n\n核心爽点：\n• 聚合解析：各大主流视频平台一键无损提取\n• 满速破防：多线程并发，直接拉满带宽上限\n• 纯净开源：无流氓插件、无捆绑付费，开箱即用\n\n一人公司最宝贵的资产是时间，别再把精力浪费在等进度条上。\n\n项目地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#出海搞钱 #独立开发 #开源神器 #生产力工具",
-        "fail_count": 3,
-        "last_error_at": "2026-12-01T13:00:30.538495+00:00"
+        "content": "认知差就是效率差：90%的人还在忍受充会员、看广告、装满浏览器的垃圾下载插件，顶级极客早就用上全聚合开源利器了。\n\n刚登上 GitHub 榜首的 Ghost-Downloader-3（幽灵下载器3），直接喊出“下载器的集大成者”，一天暴涨数百星，破1.2万Star！\n\n普通人的傻做法：\n❌ 网页下视频装一个插件，磁力链开一个软件，百度盘又装一个流氓客户端\n❌ 动不动被限速到几十KB，弹窗广告满天飞\n\n搞钱高手的高维打法：\n✅ 一个工具打通全场景，多源多协议高速拉取\n✅ 配合代理搞定海外与跨区域资源，素材库直接拉满\n✅ 完全开源免费，无后门、无广告、纯净可控\n\n无论做自媒体抓海量爆款素材，还是做个人独立项目，效率直接翻10倍。\n\n项目直达：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #效率工具 #程序员 #一人公司 #生产力"
       },
       {
         "repo": "p-e-w/heretic",
@@ -2357,8 +2419,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-02 09:00:00 CST",
-        "iso_time": "2026-12-02T09:00:00+08:00",
+        "scheduled_time": "2026-12-02 17:00:00 CST",
+        "iso_time": "2026-12-02T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2377,8 +2439,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-02 13:00:00 CST",
-        "iso_time": "2026-12-02T13:00:00+08:00",
+        "scheduled_time": "2026-12-02 21:00:00 CST",
+        "iso_time": "2026-12-02T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2397,8 +2459,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-02 17:00:00 CST",
-        "iso_time": "2026-12-02T17:00:00+08:00",
+        "scheduled_time": "2026-12-03 09:00:00 CST",
+        "iso_time": "2026-12-03T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

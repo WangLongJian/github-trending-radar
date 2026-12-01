@@ -8,6 +8,636 @@
 
 ---
 
+## 1. [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **3,197** (15 stars today)
+- **官方介绍**: 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+If you do business in Korea, you know HWP format is pure software trauma.
+
+A former civil servant who spent 7 years in document hell just built the ultimate parser: kordoc.
+
+It parses HWP 3.x/5.x, HWPX, PDF, Office, and scanned docs directly into clean Markdown & structured JSON. Even better? It does the reverse: converts Markdown back into strictly formatted HWPX.
+
+Why this is a game-changer for AI agents:
+• Complete table layout retention (rowspan/colspan intact)
+• Built-in OCR for scanned docs
+• MCP server ready out of the box
+• Smashes 12 enterprise parsers on open benchmarks (0.965 score)
+
+Insane developer leverage for any team dealing with APAC enterprise data. 
+
+Check it out: https://github.com/chrisryugj/kordoc #AI #DevTools #OpenSource #MCP
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=South%20Korea%27s%20document%20hell%20just%20got%20solved%20by%20an%20ex-civil%20servant.%0A%0Akordoc%20turns%20legacy%20HWP%2C%20PDF%2C%20scans%20%26%20Office%20files%20into%20Markdown%E2%80%94and%20back%20into%20pristine%20HWPX%20via%20MCP%20%26%20CLI.%0A%0A%E2%9A%A1%EF%B8%8F%20Benchmark%3A%200.965%0A%E2%9A%A1%EF%B8%8F%20Bi-directional%0A%0A%F0%9F%94%97%20https%3A//github.com/chrisryugj/kordoc)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+在韩国做外贸、出海或政企软件的人，被 HWP 格式折磨疯过的人举个手。
+
+一个在韩国公文地狱熬了整整 7 年的公务员，怒写开源神器 kordoc：彻底打通韩国公文与 AI 的最后一道墙！
+
+普通人做法：肉眼手敲转录，遇到跨行跨列排版直接崩溃；
+顶级认知：丢给 kordoc，HWP/PDF/扫描件一秒转成结构化 Markdown，还能把 Markdown 完美回写成 HWPX！
+
+为什么它堪称超级杠杆：
+✔️ 完美还原 rowspan/colspan 复杂合并表格
+✔️ 扫描件自动走 OCR 识别
+✔️ PDF 基准测评得分 0.965，碾压 12 款主流解析器
+✔️ 开箱自带 CLI 与 MCP 服务器，直接接入 Cursor 和 Claude
+
+信息差就是生产力，搞跨境政企出海或文档智能的一人公司千万别错过。
+
+项目地址：https://github.com/chrisryugj/kordoc #AI工具 #开源项目 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E9%9F%A9%E5%9B%BD%E5%89%8D%E5%85%AC%E5%8A%A1%E5%91%98%E8%8A%B1%E4%BA%867%E5%B9%B4%E8%A2%AB%E5%85%AC%E6%96%87%E6%8A%98%E7%A3%A8%EF%BC%8C%E5%8F%8D%E6%89%8B%E5%BC%80%E6%BA%90%E4%BA%86%E7%A5%9E%E7%BA%A7%E7%A5%9E%E5%99%A8%EF%BC%9Akordoc%EF%BC%81%0A%0A%E6%8A%8A%E7%BB%9D%E6%9C%9B%E7%9A%84%20HWP/HWPX/PDF/%E6%89%AB%E6%8F%8F%E4%BB%B6%E8%BD%AC%E6%88%90%E5%B9%B2%E5%87%80%20Markdown%EF%BC%8C%E8%BF%98%E8%83%BD%E5%8F%8C%E5%90%91%E5%86%99%E5%9B%9E%EF%BC%8C%E8%87%AA%E5%B8%A6%20MCP%E3%80%82%0A%0A%E2%9C%85%20%E5%A4%8D%E6%9D%82%E8%A1%A8%E6%A0%BC%E5%AE%8C%E7%BE%8E%E8%BF%98%E5%8E%9F%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%20OCR%0A%E2%9C%85%20%E8%B7%91%E5%88%86%200.965%0A%0A%F0%9F%94%97%20https%3A//github.com/chrisryugj/kordoc)**
+
+---
+
+## 2. [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Rust` | ⭐ **2,505** (~2505 (7天内新建))
+- **官方介绍**: Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Emulation tech just hit a crazy new inflection point.
+
+Someone forked an open-source compatibility layer, targeted NVIDIA RTX directly, and unlocked console games running natively on Windows at full fidelity. 2,500+ stars in 7 days.
+
+Meet Foxhound.
+
+Instead of clunky virtual machines or console hardware caps:
+
+🔥 Native 2560x1440 under the Series X profile
+🔥 DLSS Super Resolution + Frame Generation injected directly
+🔥 Fixes hard stalls & hitching during cutscenes
+🔥 10-minute setup, no complex build environments required
+
+This is extreme engineering leverage: turning a generic compatibility layer into a tailor-made monster for modern GPUs. The boundary between console and PC is officially gone.
+
+🔗 Check it out: https://github.com/readmet3xt-lab/foxhound
+
+#OpenSource #NVIDIA #RTX #Gaming #TechAlpha #Emulation
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Xbox%20Series%20hardware%20limits%20just%20got%20crushed.%20%F0%9F%A4%AF%0A%0AMeet%20Foxhound%3A%20Runs%20Xbox%20Series%20titles%20natively%20on%20PC%20with%20NVIDIA%20RTX%20superpowers%3A%0A%0A%E2%9A%A1%20DLSS%20Super%20Resolution%20%2B%20Frame%20Gen%0A%E2%9A%A1%20Native%201440p%20Series%20X%20profile%0A%E2%9A%A1%20Zero%20cutscene%20stalls%0A%0A%F0%9F%94%97%20https%3A//github.com/readmet3xt-lab/foxhound)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+主机玩家还在等官方重制版，极客早就用技术杠杆改写规则了！
+
+以前玩主机独占：普通人花大几千买硬件，忍受锁帧、低分辨率和过场卡顿。现在顶尖开发者的做法：直接把Xbox次世代底层架构打通，无缝搬上PC！
+
+开源爆款「foxhound」上线7天狂砍2500+星，专门针对NVIDIA RTX极限调校：
+
+✅ 强力介入：用N卡DLSS超分辨率+帧生成，干掉原生辣眼睛拉伸
+✅ 原生2K画质：直接激活Series X原生1440p画质配置
+✅ 极致丝滑：修复场景切换与过场卡顿，帧率直接起飞
+✅ 零代码门槛：无需编译不用AI折腾，解压即用10分钟搞定
+
+项目不内置任何版权文件，纯靠纯净兼容层击碎生态壁垒。技术破局的威力就是这么可怕：你以为的行业天花板，在开源硬核玩家手里只是几行优化代码！
+
+🔗 传送门：https://github.com/readmet3xt-lab/foxhound
+
+#开源神器 #技术破局 #Xbox #RTX显卡 #硬核玩家
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%87%BB%E7%A2%8E%E7%A1%AC%E4%BB%B6%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%81Xbox%E6%AC%A1%E4%B8%96%E4%BB%A3%E4%B8%BB%E6%9C%BA%E9%99%90%E5%88%B6%E5%BD%BB%E5%BA%95%E8%A2%AB%E5%B9%B2%E7%A2%8E%EF%BC%81%F0%9F%A4%AF%0A%0A%E5%BC%80%E6%BA%90%E9%BB%91%E9%A9%ACFoxhound%E4%B8%8A%E7%BA%BF7%E5%A4%A9%E7%8B%82%E6%8F%BD2.5k%E6%98%9F%EF%BC%9A%0A%E2%9C%85%20PC%E5%8E%9F%E7%94%9F%E7%9B%B4%E6%8E%A5%E8%B7%91Xbox%20Series%E6%B8%B8%E6%88%8F%0A%E2%9C%85%20%E5%BC%BA%E8%A1%8C%E6%B3%A8%E5%85%A5DLSS%E8%B6%85%E5%88%86%E8%BE%A8%E7%8E%87%2B%E5%B8%A7%E7%94%9F%E6%88%90%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F2K%201440p%2B%E5%91%8A%E5%88%AB%E5%8D%A1%E9%A1%BF%0A%0A%F0%9F%94%97%20https%3A//github.com/readmet3xt-lab/foxhound)**
+
+---
+
+## 3. [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Go` | ⭐ **1,391** (~1391 (7天内新建))
+- **官方介绍**: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop buying overpriced MacBooks just to build and test iOS apps.
+
+Running macOS inside Windows has historically been a laggy, stuttering nightmare with zero hardware acceleration. Dual-booting Hackintosh? Say goodbye to your weekend.
+
+Meet Reims-Go—a portable, GPU-accelerated macOS VM launcher for Windows:
+
+• Out-of-the-box setup (no 40-step bios tinkering)
+• Silky smooth GPU pass-through/acceleration
+• Run XCode & native Mac tooling directly on your high-end PC rig
+• 100% portable & open-source
+
+Turn your gaming PC into an all-in-one software factory.
+
+1,400+ GitHub stars in under a week. Huge win for solopreneurs.
+
+Repo: https://github.com/Nwflower/Reims-Go
+
+#DevTools #BuildInPublic #OpenSource #SoftwareEngineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20macOS%20on%20Windows%20used%20to%20be%20pure%20hell.%20Not%20anymore.%0A%0AReims-Go%20just%20dropped%3A%0A%E2%9A%A1%20Native%20GPU%20acceleration%0A%E2%9A%A1%20Out-of-the-box%20launcher%0A%E2%9A%A1%20Zero%20dual-boot%20headaches%0A%0APure%20dev%20leverage.%201%2C400%2B%20stars%20in%207%20days.%0A%0A%F0%9F%91%89%20https%3A//github.com/Nwflower/Reims-Go)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是真金白银。普通独立开发者还在为打包一个iOS应用，咬牙掏15000块买苹果电脑；聪明人早就用PC显卡算力直接跑满生态了。
+
+过去在Windows上玩黑苹果或虚拟机：卡顿掉帧、折腾驱动、配置复杂到让人崩溃，浪费无数开发时间。
+
+刚冲上GitHub趋势榜的 Reims-Go 彻底颠覆了玩法：
+- 真正带图形加速：GPU硬件加速加持，告别卡死与掉帧
+- 开箱即用：便携式启动器，把配置门槛降到极低
+- 生产力平替：在你的高性能PC主力机上随时编译iOS/Mac应用
+
+一人公司搞钱的核心是“极致杠杆，压低成本”。把旧电脑变成Mac工作站，省下的钱和时间就是你的利润护城河。
+
+开源地址：https://github.com/Nwflower/Reims-Go
+
+#独立开发 #程序员 #效率工具 #开源项目 #出海搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E4%B8%BA%E4%BA%86%E6%89%93%E5%8C%85iOS%E5%BA%94%E7%94%A8%E5%8E%BB%E4%B9%B0%E4%B8%87%E5%85%83Mac%E4%BA%86%EF%BC%81%0A%0A%E6%96%B0%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Reims-Go%20%E5%BD%BB%E5%BA%95%E6%9D%80%E7%A9%BF%E7%97%9B%E7%82%B9%EF%BC%9A%0A%E2%9C%85%20Windows%E4%B8%80%E9%94%AE%E7%9B%B4%E8%B7%91%20macOS%0A%E2%9C%85%20%E5%8E%9F%E7%94%9FGPU%E7%A1%AC%E4%BB%B6%E5%8A%A0%E9%80%9F%EF%BC%8C%E4%B8%9D%E6%BB%91%E4%B8%8D%E5%8D%A1%E9%A1%BF%0A%E2%9C%85%20%E5%BC%80%E7%AE%B1%E5%8D%B3%E7%94%A8%EF%BC%8C%E5%85%8D%E5%8E%BB%E6%8A%98%E8%85%BE%E9%BB%91%E8%8B%B9%E6%9E%9C%0A%0A7%E5%A4%A9%E6%96%A9%E8%8E%B71400%E6%98%9F%EF%BC%8C%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E9%99%8D%E6%9C%AC%E6%9D%A0%E6%9D%86%EF%BC%9A%0A%F0%9F%91%89%20https%3A//github.com/Nwflower/Reims-Go)**
+
+---
+
+## 4. [Kite725/doom-engine-windows](https://github.com/Kite725/doom-engine-windows)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C++` | ⭐ **1,347** (~1347 (7天内新建))
+- **官方介绍**: Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop building disposable AI wrappers. Look at what real engineering leverage looks like.
+
+A developer just dropped a modernized DOOM engine port for Windows that quietly pulled 1,300+ stars in its first week.
+
+Old way: Endless CLI configs, ancient DOSBox emulators, unstable crashes, broken renderer pipelines.
+
+New way: Single executable, instant Vulkan & OpenGL graphics, advanced scripting, native modding support straight out of the box.
+
+Why elite builders care:
+✅ Low-level Vulkan/OpenGL implementation masterclass
+✅ High-performance C++ runtime architecture
+✅ Zero terminal setup: consumer-ready UX on top of retro tech
+
+If you want to build enduring systems instead of short-lived slop, study how timeless engines scale into modern platforms.
+
+🔗 https://github.com/Kite725/doom-engine-windows
+
+#GameDev #SoftwareEngineering #OpenSource #Vulkan
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=DOOM%20running%20on%20modern%20Vulkan%20%26%20OpenGL%20with%20zero%20CLI%20friction%20is%20insane%20leverage%20%F0%9F%92%A5%0A%0A%E2%9A%A1%EF%B8%8F%201%2C300%2B%20stars%20in%207%20days%0A%E2%9A%A1%EF%B8%8F%20Full%20modern%20mod%20%26%20script%20engine%0A%E2%9A%A1%EF%B8%8F%20Pure%20plug-and-play%20desktop%20port%0A%0AStudy%20legendary%20C%2B%2B%20architectures%20here%3A%0A%F0%9F%94%97%20https%3A//github.com/Kite725/doom-engine-windows)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级极客的降维打击！很多人还在拿API套壳做一次性垃圾软件，真正懂行的独立开发者已经开始把三十年前的传奇底座吃透了。
+
+刚上线一周就狂揽1300+星的 DOOM Windows 现代化重制引擎，彻底撕碎了“老游戏只能活在DOS模拟器里”的认知差。
+
+普通人折腾怀旧游戏：找旧系统、装DOSBox、死磕终端配置、动不动闪退崩溃；
+高手的做法：直接上现代Vulkan与OpenGL双渲染，打包解压双击秒开，原生支持现代MOD脚本和高级扩展！
+
+为什么一人公司和技术极客一定要看？
+1️⃣ 极致效能：几十年打磨的高并发架构，代码干净到窒息
+2️⃣ 门槛全无：零命令行、解压即玩，极简交付的典范
+3️⃣ 商业启示：把被遗忘的经典资产用现代基建重新封装，就是巨大的流量密码
+
+立刻去Star并研究其架构：
+👉 https://github.com/Kite725/doom-engine-windows
+
+#开源项目 #独立开发 #游戏引擎 #技术变现
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%8D%B7%E5%BB%89%E4%BB%B7AI%E5%A5%97%E5%A3%B3%E4%BA%86%EF%BC%81%E4%B8%80%E5%91%A8%E7%96%AF%E6%B6%A81300%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%EF%BC%9A%E7%8E%B0%E4%BB%A3Windows%E9%87%8D%E5%88%B6%E7%89%88DOOM%E5%BC%95%E6%93%8E%F0%9F%94%A5%0A%0A%E2%9C%85%20%E5%8E%9F%E7%94%9FVulkan/OpenGL%E5%8F%8C%E6%B8%B2%E6%9F%93%0A%E2%9C%85%20%E5%91%8A%E5%88%AB%E9%BB%91%E7%AA%97%E5%8F%A3%E5%91%BD%E4%BB%A4%E8%A1%8C%EF%BC%8C%E5%BC%80%E7%AE%B1%E5%8D%B3%E7%8E%A9%0A%E2%9C%85%20%E6%B7%B1%E5%BA%A6MOD%E4%B8%8E%E8%84%9A%E6%9C%AC%E6%94%AF%E6%8C%81%0A%0A%E6%89%93%E7%A0%B4%E6%8A%80%E6%9C%AF%E8%AE%A4%E7%9F%A5%E7%9A%84%E7%BB%8F%E5%85%B8%E5%BA%95%E6%A8%A1%EF%BC%9A%0A%F0%9F%91%89%20https%3A//github.com/Kite725/doom-engine-windows)**
+
+---
+
+## 5. [Delta-0126/unity-game-modding-framework](https://github.com/Delta-0126/unity-game-modding-framework)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `C#` | ⭐ **1,338** (~1338 (7天内新建))
+- **官方介绍**: Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop wasting 40 hours setting up brittle reverse-engineering toolchains for Unity games.
+
+A solo builder just open-sourced the holy grail for game modding, hitting 1,300+ stars in under a week.
+
+Before:
+- Juggling sketchy DLL injectors
+- Fighting broken IL2CPP dumpers
+- Endless terminal errors just to hook a function
+
+After:
+- 1-click GUI desktop app
+- Universal support: Mono, IL2CPP, XNA & .NET
+- Seamless runtime method patching & plugin loading
+
+Whether you're building private tools, studying game logic, or shipping game mods at 10x speed, this is peak developer leverage.
+
+Check it out before it gets patched:
+🔗 https://github.com/Delta-0126/unity-game-modding-framework
+
+#Unity3D #GameDev #OpenSource #IndieDev
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Unity%20modding%20used%20to%20be%20brutal%20CLI%20hell.%0A%0ANow%201%20tool%20cracks%20Mono%2C%20IL2CPP%20%26%20.NET%20wide%20open%3A%0A%0A%E2%9A%A1%20Plug-and-play%20GUI%0A%E2%9A%A1%20Runtime%20method%20patching%0A%E2%9A%A1%20Zero%20CLI%20setup%0A%0A1.3k%20stars%20in%207%20days.%0A%0A%F0%9F%94%97%20https%3A//github.com/Delta-0126/unity-game-modding-framework)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+大部分人做游戏插件还在死磕IDA和命令行环境配置，顶尖黑客早就用上全自动装载框架了。
+
+这个新建仅7天就狂飙1300+星的项目彻底拉平了技术门槛：
+Delta-0126/unity-game-modding-framework
+
+普通做法：
+折腾几个小时配置编译环境，下了一堆过期的注入器，一运行游戏直接崩溃报闪退。
+
+高手杠杆：
+直接解压免安装GUI，一个面板通吃Mono、IL2CPP、XNA和.NET，鼠标点一点就能加载C#插件、运行时Patch底层逻辑！
+
+不管是搞独立游戏竞品拆解、汉化MOD，还是定制脚本搞钱，技术壁垒已被彻底砸烂。
+
+开源地址：
+https://github.com/Delta-0126/unity-game-modding-framework
+
+#独立开发 #Unity #游戏开发 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%87%BB%E7%A2%8E%E6%B8%B8%E6%88%8F%E4%BF%AE%E6%94%B9%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD1300%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%0A%E6%97%A0%E9%9C%80%E6%89%8B%E6%95%B2%E5%91%BD%E4%BB%A4%E8%A1%8C%EF%BC%8C%E5%BD%BB%E5%BA%95%E6%90%9E%E5%AE%9AUnity%E9%80%86%E5%90%91%EF%BC%9A%0A%E2%9C%85%20%E6%94%AF%E6%8C%81Mono/IL2CPP%E5%8F%8C%E6%A0%B8%E5%BF%83%0A%E2%9C%85%20%E8%BF%90%E8%A1%8C%E6%97%B6%E6%97%A0%E6%84%9F%E7%9F%A5Hook%E8%A1%A5%E4%B8%81%0A%E2%9C%85%20%E5%8F%8C%E5%87%BB%E5%8D%B3%E5%BC%80%E7%9A%84%E5%8F%AF%E8%A7%86%E5%8C%96GUI%0A%0A%F0%9F%94%97%20https%3A//github.com/Delta-0126/unity-game-modding-framework)**
+
+---
+
+## 6. [Forge2104/subnautica-multiplayer-mod](https://github.com/Forge2104/subnautica-multiplayer-mod)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C#` | ⭐ **1,337** (~1337 (7天内新建))
+- **官方介绍**: Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Studio execs spend $50M+ and 4 years failing to add multiplayer to legacy code.
+
+A few cracked open-source devs just did it for free, packaged it into a 1-click .exe, and pulled 1,300+ stars in 7 days.
+
+Subnautica Multiplayer Mod turns the iconic solo survival title into a completely synced cooperative underwater sandbox.
+
+Before:
+❌ Terrified alone in the dark abyss
+❌ Months waiting for official multiplayer that never came
+❌ Hacking together unstable CLI server scripts
+
+Now:
+✅ Fully synchronized world state & alien wildlife
+✅ Joint underwater base building & vehicle piloting
+✅ Zero terminal needed — plug, play, survive together
+
+This is what happens when community leverage crushes legacy dev roadmaps.
+
+🔗 https://github.com/Forge2104/subnautica-multiplayer-mod
+
+#GameDev #OpenSource #Gaming #Subnautica #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Subnautica%20was%20built%20as%20a%20single-player%20game.%20Devs%20said%20co-op%20was%20impossible.%0A%0AOpen-source%20engineers%20just%20proved%20them%20wrong.%0A%0A%E2%9A%A1%20Zero-CLI%20setup%0A%F0%9F%8C%8A%20Real-time%20synchronized%20ocean%20world%0A%F0%9F%9B%A0%EF%B8%8F%20Shared%20bases%20%26%20vehicles%0A%0A1.3k%20stars%20in%207%20days%3A%0Ahttps%3A//github.com/Forge2104/subnautica-multiplayer-mod)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+官方曾断言《深海迷航》架构太旧，永远不可能出联机模式。
+
+普通玩家只能苦等续作画饼，而顶尖的开源黑客反手逆向底层，7天内怒刷1300+ GitHub Stars，直接把不可能变成现实！
+
+这就是硬核技术的暴力美学——打破官方垄断的认知差：
+
+传统痛点 vs 开源杠杆：
+❌ 以前联机：折腾复杂服务器指令，疯狂丢包报错，劝退99%小白
+✅ 现在体验：告别命令行！解压双击exe，直接拉好友潜入深海
+
+🔥 核心颠覆体验：
+- 深度协同：海底生态、外星巨兽全量实时同步
+- 资产共享：联手建造海底基地、合伙开潜艇下潜
+- 极致零门槛：一键启动，完全免费开源
+
+永远别等别人给你造工具。用技术撕开缺口的人，永远吃第一波红利。
+
+项目地址：https://github.com/Forge2104/subnautica-multiplayer-mod
+
+#开源 #独立开发 #深海迷航 #技术认知 #GitHub
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%AE%98%E6%96%B9%E8%AF%B4%E8%BF%99%E6%B8%B8%E6%88%8F%E5%BA%95%E5%B1%82%E7%BB%9D%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%81%9A%E8%81%94%E6%9C%BA%E3%80%82%0A%0A%E5%BC%80%E6%BA%90%E9%BB%91%E5%AE%A2%E7%A1%AC%E7%94%9F%E7%94%9F%E7%BB%99%E5%8D%95%E6%9C%BA%E7%A5%9E%E4%BD%9C%E8%A3%85%E4%B8%8A%E4%BA%86%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E5%BC%95%E6%93%8E%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD1300%2B%E6%98%9F%EF%BC%9A%0A%E2%9C%85%E6%97%A0%E9%9C%80%E6%95%B2%E5%91%BD%E4%BB%A4%E8%A1%8C%0A%E2%9C%85%E5%9F%BA%E5%9C%B0%E8%BD%BD%E5%85%B7%E5%AE%8C%E5%85%A8%E5%90%8C%E6%AD%A5%0A%E2%9C%85%E4%B8%80%E9%94%AE%E8%A7%A3%E5%8E%8B%E5%8D%B3%E7%8E%A9%0A%0A%E8%AE%A4%E7%9F%A5%E5%B7%AE%E5%B0%B1%E6%98%AF%E6%9D%A0%E6%9D%86%EF%BC%9A%0Ahttps%3A//github.com/Forge2104/subnautica-multiplayer-mod)**
+
+---
+
+## 7. [elkar116/windows-gamepad-xinput-emulator](https://github.com/elkar116/windows-gamepad-xinput-emulator)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C#` | ⭐ **1,335** (~1335 (7天内新建))
+- **官方介绍**: Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Hardware companies charge a 300% markup just to slap an 'Xbox Certified' label on a controller.
+
+Open-source builders just rendered that business model obsolete.
+
+Meet Windows Gamepad XInput Emulator—it literally converts ANY controller, vintage joystick, or steering wheel into an Xbox 360 virtual input.
+
+Before:
+❌ Legacy USB steering wheel useless in modern PC titles
+❌ Bloated paid mapping software that eats RAM
+❌ Clunky workarounds failing on anti-cheat
+
+Now:
+✅ Direct mapping to official XInput architecture
+✅ Zero latency input translation
+✅ 100% Free & Open Source
+
+Built by indie devs solving real friction. 1,300+ stars in under a week.
+
+Repo: https://github.com/elkar116/windows-gamepad-xinput-emulator
+
+#OpenSource #Gaming #PCSetup #DevLeverage #HardwareHack
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20buying%20overpriced%20controllers.%20%F0%9F%8E%AE%0A%0ATurn%20ANY%20cheap%20joystick%2C%20steering%20wheel%2C%20or%20legacy%20gamepad%20into%20a%20plug-and-play%20Xbox%20360%20controller%20via%20XInput.%0A%0A%E2%9A%A1%201.3k%20stars%20in%207%20days%0A%E2%9A%A1%20Zero%20driver%20bloat%0A%E2%9A%A1%20Open%20source%20%26%20free%0A%0Ahttps%3A//github.com/elkar116/windows-gamepad-xinput-emulator)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多人的认知差，让他们在硬件上白白交了成千上万的智商税。
+
+普通人玩 PC 游戏：老手柄不认、方向盘没反应，只能乖乖掏四五百买昂贵认证手柄；
+懂技术的极客：直接用开源虚拟层，把几十块的杂牌、甚至十几年前落灰的古董摇杆，原地伪装成原生 Xbox 360！
+
+这个刚开源 7 天就冲破 1300 星的神器「windows-gamepad-xinput-emulator」，彻底击碎了厂商的硬件护城河：
+
+✅ 全外设兼容：杂牌手柄、飞行摇杆、赛车方向盘无缝映射
+✅ 原生级适配：底层模拟官方 XInput 协议，新老 3A 大作即插即玩
+✅ 零配置负担：告别商业驱动的弹窗与广告，干干净净，极速响应
+
+不需要任何逆向技术，解压即用。真正的极客杠杆，就是用极小工具榨干手头每一件闲置硬件的极限价值！
+
+源码：https://github.com/elkar116/windows-gamepad-xinput-emulator
+
+#开源神器 #PC游戏 #硬件复活 #独立开发者 #技术杠杆
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%8A%B1%E5%86%A4%E6%9E%89%E9%92%B1%E4%B9%B0%E5%BE%AE%E8%BD%AF%E8%AE%A4%E8%AF%81%E6%89%8B%E6%9F%84%E4%BA%86%EF%BC%81%E8%80%81%E6%97%A7%E6%96%B9%E5%90%91%E7%9B%98%E3%80%81%E5%B1%B1%E5%AF%A8%E6%89%8B%E6%9F%84%E4%B8%80%E7%A7%92%E4%BC%AA%E8%A3%85%E6%88%90%E6%AD%A3%E5%93%81%20Xbox%20360%20%E6%89%8B%E6%9F%84%E3%80%827%E5%A4%A9%E7%8B%82%E6%8F%BD1300%E6%98%9F%EF%BC%9A%0A%0A%E2%9C%85%20%E5%BA%9F%E6%97%A7%E5%A4%96%E8%AE%BE%E5%85%A8%E7%9B%98%E5%A4%8D%E6%B4%BB%0A%E2%9C%85%20%E5%AE%8C%E7%BE%8E%E6%A8%A1%E6%8B%9F%20XInput%20%E5%8D%8F%E8%AE%AE%0A%E2%9C%85%20%E5%BC%80%E6%BA%90%E5%85%8D%E8%B4%B9%E6%97%A0%E6%8D%86%E7%BB%91%0A%0Ahttps%3A//github.com/elkar116/windows-gamepad-xinput-emulator)**
+
+---
+
+## 8. [willowlab1083/roblox-enhanced-launcher](https://github.com/willowlab1083/roblox-enhanced-launcher)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C#` | ⭐ **1,333** (~1333 (7天内新建))
+- **官方介绍**: Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Never underestimate the leverage of a niche client overlay.
+
+Roblox's default launcher is clunky, locked down, and limits power users. Instead of complaining, this developer built the alternative everyone actually wanted—and pulled 1,300+ GitHub stars in under a week.
+
+Meet Roblox Enhanced Launcher:
+• One-click custom graphics configuration
+• Native game modding integration
+• Seamless Discord Rich Presence
+• Clean C# / .NET architecture
+• Zero terminal or command-line friction
+
+Before: Trapped in a rigid sandbox with zero control.
+After: Desktop-grade power interface tailored for modern creators.
+
+Pure execution beats bloated platforms every single time.
+
+Repo: https://github.com/willowlab1083/roblox-enhanced-launcher
+
+#OpenSource #RobloxDev #BuildInPublic #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Roblox%20officially%20peaked.%20A%20solo%20builder%20just%20dropped%20an%20open-source%20launcher%20getting%201.3k%2B%20stars%20in%207%20days%3A%0A%0A%E2%9A%A1%20Custom%20game%20mods%20%26%20graphics%0A%E2%9A%A1%20Discord%20Rich%20Presence%0A%E2%9A%A1%20Zero%20CLI%2C%20100%25%20control%0A%0AThe%20power%20of%20modern%20tooling%3A%0Ahttps%3A//github.com/willowlab1083/roblox-enhanced-launcher)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多人的思维闭合点在于：官方给什么烂烂的启动器，自己就捏着鼻子用什么。
+
+直到真正的高手甩出一款开源启动器，7天冲上1330+ GitHub Stars，直接把官方体验撕得粉碎。
+
+普通玩家忍受着卡顿和功能阉割，顶尖玩家早已用上了高自由度的强化客户端：
+• 突破画质枷锁：全套图形深度定制，画面帧率拉满
+• 模块化扩展：零代码载入MOD，游戏体验直接跃升
+• 顶级社交排面：原生无缝同步 Discord Rich Presence
+• 极简极速：单EXE开箱即用，无需配置复杂的环境命令行
+
+这个项目给所有技术创业者的启示太狠了：千万别总想着做宏大的全栈平台，找准千万级DAU生态中最让人抓狂的痛点，用现代技术单点打穿，流量自然疯狂倒灌。
+
+开源地址：https://github.com/willowlab1083/roblox-enhanced-launcher
+
+#开源项目 #独立开发 #搞钱破局 #Roblox
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%A2%AB%E5%AE%98%E6%96%B9%E9%BB%98%E8%AE%A4%E5%90%AF%E5%8A%A8%E5%99%A8%E6%81%B6%E5%BF%83%E4%BA%86%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD1300%2B%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%0A%E2%9C%85%20%E6%9E%81%E8%87%B4%E5%9B%BE%E5%BD%A2%E8%87%AA%E5%AE%9A%E4%B9%89%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E9%9B%86%E6%88%90MOD/%E8%A1%A5%E4%B8%81%0A%E2%9C%85%20%E5%8E%9F%E7%94%9FDiscord%E7%8A%B6%E6%80%81%E5%90%8C%E6%AD%A5%0A%E2%9C%85%20%E5%85%8D%E6%95%B2%E4%BB%A3%E7%A0%81%E5%BC%80%E7%AE%B1%E5%8D%B3%E7%94%A8%0A%0A%E5%BD%BB%E5%BA%95%E6%89%93%E7%A2%8E%E7%94%9F%E6%80%81%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%9Ahttps%3A//github.com/willowlab1083/roblox-enhanced-launcher)**
+
+---
+
+## 9. [wispbyte-28/mesh-network-vpn-windows](https://github.com/wispbyte-28/mesh-network-vpn-windows)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C++` | ⭐ **1,332** (~1332 (7天内新建))
+- **官方介绍**: Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most founders are burning thousands on corporate SD-WAN & complex WireGuard setups just to connect remote machines.
+
+The 10x builder leverage is doing it for $0.
+
+Meet Mesh Network VPN for Windows — 1,300+ stars in under 7 days.
+
+Before: Messy CLI configs, port forwarding nightmares, expensive monthly SaaS.
+After: Download, unzip, double-click, and instant encrypted global virtual LAN.
+
+Why solopreneurs are hyped:
+✅ Zero terminal commands needed
+✅ True decentralized peer-to-peer mesh
+✅ Private SD-WAN connectivity worldwide
+✅ Fully open-source & MIT licensed
+
+Run lean. Own your private infrastructure.
+
+🔗 https://github.com/wispbyte-28/mesh-network-vpn-windows
+
+#DevTools #OpenSource #Solopreneur #Networking #CyberSecurity
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20monthly%20enterprise%20fees%20for%20private%20SD-WAN.%20%E2%9A%A1%EF%B8%8F%0A%0AMesh%20Network%20VPN%20just%20dropped%3A%20free%2C%20open-source%20P2P%20networking%20for%20Windows.%0A%0A%E2%80%A2%20Zero%20complex%20CLI%0A%E2%80%A2%20Encrypted%20mesh%20LAN%0A%E2%80%A2%20Connect%20anywhere%0A%0AMassive%20builder%20leverage%3A%20https%3A//github.com/wispbyte-28/mesh-network-vpn-windows)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多一人团队还在花几千块买异地组网方案，认知差太可怕了。
+
+普通人做法：折腾各种复杂内网穿透协议、买昂贵商业SD-WAN、搞崩溃各种端口映射。
+高手做法：直接用免费开源工具，秒搭全球点对点加密局域网！
+
+刚上线 7 天斩获 1300+ 星的 Mesh Network VPN for Windows，完全颠覆了内网互联：
+
+✔️ 告别晦涩命令行：解压即用，GUI一键连通
+✔️ 真·P2P去中心化：安全直连，不走中间商服务器
+✔️ 异地虚拟局域网：跨地域远程办公、设备协同就像在同一房间
+✔️ 完全开源透明：MIT 协议，安全可控无暗门
+
+用技术杠杆干翻繁重运维，这才是超级个体的极致效率。
+
+源码：https://github.com/wispbyte-28/mesh-network-vpn-windows
+
+#开源神器 #一人公司 #独立开发 #远程办公
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E5%A4%A9%E4%BB%B7%E7%BB%84%E7%BD%91%E5%B7%A5%E5%85%B7%E4%BA%A4%E6%99%BA%E5%95%86%E7%A8%8E%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%E5%BC%80%E6%BA%90%20Windows%20%E8%99%9A%E6%8B%9F%E5%86%85%E7%BD%91%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%E2%9C%85%200%E9%97%A8%E6%A7%9B%E5%85%8D%E6%95%B2%E5%91%BD%E4%BB%A4%E8%A1%8C%0A%E2%9C%85%20%E5%85%A8%E7%90%83%E8%AE%BE%E5%A4%87%E7%9B%B4%E8%BF%9E%E5%8A%A0%E5%AF%86%E7%BB%84%E7%BD%91%0A%E2%9C%85%20%E8%BF%9C%E7%A8%8B%E5%8A%9E%E5%85%AC/%E5%BC%82%E5%9C%B0%E5%8D%8F%E5%90%8C%E7%A5%9E%E5%99%A8%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%BF%85%E5%A4%87%E6%9D%A0%E6%9D%86%EF%BC%9Ahttps%3A//github.com/wispbyte-28/mesh-network-vpn-windows)**
+
+---
+
+## 10. [xeno131747/unreal-engine-archive-explorer](https://github.com/xeno131747/unreal-engine-archive-explorer)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `C#` | ⭐ **1,332** (~1332 (7天内新建))
+- **官方介绍**: Free Windows Unreal Engine 4 & 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Game dev & asset extraction just got a 10x cheat code.
+
+Before: Wrestling with messy Python unpackers, obscure CLI tools, and corrupting PAK files just to inspect how a AAA studio textured a character.
+
+Now: Unreal Engine Archive Explorer.
+
+This open-source Windows tool lets you dissect UE4 & UE5 games like a file explorer on steroids:
+
+✅ Instant PAK file browsing (UE4 & UE5)
+✅ Real-time 3D model & audio previews (no engine launch needed)
+✅ One-click texture extraction & asset dumping
+✅ Clean GUI — zero CLI headaches
+
+Solo developers don't recreate wheels anymore. They study how top-tier studios build, optimize, and ship.
+
+Inspect, learn, and iterate at lightspeed.
+
+👉 https://github.com/xeno131747/unreal-engine-archive-explorer
+
+#GameDev #UnrealEngine #IndieDev #OpenSource #TechAlpha
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20reverse-engineering%20Unreal%20Engine%20games%20in%20the%20terminal.%0A%0AUnreal%20Engine%20Archive%20Explorer%20just%20went%20open%20source%3A%0A%E2%9A%A1%EF%B8%8F%20Inspect%20UE4%20%26%20UE5%20PAKs%0A%E2%9A%A1%EF%B8%8F%20Preview%203D%20models%20%26%20audio%20in%20real-time%0A%E2%9A%A1%EF%B8%8F%20Export%20textures%20with%201%20click%0A%0APure%20leverage%3A%0Ahttps%3A//github.com/xeno131747/unreal-engine-archive-explorer)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是最大的搞钱杠杆！大多数人想学 3A 大厂的游戏资产与材质规范，还在全网搜过时的命令行脚本，配环境半天报错，心态直接崩盘。
+
+而真正的效率怪兽，早就用上 Unreal Engine Archive Explorer 了——刚开源几天星标暴涨 1300+！
+
+它直接把虚幻引擎的黑盒撕开：
+🔹 完美兼容：通吃 UE4 与 UE5 的 PAK 资产归档
+🔹 免装引擎：原生 3D 模型、音频、贴图直接在窗口中极速预览
+🔹 一键导出：相中顶尖团队的资产结构与贴图？直接一键提取研究
+🔹 零技术门槛：解压即用，纯图形化界面，告别反人类的黑底命令行
+
+一人公司和独立开发者的核心竞争力不是死磕轮子，而是以最快速度拆解工业级标杆。
+
+站在大厂巨人的肩膀上做降维打磨，赶紧收藏防走丢！
+
+🔗 https://github.com/xeno131747/unreal-engine-archive-explorer
+
+#独立开发 #虚幻引擎 #游戏开发 #开源神器 #效率工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BE%88%E5%A4%9A%E5%81%9A%E6%B8%B8%E6%88%8F%E7%9A%84%E8%BF%98%E5%9C%A8%E7%A1%AC%E5%95%83%E5%91%BD%E4%BB%A4%E8%A1%8C%E8%A7%A3%E5%8C%85%EF%BC%8C%E9%AB%98%E6%89%8B%E6%97%A9%E7%94%A8%E5%B7%A5%E5%85%B7%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%E4%BA%86%EF%BC%81%0A%0AUnreal%20Engine%20Archive%20Explorer%20%E5%BC%80%E6%BA%90%E7%82%B8%E5%9C%BA%EF%BC%9A%0A%E2%9C%85%20%E7%A7%92%E6%8B%86%20UE4/UE5%20PAK%20%E5%8C%85%0A%E2%9C%85%203D%E6%A8%A1%E5%9E%8B/%E8%B4%B4%E5%9B%BE/%E9%9F%B3%E9%A2%91%E7%9B%B4%E6%8E%A5%E5%AE%9E%E6%97%B6%E9%A2%84%E8%A7%88%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E7%B9%81%E7%90%90%E4%BB%A3%E7%A0%81%EF%BC%8C%E7%82%B9%E5%BC%80%E5%8D%B3%E7%94%A8%0A%0A%E7%A5%9E%E5%99%A8%E6%8C%87%E8%B7%AF%EF%BC%9Ahttps%3A//github.com/xeno131747/unreal-engine-archive-explorer)**
+
+---
+
+## 11. [Willow-01409/windows-handheld-gaming-companion](https://github.com/Willow-01409/windows-handheld-gaming-companion)
+- **分类领域**: `🎬 AI 视频 / 视觉与多媒体` | **语言**: `C#` | ⭐ **1,323** (~1323 (7天内新建))
+- **官方介绍**: Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop paying for bloated proprietary overlays. The open-source community just solved the biggest pain point of portable PC gaming.
+
+Meet Windows Handheld Gaming Companion — 1.3k+ stars in a week.
+
+Before: Messy OEM bloatware, broken stick sensitivity, clunky controller emulation, and zero reliable gyro controls.
+
+After: A lightweight, unified suite running on pure leverage.
+
+What it unlocks:
+• Precise gyro aiming for any FPS
+• Universal gamepad remapping & emulation
+• Touch-optimized UI (zero CLI needed)
+• Instant performance & TDP toggles
+• 100% MIT open-source
+
+If you own an ROG Ally, Legion Go, or any Windows handheld, this is an instant install.
+
+🔗 https://github.com/Willow-01409/windows-handheld-gaming-companion
+
+#OpenSource #Gaming #TechAlpha #IndieDev
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Windows%20handhelds%20usually%20suck%20at%20out-of-the-box%20controls.%20Not%20anymore.%0A%0AMeet%20Windows%20Handheld%20Gaming%20Companion%3A%0A%E2%9A%A1%20Gyro%20aiming%20built-in%0A%F0%9F%8E%AE%20Custom%20gamepad%20mapping%0A%F0%9F%94%8B%20Instant%20performance%20tuning%0A%0A100%25%20free%20%26%20open-source%3A%0Ahttps%3A//github.com/Willow-01409/windows-handheld-gaming-companion)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+花了四五千买的 Windows 掌机，体验却被原厂软件拖垮？这就是典型的认知差被割韭菜。
+
+普通人忍受笨重的官方套件、按键冲突和稀烂的摇杆手感；顶级极客早就在用开源工具把机器压榨到极限了。
+
+GitHub 刚冲上 1300+ 星的「Windows Handheld Gaming Companion」，直接把掌机体验拉满：
+
+✔️ 毫秒级陀螺仪瞄准，射击游戏秒变键鼠级精准
+✔️ 深度按键重映射与手柄模拟，通杀所有兼容难题
+✔️ 专为触屏打造的现代化 UI，彻底告别命令行
+✔️ 极简性能与功耗调度，把每一帧算力压榨到底
+
+纯粹的 MIT 开源神器，解压即用，没有弹窗和后台恶心你。好工具就是十倍杠杆，不管是打游戏还是折腾硬件，别再被封闭生态绑架！
+
+🔗 传送门：https://github.com/Willow-01409/windows-handheld-gaming-companion
+
+#开源神器 #数码极客 #Windows掌机 #效率工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%BF%8D%E5%8F%97%20Windows%20%E6%8E%8C%E6%9C%BA%E7%B3%9F%E7%B3%95%E7%9A%84%E5%8E%9F%E5%8E%82%E5%9B%BA%E4%BB%B6%E4%BA%86%EF%BC%81%0A%0A%E5%88%9A%E7%88%86%E7%81%AB%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%E2%9C%85%20%E5%85%A8%E5%B1%80%E5%8E%9F%E7%94%9F%E9%99%80%E8%9E%BA%E4%BB%AA%E7%9E%84%E5%87%86%0A%E2%9C%85%20%E4%BB%BB%E6%84%8F%E6%89%8B%E6%9F%84%E6%98%A0%E5%B0%84%E4%B8%8E%E8%99%9A%E6%8B%9F%0A%E2%9C%85%20%E8%A7%A6%E5%B1%8F%E5%8E%9F%E7%94%9F%E8%B0%83%E4%BC%98%E7%95%8C%E9%9D%A2%0A%0A%E5%AE%8C%E5%85%A8%E5%85%8D%E8%B4%B9%E5%BC%80%E6%BA%90%EF%BC%8C%E7%9B%B4%E6%8E%A5%E8%B5%B7%E9%A3%9E%EF%BC%9A%0Ahttps%3A//github.com/Willow-01409/windows-handheld-gaming-companion)**
+
+---
+
+## 12. [pixel273594/dungeon-keeper-open-source-rts](https://github.com/pixel273594/dungeon-keeper-open-source-rts)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C` | ⭐ **1,322** (~1322 (7天内新建))
+- **官方介绍**: Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The best developer leverage right now? Resurrecting iconic 90s IP with modern open-source stacks.
+
+While corporate studios abandon legendary franchises to rot behind expired licenses, the open-source community just rebuilt Dungeon Keeper from the ground up—and it's hitting 1,300+ stars in under a week.
+
+Before:
+❌ Clunky DOSBox setups
+❌ Outdated 480p resolution
+❌ Dead multiplayer servers
+
+Now (Dungeon Keeper FX):
+⚡ Complete RTS overhaul with enhanced modern graphics
+⚡ Rewritten, hyper-intelligent creature AI
+⚡ Native Windows execution (zero CLI / terminal setup)
+⚡ Built-in multiplayer & complete modding framework
+
+This is what community-driven software craftsmanship looks like. No microtransactions, no launchers, pure raw RTS gameplay.
+
+Check out the repo 👇
+https://github.com/pixel273594/dungeon-keeper-open-source-rts
+
+#OpenSource #GameDev #IndieDev #RTS #TechAlpha
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Open-source%20retro%20tech%20is%20printing%20nostalgia%20alpha%20%F0%9F%8F%B0%0A%0ADungeon%20Keeper%20just%20got%20a%20complete%20modern%20remake%3A%0A%E2%80%A2%20Enhanced%204K%20graphics%0A%E2%80%A2%20Smarter%20creature%20AI%0A%E2%80%A2%20Built-in%20multiplayer%20%26%20mod%20support%0A%E2%80%A2%20Zero%20CLI%20needed%0A%0A1.3k%2B%20stars%20in%207%20days%3A%0Ahttps%3A//github.com/pixel273594/dungeon-keeper-open-source-rts)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多人的童年白月光，直接被开源社区满血复活了！
+
+大厂把经典老IP锁进冷宫吃灰、甚至逼你装老旧模拟器，而顶级开源团队直接用现代化技术栈，重写了传奇RTS《地下城守护者》——上线短短7天，GitHub斩获1300+星！
+
+普通人的折腾做法：
+❌ 到处找老旧盗版镜像
+❌ 调DOSBox分辨率调到头皮发麻
+❌ 怪物AI弱智、联机完全瘫痪
+
+顶级玩家的选择：
+✅ 4K现代图形与更丝滑的操作手感
+✅ 重新打磨的地下要塞建造与管理机制
+✅ 全新生物战斗AI，策略性拉满
+✅ 支持局域网/互联网原生多人对战
+
+更狠的是打消了一切门槛：不用配环境、不用敲一行命令，下载解压双击exe直接起飞。
+
+技术重塑经典，这就是开源生态最纯粹的浪漫。
+
+项目直达：https://github.com/pixel273594/dungeon-keeper-open-source-rts
+
+#开源项目 #游戏开发 #独立开发 #独立游戏
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=30%E5%B9%B4%E9%AA%A8%E7%81%B0%E7%BA%A7%E7%A5%9E%E4%BD%9C%E8%A2%AB%E5%BC%80%E6%BA%90%E9%87%8D%E5%88%B6%E4%BA%86%EF%BC%81%E5%9C%B0%E4%B8%8B%E5%9F%8E%E5%AE%88%E6%8A%A4%E8%80%85FX%E5%BD%BB%E5%BA%95%E5%B0%81%E7%A5%9E%EF%BC%9A%0A%0A%E2%9C%85%20%E7%8E%B0%E4%BB%A3%E7%94%BB%E8%B4%A8%E4%B8%8EUI%E5%85%A8%E9%9D%A2%E9%87%8D%E7%BB%98%0A%E2%9C%85%20%E6%80%AA%E7%89%A9AI%E9%80%BB%E8%BE%91%E9%87%8D%E5%86%99%E6%9B%B4%E8%81%AA%E6%98%8E%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E8%81%94%E6%9C%BA%2B%E6%97%A0%E9%99%90%E5%88%B6MOD%E6%94%AF%E6%8C%81%0A%E2%9C%85%20%E8%A7%A3%E5%8E%8B%E5%8D%B3%E7%8E%A9%E6%97%A0%E9%9C%80%E6%95%B2%E4%BB%A3%E7%A0%81%0A%0A%E4%B8%8A%E7%BA%BF7%E5%A4%A9%E7%8B%82%E6%8F%BD1300%2B%E6%98%9F%F0%9F%91%87%0Ahttps%3A//github.com/pixel273594/dungeon-keeper-open-source-rts)**
+
+---
+
+
+---
+
+---
+
 ## 1. [sol1560/Captae](https://github.com/sol1560/Captae)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Rust` | ⭐ **1,410** (~1410 (7天内新建))
 - **官方介绍**: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants

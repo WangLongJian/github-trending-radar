@@ -1004,10 +1004,15 @@
         "heat_score": 40209610,
         "scheduled_time": "2026-12-01 13:00:00 PST",
         "iso_time": "2026-12-01T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most founders are still playing with raw prompts. The top 1% are building agentic workforces.\n\nMeet Paperclip — the open-source management layer turning chaos into an automated enterprise.\n\nBefore:\n❌ 14 disjointed scripts\n❌ Terminal windows crashing silently\n❌ Zero visibility into agent spending & context\n\nAfter:\n✅ Beautiful native desktop app\n✅ Orchestrate, monitor & assign complex multi-agent workflows\n✅ Complete team-wide observability & security\n\nIf you want the ultimate leverage as a solo dev, stop writing glue code and deploy a command center.\n\nOver 109k stars on GitHub for a reason.\n\n🔗 https://github.com/paperclipai/paperclip\n\n#AI #DevTools #OpenSource #SoftwareEngineering #BuildInPublic"
+        "content": "Most founders are still playing with raw prompts. The top 1% are building agentic workforces.\n\nMeet Paperclip — the open-source management layer turning chaos into an automated enterprise.\n\nBefore:\n❌ 14 disjointed scripts\n❌ Terminal windows crashing silently\n❌ Zero visibility into agent spending & context\n\nAfter:\n✅ Beautiful native desktop app\n✅ Orchestrate, monitor & assign complex multi-agent workflows\n✅ Complete team-wide observability & security\n\nIf you want the ultimate leverage as a solo dev, stop writing glue code and deploy a command center.\n\nOver 109k stars on GitHub for a reason.\n\n🔗 https://github.com/paperclipai/paperclip\n\n#AI #DevTools #OpenSource #SoftwareEngineering #BuildInPublic",
+        "thread_ids": [
+          "2127870432821035377"
+        ],
+        "tweet_url": "https://x.com/i/status/2127870432821035377",
+        "posted_at": "2026-12-01T21:00:26.065536+00:00"
       },
       {
         "repo": "HKUDS/CLI-Anything",

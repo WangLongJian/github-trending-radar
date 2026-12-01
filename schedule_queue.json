@@ -2311,7 +2311,7 @@
         "heat_score": 43597111,
         "scheduled_time": "2026-12-01 17:00:00 CST",
         "iso_time": "2026-12-01T17:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2321,8 +2321,8 @@
           "上手没有任何门槛，几行 Python 代码直接跑通，轻量极速，绝不绑架你的架构。一人公司想要快速搭出高质量智能体，省下的全是真金白银的研发时间。\n\n趁早用起来击碎信息差！\n\n#AI破局 #独立开发 #开源神器"
         ],
         "content": "认知差拉开10倍效率：普通人还在手动清洗乱七八糟的文档喂大模型，顶尖的一人公司已经用一行代码扫平一切阻碍了。\n\n微软开源的 MarkItDown，堪称知识库/RAG落地的降维打击神器。\n\n传统痛点：\n为了搞定PDF、PPT、Excel和音频，你得装七八个恶心的依赖库，解析出来的表格错乱、结构全毁，Token消耗翻倍，模型直接胡言乱语。\n\nMarkItDown 怎么破局？\n极简轻量，把你能想到的所有格式统统榨干成结构化 Markdown：\n• Office全家桶（保留完美表格与层级）\n• 语音直接听写转文本\n• 图片自动提取元数据与描述\n• 甚至连 YouTube 链接、ZIP压缩包都能自动拆解\n\nPython pip直接安装，不用复杂部署。省下清洗数据的几天，你的AI产品今天就能上线搞钱。\n\n源码直达：https://github.com/microsoft/markitdown\n\n#AI破局 #开源神器 #独立开发 #大模型 #效率工具",
-        "fail_count": 2,
-        "last_error_at": "2026-12-01T05:00:48.823188+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-01T09:00:35.317533+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",

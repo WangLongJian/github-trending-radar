@@ -950,10 +950,15 @@
         "heat_score": 41004768,
         "scheduled_time": "2026-11-30 17:00:00 PST",
         "iso_time": "2026-11-30T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Typing is officially the biggest bottleneck in your software factory.\n\nWhile average devs burn 4 hours a day clacking away at 65 WPM, elite solo founders speak at 180 WPM directly into their IDE.\n\nMeet Hex: The open-source, 100% local voice dictation engine that pastes directly wherever your cursor is.\n\nNo cloud subscriptions. No latency. Zero privacy leaks.\n\nWhy this is pure leverage:\n⚡️ Hold shortcut -> speak -> instant auto-paste\n🔒 100% offline: Whisper & Qwen3-ASR run locally\n🛠 Custom pipeline: auto-format, word replacement & custom scripts\n💻 Cross-platform: macOS, Windows, Linux\n🎥 Bonus 'Annotate': Record screen while drawing & talking\n\n4,700+ stars in days. Install it once, never touch repetitive typing again:\nhttps://github.com/anomalyco/hex\n\n#buildinpublic #solopreneur #developer #opensource #productivity"
+        "content": "Typing is officially the biggest bottleneck in your software factory.\n\nWhile average devs burn 4 hours a day clacking away at 65 WPM, elite solo founders speak at 180 WPM directly into their IDE.\n\nMeet Hex: The open-source, 100% local voice dictation engine that pastes directly wherever your cursor is.\n\nNo cloud subscriptions. No latency. Zero privacy leaks.\n\nWhy this is pure leverage:\n⚡️ Hold shortcut -> speak -> instant auto-paste\n🔒 100% offline: Whisper & Qwen3-ASR run locally\n🛠 Custom pipeline: auto-format, word replacement & custom scripts\n💻 Cross-platform: macOS, Windows, Linux\n🎥 Bonus 'Annotate': Record screen while drawing & talking\n\n4,700+ stars in days. Install it once, never touch repetitive typing again:\nhttps://github.com/anomalyco/hex\n\n#buildinpublic #solopreneur #developer #opensource #productivity",
+        "thread_ids": [
+          "2127568416831902157"
+        ],
+        "tweet_url": "https://x.com/i/status/2127568416831902157",
+        "posted_at": "2026-12-01T01:00:15.794781+00:00"
       },
       {
         "repo": "blader/humanizer",
@@ -2299,8 +2304,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-01 09:00:00 CST",
-        "iso_time": "2026-12-01T09:00:00+08:00",
+        "scheduled_time": "2026-12-01 13:00:00 CST",
+        "iso_time": "2026-12-01T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2310,7 +2315,9 @@
           "MarkItDown 能吃下什么？\n不仅支持 Office 全家桶并完美保留表格，连音频都能自动转写文字，图片自动提取描述，甚至直接丢一个 YouTube 链接或 ZIP 压缩包，它都能全部抽丝剥茧变成结构化文本。",
           "上手没有任何门槛，几行 Python 代码直接跑通，轻量极速，绝不绑架你的架构。一人公司想要快速搭出高质量智能体，省下的全是真金白银的研发时间。\n\n趁早用起来击碎信息差！\n\n#AI破局 #独立开发 #开源神器"
         ],
-        "content": "认知差拉开10倍效率：普通人还在手动清洗乱七八糟的文档喂大模型，顶尖的一人公司已经用一行代码扫平一切阻碍了。\n\n微软开源的 MarkItDown，堪称知识库/RAG落地的降维打击神器。\n\n传统痛点：\n为了搞定PDF、PPT、Excel和音频，你得装七八个恶心的依赖库，解析出来的表格错乱、结构全毁，Token消耗翻倍，模型直接胡言乱语。\n\nMarkItDown 怎么破局？\n极简轻量，把你能想到的所有格式统统榨干成结构化 Markdown：\n• Office全家桶（保留完美表格与层级）\n• 语音直接听写转文本\n• 图片自动提取元数据与描述\n• 甚至连 YouTube 链接、ZIP压缩包都能自动拆解\n\nPython pip直接安装，不用复杂部署。省下清洗数据的几天，你的AI产品今天就能上线搞钱。\n\n源码直达：https://github.com/microsoft/markitdown\n\n#AI破局 #开源神器 #独立开发 #大模型 #效率工具"
+        "content": "认知差拉开10倍效率：普通人还在手动清洗乱七八糟的文档喂大模型，顶尖的一人公司已经用一行代码扫平一切阻碍了。\n\n微软开源的 MarkItDown，堪称知识库/RAG落地的降维打击神器。\n\n传统痛点：\n为了搞定PDF、PPT、Excel和音频，你得装七八个恶心的依赖库，解析出来的表格错乱、结构全毁，Token消耗翻倍，模型直接胡言乱语。\n\nMarkItDown 怎么破局？\n极简轻量，把你能想到的所有格式统统榨干成结构化 Markdown：\n• Office全家桶（保留完美表格与层级）\n• 语音直接听写转文本\n• 图片自动提取元数据与描述\n• 甚至连 YouTube 链接、ZIP压缩包都能自动拆解\n\nPython pip直接安装，不用复杂部署。省下清洗数据的几天，你的AI产品今天就能上线搞钱。\n\n源码直达：https://github.com/microsoft/markitdown\n\n#AI破局 #开源神器 #独立开发 #大模型 #效率工具",
+        "fail_count": 1,
+        "last_error_at": "2026-12-01T01:00:43.441388+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2318,8 +2325,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-01 13:00:00 CST",
-        "iso_time": "2026-12-01T13:00:00+08:00",
+        "scheduled_time": "2026-12-01 17:00:00 CST",
+        "iso_time": "2026-12-01T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2340,8 +2347,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-01 17:00:00 CST",
-        "iso_time": "2026-12-01T17:00:00+08:00",
+        "scheduled_time": "2026-12-01 21:00:00 CST",
+        "iso_time": "2026-12-01T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2360,8 +2367,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-01 21:00:00 CST",
-        "iso_time": "2026-12-01T21:00:00+08:00",
+        "scheduled_time": "2026-12-02 09:00:00 CST",
+        "iso_time": "2026-12-02T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2380,8 +2387,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-02 09:00:00 CST",
-        "iso_time": "2026-12-02T09:00:00+08:00",
+        "scheduled_time": "2026-12-02 13:00:00 CST",
+        "iso_time": "2026-12-02T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

@@ -986,10 +986,15 @@
         "heat_score": 40284058,
         "scheduled_time": "2026-12-01 09:00:00 PST",
         "iso_time": "2026-12-01T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Solo founders are quietly building software factories for $0. The secret? They stopped paying retail API prices.\n\nMeet OmniRoute: an open-source AI gateway that aggregates 375+ providers (150+ completely free tiers) through a single endpoint.\n\nBefore:\n❌ Juggling 20 SDKs and hitting rate limits in Cursor\n❌ Burning $300-$800/mo on raw token bills\n❌ Broken workflows when an API goes down\n\nAfter:\n✅ ~1.62B free tokens/mo automatically routed\n✅ Auto-fallback across Kimi, Claude, GPT, DeepSeek\n✅ RTK + Caveman compression cutting prompt tokens by up to 95%\n✅ Plug-and-play with Cursor, Claude Code, Cline, Codex\n\nExtreme leverage for 1-person software companies. Never run out of tokens again.\n\n🔗 https://github.com/cheaper-inference/OmniRoute\n\n#DeveloperTools #AI #OpenSource #Solopreneur"
+        "content": "Solo founders are quietly building software factories for $0. The secret? They stopped paying retail API prices.\n\nMeet OmniRoute: an open-source AI gateway that aggregates 375+ providers (150+ completely free tiers) through a single endpoint.\n\nBefore:\n❌ Juggling 20 SDKs and hitting rate limits in Cursor\n❌ Burning $300-$800/mo on raw token bills\n❌ Broken workflows when an API goes down\n\nAfter:\n✅ ~1.62B free tokens/mo automatically routed\n✅ Auto-fallback across Kimi, Claude, GPT, DeepSeek\n✅ RTK + Caveman compression cutting prompt tokens by up to 95%\n✅ Plug-and-play with Cursor, Claude Code, Cline, Codex\n\nExtreme leverage for 1-person software companies. Never run out of tokens again.\n\n🔗 https://github.com/cheaper-inference/OmniRoute\n\n#DeveloperTools #AI #OpenSource #Solopreneur",
+        "thread_ids": [
+          "2127810034046525616"
+        ],
+        "tweet_url": "https://x.com/i/status/2127810034046525616",
+        "posted_at": "2026-12-01T17:00:21.503343+00:00"
       }
     ]
   },

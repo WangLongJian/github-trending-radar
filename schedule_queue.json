@@ -1040,10 +1040,15 @@
         "heat_score": 38742152,
         "scheduled_time": "2026-12-01 21:00:00 PST",
         "iso_time": "2026-12-01T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Closed-source voice APIs are dead. You just haven't looked at GitHub today.\n\nWhile creators bleed hundreds every month on restrictive TTS tokens, OpenBMB open-sourced VoxCPM2—and it blows conventional audio generation out of the water.\n\nTraditional TTS vs VoxCPM2:\n❌ Clunky tokenizers flattening human emotion\n❌ Robotic artifacting on foreign accents\n❌ Expensive enterprise paywalls for decent cloning\n\nVoxCPM2 delivers:\n⚡️ Tokenizer-free pipeline: Preserves real breathing, pacing & pitch micro-variations\n⚡️ True-to-life voice cloning in seconds\n⚡️ Multi-lingual fluency without accent bleed\n⚡️ Creative voice design for games, agents & video\n\nOne solo dev can now spin up an automated multilingual content studio overnight for zero API cost.\n\nStar it before they put up a cloud paywall: https://github.com/OpenBMB/VoxCPM #AI #OpenSource #BuildInPublic"
+        "content": "Closed-source voice APIs are dead. You just haven't looked at GitHub today.\n\nWhile creators bleed hundreds every month on restrictive TTS tokens, OpenBMB open-sourced VoxCPM2—and it blows conventional audio generation out of the water.\n\nTraditional TTS vs VoxCPM2:\n❌ Clunky tokenizers flattening human emotion\n❌ Robotic artifacting on foreign accents\n❌ Expensive enterprise paywalls for decent cloning\n\nVoxCPM2 delivers:\n⚡️ Tokenizer-free pipeline: Preserves real breathing, pacing & pitch micro-variations\n⚡️ True-to-life voice cloning in seconds\n⚡️ Multi-lingual fluency without accent bleed\n⚡️ Creative voice design for games, agents & video\n\nOne solo dev can now spin up an automated multilingual content studio overnight for zero API cost.\n\nStar it before they put up a cloud paywall: https://github.com/OpenBMB/VoxCPM #AI #OpenSource #BuildInPublic",
+        "thread_ids": [
+          "2127991205439172816"
+        ],
+        "tweet_url": "https://x.com/i/status/2127991205439172816",
+        "posted_at": "2026-12-02T05:00:16.191794+00:00"
       },
       {
         "repo": "jamiepine/voicebox",
@@ -2389,8 +2394,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-02 13:00:00 CST",
-        "iso_time": "2026-12-02T13:00:00+08:00",
+        "scheduled_time": "2026-12-02 17:00:00 CST",
+        "iso_time": "2026-12-02T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2402,8 +2407,8 @@
           "搭建知识库、做企业AI Agent、搞一人公司的朋友，赶紧把这个库加进你的收藏夹，效率直接起飞！\n\n#AI工具 #独立开发 #效率神器 #大模型"
         ],
         "content": "这就是高手和普通人的认知差距！\n\n普通人做知识库/Agent，还在手动复制粘贴、被复杂的PDF解析库折磨得头秃；\n顶级玩家早就用微软新开源的 MarkItDown 跑通自动化流水线了。\n\n大模型吃格式极其挑剔，喂杂乱的文档等于喂垃圾，而 Markdown 才是 LLM 的原生语言。\n\nMarkItDown 直接把数据预处理门槛砸平：\n- Office四件套：Word、Excel表格、PPT完美保留结构\n- 复杂格式：PDF、EPub、网页无缝转化\n- 多媒体通杀：音频自动转录文字，图片自动打标提取\n- 懒人神器：丢进一个 ZIP 压缩包或 YouTube 链接直接解析\n\n零门槛 Python 调用，几行代码就能搭建极简数字资产解析流。一人公司的生产力杠杆，从干掉垃圾脏数据开始！\n\n源码：https://github.com/microsoft/markitdown\n\n#独立开发 #AI工具 #一人公司 #知识库 #效率神器",
-        "fail_count": 1,
-        "last_error_at": "2026-12-02T01:00:44.946816+00:00"
+        "fail_count": 2,
+        "last_error_at": "2026-12-02T05:00:44.158430+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2411,8 +2416,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-02 17:00:00 CST",
-        "iso_time": "2026-12-02T17:00:00+08:00",
+        "scheduled_time": "2026-12-02 21:00:00 CST",
+        "iso_time": "2026-12-02T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2431,8 +2436,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-02 21:00:00 CST",
-        "iso_time": "2026-12-02T21:00:00+08:00",
+        "scheduled_time": "2026-12-03 09:00:00 CST",
+        "iso_time": "2026-12-03T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2451,8 +2456,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-03 09:00:00 CST",
-        "iso_time": "2026-12-03T09:00:00+08:00",
+        "scheduled_time": "2026-12-03 13:00:00 CST",
+        "iso_time": "2026-12-03T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2471,8 +2476,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-03 13:00:00 CST",
-        "iso_time": "2026-12-03T13:00:00+08:00",
+        "scheduled_time": "2026-12-03 17:00:00 CST",
+        "iso_time": "2026-12-03T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

@@ -2396,7 +2396,7 @@
         "heat_score": 43597111,
         "scheduled_time": "2026-12-02 17:00:00 CST",
         "iso_time": "2026-12-02T17:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2407,8 +2407,8 @@
           "搭建知识库、做企业AI Agent、搞一人公司的朋友，赶紧把这个库加进你的收藏夹，效率直接起飞！\n\n#AI工具 #独立开发 #效率神器 #大模型"
         ],
         "content": "这就是高手和普通人的认知差距！\n\n普通人做知识库/Agent，还在手动复制粘贴、被复杂的PDF解析库折磨得头秃；\n顶级玩家早就用微软新开源的 MarkItDown 跑通自动化流水线了。\n\n大模型吃格式极其挑剔，喂杂乱的文档等于喂垃圾，而 Markdown 才是 LLM 的原生语言。\n\nMarkItDown 直接把数据预处理门槛砸平：\n- Office四件套：Word、Excel表格、PPT完美保留结构\n- 复杂格式：PDF、EPub、网页无缝转化\n- 多媒体通杀：音频自动转录文字，图片自动打标提取\n- 懒人神器：丢进一个 ZIP 压缩包或 YouTube 链接直接解析\n\n零门槛 Python 调用，几行代码就能搭建极简数字资产解析流。一人公司的生产力杠杆，从干掉垃圾脏数据开始！\n\n源码：https://github.com/microsoft/markitdown\n\n#独立开发 #AI工具 #一人公司 #知识库 #效率神器",
-        "fail_count": 2,
-        "last_error_at": "2026-12-02T05:00:44.158430+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-02T09:00:35.525317+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",

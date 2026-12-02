@@ -1076,10 +1076,15 @@
         "heat_score": 36111205,
         "scheduled_time": "2026-12-02 13:00:00 PST",
         "iso_time": "2026-12-02T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most devs are using AI completely backwards.\n\nYou're burning expensive Opus/O1 tokens to write boilerplate, then complaining when context limits melt your wallet.\n\n@shadcn just cracked the code with 'improve'.\n\nThe architecture is brilliant:\n1. Elite Model (Opus/O1): Audits codebase, diagnoses bottlenecks, writes airtight markdown specs.\n2. Cheap Model (Haiku/Flash): Reads specs, writes code, runs tests, ships PRs.\n\nThe skill never writes code. The plan IS the product.\n\n🔥 What it can do:\n• `/improve deep` - Full architectural audit\n• `/improve security` - Precision vulnerability check\n• `/improve next` - Strategic feature roadmap\n\nPure asymmetric leverage for solopreneurs building software factories.\n\n🔗 https://github.com/shadcn/improve\n\n#AI #DevTools #BuildInPublic #SoftwareEngineering"
+        "content": "Most devs are using AI completely backwards.\n\nYou're burning expensive Opus/O1 tokens to write boilerplate, then complaining when context limits melt your wallet.\n\n@shadcn just cracked the code with 'improve'.\n\nThe architecture is brilliant:\n1. Elite Model (Opus/O1): Audits codebase, diagnoses bottlenecks, writes airtight markdown specs.\n2. Cheap Model (Haiku/Flash): Reads specs, writes code, runs tests, ships PRs.\n\nThe skill never writes code. The plan IS the product.\n\n🔥 What it can do:\n• `/improve deep` - Full architectural audit\n• `/improve security` - Precision vulnerability check\n• `/improve next` - Strategic feature roadmap\n\nPure asymmetric leverage for solopreneurs building software factories.\n\n🔗 https://github.com/shadcn/improve\n\n#AI #DevTools #BuildInPublic #SoftwareEngineering",
+        "thread_ids": [
+          "2128232825703010366"
+        ],
+        "tweet_url": "https://x.com/i/status/2128232825703010366",
+        "posted_at": "2026-12-02T21:00:23.270990+00:00"
       }
     ]
   },

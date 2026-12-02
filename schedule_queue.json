@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 405,
+    "backlog_count": 415,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1085,13 +1085,78 @@
         ],
         "tweet_url": "https://x.com/i/status/2128232825703010366",
         "posted_at": "2026-12-02T21:00:23.270990+00:00"
+      },
+      {
+        "repo": "FareedKhan-dev/kimi-k3-in-c",
+        "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+        "stars": 10535,
+        "stars_today": "351 stars today",
+        "heat_score": 35110535,
+        "scheduled_time": "2026-12-02 17:00:00 PST",
+        "iso_time": "2026-12-02T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The GPU bubble just took another massive hit.\n\nA dev just managed to run a 2.78-TRILLION parameter model (Kimi K3) on a single CPU with only 8.24 GB of RAM.\n\nNo PyTorch. No CUDA. No BLAS. No bloated 50GB dependencies.\n\nJust 176 KB of pure, unadulterated C99 code running raw inference directly from disk.\n\nBefore:\n• Thousands of dollars per month on cloud GPU clusters\n• Massive dependency hell & Python package rot\n• Trapped behind closed-source hyperscaler APIs\n\nNow:\n• 2.78T parameters running locally on your beat-up MacBook\n• 8.24 GB peak RAM footprint\n• 176 KB entire inference engine\n• Pure C99 that compiles anywhere in milliseconds\n\nThis is what extreme engineering leverage looks like. The future belongs to builders who know how to squeeze every drop of iron.\n\nStar it before everyone else catches on:\nhttps://github.com/FareedKhan-dev/kimi-k3-in-c\n\n#SoftwareEngineering #OpenSource #AI #DeepLearning #BuildInPublic"
+      },
+      {
+        "repo": "bregman-arie/devops-exercises",
+        "url": "https://github.com/bregman-arie/devops-exercises",
+        "stars": 86138,
+        "stars_today": "342 stars today",
+        "heat_score": 34286138,
+        "scheduled_time": "2026-12-02 21:00:00 PST",
+        "iso_time": "2026-12-02T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most engineers waste 6 months reading outdated cloud docs and still freeze when production catches fire.\n\nReal infrastructure leverage isn't about memorizing trivia—it's knowing how systems break before users notice.\n\nAn open-source goldmine just hit 86k stars with 2,624 production-grade scenarios:\n\n🔥 Kubernetes & Docker battle-testing\n🔥 AWS, Azure & GCP disaster recovery\n🔥 Production CI/CD & Terraform blueprints\n🔥 Linux kernel tuning & deep networking\n🔥 SRE incident triage & Prometheus metrics\n\nWhether you're running a solo software factory or leading platform engineering at scale, this is your ultimate cheat code.\n\nBookmark it before your next on-call shift:\n👉 https://github.com/bregman-arie/devops-exercises\n\n#DevOps #SoftwareEngineering #CloudComputing #OpenSource"
+      },
+      {
+        "repo": "cjpais/Handy",
+        "url": "https://github.com/cjpais/Handy",
+        "stars": 36844,
+        "stars_today": "339 stars today",
+        "heat_score": 33936844,
+        "scheduled_time": "2026-12-03 09:00:00 PST",
+        "iso_time": "2026-12-03T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Typing speed is the ultimate bottleneck for founders.\n\nEvery SaaS charging $20/mo to send your private voice memos to OpenAI is ripping you off.\n\nMeet Handy: The 100% local, open-source speech-to-text powerhouse that runs completely on your machine.\n\nHow it works:\n1. Hold your shortcut key anywhere in macOS/Windows/Linux\n2. Talk at 200+ WPM directly into Slack, IDE, or docs\n3. Release: instant, flawless transcription via Whisper\n\nWhy this is pure leverage:\n✅ Zero latency round-trips to the cloud\n✅ 100% privacy (zero audio ever leaves your box)\n✅ Completely free & open-source\n✅ Extensible architecture\n\nStop typing code comments, emails, and prompts like an NPC.\n\nRepo: https://github.com/cjpais/Handy\n\n#buildinpublic #solopreneur #ai #productivity #opensource"
+      },
+      {
+        "repo": "usestrix/strix",
+        "url": "https://github.com/usestrix/strix",
+        "stars": 76399,
+        "stars_today": "337 stars today",
+        "heat_score": 33776399,
+        "scheduled_time": "2026-12-03 13:00:00 PST",
+        "iso_time": "2026-12-03T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Security agencies are quietly panicking right now.\n\nThe old way of securing apps was painfully broken:\nPay security consultants $20,000 for a 40-page PDF report two months after launch—when it's already too late.\n\nEnter Strix: an open-source autonomous AI hacker that doesn't just find your vulnerabilities—it writes the fix for you.\n\nWhy this is peak solopreneur leverage:\n✅ Autonomous red-teaming directly in your CI/CD\n✅ Finds logic bugs, auth leaks & injection exploits\n✅ Generates PRs to patch security holes instantly\n✅ 76k+ GitHub stars & completely open-source\n\nA solo founder can now ship bank-grade secure software without an enterprise InfoSec team.\n\nRepo: https://github.com/usestrix/strix\n\n#buildinpublic #cybersecurity #opensource #devtools #ai"
+      },
+      {
+        "repo": "public-apis/public-apis",
+        "url": "https://github.com/public-apis/public-apis",
+        "stars": 495029,
+        "stars_today": "324 stars today",
+        "heat_score": 32895029,
+        "scheduled_time": "2026-12-03 17:00:00 PST",
+        "iso_time": "2026-12-03T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most founders waste 3 weeks building backend pipelines before validating demand.\n\nSmart solo-builders assemble MVPs in 48 hours using free infrastructure already maintained by someone else.\n\npublic-apis just crossed 495,000 GitHub stars—and it’s essentially the ultimate software factory directory:\n\n✅ 1,400+ curated, production-ready free APIs\n✅ Zero to MVP: FinTech, GEO, Flights, News, Auth\n✅ No credit card traps or hidden paywalls\n✅ Plug-and-play Postman collections\n\nStop writing boilerplate code. Stitch together existing infrastructure, launch fast, and start charging.\n\nBookmark the goldmine:\nhttps://github.com/public-apis/public-apis\n\n#buildinpublic #indiehackers #developer #startups"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 413,
+    "backlog_count": 428,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2404,21 +2469,19 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-02 17:00:00 CST",
-        "iso_time": "2026-12-02T17:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-03 09:00:00 CST",
+        "iso_time": "2026-12-03T09:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "普通人还在复制粘贴，顶级黑客已经用微软官方神器自动化搞钱了。微软刚开源的 MarkItDown，能把几乎所有文件一键转成大模型最爱的 Markdown：https://github.com/microsoft/markitdown 🧵",
-          "为什么你做知识库效果差？因为喂给大模型的数据全是垃圾！复杂的排版、错位的PDF表格直接把AI干懵。Markdown才是LLM原生理解力最高、消耗Token最少的数据格式。",
-          "MarkItDown最离谱的是通杀一切：\n• Word、Excel复杂表格、PPT完美保留结构\n• 扫描PDF和EPub轻松解析\n• 更夸张的是连音频听写、图片OCR、YouTube视频都支持！",
-          "完全没有任何上手门槛！不需要接入五花八门的服务商API，一行Python命令就能批量跑通，把杂乱文件全洗成纯净文本。这才是真正的十倍开发杠杆。",
-          "搭建知识库、做企业AI Agent、搞一人公司的朋友，赶紧把这个库加进你的收藏夹，效率直接起飞！\n\n#AI工具 #独立开发 #效率神器 #大模型"
+          "普通人还在手动复制乱码给大模型，顶尖玩家早已用工具把万物转成标准 Markdown！微软刚开源的 MarkItDown 彻底颠覆了 LLM 的数据清洗流程。https://github.com/microsoft/markitdown 🧵",
+          "痛点太真实了：给 AI 喂 PDF、PPT 经常乱码漏字，表格全碎成渣，直接导致大模型频繁幻觉。想要高质量输出，输入端的数据质量必须先拉满。",
+          "MarkItDown 能干什么？PDF、Word、Excel、PPT 秒转 Markdown，更离谱的是连音频听写、图片元数据标注、YouTube 视频甚至 ZIP 包都能直接提取转换成结构化文本。",
+          "零使用门槛，没有任何反人类配置。一行 Python 代码直接集成到你的 RAG 系统、自动化工作流或个人知识库，是超级个体和一人公司的十倍效能杠杆。",
+          "赶紧把这个项目标星收藏，立刻换掉手里那些笨重的格式转换脚本。彻底释放大模型的数据吞吐极限！\n\n#AI工具 #独立开发 #开源项目"
         ],
-        "content": "这就是高手和普通人的认知差距！\n\n普通人做知识库/Agent，还在手动复制粘贴、被复杂的PDF解析库折磨得头秃；\n顶级玩家早就用微软新开源的 MarkItDown 跑通自动化流水线了。\n\n大模型吃格式极其挑剔，喂杂乱的文档等于喂垃圾，而 Markdown 才是 LLM 的原生语言。\n\nMarkItDown 直接把数据预处理门槛砸平：\n- Office四件套：Word、Excel表格、PPT完美保留结构\n- 复杂格式：PDF、EPub、网页无缝转化\n- 多媒体通杀：音频自动转录文字，图片自动打标提取\n- 懒人神器：丢进一个 ZIP 压缩包或 YouTube 链接直接解析\n\n零门槛 Python 调用，几行代码就能搭建极简数字资产解析流。一人公司的生产力杠杆，从干掉垃圾脏数据开始！\n\n源码：https://github.com/microsoft/markitdown\n\n#独立开发 #AI工具 #一人公司 #知识库 #效率神器",
-        "fail_count": 3,
-        "last_error_at": "2026-12-02T09:00:35.525317+00:00"
+        "content": "认知差往往就是生产力差距。普通人还在复制粘贴杂乱文档喂给AI，天天抱怨大模型幻觉多；顶尖超级个体早就用工具直接把万物压制成纯净 Markdown 了。\n\n微软刚刚开源的神器 MarkItDown 彻底杀死了这个痛点。它是专门为 LLM 打造的格式粉碎机，保留结构化标题、完美表格和关键链接，直接喂进上下文窗口。\n\n它支持的格式堪称残暴：\n✅ PDF / Word / Excel / PPT 全部秒转\n✅ 音频自动听写转文字 + 提取EXIF\n✅ 图片读取元数据与自动标注\n✅ 甚至直接解析 YouTube 链接与 ZIP 压缩包\n\n无需折腾复杂 OCR 服务，一行 Python 命令直接打通数据飞轮。一人公司搞知识库、自动化爬虫和情报监控的必备神器。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#独立开发 #一人公司 #AI生产力 #搞钱 #程序员"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2426,8 +2489,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-03 09:00:00 CST",
-        "iso_time": "2026-12-03T09:00:00+08:00",
+        "scheduled_time": "2026-12-03 13:00:00 CST",
+        "iso_time": "2026-12-03T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2448,8 +2511,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-03 13:00:00 CST",
-        "iso_time": "2026-12-03T13:00:00+08:00",
+        "scheduled_time": "2026-12-03 17:00:00 CST",
+        "iso_time": "2026-12-03T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2468,8 +2531,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-03 17:00:00 CST",
-        "iso_time": "2026-12-03T17:00:00+08:00",
+        "scheduled_time": "2026-12-03 21:00:00 CST",
+        "iso_time": "2026-12-03T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2488,8 +2551,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-03 21:00:00 CST",
-        "iso_time": "2026-12-03T21:00:00+08:00",
+        "scheduled_time": "2026-12-04 09:00:00 CST",
+        "iso_time": "2026-12-04T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

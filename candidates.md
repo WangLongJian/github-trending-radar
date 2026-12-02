@@ -8,6 +8,802 @@
 
 ---
 
+## 1. [Wangdev0/ebti](https://github.com/Wangdev0/ebti)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **1,160** (~1160 (7天内新建))
+- **官方介绍**: Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop wasting 40 hours a week wrangling fragmented market data.
+
+Solana transactions, Robinhood Chain mints, and messy CSV files speak completely different languages. Building custom ETL pipelines for each source is killing your dev velocity.
+
+Meet Ebti — the unified open-source market event engine.
+
+It parses complex multi-market activity into human-readable sentences:
+"2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC."
+
+Why this is a game changer for solo builders:
+✅ Normalizes Solana, Robinhood & raw CSVs into one schema
+✅ Cryptographic proof: tamper with the log, the proof fails
+✅ CLI native: build, show, report, and verify in seconds
+✅ Node 22 ready with zero bloat
+
+Pure leverage. 1,100+ stars in under 7 days.
+
+Repo: https://github.com/Wangdev0/ebti
+
+#Web3 #Solana #OpenSource #DevTools #Crypto
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Multi-chain%20financial%20data%20is%20a%20complete%20mess.%0A%0AEbti%20just%20unified%20Solana%2C%20Robinhood%20Chain%20%26%20CSVs%20into%20verified%201-line%20stories%20with%20cryptographic%20proof%20%E2%9A%A1%EF%B8%8F%0A%0A%E2%80%A2%20Zero%20data%20wrangling%0A%E2%80%A2%20Instant%20audit%20trails%0A%E2%80%A2%20Node%2022%20native%0A%0ACheck%20it%20out%3A%20https%3A//github.com/Wangdev0/ebti)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差往往就藏在最繁琐的底层杂活里。
+
+普通人搞 Web3 投研和量化对账：写一堆破脚本爬 Solana，再手动拉 Robinhood 和 CSV 表格，格式对不齐、时间戳混乱，改个数据直接报废，天天做毫无价值的机械苦力。
+
+顶级的十倍杠杆玩家怎么玩？直接用刚开源就破千星的 Ebti。
+
+它是一个通用的市场事件引擎，直接抹平多链与传统经纪商的鸿沟：
+• 极简统一：把 Solana、Robinhood Chain、CSV 变成标准人类可读日志
+• 可验证真伪：每行自带独立加密 Proof，篡改任何字符立即失效
+• 降维打击：一条 `npx ebti build` 搞定数据标准化，告别屎山清洗代码
+
+只需 Node 22，没有任何黑魔法，开箱即用。一人公司的极度杠杆，就是用顶级开源工具代替三个初级外包。
+
+项目地址：https://github.com/Wangdev0/ebti
+
+#开源项目 #Solana #Web3开发 #独立开发 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E9%93%BE%E4%B8%8A%E9%93%BE%E4%B8%8B%E6%95%B0%E6%8D%AE%E6%89%93%E6%9E%B6%EF%BC%8C%E5%AF%B9%E8%B4%A6%E5%AF%B9%E5%88%B0%E5%90%90%EF%BC%9F%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Ebti%20%E6%9D%A5%E4%BA%86%EF%BC%9A%E6%8A%8A%20Solana%E3%80%81Robinhood%20%E5%92%8C%E8%A1%A8%E6%A0%BC%E8%B4%A6%E5%8D%95%E7%A7%92%E5%8F%98%E6%A0%87%E5%87%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E6%97%A5%E5%BF%97%EF%BC%81%0A%0A%E2%9C%85%20%E7%BB%9F%E4%B8%80%E5%85%A8%E6%BA%90%E6%95%B0%E6%8D%AE%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%E9%98%B2%E7%AF%A1%E6%94%B9%E6%A0%A1%E9%AA%8C%0A%E2%9C%85%20%E6%9E%81%E9%80%9F%20CLI%20%E8%B7%91%E9%80%9A%0A%0A%E5%BD%BB%E5%BA%95%E9%87%8A%E6%94%BE%E7%A0%94%E5%8F%91%E6%95%88%E7%8E%87%EF%BC%9Ahttps%3A//github.com/Wangdev0/ebti)**
+
+---
+
+## 2. [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `GLSL` | ⭐ **1,119** (~1119 (7天内新建))
+- **官方介绍**: 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most indie hackers think high-end 3D graphics require a $100k budget or a 10-person artist studio.
+
+Dead wrong.
+
+Someone just open-sourced GLSL Studies: 454 procedural WebGL2 shaders under the MIT license, built from pure math.
+
+Before:
+❌ Bloated 50MB texture downloads
+❌ Clunky 3D asset pipelines
+❌ Generic AI slop
+
+Now:
+✅ 454 battle-tested procedural shaders
+✅ From animal fur & woven textiles to glacial ice & atmospheric caustics
+✅ Instant 60FPS renders in browser with zero runtime asset bloat
+✅ Source code + rendered preview for every single study
+
+Pure developer leverage for solo founders building games, UI, and creative web tools.
+
+Repo: https://github.com/gokayfem/glsl-studies
+
+#WebGL #GLSL #CreativeCoding #IndieHacker #Solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%203D%20artists%20%2410k/mo.%0A%0A454%20procedural%20shaders%20dropped%20under%20MIT%20license%3A%0A%0A%E2%80%A2%20Fur%2C%20cloth%20%26%20terrain%0A%E2%80%A2%20Atmospheric%20optics%20%26%20water%0A%E2%80%A2%20Pure%20WebGL2%20/%20GLSL%0A%0AInstant%20high-end%20graphics%20leverage%20for%20solo%20builders.%0A%0A%F0%9F%94%97%20https%3A//github.com/gokayfem/glsl-studies)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通开发者还在花几万块找3D外包、被几十兆模型卡死网页加载速度，顶级高手早就用纯数学公式生成整座冰川了。
+
+今天看到的这个开源项目直接击碎了我的认知：gokayfem/glsl-studies。
+
+7天狂揽1100+ Star，作者一人肝出454个GLSL ES 3.00 WebGL2过程式图形研究，全部MIT开源！
+
+普通做法 vs 顶级十倍杠杆：
+❌ 傻傻下几十MB的3D模型与贴图包，网页卡顿秒流失客户
+❌ 苦苦手调PBR材质，效果生硬还耗尽预算
+✅ 454套纯代码级着色器，毛发、布料、流水、云层通通代码自生成
+✅ 零贴图体积、加载即运行，丝滑跑满60帧
+✅ 每个研究都自带源码和实时渲染预览，开箱即抄
+
+零门槛套用，直接嵌入你的独立产品或落地页，视觉质感直接吊打竞品。
+
+一人公司的高壁垒，就是懂得借用这种降维工具搞钱。
+
+项目地址：https://github.com/gokayfem/glsl-studies
+
+#独立开发 #WebGL #一人公司 #前端开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%81%9A%E7%BD%91%E9%A1%B53D%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E8%8A%B1%E9%92%B1%E6%89%BE%E5%A4%96%E5%8C%85%E5%BB%BA%E6%A8%A1%E5%9E%8B%E4%BA%86%EF%BC%81%0A%0A%E9%A1%B6%E7%BA%A7%E5%A4%A7%E4%BD%AC%E5%88%9A%E5%BC%80%E6%BA%90454%E4%B8%AA%E7%BA%AF%E4%BB%A3%E7%A0%81%E7%BA%A7WebGL2%E7%9D%80%E8%89%B2%E5%99%A8%EF%BC%9A%0A%0A%E2%9C%85%20%E5%8A%A8%E7%89%A9%E6%AF%9B%E5%8F%91/%E7%BC%96%E7%BB%87%E9%9D%A2%E6%96%99/%E9%AB%98%E5%B1%B1%E5%86%B0%E5%B7%9D%0A%E2%9C%85%200%E5%9B%BE%E7%89%87%E8%B4%B4%E5%9B%BE%EF%BC%8C%E5%85%A8%E9%9D%A0%E7%BA%AF%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F%E8%B7%91%E6%BB%A160%E5%B8%A7%0A%E2%9C%85%20MIT%E5%BC%80%E6%BA%90%E7%9B%B4%E6%8E%A5%E5%95%86%E7%94%A8%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E6%A0%B8%E6%AD%A6%E5%99%A8%EF%BC%9Ahttps%3A//github.com/gokayfem/glsl-studies)**
+
+---
+
+## 3. [eikkapine/jaxe](https://github.com/eikkapine/jaxe)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Rust` | ⭐ **1,008** (~1008 (7天内新建))
+- **官方介绍**: jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Consoles are officially losing their hardware moat. 🤯
+
+A solo developer just cracked Xbox Series compatibility on regular PC hardware—and it pulled 1,000+ stars in less than 7 days.
+
+Meet jaxe: an ultra-lean compatibility layer engineered specifically for stable frame pacing on Windows.
+
+Before:
+❌ Clunky VM overhead
+❌ Micro-stutters killing playability
+❌ Days lost configuring drivers
+
+With jaxe:
+✅ Instant launch via simple CMD script
+✅ Rock-solid frame pacing tuned for modern GPUs
+✅ Dedicated branches for NVIDIA and AMD
+✅ GPL-3.0 open source leverage
+
+This is what peak developer mastery looks like. No bloated middleware, just pure low-level systems execution.
+
+Repo: https://github.com/eikkapine/jaxe
+
+#OpenSource #GamingTech #Emulation #PCGaming #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Xbox%20Series%20emulation%20on%20Windows%20just%20got%20insane%20leverage%20%E2%9A%A1%EF%B8%8F%0A%0AMeet%20jaxe%3A%20run%20Xbox%20Series%20titles%20directly%20on%20PC%20with%20silky%20frame%20pacing.%0A%0A%E2%80%A2%20Unzip%20%26%20launch%0A%E2%80%A2%20Zero%20complex%20setup%0A%E2%80%A2%20NVIDIA%20%2B%20AMD%20branches%0A%0APure%20engineering%20magic%3A%0Ahttps%3A//github.com/eikkapine/jaxe)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+主机厂商最害怕的认知差被击穿了：你真的不需要花3000块去抢Xbox硬件！🔥
+
+GitHub 上突然杀出一个封神项目 jaxe，短短7天狂揽1000+ Stars。一个极客作者硬生生搞出了面向 Windows 的 Xbox Series 原生级兼容层！
+
+很多人以为主机模拟门槛高到上天：
+❌ 虚拟机性能损耗大半，卡成PPT
+❌ 调参配置一整天，进去依然黑屏
+❌ 只能看着高价独占游戏叹气
+
+而顶级黑客的技术破局直接降维打击：
+✅ 极致精简：解压运行脚本，选游戏目录直接起飞
+✅ 专治顽疾：底层针对帧生成节奏（Frame Pacing）极致优化，杜绝微卡顿
+✅ 全面覆盖：N卡主线极致优化，A卡专属分支同步维护
+✅ GPL-3.0 完全开源，把选择权彻底还给玩家与开发者
+
+技术壁垒在极致工程力面前就是一张纸。这就是一人级黑客的颠覆力！
+
+开源传送门：https://github.com/eikkapine/jaxe
+
+#开源项目 #游戏黑科技 #独立开发 #逆向工程
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%B8%BB%E6%9C%BA%E7%8B%AC%E5%8D%A0%E7%9A%84%E6%8A%A4%E5%9F%8E%E6%B2%B3%E5%BD%BB%E5%BA%95%E8%A2%AB%E5%87%BB%E7%A9%BF%E4%BA%86%EF%BC%81%E2%9A%A1%EF%B8%8F%0A%0A%E5%88%9A%E4%B8%8A%E7%BA%BF7%E5%A4%A9%E6%96%A9%E8%8E%B71000%2B%20Star%E7%9A%84%E9%A1%B9%E7%9B%AE%20jaxe%EF%BC%9A%0A%E7%9B%B4%E6%8E%A5%E5%9C%A8PC%E8%BF%90%E8%A1%8CXbox%20Series%E6%B8%B8%E6%88%8F%E7%9A%84%E6%9E%81%E7%AE%80%E5%85%BC%E5%AE%B9%E5%B1%82%EF%BC%81%0A%0A%E2%9C%85%20%E8%A7%A3%E5%8E%8B%E5%8D%B3%E7%8E%A9%0A%E2%9C%85%20%E4%B8%93%E6%B2%BB%E6%8E%89%E5%B8%A7%E5%8D%A1%E9%A1%BF%0A%E2%9C%85%20N%E5%8D%A1/A%E5%8D%A1%E5%8F%8C%E6%94%AF%E6%8C%81%0A%0A%E5%BC%80%E6%BA%90%E5%9C%B0%E5%9D%80%EF%BC%9A%0Ahttps%3A//github.com/eikkapine/jaxe)**
+
+---
+
+## 4. [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `HTML` | ⭐ **797** (~797 (7天内新建))
+- **官方介绍**: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The real frontier of AI leverage isn't corporate wrappers—it's uncensored compute.
+
+While mainstream builders complain about guardrails and API censorship, solo operators are quietly building massive cashflows with local open-weight pipelines.
+
+Someone just open-sourced the ultimate master index:
+• 54 uncensored AI image, video & LLM platforms
+• 8 curated open models with local VRAM deploy specs
+• 8 languages with full RTL layout
+• 100% static & self-hostable (under 3MB total footprint)
+
+Stop fighting API refusal prompts. Take control of your generation stack.
+
+Repo: https://github.com/paipiange/uncensored-nsfw-ai-zh
+
+#AI #OpenSource #LocalLLM #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Uncensored%20AI%20is%20printing%20cash%2C%20but%20finding%20working%20models%20was%20impossible.%0A%0ANow%20100%25%20open-source%3A%0A%E2%9A%A1%2054%20uncensored%20image/video%20tools%0A%E2%9A%A1%208%20local%20model%20deployment%20guides%0A%E2%9A%A1%20Fully%20offline%20%26%208%20languages%0A%0APure%20builder%20alpha%3A%20https%3A//github.com/paipiange/uncensored-nsfw-ai-zh)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是一人公司和普通散户最大的认知差：
+
+当普通人还在为 Midjourney、ChatGPT 动不动“违反政策”疯狂被拒发愁时，真正闷声发财的超级个体，早就切到了全套本地无审查 AI 工作流！
+
+刚上线几天就狂揽近800星的开源神器：无审查 NSFW AI 工具导航。
+
+全盘整理拆解了底层生态：
+✅ 精选 54 款无审查图像/视频/LLM 工具
+✅ 8 款主流开源模型本地部署显存速查与保姆级教程
+✅ 8 国语言极速检索，无需梯子纯静态运行
+✅ 严格剔除恶俗违法换脸，纯粹面向创作者与开发者自由创作
+
+全量代码与静态资源 100% 开源，丢进 GitHub Pages 就能拥有自己的聚合站。别再给商业大厂打工了，掌控属于你的生成自由。
+
+开源地址：https://github.com/paipiange/uncensored-nsfw-ai-zh
+
+#AI #独立开发 #开源项目 #副业搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%A2%AB%E5%95%86%E4%B8%9AAI%E7%9A%84%E5%AE%89%E5%85%A8%E6%8A%A4%E6%A0%8F%E5%8D%A1%E8%84%96%E5%AD%90%E4%BA%86%EF%BC%81%0A%0A%E5%9B%BD%E5%86%85%E8%80%81%E5%93%A5%E5%BC%80%E6%BA%90%E4%BA%86%E7%A1%AC%E6%A0%B8%E6%97%A0%E5%AE%A1%E6%9F%A5AI%E5%B7%A5%E5%85%B7%E5%AF%BC%E8%88%AA%EF%BC%9A%0A%E2%9C%85%2054%E6%AC%BE%E6%97%A0%E5%AE%A1%E6%9F%A5%E7%94%9F%E5%9B%BE/%E8%A7%86%E9%A2%91%E7%A5%9E%E5%99%A8%0A%E2%9C%85%208%E6%AC%BE%E7%B2%BE%E9%80%89%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2%E6%98%BE%E5%AD%98%E9%80%9F%E6%9F%A5%0A%E2%9C%85%20%E7%BA%AF%E9%9D%99%E6%80%81%E9%9B%B6%E9%97%A8%E6%A7%9B%E4%B8%80%E9%94%AE%E8%87%AA%E5%BB%BA%0A%0A%E7%A0%B4%E5%B1%80%E8%AE%A4%E7%9F%A5%E5%B7%AE%E7%A5%9E%E5%99%A8%EF%BC%9Ahttps%3A//github.com/paipiange/uncensored-nsfw-ai-zh)**
+
+---
+
+## 5. [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **747** (~747 (7天内新建))
+- **官方介绍**: An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Static landing pages are officially dead. Anthony Fu just handed every solo builder a 10x visual leverage tool.
+
+Meet `img-auto-parallax`: a drop-in WebComponent that instantly turns boring 2D photos into immersive 3D depth and parallax right inside the browser.
+
+Before: Hours in Three.js or paying for heavy 3D asset pipelines.
+After: Replace <img> with <img-auto-parallax> and watch photos come alive.
+
+Why this gives you an unfair advantage:
+✨ True drop-in replacement (<img-auto-parallax>)
+✨ Runs 100% on-device via WebGPU (powered by vgpu)
+✨ Mobile gyroscope & cursor depth tracking
+✨ Instant visual polish without backend compute
+
+If you want your SaaS hero section to convert like crazy without adding bloat, steal this now.
+
+🔗 https://github.com/antfu/img-auto-parallax
+
+#buildinpublic #webdev #frontend #javascript
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20shipping%20flat%202D%20landing%20pages.%20Anthony%20Fu%20just%20dropped%20%60img-auto-parallax%60.%0A%0ADrop-in%20%3Cimg%3E%20replacement%20that%20turns%20static%20photos%20into%20dynamic%203D%20depth%20on-device%20via%20WebGPU%3A%0A%0A%E2%9A%A1%EF%B8%8F%20Zero%20backend%0A%E2%9A%A1%EF%B8%8F%20Drop-in%20tag%0A%E2%9A%A1%EF%B8%8F%20Gyroscope%20support%0A%0A%F0%9F%94%97%20https%3A//github.com/antfu/img-auto-parallax)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+做独立产品和出海官网，视觉质感直接决定了转化率和客单价。
+
+普通开发还在吭哧吭哧调 Three.js、裁切透明图层、甚至花钱买 3D 模型；顶尖极客直接靠一行代码实现降维打击。
+
+Vue 核心成员 Anthony Fu 刚开源的 `img-auto-parallax` 彻底击碎了技术认知差：它是一个原生的 WebComponent，把原有的 `<img>` 标签直接替换为 `<img-auto-parallax>`，任意一张普通平面照片，瞬间在浏览器里拥有逼真的 3D 景深与悬浮视差！
+
+为什么说它是一人公司的超级视觉杠杆？
+👉 极简替换：无需复杂配置，改个标签就能跑
+👉 纯端侧计算：基于 WebGPU，零服务端 API 成本，隐私安全
+👉 交互沉浸：PC 端跟手光标视差，移动端直接调用陀螺仪体感晃动
+
+做官网、产品展示、NFT画廊直接把逼格拉满。技术破局从不靠死磕代码，而是靠第一时间用上最锋利的杠杆。
+
+开源地址：https://github.com/antfu/img-auto-parallax
+
+#独立开发 #前端开发 #出海创业 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E6%AD%BB%E6%9D%BF%E5%B9%B3%E9%9D%A2%E5%9B%BE%E7%B3%8A%E5%BC%84%E5%AE%A2%E6%88%B7%E4%BA%86%EF%BC%81%E6%89%98%E5%B0%BC%E8%80%81%E5%B8%88%EF%BC%88Anthony%20Fu%EF%BC%89%E5%88%9A%E5%BC%80%E6%BA%90%E4%BA%86%20img-auto-parallax%EF%BC%9A%0A%0A%E7%9B%B4%E6%8E%A5%E6%8A%8A%20%3Cimg%3E%20%E6%A0%87%E7%AD%BE%E6%8D%A2%E6%88%90%20%3Cimg-auto-parallax%3E%EF%BC%8C%E6%99%AE%E9%80%9A%E7%85%A7%E7%89%87%E7%A7%92%E5%8F%98%203D%20%E6%99%AF%E6%B7%B1%E8%A7%86%E5%B7%AE%E5%8A%A8%E6%95%88%EF%BC%81%0A%0A%E2%9C%85%20%E7%BA%AF%E7%AB%AF%E4%BE%A7%20WebGPU%20%E8%BF%90%E8%A1%8C%0A%E2%9C%85%20%E6%94%AF%E6%8C%81%E6%89%8B%E6%9C%BA%E9%99%80%E8%9E%BA%E4%BB%AA%0A%E2%9C%85%200%20%E5%90%8E%E7%AB%AF%E6%88%90%E6%9C%AC%0A%0A%F0%9F%94%97%20https%3A//github.com/antfu/img-auto-parallax)**
+
+---
+
+## 6. [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **744** (~744 (7天内新建))
+- **官方介绍**: Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Jira was built to track human meetings. It wasn't built for a swarm of autonomous coding agents.
+
+Meet Clara—the project management system designed strictly for the agent era:
+
+Before: You babysit Claude/Cursor in 10 messy tabs, lose context, manually review PRs, and drown in AI slop.
+After: Clara turns your repo into an autonomous software factory.
+
+Here is how the magic works:
+✓ Zero servers, zero DB, zero SaaS lock-in—your entire board is just Markdown inside your repo.
+✓ Humans use a sleek CLI or local web board; AI agents interact directly over MCP (19 tools built-in).
+✓ Agents independently claim tickets, spawn isolated git worktrees, execute, and submit PRs for human review.
+✓ Living Second Brain: An auto-updating repo wiki linked to every commit and ticket.
+
+One dev + 5 agents = a $10M engineering team.
+
+🔗 https://github.com/sherwinvishesh/clara
+
+#AI #CodingAgents #DevTools #Solopreneur #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Jira%20is%20officially%20dead%20for%20AI%20teams.%20%F0%9F%92%80%0A%0AMeet%20Clara%3A%20Repo-native%20project%20management%20for%20coding%20agents.%0A%0A%E2%80%A2%20Zero%20server%2C%20zero%20DB%20%28just%20Markdown%29%0A%E2%80%A2%20Agents%20claim%20tickets%20via%20MCP%0A%E2%80%A2%20Auto-git%20worktrees%20%26%20second%20brain%20wiki%0A%0AInsane%20solo%20leverage%3A%20https%3A//github.com/sherwinvishesh/clara)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+还在把AI当单聊机器人用的开发者，正在被时代光速淘汰。
+
+普通人做法：开5个Cursor窗口手动发指令，改完A文件乱了B逻辑，还要自己写Jira填工单，累成AI牛马。
+顶级选手做法：搭一套Agent自主流水线，你只管在看板派发需求，AI自己领任务写代码提交PR。
+
+今天挖到的开源黑马 Clara，彻底打破传统项目管理：
+
+1️⃣ 告别笨重SaaS：没有数据库、没有账号、零云端依赖。整个看板就是项目里的一个 Markdown 文件夹！
+2️⃣ 人机共生接口：你用丝滑的 Web 看板或 CLI 派工；AI 智能体直接通过 19 个 MCP 工具读写看板。
+3️⃣ 真正独立作战：Agent 自动认领任务，在独立的 Git worktree 里切分支写代码，完工送审。
+4️⃣ 越写越聪明：自带项目 Second Brain 架构，AI 自动维护整个项目的活文档知识库。
+
+完全开源免费，装个 Node.js 就能跑。一人公司的极客杠杆直接拉满！
+
+🔗 源码：https://github.com/sherwinvishesh/clara
+
+#独立开发 #AI编程 #一人公司 #开源项目 #出海
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8Jira%E7%AE%A1AI%E5%86%99%E4%BB%A3%E7%A0%81%E4%BA%86%EF%BC%81%E7%BA%AF%E5%B1%9E%E9%99%8D%E7%BB%B4%E6%8A%98%E7%A3%A8%E3%80%82%0A%0A%E5%88%9A%E6%8C%96%E5%88%B0%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Clara%EF%BC%9A%E6%8A%8A%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E7%9B%B4%E6%8E%A5%E5%A1%9E%E8%BF%9B%E4%BB%A3%E7%A0%81%E4%BB%93%E5%BA%93%EF%BC%81%0A%0A%E2%9C%85%20%E7%BA%AFMarkdown%E6%97%A0%E6%95%B0%E6%8D%AE%E5%BA%93%0A%E2%9C%85%20Agent%E9%80%9A%E8%BF%87MCP%E5%85%A8%E8%87%AA%E5%8A%A8%E9%A2%86%E4%BB%BB%E5%8A%A1%0A%E2%9C%85%20%E7%8B%AC%E7%AB%8Bworktree%E5%BC%80%E5%8F%91%2B%E8%87%AA%E5%8A%A8Wiki%0A%E4%B8%80%E4%BA%BA%E9%A1%B6%E4%B8%80%E4%B8%AA%E5%A4%96%E5%8C%85%E5%9B%A2%E9%98%9F%EF%BC%9Ahttps%3A//github.com/sherwinvishesh/clara)**
+
+---
+
+## 7. [HSgod/ps5-fpsunlocker-gta6](https://github.com/HSgod/ps5-fpsunlocker-gta6)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C` | ⭐ **693** (~693 (7天内新建))
+- **官方介绍**: Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Console gatekeeping is officially dead.
+
+While studios lock next-gen hardware behind artificial 30 FPS caps to sell 'pro upgrades', independent low-level hackers just dropped a masterclass in hardware leverage.
+
+Introducing ps5-fpsunlocker-gta6:
+A lightweight `.elf` runtime payload for jailbroken PS5 & PS5 Pro that hooks memory directly without touching disk assets.
+
+Before vs After:
+❌ Before: Sluggish 30 FPS, hardcoded delta-time issues, blurred dynamic scaling
+✅ After: Unlocked refresh rate, fixed physics tick, PSSR / TAA2U upscale, native FrameGen
+
+Key Breakdown:
+• Pure in-memory hook (zero game file tampering)
+• Auto-negotiates 120Hz display modes
+• Seamless Payload Manager integration
+
+This is what happens when real engineers reject vendor limits. Pure alpha for performance purists.
+
+🔗 https://github.com/HSgod/ps5-fpsunlocker-gta6
+
+#ReverseEngineering #PS5 #GTA6 #HardwareHacking #DevAlpha
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Reverse%20engineers%20just%20cracked%20the%20PS5%20matrix%20%F0%9F%A4%AF%0A%0ARun%20GTA%20VI%20at%20unlocked%20FPS%20on%20PS5/PS5%20Pro%3A%0A%E2%9A%A1%2030%20FPS%20cap%20destroyed%0A%E2%9A%A1%20In-memory%20PSSR/TAA2U%20scaling%0A%E2%9A%A1%20FrameGen%20enabled%2C%20zero%20disk%20edits%0A%0APure%20raw%20hardware%20leverage%20%F0%9F%91%87%0Ahttps%3A//github.com/HSgod/ps5-fpsunlocker-gta6)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+主机厂商收割玩家的最后一道认知税，彻底崩盘了。
+
+普通玩家还在忍受锁30帧的ppt画质、苦等官方付费升级，顶级的技术极客已经直接写内存Patch接管算力底层！
+
+GitHub刚刚杀出一匹黑马：ps5-fpsunlocker-gta6。
+直接把越狱版PS5与PS5 Pro的压榨到了变态级别：
+
+💥 彻底击碎30 FPS硬锁，修复物理时间步长
+💥 纯内存级Runtime注入，完全不碰磁盘原文件
+💥 强制拉满原生FrameGen，开启PSSR和TAA2U缩放
+💥 支持PS5 Payload Manager后台守护静默接管
+
+门槛没你想的那么高。你不需要碰任何繁琐的逆向工具，通过Payload Manager载入一个纯轻量elf文件即可常驻生效。
+
+技术世界最赤裸的真相：限制你的从来不是硬件机能，而是官方强加给你的认知枷锁。破局者早已在超频奔跑。
+
+🔗 源码围观：https://github.com/HSgod/ps5-fpsunlocker-gta6
+
+#PS5 #GTA6 #开源 #黑客技术 #硬核玩家
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%B8%BB%E6%9C%BA%E5%8E%82%E7%9A%84%E8%AE%A4%E7%9F%A5%E7%A8%8E%EF%BC%8C%E8%A2%AB%E8%BF%99%E5%B8%AE%E7%A1%AC%E6%A0%B8%E9%BB%91%E5%AE%A2%E6%92%95%E5%BE%97%E7%A8%80%E7%A2%8E%EF%BC%81%0A%0APS5%E8%B7%91GTA6%E7%BB%88%E4%BA%8E%E8%A7%A3%E9%94%81%E6%9E%81%E9%99%90%E7%94%BB%E8%B4%A8%EF%BC%9A%0A%E2%9C%85%20%E6%9A%B4%E5%8A%9B%E5%B9%B2%E7%BF%BB30%E5%B8%A7%E9%94%81%E5%B8%A7%0A%E2%9C%85%20%E5%86%85%E5%AD%98%E7%BA%A7%E6%8F%92%E5%B8%A7%2BPSSR%E8%B6%85%E5%88%86%0A%E2%9C%85%200%E6%94%B9%E5%8A%A8%E6%B8%B8%E6%88%8F%E6%96%87%E4%BB%B6%E9%98%B2%E5%B0%81%0A%0A%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%AB%98%E6%89%8B%E6%B0%B8%E8%BF%9C%E5%9C%A8%E8%B6%8A%E7%8B%B1%E6%90%9E%E4%BA%8B%E6%83%85%F0%9F%91%87%0Ahttps%3A//github.com/HSgod/ps5-fpsunlocker-gta6)**
+
+---
+
+## 8. [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C++` | ⭐ **673** (~673 (7天内新建))
+- **官方介绍**: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The holy grail for cross-platform developers just dropped.
+
+Remember how WSL completely changed Windows by putting Linux right inside your workflow? 
+
+Someone just built WSM (Windows Subsystem for macOS).
+
+Before: Buying a $2,000 Mac just to test Safari bugs, build iOS assets, or run Mac-exclusive design software.
+
+After: Native macOS apps floating seamlessly side-by-side with your Windows windows.
+
+Key features under the hood:
+• Native window integration on Windows desktop
+• Start Menu & Taskbar shortcuts
+• Shared clipboard & host drive mapping
+• Auto-pauses background runtime when idle to save battery
+
+Absolute game-changer for solo builders needing extreme hardware leverage.
+
+Check out the repo before it blows up:
+https://github.com/mxhm11cr/WSM
+
+#DevTools #OpenSource #Windows11 #macOS #Productivity
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=WSL%20gave%20us%20Linux%20on%20Windows.%0A%0ANow%20meet%20WSM%3A%20Run%20native%20macOS%20apps%20directly%20on%20Windows%20desktop.%0A%0A%E2%9A%A1%EF%B8%8F%20Seamless%20Mac%20app%20windows%0A%F0%9F%93%8B%20Shared%20clipboard%20%26%20drives%0A%F0%9F%9B%91%20Idle-pause%20runtime%0A%0ANo%20dual%20boot%20needed%3A%0Ahttps%3A//github.com/mxhm11cr/WSM)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是真金白银！你还在为了几个 Mac 独占工具花两万买苹果电脑？
+
+刚出炉的开源项目 WSM（Windows Subsystem for macOS）彻底打破硬件壁垒。就像当年的 WSL 一样，它直接把 macOS 搬进了 Windows 桌面！
+
+普通人做法：工位摆两台电脑，在双机切换和KVM切换器里手忙脚乱。
+顶级杠杆解法：一台高性能 Windows 主机，无缝同屏运行 Mac 原生软件。
+
+核心能力太顶了：
+- 独立 Mac 窗口混排，直接贴靠 Windows 任务栏
+- 双向共享剪贴板与原生硬盘挂载
+- 闲置自动暂停 Runtime，丝毫不吃后台性能
+- 像装普通软件一样双击安装 Mac 应用
+
+无论是一人公司跑跨平台测试，还是不想换电脑的开发者，这都是降维打击级的神器。
+
+开源地址速存：
+https://github.com/mxhm11cr/WSM
+
+#独立开发 #程序员神器 #开源项目 #效率工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E4%B8%BA%E4%BA%86%E6%B5%8B%E4%B8%AASafari%E6%8E%8F%E4%B8%A4%E4%B8%87%E4%B9%B0Mac%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20WSM%20%E6%9D%A5%E4%BA%86%EF%BC%9AWindows%20%E9%87%8C%E7%9A%84%20macOS%20%E5%AD%90%E7%B3%BB%E7%BB%9F%EF%BC%81%0A%0A%E2%9C%85%20%E7%8B%AC%E7%AB%8B%E7%AA%97%E5%8F%A3%E6%B7%B7%E8%B7%91%20Mac%20%E8%BD%AF%E4%BB%B6%0A%E2%9C%85%20%E5%89%AA%E8%B4%B4%E6%9D%BF%2B%E7%A1%AC%E7%9B%98%E4%BA%92%E9%80%9A%0A%E2%9C%85%20%E5%BE%85%E6%9C%BA%E8%87%AA%E5%8A%A8%E4%BC%91%E7%9C%A0%E7%9C%81%E5%86%85%E5%AD%98%0A%0A%F0%9F%94%97%20https%3A//github.com/mxhm11cr/WSM)**
+
+---
+
+## 9. [stonemillkeystone33/nsp-box-emulator-x64](https://github.com/stonemillkeystone33/nsp-box-emulator-x64)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **653** (~653 (7天内新建))
+- **官方介绍**: NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The best solo builders don't fight their operating system—they eliminate friction.
+
+Most devs lose hours to broken dependencies, background bloat, and messy registry edits whenever they stand up a new Windows workspace.
+
+NSP Box changes the game with a standalone, ultra-lean x64 portable environment:
+
+• Zero telemetry or background bloatware
+• Bundled VC++ 2022 runtimes (runs instantly)
+• Isolated local profiles & presets
+• Crisp multi-monitor 4K display scaling
+• Native build for Win 10 (22H2) & Win 11
+
+No installation headaches. No system contamination. Just pure developer leverage.
+
+Check the repo: https://github.com/stonemillkeystone33/nsp-box-emulator-x64
+
+#Developer #Windows11 #Productivity #IndieHacker #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20wasting%20hours%20setting%20up%20dirty%20Windows%20environments.%20%E2%9A%A1%EF%B8%8F%0A%0ANSP%20Box%20gives%20you%20an%20instant%20portable%20x64%20studio%20out%20of%20the%20box%3A%0A%0A%E2%80%A2%20Zero%20background%20telemetry%0A%E2%80%A2%20Bundled%20VC%2B%2B%20runtimes%0A%E2%80%A2%20Native%204K%20scaling%0A%0APure%20leverage%3A%20https%3A//github.com/stonemillkeystone33/nsp-box-emulator-x64)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+还在每次配环境把系统搞得一团糟？这就是顶尖效率者和普通人最大的认知差！
+
+普通人配环境：装一堆全家桶、改各种注册表、后台偷跑几十个无用进程，换台电脑又得重头折腾一天。
+高手的工作流：全模块便携化，插上就能跑，数据零污染。
+
+刚挖到的 NSP Box 就是专门解决这个痛点的轻量神器：
+
+• 纯净离线运行：零遥测、零常驻流氓后台服务
+• 开箱即用：内置完整 Visual C++ 运行库，不用再到处找补丁
+• 独立便携配置：配置、预设与缓存全部锁定在本地目录，随拷随走
+• 完美适配高刷4K：原生支持多屏与高分屏缩放
+• 原生 64 位优化：完美适配 Win 10/11 最新系统
+
+一人公司搞钱最重要的就是把环境干扰降到零，把精力全部留给核心产出！
+
+项目链接：https://github.com/stonemillkeystone33/nsp-box-emulator-x64
+
+#独立开发 #一人公司 #效率工具 #开源项目 #程序员
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E6%8D%A2%E4%B8%80%E5%8F%B0%E7%94%B5%E8%84%91%E5%B0%B1%E9%87%8D%E8%A3%85%E5%8D%8A%E5%A4%A9%E7%8E%AF%E5%A2%83%EF%BC%9F%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%AB%98%E6%89%8B%E9%83%BD%E5%9C%A8%E7%94%A8%E4%BE%BF%E6%90%BA%E5%BC%8F%E9%9A%94%E7%A6%BB%E5%B7%A5%E4%BD%9C%E6%B5%81%EF%BC%81%0A%0ANSP%20Box%20%E7%9B%B4%E6%8E%A5%E5%B9%B2%E6%8E%89%E8%87%83%E8%82%BF%E5%90%8E%E5%8F%B0%EF%BC%9A%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%E8%BF%90%E8%A1%8C%E5%BA%93%E5%8D%B3%E5%BC%80%E5%8D%B3%E7%94%A8%0A%E2%9C%85%20%E9%85%8D%E7%BD%AE%E4%B8%8E%E7%BC%93%E5%AD%98%E5%AE%8C%E5%85%A8%E6%9C%AC%E5%9C%B0%E5%8C%96%0A%E2%9C%85%200%E9%81%A5%E6%B5%8B%200%E5%90%8E%E5%8F%B0%E5%8D%A0%E7%94%A8%0A%0A%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E7%B3%BB%E7%BB%9F%E5%9E%83%E5%9C%BE%EF%BC%9Ahttps%3A//github.com/stonemillkeystone33/nsp-box-emulator-x64)**
+
+---
+
+## 10. [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **637** (~637 (7天内新建))
+- **官方介绍**: LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop waiting 45 minutes for offline NeRF / 3DGS post-processing.
+
+The real-time spatial computing revolution just dropped: LingBot-Map 2.0.
+
+Traditional 3D reconstruction breaks the moment your stream drops frames or scene drift accumulates. You have to scrap the run and start over.
+
+LingBot-Map 2.0 introduces reconsolidatable streaming 3D reconstruction:
+
+• Streaming-first geometry base model
+• Continuous online updating & loop closure
+• No heavy offline bundling required
+• Open weights available on HuggingFace
+
+If you're building robotics, autonomous drones, or spatial AI agents, this is 10x leverage.
+
+Code & checkpoints are live:
+🔗 https://github.com/Robbyant/lingbot-map-v2
+
+#3DVision #SpatialAI #Robotics #OpenSource #DeepLearning
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=3D%20reconstruction%20just%20got%20streaming%20superpowers.%20%F0%9F%A4%AF%0A%0ALingBot-Map%202.0%20builds%20dense%203D%20maps%20on%20the%20fly%20with%20reconsolidation.%0A%0A%E2%9A%A1%EF%B8%8F%20Real-time%20streaming%203D%0A%E2%9A%A1%EF%B8%8F%20Fixes%20drift%20dynamically%0A%E2%9A%A1%EF%B8%8F%20Open-weights%20base%20model%0A%0AMust-watch%20repo%3A%0A%F0%9F%91%89%20https%3A//github.com/Robbyant/lingbot-map-v2)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+别再用几年前的思路做3D建模了，时代已经变了！
+
+普通团队还在拿着手机拍几百张照片，丢进服务器通宵跑离线重构；而顶尖的技术极客已经在用流式基座，拿着设备走一圈，实时把整个物理世界像素级搬进数字空间。
+
+这就是刚开源的黑马项目：LingBot-Map 2.0。
+
+过去实时SLAM和3D重建最大的噩梦是“漂移”：前面走错一点，后面整张地图直接畸变报废。LingBot-Map 2.0 带来了全新的 Reconsolidatable 架构：
+
+✓ 真正流式输入，实时动态构建高质量几何表面
+✓ 动态全局回溯整合，彻底解决累积误差
+✓ 开源模型权重与推理代码，无需从零预训练
+
+具身智能、无人机测绘、XR空间计算正在迎来分水岭，掌握这个工具就是新一代一人数字孪生工厂的杀手锏！
+
+项目链接：https://github.com/Robbyant/lingbot-map-v2
+
+#3D重建 #具身智能 #AI开源 #空间计算 #独立开发者
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E7%AD%89%E5%87%A0%E4%B8%AA%E5%B0%8F%E6%97%B6%E7%A6%BB%E7%BA%BF%E8%B7%913D%E5%BB%BA%E6%A8%A1%E4%BA%86%EF%BC%81%0A%0A%E5%88%9A%E5%BC%80%E6%BA%90%E7%9A%84%20LingBot-Map%202.0%20%E5%BD%BB%E5%BA%95%E5%BC%95%E7%88%86%E5%AE%9E%E6%97%B63D%E9%87%8D%E5%BB%BA%EF%BC%9A%0A%0A%E2%9C%85%20%E8%BE%B9%E8%B5%B0%E8%BE%B9%E5%BD%95%E8%BE%B9%E5%87%BA%E5%85%A8%E7%B2%BE%E5%BA%A63D%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%20%E7%8B%AC%E5%88%9B%E6%B5%81%E5%BC%8F%E5%9B%9E%E6%BA%AF%E4%BF%AE%E6%AD%A3%EF%BC%8C%E5%91%8A%E5%88%AB%E6%BC%82%E7%A7%BB%E8%B7%91%E5%81%8F%0A%E2%9C%85%20%E6%A8%A1%E5%9E%8B%E6%9D%83%E9%87%8D%E5%85%A8%E5%BC%80%E6%BA%90%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%BC%80%E7%AE%B1%E5%8D%B3%E7%94%A8%0A%0A%F0%9F%94%97%20https%3A//github.com/Robbyant/lingbot-map-v2)**
+
+---
+
+## 11. [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **622** (~622 (7天内新建))
+- **官方介绍**: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop blindly downloading open-source LLMs from Hugging Face onto your machine. 🛑
+
+Most devs don't know this: chat templates inside GGUF and PyTorch models are executable mini-programs. Attackers are weaponizing them with poisoned payloads to compromise local runtimes.
+
+Old way: Pray the weights are clean, or run sketchy quarantine sandboxes.
+New way: gguf-radar.
+
+Built for the paranoid builder:
+• 🔍 Static scanning — analyzes without ever running untrusted code
+• ⚡ Lightning fast — fetches only metadata headers from Hugging Face in seconds
+• 🧼 Auto-sanitizer — strips poisoned templates and outputs a pristine, clean GGUF copy
+• 🛡️ Supports GGUF, Safetensors, and PyTorch
+
+Essential operational hygiene for anyone running local AI.
+
+🔗 https://github.com/Root0ne/gguf-radar
+
+#OpenSource #CyberSecurity #LocalLLM #AI #Python
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=%F0%9F%9A%A8%20Local%20LLM%20users%3A%20Hugging%20Face%20models%20can%20carry%20poisoned%20chat%20templates%20%26%20malware.%0A%0AMeet%20gguf-radar%3A%0A%E2%9A%A1%20Scans%20GGUF/Safetensors%20in%20seconds%20%28zero%20execution%29%0A%E2%9A%A1%20Strips%20malicious%20payload%20%26%20rebuilds%20clean%20weights%0A%0AProtect%20your%20infra%3A%0Ahttps%3A//github.com/Root0ne/gguf-radar)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多搞一人公司、本地部署开源大模型的兄弟，正在裸奔！😱
+
+大部分人以为下载 .gguf 或 safetensors 只是纯数学权重。错！里面的 chat template 是可以直接被用来恶意投毒、偷跑脚本的隐藏炸弹。
+
+普通人傻乎乎把几十G模型拉进本地跑，甚至把公司代码全喂进去；顶级极客早在加载前做静态安检了。
+
+刚爆火的开源神器 gguf-radar 直接打碎这种信息差：
+1. 零运行风险：完全静态分析，绝不触发恶意脚本
+2. 闪电级极速：直接解析 Hugging Face 头部信息，大模型几秒测完，不用全量下载
+3. 自动洗白白：发现脏模板？它直接剥离恶意代码，重构出纯净可用的 GGUF 文件！
+
+无需懂底层逆向，一行命令给你的 AI 资产装上防弹衣。
+
+🔗 https://github.com/Root0ne/gguf-radar
+
+#开源项目 #AI模型 #网络安全 #程序员 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E2%9A%A0%EF%B8%8F%20%E5%88%AB%E9%9A%8F%E4%BE%BF%E4%B8%8B%E8%BD%BDHugging%20Face%E7%9A%84%E6%A8%A1%E5%9E%8B%E4%BA%86%EF%BC%81%E6%8A%95%E6%AF%92%E5%B7%B2%E8%BF%9BLLM%E6%96%87%E4%BB%B6%EF%BC%81%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20gguf-radar%20%E6%9D%A5%E4%BA%86%EF%BC%9A%0A%E2%9C%85%200%E8%BF%90%E8%A1%8C%E6%A3%80%E6%B5%8B%E9%9A%90%E8%94%BD%E6%9C%A8%E9%A9%AC%E4%B8%8E%E6%81%B6%E6%84%8F%E6%A8%A1%E6%9D%BF%0A%E2%9C%85%20%E7%A7%92%E7%BA%A7%E6%89%AB%E6%8F%8F%E5%87%A0%E5%8D%81G%E5%A4%A7%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E6%B8%85%E6%B4%97%E9%87%8D%E6%9E%84%E5%AE%89%E5%85%A8GGUF%0A%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2%E5%BF%85%E5%A4%87%EF%BC%9Ahttps%3A//github.com/Root0ne/gguf-radar)**
+
+---
+
+## 12. [Fanch-hui/agy-lab](https://github.com/Fanch-hui/agy-lab)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **597** (~597 (7天内新建))
+- **官方介绍**: 将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Google Antigravity might be the most powerful agent IDE right now, but being locked exclusively to Google models killed my workflow.
+
+Not anymore. AGY Lab just unlocked the walled garden.
+
+BEFORE:
+- Stranded on Gemini even when you need Claude or DeepSeek
+- Juggling browser windows with manual copy-paste
+- Zero flexibility for external OpenAI-compatible proxies
+
+AFTER (with AGY Lab):
+✅ Native 3rd-party models inside Antigravity's Orchestrator
+✅ Direct sign-in with your ChatGPT Plus/Pro subscription
+✅ Multi-account switching for Google & OpenAI seamlessly
+✅ 100% isolated local client (macOS, Win, Linux)
+
+This is pure leverage for solo founders running 1-person software factories.
+
+Drop everything and check this out: https://github.com/Fanch-hui/agy-lab
+
+#AI #Coding #DevTools #OpenSource #SoloFounder
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Google%20Antigravity%20is%20cracked%2C%20but%20locked%20in.%20%E2%9A%A1%0A%0AAGY%20Lab%20just%20broke%20the%20walled%20garden%20wide%20open%3A%0A-%20Plug%20ChatGPT%20Plus/Pro%20natively%0A-%20Bring%20any%20OpenAI-compatible%20API%0A-%20Multi-account%20switching%0A%0ASolo%20founder%20leverage%20just%2010x%27d%3A%0Ahttps%3A//github.com/Fanch-hui/agy-lab)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是认知差带来的十倍降维打击！
+
+普通人还在抱怨 Google Antigravity 只能用官方模型、额度不够天天焦虑，顶尖极客早就用上「AGY Lab」把限制彻底撕开了。
+
+AGY Lab 是一个纯本地隔离的 Antigravity 增强套件，直接击碎生态壁垒：
+
+❌ 过去：只能用 Gemini，想切 GPT/Claude 疯狂复制粘贴，多账号切换抓狂。
+✅ 现在：
+1️⃣ 原生集成 ChatGPT 订阅，不用 API Key 也能白嫖额度
+2️⃣ 任意 OpenAI 兼容模型（DeepSeek、自建中转）直接进 Orchestrator 编排器
+3️⃣ 多 Google / ChatGPT 账号一键无感热切
+4️⃣ 独立客户端配置，不污染原版环境，还有全中文界面支持！
+
+一人公司不是靠蛮力堆时间，而是靠打通所有生产力死穴。跨平台已打包好解压即用，赶紧收下：https://github.com/Fanch-hui/agy-lab
+
+#独立开发 #AI编程 #出海 #搞钱 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E5%BD%93Google%E9%9F%AD%E8%8F%9C%E4%BA%86%EF%BC%81Antigravity%E6%9C%80%E5%BC%BA%E7%AC%AC%E4%B8%89%E6%96%B9%E5%A4%96%E6%8C%82%E6%9D%A5%E4%BA%86%E2%9A%A1%0A%0A%E2%9C%85%E7%9B%B4%E6%8E%A5%E7%99%BD%E5%AB%96ChatGPT%E8%AE%A2%E9%98%85%0A%E2%9C%85%E6%97%A0%E7%BC%9D%E6%8E%A5%E5%85%A5DeepSeek/%E4%B8%AD%E8%BD%ACAPI%0A%E2%9C%85%E5%A4%9A%E8%B4%A6%E5%8F%B7%E7%A7%92%E5%88%87%2B%E4%B8%AD%E6%96%87%E7%95%8C%E9%9D%A2%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%BC%80%E5%8F%91%E6%9D%A0%E6%9D%86%E7%9B%B4%E6%8E%A5%E6%8B%89%E6%BB%A1%EF%BC%9A%0Ahttps%3A//github.com/Fanch-hui/agy-lab)**
+
+---
+
+## 13. [egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **580** (~580 (7天内新建))
+- **官方介绍**: Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop clicking swap buttons like it's 2021. In fast markets, milliseconds are the only edge left.
+
+Most solo traders are getting sandwiched and bled dry by priority fee spikes. The top 1% aren't smarter—they just automate execution at the RPC level.
+
+Meet solana-bot-cli: a high-frequency Windows terminal built for relentless execution.
+
+What makes it an unfair advantage:
+⚡ Sub-second WebSocket stream with multi-RPC failover
+🛡️ Dynamic fee scaling & sandwich guard
+📦 Jito/MEV bundle submission out of the box
+🎯 Configurable trailing stops & multi-tier TP/SL
+🔐 Local AES-256 encrypted keystore—zero cloud leak risk
+
+Run paper-trading first, dial in your sizing, then deploy.
+
+Code & release: https://github.com/egretprairie62787/solana-bot-cli
+
+#Solana #CryptoAlpha #BuildInPublic #Web3Tools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=%E2%9A%A1%EF%B8%8F%20Solana%20sniping%20without%20a%20sub-second%20terminal%20is%20financial%20suicide.%0A%0AAutomate%20your%20edge%20with%20solana-bot-cli%3A%0A-%20Jito/MEV%20bundle%20routing%0A-%20Dynamic%20fee%20%26%20sandwich%20guard%0A-%20AES-256%20local%20keystore%0A%0AScale%20your%20alpha%3A%20https%3A//github.com/egretprairie62787/solana-bot-cli)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+如果你在 Solana 上还在用网页钱包手动点 Confirm，你根本不是在交易，你是在给夹子机器人送钱。
+
+链上博弈残酷的真相是：普通散户盯盘两小时，滑点拉满还被三明治攻击；技术流选手挂着脚本睡觉，毫秒级吃完利润自动止盈离场。
+
+这个刚爆火的开源终端彻底打破了认知差：
+
+把原本属于机构的套利护城河，打包成了开箱即用的命令行工具：
+- 毫秒级多 RPC 自动轮询，避开节点拥堵
+- 原生集成 Jito MEV 捆绑包，彻底规避三明治被夹
+- 动态优先费算法，绝不多花一分冤枉 Gas
+- 自动化分级止盈止损 + 移动追踪保护本金
+- 私钥全流程本地 AES-256 加密，绝不上传云端
+
+先开模拟盘跑通策略，验证完再实盘开跑。别再用肉眼去对抗代码了。
+
+传送门：https://github.com/egretprairie62787/solana-bot-cli
+
+#Solana #搞钱 #量化交易 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E9%93%BE%E4%B8%8A%E6%8A%A2%E7%8B%97%E8%BF%98%E5%9C%A8%E8%82%89%E6%89%8B%E7%82%B9%E7%A1%AE%E8%AE%A4%EF%BC%9F%E4%BD%A0%E4%BA%A4%E7%9A%84%E4%B8%8D%E6%98%AFGas%EF%BC%8C%E6%98%AF%E8%AE%A4%E7%9F%A5%E7%A8%8E%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%20Solana%20%E9%AB%98%E9%A2%91%E6%89%A7%E8%A1%8C%E7%BB%88%E7%AB%AF%EF%BC%9A%0A%E2%9C%85%20Jito/MEV%20%E9%98%B2%E5%A4%B9%E6%8D%86%E7%BB%91%E5%8C%85%0A%E2%9C%85%20%E5%8A%A8%E6%80%81%E4%BC%98%E5%85%88%E8%B4%B9%E8%87%AA%E9%80%82%E5%BA%94%0A%E2%9C%85%20%E6%9C%AC%E5%9C%B0%E5%8A%A0%E5%AF%86%E7%A6%BB%E7%BA%BF%E5%AD%98%E5%82%A8%0A%0A%E6%8B%BF%E8%B5%B0%EF%BC%9Ahttps%3A//github.com/egretprairie62787/solana-bot-cli)**
+
+---
+
+## 14. [douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **563** (~563 (7天内新建))
+- **官方介绍**: Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most traders will get slaughtered in Uniswap V4. Why? Because the mempool is a battlefield for machines, not manual clickers.
+
+While retail watches candles lag, elite onchain builders are running low-latency automated terminals with sub-second WebSocket monitoring.
+
+Meet the Uniswap V4 MEV Bot — pure developer leverage for your trading setup:
+
+⚡ Sub-second pool & mempool monitoring with multi-RPC failover
+🛡 Dynamic priority fees & built-in sandwich protection
+🎯 Multi-tier automated take-profit & trailing stop rules
+🧪 Live simulation / paper-trading mode to test risk-free
+🔐 Local AES-256 encrypted keystore for your private keys
+
+Stop playing a 2021 game in a 2025 landscape. Automate the friction.
+
+Source: https://github.com/douglas3554/uniswap-v4-mev-bot
+
+#CryptoTrading #DeFi #UniswapV4 #MEV #Web3Developer
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Uniswap%20V4%20just%20flipped%20onchain%20execution%20upside%20down%20%E2%9A%A1%EF%B8%8F%0A%0AAutomate%20your%20sub-second%20MEV%20edge%20on%20Windows%3A%0A%E2%9A%A1%20Low-latency%20mempool%20hooks%0A%F0%9F%9B%A1%20Dynamic%20slippage%20%26%20fee%20scaling%0A%F0%9F%A7%AA%20Risk-free%20paper%20trading%0A%0AStop%20trading%20manual%20slop%3A%0Ahttps%3A//github.com/douglas3554/uniswap-v4-mev-bot)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+太扎心了！在 Uniswap V4 时代，手搓交易的散户就是在给自动化机器人送钱。
+
+普通人还在盯盘算滑点，顶级的链上极客早就挂上了毫秒级低延迟执行引擎，24小时自动化捕捉价差与流动性红利。
+
+这就是认知差带来的十倍杠杆：Uniswap V4 MEV Bot
+
+它直接把机构级的链上套利能力打包成了桌面终端：
+
+⚡️ 多节点毫秒级 WebSocket 内存池监控
+🛡️ 动态 Gas 费计算与防夹（Sandwich）保护
+🎯 自动化分段止盈止损 + 移动追踪止盈
+🧪 真实行情仿真模拟盘，零资金跑通策略
+🔐 私钥本地 AES-256 加密，资产安全不离手
+
+一人公司搞钱的底层逻辑，就是用确定性的代码替代脆弱的人性。别用你的手速挑战机器的毫秒级反应。
+
+开源地址：https://github.com/douglas3554/uniswap-v4-mev-bot
+
+#Web3搞钱 #UniswapV4 #量化交易 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=Uniswap%20V4%20%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%82%89%E7%9C%BC%E7%9B%AF%E7%9B%98%E7%AD%89%E4%BA%8E%E9%80%81%E9%92%B1%EF%BC%81%F0%9F%94%A5%0A%0A%E6%9E%81%E5%AE%A2%E9%83%BD%E5%9C%A8%E7%94%A8%E7%9A%84%20MEV%20%E6%AF%AB%E7%A7%92%E7%BA%A7%E8%87%AA%E5%8A%A8%E5%8C%96%E5%BC%95%E6%93%8E%EF%BC%9A%0A%E2%9C%85%20WebSocket%20%E6%AF%AB%E7%A7%92%E7%BA%A7%E6%8A%93%E6%B1%A0%0A%E2%9C%85%20%E5%8A%A8%E6%80%81%E6%BB%91%E7%82%B9%E4%B8%8E%E9%98%B2%E5%A4%B9%E4%BF%9D%E6%8A%A4%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%E4%BB%BF%E7%9C%9F%E6%A8%A1%E6%8B%9F%E4%BA%A4%E6%98%93%0A%0A%E8%AE%A4%E7%9F%A5%E5%B7%AE%E5%B0%B1%E6%98%AF%E6%8F%90%E6%AC%BE%E6%9C%BA%EF%BC%9A%0Ahttps%3A//github.com/douglas3554/uniswap-v4-mev-bot)**
+
+---
+
+## 15. [finiteloop/truss](https://github.com/finiteloop/truss)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Rust` | ⭐ **559** (~559 (7天内新建))
+- **官方介绍**: Truss is a programming language designed for agent-written software
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop forcing LLMs to write Python like it's 2004.
+
+Traditional languages optimize for human convenience. Truss is the first programming language built from scratch for AI agents.
+
+Instead of wasting time writing 'human-ergonomic' code, Truss trades cheap inference tokens at authoring time for rock-solid, mathematically verified software.
+
+Before vs After:
+❌ Python/JS: Easy for you to write, endless runtime bugs and silent AI slop.
+✅ Truss: Written by agents, formally verified, optimized for human review and enduring correctness.
+
+What this unlocks:
+• Formal behavioral verification at build-time
+• AI spending compute upfront to guarantee zero hallucinated bugs
+• Solo builders running full autonomous software factories with 99.99% uptime
+
+Rust made compilers strict for humans. Truss makes them strict for agents.
+
+Check it out: https://github.com/finiteloop/truss
+
+#AI #Coding #SoftwareEngineering #Solopreneur #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Traditional%20code%20is%20dead.%20Meet%20Truss%3A%20the%201st%20programming%20language%20built%20for%20AI%20agents%2C%20not%20humans.%0A%0A%E2%80%A2%20Burn%20tokens%20at%20compile-time%0A%E2%80%A2%20Zero%20runtime%20hallucinations%0A%E2%80%A2%20100%25%20formal%20verification%0A%0APure%20leverage%20for%20solo%20devs%20%F0%9F%91%87%0Ahttps%3A//github.com/finiteloop/truss)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知被彻底击碎了：我们还在逼着 AI 像人类一样手敲 Python，而硅谷已经在用专门给 AI 打造的编程语言搞钱了！
+
+普通人的傻做法：用 ChatGPT 拼凑几百行 JS，调了一通宵还在报运行时错误，看似省时间，其实全是技术债务和 AI 垃圾。
+
+顶级的十倍杠杆：换用刚开源的 Truss。传统语言为了让人类敲键盘方便牺牲了安全性，而 Truss 彻底颠覆了规则——
+
+• 让 Agent 去写：人类不再手写代码，只做形式化验证与审查
+• 算力换正确性：编写时多花点 Token 跑严密逻辑推理，彻底杜绝幻觉Bug
+• 极致工程底座：像极了AI时代的强化版Rust，编译通过即意味着绝对健壮
+
+一人公司的终极形态不是一个人吭哧吭哧写代码，而是你当产品经理，由 Truss 驱动的 Agent 兵团为你交付坚如磐石的工业级系统。
+
+零门槛先去围观，这个新物种极可能是下个周期的降维打击：
+https://github.com/finiteloop/truss
+
+#AI编程 #独立开发 #一人公司 #开源项目 #出海搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%AE%A9AI%E5%86%99Python%E5%92%8CJS%E4%BA%86%EF%BC%8C%E5%85%A8%E6%98%AF%E9%9A%90%E5%BD%A2Bug%EF%BC%81%0A%0AGitHub%E7%88%86%E7%81%AB%E7%9A%84%20Truss%20%E6%98%AF%E9%A6%96%E4%B8%AA%E4%B8%93%E4%B8%BA%20AI%20Agent%20%E8%AE%BE%E8%AE%A1%E7%9A%84%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%9A%0A%0A%E2%9C%85%20%E4%BA%BA%E7%B1%BB%E5%8F%AA%E8%A6%81%E5%81%9A%E9%AA%8C%E8%AF%81%0A%E2%9C%85%20%E7%94%A8%E6%8E%A8%E7%90%86Token%E6%8D%A2%E7%BB%88%E8%BA%AB%E9%9B%B6Bug%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E6%90%9E%E5%AE%9A%E5%B7%A5%E4%B8%9A%E7%BA%A7%E6%9E%B6%E6%9E%84%0A%0A%E8%AE%A4%E7%9F%A5%E5%B7%AE%E7%9B%B4%E6%8E%A5%E6%8B%89%E5%BC%80%F0%9F%91%87%0Ahttps%3A//github.com/finiteloop/truss)**
+
+---
+
+
+---
+
+---
+
 ## 1. [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **3,197** (15 stars today)
 - **官方介绍**: 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.

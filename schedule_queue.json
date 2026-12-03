@@ -1094,10 +1094,15 @@
         "heat_score": 35110535,
         "scheduled_time": "2026-12-02 17:00:00 PST",
         "iso_time": "2026-12-02T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The GPU bubble just took another massive hit.\n\nA dev just managed to run a 2.78-TRILLION parameter model (Kimi K3) on a single CPU with only 8.24 GB of RAM.\n\nNo PyTorch. No CUDA. No BLAS. No bloated 50GB dependencies.\n\nJust 176 KB of pure, unadulterated C99 code running raw inference directly from disk.\n\nBefore:\n• Thousands of dollars per month on cloud GPU clusters\n• Massive dependency hell & Python package rot\n• Trapped behind closed-source hyperscaler APIs\n\nNow:\n• 2.78T parameters running locally on your beat-up MacBook\n• 8.24 GB peak RAM footprint\n• 176 KB entire inference engine\n• Pure C99 that compiles anywhere in milliseconds\n\nThis is what extreme engineering leverage looks like. The future belongs to builders who know how to squeeze every drop of iron.\n\nStar it before everyone else catches on:\nhttps://github.com/FareedKhan-dev/kimi-k3-in-c\n\n#SoftwareEngineering #OpenSource #AI #DeepLearning #BuildInPublic"
+        "content": "The GPU bubble just took another massive hit.\n\nA dev just managed to run a 2.78-TRILLION parameter model (Kimi K3) on a single CPU with only 8.24 GB of RAM.\n\nNo PyTorch. No CUDA. No BLAS. No bloated 50GB dependencies.\n\nJust 176 KB of pure, unadulterated C99 code running raw inference directly from disk.\n\nBefore:\n• Thousands of dollars per month on cloud GPU clusters\n• Massive dependency hell & Python package rot\n• Trapped behind closed-source hyperscaler APIs\n\nNow:\n• 2.78T parameters running locally on your beat-up MacBook\n• 8.24 GB peak RAM footprint\n• 176 KB entire inference engine\n• Pure C99 that compiles anywhere in milliseconds\n\nThis is what extreme engineering leverage looks like. The future belongs to builders who know how to squeeze every drop of iron.\n\nStar it before everyone else catches on:\nhttps://github.com/FareedKhan-dev/kimi-k3-in-c\n\n#SoftwareEngineering #OpenSource #AI #DeepLearning #BuildInPublic",
+        "thread_ids": [
+          "2128293198233833536"
+        ],
+        "tweet_url": "https://x.com/i/status/2128293198233833536",
+        "posted_at": "2026-12-03T01:00:17.273785+00:00"
       },
       {
         "repo": "bregman-arie/devops-exercises",
@@ -2469,8 +2474,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-03 09:00:00 CST",
-        "iso_time": "2026-12-03T09:00:00+08:00",
+        "scheduled_time": "2026-12-03 13:00:00 CST",
+        "iso_time": "2026-12-03T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2481,7 +2486,9 @@
           "零使用门槛，没有任何反人类配置。一行 Python 代码直接集成到你的 RAG 系统、自动化工作流或个人知识库，是超级个体和一人公司的十倍效能杠杆。",
           "赶紧把这个项目标星收藏，立刻换掉手里那些笨重的格式转换脚本。彻底释放大模型的数据吞吐极限！\n\n#AI工具 #独立开发 #开源项目"
         ],
-        "content": "认知差往往就是生产力差距。普通人还在复制粘贴杂乱文档喂给AI，天天抱怨大模型幻觉多；顶尖超级个体早就用工具直接把万物压制成纯净 Markdown 了。\n\n微软刚刚开源的神器 MarkItDown 彻底杀死了这个痛点。它是专门为 LLM 打造的格式粉碎机，保留结构化标题、完美表格和关键链接，直接喂进上下文窗口。\n\n它支持的格式堪称残暴：\n✅ PDF / Word / Excel / PPT 全部秒转\n✅ 音频自动听写转文字 + 提取EXIF\n✅ 图片读取元数据与自动标注\n✅ 甚至直接解析 YouTube 链接与 ZIP 压缩包\n\n无需折腾复杂 OCR 服务，一行 Python 命令直接打通数据飞轮。一人公司搞知识库、自动化爬虫和情报监控的必备神器。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#独立开发 #一人公司 #AI生产力 #搞钱 #程序员"
+        "content": "认知差往往就是生产力差距。普通人还在复制粘贴杂乱文档喂给AI，天天抱怨大模型幻觉多；顶尖超级个体早就用工具直接把万物压制成纯净 Markdown 了。\n\n微软刚刚开源的神器 MarkItDown 彻底杀死了这个痛点。它是专门为 LLM 打造的格式粉碎机，保留结构化标题、完美表格和关键链接，直接喂进上下文窗口。\n\n它支持的格式堪称残暴：\n✅ PDF / Word / Excel / PPT 全部秒转\n✅ 音频自动听写转文字 + 提取EXIF\n✅ 图片读取元数据与自动标注\n✅ 甚至直接解析 YouTube 链接与 ZIP 压缩包\n\n无需折腾复杂 OCR 服务，一行 Python 命令直接打通数据飞轮。一人公司搞知识库、自动化爬虫和情报监控的必备神器。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#独立开发 #一人公司 #AI生产力 #搞钱 #程序员",
+        "fail_count": 1,
+        "last_error_at": "2026-12-03T01:00:43.355073+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2489,8 +2496,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-03 13:00:00 CST",
-        "iso_time": "2026-12-03T13:00:00+08:00",
+        "scheduled_time": "2026-12-03 17:00:00 CST",
+        "iso_time": "2026-12-03T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2511,8 +2518,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-03 17:00:00 CST",
-        "iso_time": "2026-12-03T17:00:00+08:00",
+        "scheduled_time": "2026-12-03 21:00:00 CST",
+        "iso_time": "2026-12-03T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2531,8 +2538,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-03 21:00:00 CST",
-        "iso_time": "2026-12-03T21:00:00+08:00",
+        "scheduled_time": "2026-12-04 09:00:00 CST",
+        "iso_time": "2026-12-04T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2551,8 +2558,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-04 09:00:00 CST",
-        "iso_time": "2026-12-04T09:00:00+08:00",
+        "scheduled_time": "2026-12-04 13:00:00 CST",
+        "iso_time": "2026-12-04T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

@@ -2481,7 +2481,7 @@
         "heat_score": 43597111,
         "scheduled_time": "2026-12-03 17:00:00 CST",
         "iso_time": "2026-12-03T17:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2492,8 +2492,8 @@
           "赶紧把这个项目标星收藏，立刻换掉手里那些笨重的格式转换脚本。彻底释放大模型的数据吞吐极限！\n\n#AI工具 #独立开发 #开源项目"
         ],
         "content": "认知差往往就是生产力差距。普通人还在复制粘贴杂乱文档喂给AI，天天抱怨大模型幻觉多；顶尖超级个体早就用工具直接把万物压制成纯净 Markdown 了。\n\n微软刚刚开源的神器 MarkItDown 彻底杀死了这个痛点。它是专门为 LLM 打造的格式粉碎机，保留结构化标题、完美表格和关键链接，直接喂进上下文窗口。\n\n它支持的格式堪称残暴：\n✅ PDF / Word / Excel / PPT 全部秒转\n✅ 音频自动听写转文字 + 提取EXIF\n✅ 图片读取元数据与自动标注\n✅ 甚至直接解析 YouTube 链接与 ZIP 压缩包\n\n无需折腾复杂 OCR 服务，一行 Python 命令直接打通数据飞轮。一人公司搞知识库、自动化爬虫和情报监控的必备神器。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#独立开发 #一人公司 #AI生产力 #搞钱 #程序员",
-        "fail_count": 2,
-        "last_error_at": "2026-12-03T05:00:46.758628+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-03T09:00:36.118936+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",

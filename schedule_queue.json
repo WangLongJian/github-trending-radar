@@ -1112,10 +1112,15 @@
         "heat_score": 34286138,
         "scheduled_time": "2026-12-02 21:00:00 PST",
         "iso_time": "2026-12-02T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most engineers waste 6 months reading outdated cloud docs and still freeze when production catches fire.\n\nReal infrastructure leverage isn't about memorizing trivia—it's knowing how systems break before users notice.\n\nAn open-source goldmine just hit 86k stars with 2,624 production-grade scenarios:\n\n🔥 Kubernetes & Docker battle-testing\n🔥 AWS, Azure & GCP disaster recovery\n🔥 Production CI/CD & Terraform blueprints\n🔥 Linux kernel tuning & deep networking\n🔥 SRE incident triage & Prometheus metrics\n\nWhether you're running a solo software factory or leading platform engineering at scale, this is your ultimate cheat code.\n\nBookmark it before your next on-call shift:\n👉 https://github.com/bregman-arie/devops-exercises\n\n#DevOps #SoftwareEngineering #CloudComputing #OpenSource"
+        "content": "Most engineers waste 6 months reading outdated cloud docs and still freeze when production catches fire.\n\nReal infrastructure leverage isn't about memorizing trivia—it's knowing how systems break before users notice.\n\nAn open-source goldmine just hit 86k stars with 2,624 production-grade scenarios:\n\n🔥 Kubernetes & Docker battle-testing\n🔥 AWS, Azure & GCP disaster recovery\n🔥 Production CI/CD & Terraform blueprints\n🔥 Linux kernel tuning & deep networking\n🔥 SRE incident triage & Prometheus metrics\n\nWhether you're running a solo software factory or leading platform engineering at scale, this is your ultimate cheat code.\n\nBookmark it before your next on-call shift:\n👉 https://github.com/bregman-arie/devops-exercises\n\n#DevOps #SoftwareEngineering #CloudComputing #OpenSource",
+        "thread_ids": [
+          "2128353612132983188"
+        ],
+        "tweet_url": "https://x.com/i/status/2128353612132983188",
+        "posted_at": "2026-12-03T05:00:20.631542+00:00"
       },
       {
         "repo": "cjpais/Handy",
@@ -2474,8 +2479,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-03 13:00:00 CST",
-        "iso_time": "2026-12-03T13:00:00+08:00",
+        "scheduled_time": "2026-12-03 17:00:00 CST",
+        "iso_time": "2026-12-03T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2487,8 +2492,8 @@
           "赶紧把这个项目标星收藏，立刻换掉手里那些笨重的格式转换脚本。彻底释放大模型的数据吞吐极限！\n\n#AI工具 #独立开发 #开源项目"
         ],
         "content": "认知差往往就是生产力差距。普通人还在复制粘贴杂乱文档喂给AI，天天抱怨大模型幻觉多；顶尖超级个体早就用工具直接把万物压制成纯净 Markdown 了。\n\n微软刚刚开源的神器 MarkItDown 彻底杀死了这个痛点。它是专门为 LLM 打造的格式粉碎机，保留结构化标题、完美表格和关键链接，直接喂进上下文窗口。\n\n它支持的格式堪称残暴：\n✅ PDF / Word / Excel / PPT 全部秒转\n✅ 音频自动听写转文字 + 提取EXIF\n✅ 图片读取元数据与自动标注\n✅ 甚至直接解析 YouTube 链接与 ZIP 压缩包\n\n无需折腾复杂 OCR 服务，一行 Python 命令直接打通数据飞轮。一人公司搞知识库、自动化爬虫和情报监控的必备神器。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#独立开发 #一人公司 #AI生产力 #搞钱 #程序员",
-        "fail_count": 1,
-        "last_error_at": "2026-12-03T01:00:43.355073+00:00"
+        "fail_count": 2,
+        "last_error_at": "2026-12-03T05:00:46.758628+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2496,8 +2501,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-03 17:00:00 CST",
-        "iso_time": "2026-12-03T17:00:00+08:00",
+        "scheduled_time": "2026-12-03 21:00:00 CST",
+        "iso_time": "2026-12-03T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2518,8 +2523,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-03 21:00:00 CST",
-        "iso_time": "2026-12-03T21:00:00+08:00",
+        "scheduled_time": "2026-12-04 09:00:00 CST",
+        "iso_time": "2026-12-04T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2538,8 +2543,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-04 09:00:00 CST",
-        "iso_time": "2026-12-04T09:00:00+08:00",
+        "scheduled_time": "2026-12-04 13:00:00 CST",
+        "iso_time": "2026-12-04T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2558,8 +2563,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-04 13:00:00 CST",
-        "iso_time": "2026-12-04T13:00:00+08:00",
+        "scheduled_time": "2026-12-04 17:00:00 CST",
+        "iso_time": "2026-12-04T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

@@ -1148,10 +1148,15 @@
         "heat_score": 33776399,
         "scheduled_time": "2026-12-03 13:00:00 PST",
         "iso_time": "2026-12-03T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Security agencies are quietly panicking right now.\n\nThe old way of securing apps was painfully broken:\nPay security consultants $20,000 for a 40-page PDF report two months after launch—when it's already too late.\n\nEnter Strix: an open-source autonomous AI hacker that doesn't just find your vulnerabilities—it writes the fix for you.\n\nWhy this is peak solopreneur leverage:\n✅ Autonomous red-teaming directly in your CI/CD\n✅ Finds logic bugs, auth leaks & injection exploits\n✅ Generates PRs to patch security holes instantly\n✅ 76k+ GitHub stars & completely open-source\n\nA solo founder can now ship bank-grade secure software without an enterprise InfoSec team.\n\nRepo: https://github.com/usestrix/strix\n\n#buildinpublic #cybersecurity #opensource #devtools #ai"
+        "content": "Security agencies are quietly panicking right now.\n\nThe old way of securing apps was painfully broken:\nPay security consultants $20,000 for a 40-page PDF report two months after launch—when it's already too late.\n\nEnter Strix: an open-source autonomous AI hacker that doesn't just find your vulnerabilities—it writes the fix for you.\n\nWhy this is peak solopreneur leverage:\n✅ Autonomous red-teaming directly in your CI/CD\n✅ Finds logic bugs, auth leaks & injection exploits\n✅ Generates PRs to patch security holes instantly\n✅ 76k+ GitHub stars & completely open-source\n\nA solo founder can now ship bank-grade secure software without an enterprise InfoSec team.\n\nRepo: https://github.com/usestrix/strix\n\n#buildinpublic #cybersecurity #opensource #devtools #ai",
+        "thread_ids": [
+          "2128595212121542807"
+        ],
+        "tweet_url": "https://x.com/i/status/2128595212121542807",
+        "posted_at": "2026-12-03T21:00:22.649194+00:00"
       },
       {
         "repo": "public-apis/public-apis",

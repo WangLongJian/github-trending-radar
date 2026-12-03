@@ -1130,10 +1130,15 @@
         "heat_score": 33936844,
         "scheduled_time": "2026-12-03 09:00:00 PST",
         "iso_time": "2026-12-03T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Typing speed is the ultimate bottleneck for founders.\n\nEvery SaaS charging $20/mo to send your private voice memos to OpenAI is ripping you off.\n\nMeet Handy: The 100% local, open-source speech-to-text powerhouse that runs completely on your machine.\n\nHow it works:\n1. Hold your shortcut key anywhere in macOS/Windows/Linux\n2. Talk at 200+ WPM directly into Slack, IDE, or docs\n3. Release: instant, flawless transcription via Whisper\n\nWhy this is pure leverage:\n✅ Zero latency round-trips to the cloud\n✅ 100% privacy (zero audio ever leaves your box)\n✅ Completely free & open-source\n✅ Extensible architecture\n\nStop typing code comments, emails, and prompts like an NPC.\n\nRepo: https://github.com/cjpais/Handy\n\n#buildinpublic #solopreneur #ai #productivity #opensource"
+        "content": "Typing speed is the ultimate bottleneck for founders.\n\nEvery SaaS charging $20/mo to send your private voice memos to OpenAI is ripping you off.\n\nMeet Handy: The 100% local, open-source speech-to-text powerhouse that runs completely on your machine.\n\nHow it works:\n1. Hold your shortcut key anywhere in macOS/Windows/Linux\n2. Talk at 200+ WPM directly into Slack, IDE, or docs\n3. Release: instant, flawless transcription via Whisper\n\nWhy this is pure leverage:\n✅ Zero latency round-trips to the cloud\n✅ 100% privacy (zero audio ever leaves your box)\n✅ Completely free & open-source\n✅ Extensible architecture\n\nStop typing code comments, emails, and prompts like an NPC.\n\nRepo: https://github.com/cjpais/Handy\n\n#buildinpublic #solopreneur #ai #productivity #opensource",
+        "thread_ids": [
+          "2128534790597149044"
+        ],
+        "tweet_url": "https://x.com/i/status/2128534790597149044",
+        "posted_at": "2026-12-03T17:00:16.911497+00:00"
       },
       {
         "repo": "usestrix/strix",

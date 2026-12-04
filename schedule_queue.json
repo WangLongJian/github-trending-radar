@@ -1220,10 +1220,15 @@
         "heat_score": 32160057,
         "scheduled_time": "2026-12-04 13:00:00 PST",
         "iso_time": "2026-12-04T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "In 2019, training a GPT-2 level model took a research team and $43,000.\n\nToday? Andrej Karpathy open-sourced nanochat. You can train your own capable LLM on a lunch break for $15-$48.\n\nThis isn't a wrapper. This isn't API slop. This is full-stack sovereign AI:\n\n• Tokenization to inference on a single 8xH100 node (2 hours)\n• Compute-optimal scaling laws baked in\n• One dial controls everything: `--depth` (width, heads, LR auto-tuned)\n• 100% minimal, readable, hackable Python\n\nThe moat around proprietary LLM training just evaporated. Solo builders now hold the power of 2019 OpenAI in their back pocket.\n\nStop paying API taxes. Own your weights.\n\n🔗 https://github.com/karpathy/nanochat\n\n#AI #BuildInPublic #OpenSource #DeepLearning #Solopreneur"
+        "content": "In 2019, training a GPT-2 level model took a research team and $43,000.\n\nToday? Andrej Karpathy open-sourced nanochat. You can train your own capable LLM on a lunch break for $15-$48.\n\nThis isn't a wrapper. This isn't API slop. This is full-stack sovereign AI:\n\n• Tokenization to inference on a single 8xH100 node (2 hours)\n• Compute-optimal scaling laws baked in\n• One dial controls everything: `--depth` (width, heads, LR auto-tuned)\n• 100% minimal, readable, hackable Python\n\nThe moat around proprietary LLM training just evaporated. Solo builders now hold the power of 2019 OpenAI in their back pocket.\n\nStop paying API taxes. Own your weights.\n\n🔗 https://github.com/karpathy/nanochat\n\n#AI #BuildInPublic #OpenSource #DeepLearning #Solopreneur",
+        "thread_ids": [
+          "2128957600968618271"
+        ],
+        "tweet_url": "https://x.com/i/status/2128957600968618271",
+        "posted_at": "2026-12-04T21:00:23.387561+00:00"
       },
       {
         "repo": "google-research/paper-orchestra",

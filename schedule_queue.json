@@ -1202,10 +1202,15 @@
         "heat_score": 32317169,
         "scheduled_time": "2026-12-04 09:00:00 PST",
         "iso_time": "2026-12-04T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most builders letting AI agents execute code on their production machines are playing Russian roulette.\n\nOne bad loop, one hallucinated rm -rf, and your server is wiped.\n\nMeet OpenSandbox: The missing runtime infrastructure for autonomous AI agents.\n\nBefore:\n- Slow, brittle Docker spawns for every agent task\n- Constant anxiety over jailbreaks and wiped databases\n- Clunky environments that kill real-time execution\n\nNow:\n⚡ Millisecond sandbox startup\n🛡️ True secure isolation for arbitrary code & tools\n🧩 Fully extensible runtime ready for multi-agent swarms\n\nIf you're building a solo software factory or deploying production LLM agents, this is not optional infrastructure anymore.\n\nStop shipping vulnerable AI slop. Build bulletproof agent platforms.\n\n🔗 https://github.com/opensandbox-group/OpenSandbox\n\n#AIAgents #Developers #OpenSource #DevOps #Solopreneur"
+        "content": "Most builders letting AI agents execute code on their production machines are playing Russian roulette.\n\nOne bad loop, one hallucinated rm -rf, and your server is wiped.\n\nMeet OpenSandbox: The missing runtime infrastructure for autonomous AI agents.\n\nBefore:\n- Slow, brittle Docker spawns for every agent task\n- Constant anxiety over jailbreaks and wiped databases\n- Clunky environments that kill real-time execution\n\nNow:\n⚡ Millisecond sandbox startup\n🛡️ True secure isolation for arbitrary code & tools\n🧩 Fully extensible runtime ready for multi-agent swarms\n\nIf you're building a solo software factory or deploying production LLM agents, this is not optional infrastructure anymore.\n\nStop shipping vulnerable AI slop. Build bulletproof agent platforms.\n\n🔗 https://github.com/opensandbox-group/OpenSandbox\n\n#AIAgents #Developers #OpenSource #DevOps #Solopreneur",
+        "thread_ids": [
+          "2128897171173036332"
+        ],
+        "tweet_url": "https://x.com/i/status/2128897171173036332",
+        "posted_at": "2026-12-04T17:00:15.340395+00:00"
       },
       {
         "repo": "karpathy/nanochat",

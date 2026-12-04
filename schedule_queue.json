@@ -1166,10 +1166,15 @@
         "heat_score": 32895029,
         "scheduled_time": "2026-12-03 17:00:00 PST",
         "iso_time": "2026-12-03T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most founders waste 3 weeks building backend pipelines before validating demand.\n\nSmart solo-builders assemble MVPs in 48 hours using free infrastructure already maintained by someone else.\n\npublic-apis just crossed 495,000 GitHub stars—and it’s essentially the ultimate software factory directory:\n\n✅ 1,400+ curated, production-ready free APIs\n✅ Zero to MVP: FinTech, GEO, Flights, News, Auth\n✅ No credit card traps or hidden paywalls\n✅ Plug-and-play Postman collections\n\nStop writing boilerplate code. Stitch together existing infrastructure, launch fast, and start charging.\n\nBookmark the goldmine:\nhttps://github.com/public-apis/public-apis\n\n#buildinpublic #indiehackers #developer #startups"
+        "content": "Most founders waste 3 weeks building backend pipelines before validating demand.\n\nSmart solo-builders assemble MVPs in 48 hours using free infrastructure already maintained by someone else.\n\npublic-apis just crossed 495,000 GitHub stars—and it’s essentially the ultimate software factory directory:\n\n✅ 1,400+ curated, production-ready free APIs\n✅ Zero to MVP: FinTech, GEO, Flights, News, Auth\n✅ No credit card traps or hidden paywalls\n✅ Plug-and-play Postman collections\n\nStop writing boilerplate code. Stitch together existing infrastructure, launch fast, and start charging.\n\nBookmark the goldmine:\nhttps://github.com/public-apis/public-apis\n\n#buildinpublic #indiehackers #developer #startups",
+        "thread_ids": [
+          "2128655581137563663"
+        ],
+        "tweet_url": "https://x.com/i/status/2128655581137563663",
+        "posted_at": "2026-12-04T01:00:15.668645+00:00"
       }
     ]
   },
@@ -2513,7 +2518,7 @@
         "heat_score": 43212233,
         "scheduled_time": "2026-12-04 09:00:00 CST",
         "iso_time": "2026-12-04T09:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2524,8 +2529,8 @@
           "告别流氓软件，效率才是搞钱的第一生产力。赶紧先 Star 收藏备用，别等要下载大文件时再干着急！\n\n#效率工具 #开源项目 #生产力提升 #独立开发"
         ],
         "content": "认知差就是效率差：90%的人还在忍受充会员、看广告、装满浏览器的垃圾下载插件，顶级极客早就用上全聚合开源利器了。\n\n刚登上 GitHub 榜首的 Ghost-Downloader-3（幽灵下载器3），直接喊出“下载器的集大成者”，一天暴涨数百星，破1.2万Star！\n\n普通人的傻做法：\n❌ 网页下视频装一个插件，磁力链开一个软件，百度盘又装一个流氓客户端\n❌ 动不动被限速到几十KB，弹窗广告满天飞\n\n搞钱高手的高维打法：\n✅ 一个工具打通全场景，多源多协议高速拉取\n✅ 配合代理搞定海外与跨区域资源，素材库直接拉满\n✅ 完全开源免费，无后门、无广告、纯净可控\n\n无论做自媒体抓海量爆款素材，还是做个人独立项目，效率直接翻10倍。\n\n项目直达：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #效率工具 #程序员 #一人公司 #生产力",
-        "fail_count": 2,
-        "last_error_at": "2026-12-03T13:02:12.465882+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-04T01:00:42.685307+00:00"
       },
       {
         "repo": "p-e-w/heretic",

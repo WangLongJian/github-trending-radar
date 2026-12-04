@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 415,
+    "backlog_count": 425,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1175,13 +1175,78 @@
         ],
         "tweet_url": "https://x.com/i/status/2128655581137563663",
         "posted_at": "2026-12-04T01:00:15.668645+00:00"
+      },
+      {
+        "repo": "rohitg00/ai-engineering-from-scratch",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "stars": 78191,
+        "stars_today": "326 stars today",
+        "heat_score": 32678191,
+        "scheduled_time": "2026-12-03 21:00:00 PST",
+        "iso_time": "2026-12-03T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Calling an OpenAI API endpoint doesn't make you an AI engineer.\n\nMost devs are stuck shipping fragile prompt wrappers. When production breaks, latency spikes, or hallucinations hit—they have zero clue what went wrong.\n\nThis 78,000-star open-source roadmap fixes that completely: \"AI Engineering from Scratch\"\n\nBefore vs After:\n❌ Before: Copy-pasting LangChain spaghetti, guessing prompts, getting rekt by rate limits.\n✅ After: Building custom agent runtimes, understanding token-level internals, and debugging retrieval failures like an elite.\n\nWhat you actually build & own:\n⚡ Model internals & attention mechanisms\n⚡ End-to-end retrieval pipelines (no black-box RAG)\n⚡ Agent runtimes with deterministic evaluation\n⚡ Real failure-inspection workflows\n\nExtreme leverage belongs to builders who know the stack bottom-up.\n\n🔗 https://github.com/rohitg00/ai-engineering-from-scratch\n\n#AIEngineering #MachineLearning #OpenSource #SoftwareEngineering #BuildInPublic"
+      },
+      {
+        "repo": "opensandbox-group/OpenSandbox",
+        "url": "https://github.com/opensandbox-group/OpenSandbox",
+        "stars": 17169,
+        "stars_today": "323 stars today",
+        "heat_score": 32317169,
+        "scheduled_time": "2026-12-04 09:00:00 PST",
+        "iso_time": "2026-12-04T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most builders letting AI agents execute code on their production machines are playing Russian roulette.\n\nOne bad loop, one hallucinated rm -rf, and your server is wiped.\n\nMeet OpenSandbox: The missing runtime infrastructure for autonomous AI agents.\n\nBefore:\n- Slow, brittle Docker spawns for every agent task\n- Constant anxiety over jailbreaks and wiped databases\n- Clunky environments that kill real-time execution\n\nNow:\n⚡ Millisecond sandbox startup\n🛡️ True secure isolation for arbitrary code & tools\n🧩 Fully extensible runtime ready for multi-agent swarms\n\nIf you're building a solo software factory or deploying production LLM agents, this is not optional infrastructure anymore.\n\nStop shipping vulnerable AI slop. Build bulletproof agent platforms.\n\n🔗 https://github.com/opensandbox-group/OpenSandbox\n\n#AIAgents #Developers #OpenSource #DevOps #Solopreneur"
+      },
+      {
+        "repo": "karpathy/nanochat",
+        "url": "https://github.com/karpathy/nanochat",
+        "stars": 60057,
+        "stars_today": "321 stars today",
+        "heat_score": 32160057,
+        "scheduled_time": "2026-12-04 13:00:00 PST",
+        "iso_time": "2026-12-04T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "In 2019, training a GPT-2 level model took a research team and $43,000.\n\nToday? Andrej Karpathy open-sourced nanochat. You can train your own capable LLM on a lunch break for $15-$48.\n\nThis isn't a wrapper. This isn't API slop. This is full-stack sovereign AI:\n\n• Tokenization to inference on a single 8xH100 node (2 hours)\n• Compute-optimal scaling laws baked in\n• One dial controls everything: `--depth` (width, heads, LR auto-tuned)\n• 100% minimal, readable, hackable Python\n\nThe moat around proprietary LLM training just evaporated. Solo builders now hold the power of 2019 OpenAI in their back pocket.\n\nStop paying API taxes. Own your weights.\n\n🔗 https://github.com/karpathy/nanochat\n\n#AI #BuildInPublic #OpenSource #DeepLearning #Solopreneur"
+      },
+      {
+        "repo": "google-research/paper-orchestra",
+        "url": "https://github.com/google-research/paper-orchestra",
+        "stars": 1948,
+        "stars_today": "313 stars today",
+        "heat_score": 31301948,
+        "scheduled_time": "2026-12-04 17:00:00 PST",
+        "iso_time": "2026-12-04T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Google Cloud AI just killed the most painful bottleneck in tech research. 🎻\n\nSay hello to PaperOrchestra.\n\nBefore: Spend 3 weeks formatting LaTeX, rewriting lit reviews, and fighting matplotlib until 3 AM.\nAfter: Drop in raw experimental logs + loose ideas. Get a polished, submission-ready conference paper in minutes.\n\nIt orchestrates a team of specialized agents:\n✅ Literature Review: Auto-searches & prioritizes related work\n✅ Outline & Section Writing: Full end-to-end draft orchestration\n✅ Visuals: Auto-generates plots & architecture diagrams\n✅ LaTeX Engine: Directly complies with target conference templates\n\nThe 100x researcher isn't writing papers manually anymore. Pure leverage.\n\n🔗 https://github.com/google-research/paper-orchestra\n\n#AI #GoogleAI #MachineLearning #DevTools #Productivity"
+      },
+      {
+        "repo": "zed-industries/zed",
+        "url": "https://github.com/zed-industries/zed",
+        "stars": 93834,
+        "stars_today": "306 stars today",
+        "heat_score": 30693834,
+        "scheduled_time": "2026-12-04 21:00:00 PST",
+        "iso_time": "2026-12-04T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Your IDE is stealing 30% of your cognitive bandwidth every single day.\n\nElectron bloat, random freezes, and memory leaks are killing developer velocity. When your tools lag, your flow state dies.\n\nEnter Zed: Built in Rust by the creators of Atom & Tree-sitter. It re-engineers the code editor from first principles.\n\nBefore vs After:\n❌ 10-second wait times just to load a workspace\n❌ Fans screaming under 4GB of background RAM\n✅ Zero latency typing backed by direct GPU rendering\n✅ Instant multiplayer pair programming out of the box\n✅ Native AI integration without the desktop lag\n\nSpeed isn't just a metric—it's raw leverage for solo builders shipping software factories.\n\nDive in: https://github.com/zed-industries/zed\n\n#SoftwareEngineering #RustLang #DevTools #Productivity #Solopreneur"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 428,
+    "backlog_count": 443,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2494,21 +2559,19 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-03 17:00:00 CST",
-        "iso_time": "2026-12-03T17:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-04 13:00:00 CST",
+        "iso_time": "2026-12-04T13:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "普通人还在手动复制乱码给大模型，顶尖玩家早已用工具把万物转成标准 Markdown！微软刚开源的 MarkItDown 彻底颠覆了 LLM 的数据清洗流程。https://github.com/microsoft/markitdown 🧵",
-          "痛点太真实了：给 AI 喂 PDF、PPT 经常乱码漏字，表格全碎成渣，直接导致大模型频繁幻觉。想要高质量输出，输入端的数据质量必须先拉满。",
-          "MarkItDown 能干什么？PDF、Word、Excel、PPT 秒转 Markdown，更离谱的是连音频听写、图片元数据标注、YouTube 视频甚至 ZIP 包都能直接提取转换成结构化文本。",
-          "零使用门槛，没有任何反人类配置。一行 Python 代码直接集成到你的 RAG 系统、自动化工作流或个人知识库，是超级个体和一人公司的十倍效能杠杆。",
-          "赶紧把这个项目标星收藏，立刻换掉手里那些笨重的格式转换脚本。彻底释放大模型的数据吞吐极限！\n\n#AI工具 #独立开发 #开源项目"
+          "普通人做AI知识库还在手工复制粘贴，顶尖极客早就用微软开源的 MarkItDown 实现全自动解析了。它能把世间万物一键转成大模型最爱的 Markdown 格式。开源地址：https://github.com/microsoft/markitdown 🧵",
+          "过去喂大模型最头疼的就是脏数据：PDF排版错乱、Excel表格拆散、PPT内容丢失，导致大模型疯狂幻觉，白白浪费成千上万的 Token。痛点不是模型不够聪明，而是输入太烂。",
+          "MarkItDown 支持几乎全格式：PDF、Word、PPT、Excel，甚至支持音频自动转录成文字、解压 ZIP，还能直接解析 YouTube 链接，完整保留层级结构和表格排版。",
+          "门槛极低，开箱即用。几行 Python 代码就能嵌入你的 RAG 检索管线或本地知识库中，相当于白嫖了一个企业级的文档清洗引擎，一人公司直接拉满十倍效能。",
+          "别再重复造轮子搞低效解析了，赶紧把这个工具收进行李箱，用在你的下一个赚钱项目中！\n\n#AI工具 #独立开发 #RAG #搞钱"
         ],
-        "content": "认知差往往就是生产力差距。普通人还在复制粘贴杂乱文档喂给AI，天天抱怨大模型幻觉多；顶尖超级个体早就用工具直接把万物压制成纯净 Markdown 了。\n\n微软刚刚开源的神器 MarkItDown 彻底杀死了这个痛点。它是专门为 LLM 打造的格式粉碎机，保留结构化标题、完美表格和关键链接，直接喂进上下文窗口。\n\n它支持的格式堪称残暴：\n✅ PDF / Word / Excel / PPT 全部秒转\n✅ 音频自动听写转文字 + 提取EXIF\n✅ 图片读取元数据与自动标注\n✅ 甚至直接解析 YouTube 链接与 ZIP 压缩包\n\n无需折腾复杂 OCR 服务，一行 Python 命令直接打通数据飞轮。一人公司搞知识库、自动化爬虫和情报监控的必备神器。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#独立开发 #一人公司 #AI生产力 #搞钱 #程序员",
-        "fail_count": 3,
-        "last_error_at": "2026-12-03T09:00:36.118936+00:00"
+        "content": "认知差往往就是生产力差距。\n\n普通人做大模型知识库还在傻傻手工复制粘贴，或者买昂贵的SaaS解析工具，结果格式一团糟、表格全碎、Token白白浪费。\n\n顶尖一人公司早就用上了极致杠杆：微软官方开源工具——MarkItDown。\n\n它只有一个核心任务：把现实世界所有乱七八糟的文档，一键清洗成大模型最爱的结构化 Markdown。\n\n🔥 它的全能超出想象：\n- 办公全家桶：PDF、Word、PPT、Excel\n- 多媒体处理：音频自动转录文本、图片EXIF提取\n- 网页与网络：YouTube 链接、HTML、EPUB、ZIP批量解压\n\n最牛的是它完美保留标题层级、表格排版与引用链接，让你的大模型输出质量直接翻倍。无需复杂配置，几行 Python 代码直接跑通。\n\n把体力活交给开源工具，把精力留给搞钱和构思业务闭环。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#AI工具 #独立开发 #RAG #效率工具 #GitHub精选"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2516,21 +2579,19 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-04 09:00:00 CST",
-        "iso_time": "2026-12-04T09:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-04 17:00:00 CST",
+        "iso_time": "2026-12-04T17:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "90%的人还在忍受各种流氓下载插件和限速软件。Ghost-Downloader-3（幽灵下载器3）横空出世，号称“下载器的集大成者”，直接打爆同类工具，GitHub狂揽1.2万星！\nhttps://github.com/XiaoYouChR/Ghost-Downloader-3 🧵",
-          "痛点太真实了：普通人下个素材，浏览器装了五六个扩展，视频下不全，网盘被限速，电脑还被植入一堆弹窗后台。效率全被这些垃圾工具吃掉了。",
-          "而高手早就在用聚合方案。Ghost-Downloader-3 把全协议、多源解析和加速打包在一起，甚至支持原生代理路由，全网资源轻松跑满带宽，极客感拉满。",
-          "没有任何上手门槛，开箱即用。无论你是搞自媒体批量抓对标素材，还是做独立开发收集语料，这都是帮你节省海量时间的纯血利器。",
-          "告别流氓软件，效率才是搞钱的第一生产力。赶紧先 Star 收藏备用，别等要下载大文件时再干着急！\n\n#效率工具 #开源项目 #生产力提升 #独立开发"
+          "你还在为下不动大文件、视频被限速、满屏垃圾弹窗交智商税？GitHub狂揽1.2万星的 Ghost Downloader 3 来了，彻底终结所有下载痛点。开源地址：https://github.com/XiaoYouChR/Ghost-Downloader-3 🧵",
+          "普通人的做法：给各种流氓网盘充会员，电脑装四五个随时失效的浏览器插件，甚至冒着电脑中毒的风险去网上找破解版。\n高手的做法：一套顶级开源引擎通杀全网，彻底榨干你的千兆带宽。",
+          "它能为你做什么？不仅通杀主流音视频抓取，还内置高并发多线程下载与智能网络分流。做AI训练集采集、海外高清素材搬运、短视频切片的一人公司，效率直接翻倍。",
+          "零技术门槛，开箱即用。界面干净无广告，拒绝任何后台挖矿与流氓劫持。完全开源透明，直接替代你电脑里所有的同类老旧工具。",
+          "认知的差距就在于：别人还在忍受限速和弹窗，你已经把生产力工具拉满了。赶紧收藏备用，把节省下来的时间专注搞钱。\n\n#开源项目 #生产力工具 #技术出海"
         ],
-        "content": "认知差就是效率差：90%的人还在忍受充会员、看广告、装满浏览器的垃圾下载插件，顶级极客早就用上全聚合开源利器了。\n\n刚登上 GitHub 榜首的 Ghost-Downloader-3（幽灵下载器3），直接喊出“下载器的集大成者”，一天暴涨数百星，破1.2万Star！\n\n普通人的傻做法：\n❌ 网页下视频装一个插件，磁力链开一个软件，百度盘又装一个流氓客户端\n❌ 动不动被限速到几十KB，弹窗广告满天飞\n\n搞钱高手的高维打法：\n✅ 一个工具打通全场景，多源多协议高速拉取\n✅ 配合代理搞定海外与跨区域资源，素材库直接拉满\n✅ 完全开源免费，无后门、无广告、纯净可控\n\n无论做自媒体抓海量爆款素材，还是做个人独立项目，效率直接翻10倍。\n\n项目直达：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #效率工具 #程序员 #一人公司 #生产力",
-        "fail_count": 3,
-        "last_error_at": "2026-12-04T01:00:42.685307+00:00"
+        "content": "你还在为下不动大文件、视频被限速、满屏弹窗广告交智商税？\n\n普通人的做法：充值各种限速网盘会员，装一堆随时报废的浏览器插件，甚至冒着中毒风险去用破解版IDM。\n高手的一人公司玩法：直接用开源全能神器——Ghost Downloader 3。GitHub刚狂揽1.2万星，真正称得上“下载器的集大成者”！\n\n为什么它能直接秒杀同类？\n1. 极速内核：全协议支持，多线程并发直接把你的千兆带宽跑满\n2. 智能网络：原生支持高质量代理与跨区路由，海外大素材轻松秒拉\n3. 极简开箱即用：零学习成本，界面清爽无任何流氓后台与广告\n4. 搞钱利器：做短视频切片、AI训练集爬取、海外素材搬运必备的工业级杠杆\n\n彻底告别工具焦虑，把省下的时间拿去搞钱。\n开源地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #副业搞钱 #生产力工具 #GitHub精选"
       },
       {
         "repo": "p-e-w/heretic",
@@ -2538,8 +2599,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-04 13:00:00 CST",
-        "iso_time": "2026-12-04T13:00:00+08:00",
+        "scheduled_time": "2026-12-04 21:00:00 CST",
+        "iso_time": "2026-12-04T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2558,8 +2619,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-04 17:00:00 CST",
-        "iso_time": "2026-12-04T17:00:00+08:00",
+        "scheduled_time": "2026-12-05 09:00:00 CST",
+        "iso_time": "2026-12-05T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2578,8 +2639,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-04 21:00:00 CST",
-        "iso_time": "2026-12-04T21:00:00+08:00",
+        "scheduled_time": "2026-12-05 13:00:00 CST",
+        "iso_time": "2026-12-05T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

@@ -1274,10 +1274,15 @@
         "heat_score": 61258923,
         "scheduled_time": "2026-12-05 09:00:00 PST",
         "iso_time": "2026-12-05T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The brutal truth about 99% of solo founders:\n\nYour code is world-class, but your frontend looks like a weekend hackathon project from 2014.\n\nUgly UI kills conversion before users even test your backend. Period.\n\nHere's the cheat code: UI UX Pro Max (already 158k+ stars on GitHub).\n\nIt’s an AI skill specifically built to eradicate AI slop and inject tier-1 design intelligence into your workflow:\n\n✦ Production-ready UI/UX across multi-platforms\n✦ Consistent design systems instead of random component chaos\n✦ Eliminates the need for a $120k/yr dedicated product designer\n✦ Turns your agent into a senior Apple/Stripe-level designer\n\nStop shipping ugly apps. Elevate your design floor to the ceiling.\n\n🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#buildinpublic #solopreneur #indiedev #developer #UXDesign #AItools"
+        "content": "The brutal truth about 99% of solo founders:\n\nYour code is world-class, but your frontend looks like a weekend hackathon project from 2014.\n\nUgly UI kills conversion before users even test your backend. Period.\n\nHere's the cheat code: UI UX Pro Max (already 158k+ stars on GitHub).\n\nIt’s an AI skill specifically built to eradicate AI slop and inject tier-1 design intelligence into your workflow:\n\n✦ Production-ready UI/UX across multi-platforms\n✦ Consistent design systems instead of random component chaos\n✦ Eliminates the need for a $120k/yr dedicated product designer\n✦ Turns your agent into a senior Apple/Stripe-level designer\n\nStop shipping ugly apps. Elevate your design floor to the ceiling.\n\n🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#buildinpublic #solopreneur #indiedev #developer #UXDesign #AItools",
+        "thread_ids": [
+          "2129259586272268536"
+        ],
+        "tweet_url": "https://x.com/i/status/2129259586272268536",
+        "posted_at": "2026-12-05T17:00:21.557047+00:00"
       },
       {
         "repo": "microsoft/vscode",

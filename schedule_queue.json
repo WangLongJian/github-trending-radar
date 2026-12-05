@@ -1292,10 +1292,15 @@
         "heat_score": 30295083,
         "scheduled_time": "2026-12-05 13:00:00 PST",
         "iso_time": "2026-12-05T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Almost every modern AI unicorn you admire was bootstrapped inside this single codebase.\n\nVS Code isn't just an editor anymore. It's the operating system for solopreneurs running 7-figure digital empires.\n\nBefore:\n❌ Clunky IDEs eating 8GB RAM just to open a repo\n❌ Scattered setups, broken configs, fractured workflows\n❌ Spending hours configuring environments instead of shipping\n\nAfter:\n✅ Lightweight core powered by MIT-licensed Code-OSS\n✅ Native Copilot & agentic debugging built-in\n✅ Remote development containers & web instances out of the box\n✅ 50,000+ extensions transforming it into your private software factory\n\nThe entire modern software ecosystem runs through here.\n\nCodebase & Roadmap 👇\nhttps://github.com/microsoft/vscode\n\n#DeveloperTools #Solopreneur #BuildInPublic #OpenSource #TechLeverage"
+        "content": "Almost every modern AI unicorn you admire was bootstrapped inside this single codebase.\n\nVS Code isn't just an editor anymore. It's the operating system for solopreneurs running 7-figure digital empires.\n\nBefore:\n❌ Clunky IDEs eating 8GB RAM just to open a repo\n❌ Scattered setups, broken configs, fractured workflows\n❌ Spending hours configuring environments instead of shipping\n\nAfter:\n✅ Lightweight core powered by MIT-licensed Code-OSS\n✅ Native Copilot & agentic debugging built-in\n✅ Remote development containers & web instances out of the box\n✅ 50,000+ extensions transforming it into your private software factory\n\nThe entire modern software ecosystem runs through here.\n\nCodebase & Roadmap 👇\nhttps://github.com/microsoft/vscode\n\n#DeveloperTools #Solopreneur #BuildInPublic #OpenSource #TechLeverage",
+        "thread_ids": [
+          "2129319984182731140"
+        ],
+        "tweet_url": "https://x.com/i/status/2129319984182731140",
+        "posted_at": "2026-12-05T21:00:22.076928+00:00"
       },
       {
         "repo": "NVIDIA/SkillSpector",

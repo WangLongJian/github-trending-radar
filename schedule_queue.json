@@ -1256,10 +1256,15 @@
         "heat_score": 30693834,
         "scheduled_time": "2026-12-04 21:00:00 PST",
         "iso_time": "2026-12-04T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Your IDE is stealing 30% of your cognitive bandwidth every single day.\n\nElectron bloat, random freezes, and memory leaks are killing developer velocity. When your tools lag, your flow state dies.\n\nEnter Zed: Built in Rust by the creators of Atom & Tree-sitter. It re-engineers the code editor from first principles.\n\nBefore vs After:\n❌ 10-second wait times just to load a workspace\n❌ Fans screaming under 4GB of background RAM\n✅ Zero latency typing backed by direct GPU rendering\n✅ Instant multiplayer pair programming out of the box\n✅ Native AI integration without the desktop lag\n\nSpeed isn't just a metric—it's raw leverage for solo builders shipping software factories.\n\nDive in: https://github.com/zed-industries/zed\n\n#SoftwareEngineering #RustLang #DevTools #Productivity #Solopreneur"
+        "content": "Your IDE is stealing 30% of your cognitive bandwidth every single day.\n\nElectron bloat, random freezes, and memory leaks are killing developer velocity. When your tools lag, your flow state dies.\n\nEnter Zed: Built in Rust by the creators of Atom & Tree-sitter. It re-engineers the code editor from first principles.\n\nBefore vs After:\n❌ 10-second wait times just to load a workspace\n❌ Fans screaming under 4GB of background RAM\n✅ Zero latency typing backed by direct GPU rendering\n✅ Instant multiplayer pair programming out of the box\n✅ Native AI integration without the desktop lag\n\nSpeed isn't just a metric—it's raw leverage for solo builders shipping software factories.\n\nDive in: https://github.com/zed-industries/zed\n\n#SoftwareEngineering #RustLang #DevTools #Productivity #Solopreneur",
+        "thread_ids": [
+          "2129078390254952746"
+        ],
+        "tweet_url": "https://x.com/i/status/2129078390254952746",
+        "posted_at": "2026-12-05T05:00:21.658573+00:00"
       }
     ]
   },
@@ -2601,8 +2606,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-05 13:00:00 CST",
-        "iso_time": "2026-12-05T13:00:00+08:00",
+        "scheduled_time": "2026-12-05 17:00:00 CST",
+        "iso_time": "2026-12-05T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2614,8 +2619,8 @@
           "认知的差距就在于：别人还在忍受限速和弹窗，你已经把生产力工具拉满了。赶紧收藏备用，把节省下来的时间专注搞钱。\n\n#开源项目 #生产力工具 #技术出海"
         ],
         "content": "你还在为下不动大文件、视频被限速、满屏弹窗广告交智商税？\n\n普通人的做法：充值各种限速网盘会员，装一堆随时报废的浏览器插件，甚至冒着中毒风险去用破解版IDM。\n高手的一人公司玩法：直接用开源全能神器——Ghost Downloader 3。GitHub刚狂揽1.2万星，真正称得上“下载器的集大成者”！\n\n为什么它能直接秒杀同类？\n1. 极速内核：全协议支持，多线程并发直接把你的千兆带宽跑满\n2. 智能网络：原生支持高质量代理与跨区路由，海外大素材轻松秒拉\n3. 极简开箱即用：零学习成本，界面清爽无任何流氓后台与广告\n4. 搞钱利器：做短视频切片、AI训练集爬取、海外素材搬运必备的工业级杠杆\n\n彻底告别工具焦虑，把省下的时间拿去搞钱。\n开源地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #副业搞钱 #生产力工具 #GitHub精选",
-        "fail_count": 1,
-        "last_error_at": "2026-12-05T01:00:41.656451+00:00"
+        "fail_count": 2,
+        "last_error_at": "2026-12-05T05:00:47.925837+00:00"
       },
       {
         "repo": "p-e-w/heretic",
@@ -2623,8 +2628,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-05 17:00:00 CST",
-        "iso_time": "2026-12-05T17:00:00+08:00",
+        "scheduled_time": "2026-12-05 21:00:00 CST",
+        "iso_time": "2026-12-05T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2643,8 +2648,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-05 21:00:00 CST",
-        "iso_time": "2026-12-05T21:00:00+08:00",
+        "scheduled_time": "2026-12-06 09:00:00 CST",
+        "iso_time": "2026-12-06T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2663,8 +2668,8 @@
         "stars": 56711,
         "stars_today": "411 stars today",
         "heat_score": 41156711,
-        "scheduled_time": "2026-12-06 09:00:00 CST",
-        "iso_time": "2026-12-06T09:00:00+08:00",
+        "scheduled_time": "2026-12-06 13:00:00 CST",
+        "iso_time": "2026-12-06T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

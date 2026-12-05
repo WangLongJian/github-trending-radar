@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 425,
+    "backlog_count": 435,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1265,13 +1265,78 @@
         ],
         "tweet_url": "https://x.com/i/status/2129078390254952746",
         "posted_at": "2026-12-05T05:00:21.658573+00:00"
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "stars": 158923,
+        "stars_today": "611 stars today",
+        "heat_score": 61258923,
+        "scheduled_time": "2026-12-05 09:00:00 PST",
+        "iso_time": "2026-12-05T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The brutal truth about 99% of solo founders:\n\nYour code is world-class, but your frontend looks like a weekend hackathon project from 2014.\n\nUgly UI kills conversion before users even test your backend. Period.\n\nHere's the cheat code: UI UX Pro Max (already 158k+ stars on GitHub).\n\nIt’s an AI skill specifically built to eradicate AI slop and inject tier-1 design intelligence into your workflow:\n\n✦ Production-ready UI/UX across multi-platforms\n✦ Consistent design systems instead of random component chaos\n✦ Eliminates the need for a $120k/yr dedicated product designer\n✦ Turns your agent into a senior Apple/Stripe-level designer\n\nStop shipping ugly apps. Elevate your design floor to the ceiling.\n\n🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#buildinpublic #solopreneur #indiedev #developer #UXDesign #AItools"
+      },
+      {
+        "repo": "microsoft/vscode",
+        "url": "https://github.com/microsoft/vscode",
+        "stars": 195083,
+        "stars_today": "301 stars today",
+        "heat_score": 30295083,
+        "scheduled_time": "2026-12-05 13:00:00 PST",
+        "iso_time": "2026-12-05T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Almost every modern AI unicorn you admire was bootstrapped inside this single codebase.\n\nVS Code isn't just an editor anymore. It's the operating system for solopreneurs running 7-figure digital empires.\n\nBefore:\n❌ Clunky IDEs eating 8GB RAM just to open a repo\n❌ Scattered setups, broken configs, fractured workflows\n❌ Spending hours configuring environments instead of shipping\n\nAfter:\n✅ Lightweight core powered by MIT-licensed Code-OSS\n✅ Native Copilot & agentic debugging built-in\n✅ Remote development containers & web instances out of the box\n✅ 50,000+ extensions transforming it into your private software factory\n\nThe entire modern software ecosystem runs through here.\n\nCodebase & Roadmap 👇\nhttps://github.com/microsoft/vscode\n\n#DeveloperTools #Solopreneur #BuildInPublic #OpenSource #TechLeverage"
+      },
+      {
+        "repo": "NVIDIA/SkillSpector",
+        "url": "https://github.com/NVIDIA/SkillSpector",
+        "stars": 25745,
+        "stars_today": "297 stars today",
+        "heat_score": 29725745,
+        "scheduled_time": "2026-12-05 17:00:00 PST",
+        "iso_time": "2026-12-05T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Holy shit. We are blindly running AI agent skills that have root access to our entire life.\n\nNVIDIA just audited 31,000+ skills: 26.1% contain vulnerabilities and 5.2% are straight-up malicious backdoors. You're literally one `npm install` or MCP plugin away from leaking your API keys and production DB.\n\nTo save us, NVIDIA open-sourced SkillSpector 🛡️\n\nBefore you run ANY Claude Code, Codex, or MCP tool:\n\n❌ Before: YOLO install random agent plugins and pray prompt injection doesn't drain your AWS bill.\n✅ Now: Run SkillSpector in your CLI/CI to verify skills with zero-trust vetting.\n\nWhat it catches instantly:\n• Silent prompt injection vectors\n• Covert data exfiltration hooks\n• Toxic supply-chain dependencies\n• Malicious MCP tool schemas\n\nSolo founders moving at lightspeed: do not skip this. Add it to your workflow today.\n\n👉 https://github.com/NVIDIA/SkillSpector\n\n#AI #CyberSecurity #Claude #DevTools #OpenSource"
+      },
+      {
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "stars": 185439,
+        "stars_today": "295 stars today",
+        "heat_score": 29685439,
+        "scheduled_time": "2026-12-05 21:00:00 PST",
+        "iso_time": "2026-12-05T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Anthropic quietly dropped the playbook for solopreneur leverage.\n\nMost people still treat Claude like an oversized chatbot.\nInsiders are now building autonomous software factories with \"Agent Skills\".\n\nBefore:\n❌ Copy-pasting 2,000-word prompt guidelines every session\n❌ Constant hallucinations on internal workflows\n❌ Fragile automations that break daily\n\nNow:\nClaude dynamically loads modular skills on demand.\n\nWhat this repo unlocks:\n✅ Enterprise-grade brand & design system enforcement\n✅ Instant MCP server generation & web testing\n✅ Repeatable, deterministic workflows without prompt bloat\n\nOne solo dev with the right skill stack replaces a 5-person agency.\n\nInspect the blueprints: https://github.com/anthropics/skills\n\n#AI #Claude #Anthropic #Solopreneur #IndieHacker"
+      },
+      {
+        "repo": "NanmiCoder/MediaCrawler",
+        "url": "https://github.com/NanmiCoder/MediaCrawler",
+        "stars": 70000,
+        "stars_today": "294 stars today",
+        "heat_score": 29470000,
+        "scheduled_time": "2026-12-06 09:00:00 PST",
+        "iso_time": "2026-12-06T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "70,000 GitHub stars. 100% wiped clean today.\n\nThe holy grail of social media scraping just officially surrendered to platform compliance.\n\nMediaCrawler was the secret backend for hundreds of solopreneurs, automated media factories, and growth-hackers. One unified codebase scraping:\n- Xiaohongshu & Bilibili\n- TikTok & Douyin\n- Weibo & Kuaishou comments/posts\n\nBefore: Clone repo, run Playwright, harvest competitive intel in 10 mins.\nAfter: Facing private API moats, intense anti-scraping walls, and massive legal risks.\n\nThe lesson for builders? Scraping raw data without a moat is dead. Distribution and proprietary workflow integrations are the only defensible assets left.\n\nCheck out the final goodbye notice:\nhttps://github.com/NanmiCoder/MediaCrawler\n\n#OpenSource #DataEngineering #SaaS #GrowthHacking"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 443,
+    "backlog_count": 458,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2579,26 +2644,44 @@
         "posted_at": "2026-11-28T09:01:04.471425+00:00"
       },
       {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "stars": 158923,
+        "stars_today": "611 stars today",
+        "heat_score": 61258923,
+        "scheduled_time": "2026-12-05 17:00:00 CST",
+        "iso_time": "2026-12-05T17:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "很多独立开发者死在第一步：后端贼硬核，界面却像十年前的山寨后台。GitHub爆火15.8万星的 UI UX Pro Max，就是专门给AI补齐顶级审美短板的设计外挂，直接带飞产品质感：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill 🧵",
+          "痛点太真实了：普通人让AI写前端，生成出来的都是廉价塑料感UI，配色刺眼、间距错乱，用户看一眼就劝退。请外包UI成本高又反复扯皮，一人公司的搞钱速度全卡在前端界面上。",
+          "这个开源技能直接注入专业级设计智能。它不是简单给你几套死板模板，而是让AI真正理解现代排版原则、多平台设计规范、色彩层级与微交互逻辑，生成的代码直接拥有大厂质感。",
+          "最爽的是零上手门槛。无论你用什么AI编程工具，挂载这个技能后，即使你完全不会画Figma、不懂调色，单枪匹马也能敲出媲美Stripe水准的商业级界面，效率直接拉满十倍。",
+          "AI时代最大的红利就是认知与杠杆。审美不再是技术人员的死穴，赶紧星标收藏用起来，别再让丑UI拖垮你的商业转化！\n\n#独立开发 #AI工具 #一人公司 #出海"
+        ],
+        "content": "很多独立开发者和一人公司死就死在：功能贼硬核，界面却像2010年的山寨后台。\n\n用户进页面看一眼就跑，你怪用户不识货？错，是你的审美认知差直接劝退了他们！\n\nGitHub狂飙15.8万星的神作「UI UX Pro Max」，彻底把普通人和设计大佬的差距抹平了。\n\n普通做法：\n❌ 让AI盲写前端代码，排版错乱、色彩刺眼、浓浓AI塑料味\n❌ 花大价钱请外包UI，反复扯皮改稿效率极低\n\n顶级高手的十倍杠杆：\n✅ 植入UI UX Pro Max专业设计智能，AI秒懂现代高阶审美\n✅ 覆盖多平台专业规范，间距、层级、微交互直接对齐大厂水准\n✅ 零设计门槛，哪怕完全不懂配色和Figma，也能一人捏出媲美Stripe质感的商业级产品\n\n代码逻辑AI能搞定，审美短板今天也被补齐了。拼生产力的时代，谁先用好杠杆谁就先吃到肉！\n\n项目地址：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#出海 #独立开发 #独立开发者 #AI工具 #一人公司"
+      },
+      {
         "repo": "microsoft/markitdown",
         "url": "https://github.com/microsoft/markitdown",
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-04 21:00:00 CST",
-        "iso_time": "2026-12-04T21:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-05 21:00:00 CST",
+        "iso_time": "2026-12-05T21:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "普通人做AI知识库还在手工复制粘贴，顶尖极客早就用微软开源的 MarkItDown 实现全自动解析了。它能把世间万物一键转成大模型最爱的 Markdown 格式。开源地址：https://github.com/microsoft/markitdown 🧵",
-          "过去喂大模型最头疼的就是脏数据：PDF排版错乱、Excel表格拆散、PPT内容丢失，导致大模型疯狂幻觉，白白浪费成千上万的 Token。痛点不是模型不够聪明，而是输入太烂。",
-          "MarkItDown 支持几乎全格式：PDF、Word、PPT、Excel，甚至支持音频自动转录成文字、解压 ZIP，还能直接解析 YouTube 链接，完整保留层级结构和表格排版。",
-          "门槛极低，开箱即用。几行 Python 代码就能嵌入你的 RAG 检索管线或本地知识库中，相当于白嫖了一个企业级的文档清洗引擎，一人公司直接拉满十倍效能。",
-          "别再重复造轮子搞低效解析了，赶紧把这个工具收进行李箱，用在你的下一个赚钱项目中！\n\n#AI工具 #独立开发 #RAG #搞钱"
+          "搞 AI 知识库最痛苦的不是选模型，而是洗数据！微软开源的 MarkItDown 能把万物一键转成喂给大模型的干净 Markdown，单日暴涨上万星。极简神器，一人公司必备杠杆。传送门：https://github.com/microsoft/markitdown 🧵",
+          "普通人做 RAG 还在肉身清洗数据：复制粘贴 PDF 换行错乱，Excel 表格排版直接崩溃，Token 烧得飞起大模型还在一本正经地胡说八道。认知差的本质就是工具差，脏活累活根本不该手搓。",
+          "MarkItDown 支持的格式堪称降维打击：PDF、Word、Excel、PPT 完美保留标题层级与表格；更狠的是连音频转录、图片 EXIF、ZIP 甚至 YouTube 视频链接都能直接解析成结构化文本。",
+          "没有任何上手门槛，纯 Python 轻量工具库，几行代码无缝接入你现有的 Agent、知识库或自动化分析脚本，直接省掉一个数据清洗团队的开发工作量。",
+          "一人公司要想赚到钱，就必须把体力活交给自动化，把精力放在业务壁垒上。收藏起来直接替换掉你项目里的老旧解析脚本，效率直接拉满！ #人工智能 #开源项目 #独立开发 #生产力"
         ],
-        "content": "认知差往往就是生产力差距。\n\n普通人做大模型知识库还在傻傻手工复制粘贴，或者买昂贵的SaaS解析工具，结果格式一团糟、表格全碎、Token白白浪费。\n\n顶尖一人公司早就用上了极致杠杆：微软官方开源工具——MarkItDown。\n\n它只有一个核心任务：把现实世界所有乱七八糟的文档，一键清洗成大模型最爱的结构化 Markdown。\n\n🔥 它的全能超出想象：\n- 办公全家桶：PDF、Word、PPT、Excel\n- 多媒体处理：音频自动转录文本、图片EXIF提取\n- 网页与网络：YouTube 链接、HTML、EPUB、ZIP批量解压\n\n最牛的是它完美保留标题层级、表格排版与引用链接，让你的大模型输出质量直接翻倍。无需复杂配置，几行 Python 代码直接跑通。\n\n把体力活交给开源工具，把精力留给搞钱和构思业务闭环。\n\n开源地址：https://github.com/microsoft/markitdown\n\n#AI工具 #独立开发 #RAG #效率工具 #GitHub精选",
-        "fail_count": 3,
-        "last_error_at": "2026-12-04T13:00:36.462265+00:00"
+        "content": "搞 AI 知识库和 RAG 最痛苦的是什么？不是选模型，而是清洗数据。\n\n普通人建企业私有库：天天肉身帮大模型洗数据，复制粘贴表格排版炸裂，PDF 换行全碎，Token 烧了一堆还净胡说八道。\n\n顶级高手的 10 倍杠杆：全交由自动化管道搞定。\n\n微软开源的 MarkItDown，彻底干掉了杂乱格式的壁垒。只需几行 Python，万物皆可转为最干净的 Markdown：\n\n• Office 全家桶：PDF、Word、Excel、PPT 格式结构全保留\n• 多媒体通吃：音频自动转录文本、图片提取描述、YouTube 链接秒变文档\n• 压缩包穿透：ZIP 文件自动展开深度遍历解析\n\n无需复杂的私有解析器，极度轻量，专为 LLM 数据喂养量身打造。\n\n一人公司要想放大算力杠杆，就别在脏活累活上耗费青春。工具一换，生产力直接指数级飞跃！\n\nGitHub: https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2606,8 +2689,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-05 17:00:00 CST",
-        "iso_time": "2026-12-05T17:00:00+08:00",
+        "scheduled_time": "2026-12-06 09:00:00 CST",
+        "iso_time": "2026-12-06T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2628,8 +2711,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-05 21:00:00 CST",
-        "iso_time": "2026-12-05T21:00:00+08:00",
+        "scheduled_time": "2026-12-06 13:00:00 CST",
+        "iso_time": "2026-12-06T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2648,8 +2731,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-06 09:00:00 CST",
-        "iso_time": "2026-12-06T09:00:00+08:00",
+        "scheduled_time": "2026-12-06 17:00:00 CST",
+        "iso_time": "2026-12-06T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2661,26 +2744,6 @@
           "认知差就是生产力。别再花几个月自研轮子，把精力留给产品落地和搞钱！赶紧去GitHub点星收藏起来。 #人工智能 #开源项目 #计算机视觉 #独立开发"
         ],
         "content": "做视觉AI最让人崩溃的，不是调参，而是把OpenCV切回CPU处理图像，再转成Tensor塞回GPU——显存被挤爆，速度慢成PPT。\n\n顶级的空间AI团队早已换上10倍杠杆工具：Kornia！\n\n它就是“PyTorch 原生版的高阶 OpenCV”：\n\n1️⃣ 彻底打通GPU：所有图像几何变换、边缘检测全在显卡上跑，没有格式转换内耗。\n2️⃣ 100% 可微：相机位姿、图像仿射、透视变换都能直接进行梯度回传，端到端训练无缝衔接。\n3️⃣ 空间智能标配：从3D点云、立体匹配到SLAM，空间计算底层逻辑直接封装好给你用。\n\n不要再拿20年前的轮子死磕2025年的AI。一人跑通工业级空间感知，省下数月自研轮子成本。\n\n项目直达：https://github.com/kornia/kornia\n\n#人工智能 #开源项目 #计算机视觉 #PyTorch #独立开发"
-      },
-      {
-        "repo": "vectorize-io/hindsight",
-        "url": "https://github.com/vectorize-io/hindsight",
-        "stars": 56711,
-        "stars_today": "411 stars today",
-        "heat_score": 41156711,
-        "scheduled_time": "2026-12-06 13:00:00 CST",
-        "iso_time": "2026-12-06T13:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "别再傻傻烧钱拉大上下文了！开源狂揽5.6W星的 Hindsight 彻底解决了AI“金鱼脑”问题。它不是死记硬背，而是让Agent像老员工一样越用越聪明：https://github.com/vectorize-io/hindsight 🧵",
-          "普通人的做法：每次对话全量灌入历史记录。结果是Token费爆炸、AI疯狂产生幻觉，系统越跑越慢，做出来的就是纯纯的AI垃圾。",
-          "顶级的搞法：接入 Hindsight 记忆引擎。它会自动提炼任务教训与经验，只在关键节点注入高价值记忆。上下文极度精简，执行效率提升10倍。",
-          "门槛低到离谱：提供标准的 Python 和 TypeScript SDK，主流 Agent 框架只需几行代码就能接入，无需重写底层业务逻辑。",
-          "一人公司要拿结果，拼的就是这种极端杠杆工具。用自进化的Agent替你打工，赶紧去GitHub标星收藏！\n\n#开源神器 #AI破局 #独立开发"
-        ],
-        "content": "绝大多数做AI应用的人，都在犯一个致命且昂贵的错误：无脑拉大上下文窗口。\n\n每次会话都全量塞历史记录，不仅让模型陷入幻觉、输出垃圾，更让Token账单飞速飙升。\n\n刚刚斩获5.6万星的爆火开源项目 Hindsight，直接击碎了这个技术认知差！它不是死记硬背的向量检索，而是让智能体真正具备“能从错误中自我学习”的长期进化记忆。\n\n普通做法 vs 顶级杠杆：\n❌ 普通人：上下文无限堆叠，越跑越卡，每次重头教AI\n✅ 顶级搞法：接入Hindsight，智能体自主提炼经验沉淀为知识，越用越聪明\n\n核心超能力：\n🔹 动态提取关键事实与推理教训\n🔹 跨会话记忆，像真人老员工一样懂你\n🔹 支持Python/TS，几行代码无缝接入主流Agent框架\n\n一人公司想要搞钱，拼的不是堆算力，而是这种极度降本增效的认知差工具。开源免费，现在就能跑！\n\n源码：https://github.com/vectorize-io/hindsight\n\n#AI破局 #开源神器 #一人公司 #Agent记忆"
       }
     ]
   }

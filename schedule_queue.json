@@ -1310,10 +1310,15 @@
         "heat_score": 29725745,
         "scheduled_time": "2026-12-05 17:00:00 PST",
         "iso_time": "2026-12-05T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Holy shit. We are blindly running AI agent skills that have root access to our entire life.\n\nNVIDIA just audited 31,000+ skills: 26.1% contain vulnerabilities and 5.2% are straight-up malicious backdoors. You're literally one `npm install` or MCP plugin away from leaking your API keys and production DB.\n\nTo save us, NVIDIA open-sourced SkillSpector 🛡️\n\nBefore you run ANY Claude Code, Codex, or MCP tool:\n\n❌ Before: YOLO install random agent plugins and pray prompt injection doesn't drain your AWS bill.\n✅ Now: Run SkillSpector in your CLI/CI to verify skills with zero-trust vetting.\n\nWhat it catches instantly:\n• Silent prompt injection vectors\n• Covert data exfiltration hooks\n• Toxic supply-chain dependencies\n• Malicious MCP tool schemas\n\nSolo founders moving at lightspeed: do not skip this. Add it to your workflow today.\n\n👉 https://github.com/NVIDIA/SkillSpector\n\n#AI #CyberSecurity #Claude #DevTools #OpenSource"
+        "content": "Holy shit. We are blindly running AI agent skills that have root access to our entire life.\n\nNVIDIA just audited 31,000+ skills: 26.1% contain vulnerabilities and 5.2% are straight-up malicious backdoors. You're literally one `npm install` or MCP plugin away from leaking your API keys and production DB.\n\nTo save us, NVIDIA open-sourced SkillSpector 🛡️\n\nBefore you run ANY Claude Code, Codex, or MCP tool:\n\n❌ Before: YOLO install random agent plugins and pray prompt injection doesn't drain your AWS bill.\n✅ Now: Run SkillSpector in your CLI/CI to verify skills with zero-trust vetting.\n\nWhat it catches instantly:\n• Silent prompt injection vectors\n• Covert data exfiltration hooks\n• Toxic supply-chain dependencies\n• Malicious MCP tool schemas\n\nSolo founders moving at lightspeed: do not skip this. Add it to your workflow today.\n\n👉 https://github.com/NVIDIA/SkillSpector\n\n#AI #CyberSecurity #Claude #DevTools #OpenSource",
+        "thread_ids": [
+          "2129380365811020239"
+        ],
+        "tweet_url": "https://x.com/i/status/2129380365811020239",
+        "posted_at": "2026-12-06T01:00:19.893874+00:00"
       },
       {
         "repo": "anthropics/skills",
@@ -2661,7 +2666,7 @@
         "heat_score": 61258923,
         "scheduled_time": "2026-12-06 09:00:00 CST",
         "iso_time": "2026-12-06T09:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2672,8 +2677,8 @@
           "AI时代最大的红利就是认知与杠杆。审美不再是技术人员的死穴，赶紧星标收藏用起来，别再让丑UI拖垮你的商业转化！\n\n#独立开发 #AI工具 #一人公司 #出海"
         ],
         "content": "很多独立开发者和一人公司死就死在：功能贼硬核，界面却像2010年的山寨后台。\n\n用户进页面看一眼就跑，你怪用户不识货？错，是你的审美认知差直接劝退了他们！\n\nGitHub狂飙15.8万星的神作「UI UX Pro Max」，彻底把普通人和设计大佬的差距抹平了。\n\n普通做法：\n❌ 让AI盲写前端代码，排版错乱、色彩刺眼、浓浓AI塑料味\n❌ 花大价钱请外包UI，反复扯皮改稿效率极低\n\n顶级高手的十倍杠杆：\n✅ 植入UI UX Pro Max专业设计智能，AI秒懂现代高阶审美\n✅ 覆盖多平台专业规范，间距、层级、微交互直接对齐大厂水准\n✅ 零设计门槛，哪怕完全不懂配色和Figma，也能一人捏出媲美Stripe质感的商业级产品\n\n代码逻辑AI能搞定，审美短板今天也被补齐了。拼生产力的时代，谁先用好杠杆谁就先吃到肉！\n\n项目地址：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#出海 #独立开发 #独立开发者 #AI工具 #一人公司",
-        "fail_count": 2,
-        "last_error_at": "2026-12-05T13:00:34.996531+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-06T01:00:47.787759+00:00"
       },
       {
         "repo": "microsoft/markitdown",

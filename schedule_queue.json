@@ -1364,10 +1364,15 @@
         "heat_score": 80452386,
         "scheduled_time": "2026-12-06 13:00:00 PST",
         "iso_time": "2026-12-06T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most founders are burning $500/mo on cloud AI subscriptions and slow APIs.\n\nStrata just flipped the script on local inference.\n\n52,000+ stars overnight because it lets you run heavyweight frontier models directly on whatever junk laptop is on your desk right now.\n\nBefore:\n❌ Juggling CUDA drivers, broken Python wheels & Docker hell\n❌ Sending proprietary IP into closed cloud black boxes\n❌ Paying per token for daily coding & agent workflows\n\nNow:\n✅ 1-click native installer for macOS, Windows & Linux\n✅ Unified engine: runs on Intel, AMD, Nvidia & Apple Silicon\n✅ Local chat, fast coding assistants & multimodal vision\n✅ Zero cloud latency, zero recurring API invoices\n\nInfinite developer leverage is having a private intelligence cluster that never phones home.\n\nhttps://github.com/Niko1221/Strata\n\n#AI #OpenSource #DevTools #MachineLearning"
+        "content": "Most founders are burning $500/mo on cloud AI subscriptions and slow APIs.\n\nStrata just flipped the script on local inference.\n\n52,000+ stars overnight because it lets you run heavyweight frontier models directly on whatever junk laptop is on your desk right now.\n\nBefore:\n❌ Juggling CUDA drivers, broken Python wheels & Docker hell\n❌ Sending proprietary IP into closed cloud black boxes\n❌ Paying per token for daily coding & agent workflows\n\nNow:\n✅ 1-click native installer for macOS, Windows & Linux\n✅ Unified engine: runs on Intel, AMD, Nvidia & Apple Silicon\n✅ Local chat, fast coding assistants & multimodal vision\n✅ Zero cloud latency, zero recurring API invoices\n\nInfinite developer leverage is having a private intelligence cluster that never phones home.\n\nhttps://github.com/Niko1221/Strata\n\n#AI #OpenSource #DevTools #MachineLearning",
+        "thread_ids": [
+          "2129682348661002619"
+        ],
+        "tweet_url": "https://x.com/i/status/2129682348661002619",
+        "posted_at": "2026-12-06T21:00:16.474469+00:00"
       },
       {
         "repo": "ayghri/i-have-adhd",

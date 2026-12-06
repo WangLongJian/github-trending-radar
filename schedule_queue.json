@@ -1328,10 +1328,15 @@
         "heat_score": 29685439,
         "scheduled_time": "2026-12-05 21:00:00 PST",
         "iso_time": "2026-12-05T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Anthropic quietly dropped the playbook for solopreneur leverage.\n\nMost people still treat Claude like an oversized chatbot.\nInsiders are now building autonomous software factories with \"Agent Skills\".\n\nBefore:\n❌ Copy-pasting 2,000-word prompt guidelines every session\n❌ Constant hallucinations on internal workflows\n❌ Fragile automations that break daily\n\nNow:\nClaude dynamically loads modular skills on demand.\n\nWhat this repo unlocks:\n✅ Enterprise-grade brand & design system enforcement\n✅ Instant MCP server generation & web testing\n✅ Repeatable, deterministic workflows without prompt bloat\n\nOne solo dev with the right skill stack replaces a 5-person agency.\n\nInspect the blueprints: https://github.com/anthropics/skills\n\n#AI #Claude #Anthropic #Solopreneur #IndieHacker"
+        "content": "Anthropic quietly dropped the playbook for solopreneur leverage.\n\nMost people still treat Claude like an oversized chatbot.\nInsiders are now building autonomous software factories with \"Agent Skills\".\n\nBefore:\n❌ Copy-pasting 2,000-word prompt guidelines every session\n❌ Constant hallucinations on internal workflows\n❌ Fragile automations that break daily\n\nNow:\nClaude dynamically loads modular skills on demand.\n\nWhat this repo unlocks:\n✅ Enterprise-grade brand & design system enforcement\n✅ Instant MCP server generation & web testing\n✅ Repeatable, deterministic workflows without prompt bloat\n\nOne solo dev with the right skill stack replaces a 5-person agency.\n\nInspect the blueprints: https://github.com/anthropics/skills\n\n#AI #Claude #Anthropic #Solopreneur #IndieHacker",
+        "thread_ids": [
+          "2129440794935472169"
+        ],
+        "tweet_url": "https://x.com/i/status/2129440794935472169",
+        "posted_at": "2026-12-06T05:00:25.306729+00:00"
       },
       {
         "repo": "NanmiCoder/MediaCrawler",
@@ -2686,8 +2691,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-06 13:00:00 CST",
-        "iso_time": "2026-12-06T13:00:00+08:00",
+        "scheduled_time": "2026-12-06 17:00:00 CST",
+        "iso_time": "2026-12-06T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2698,7 +2703,9 @@
           "没有任何上手门槛，纯 Python 轻量工具库，几行代码无缝接入你现有的 Agent、知识库或自动化分析脚本，直接省掉一个数据清洗团队的开发工作量。",
           "一人公司要想赚到钱，就必须把体力活交给自动化，把精力放在业务壁垒上。收藏起来直接替换掉你项目里的老旧解析脚本，效率直接拉满！ #人工智能 #开源项目 #独立开发 #生产力"
         ],
-        "content": "搞 AI 知识库和 RAG 最痛苦的是什么？不是选模型，而是清洗数据。\n\n普通人建企业私有库：天天肉身帮大模型洗数据，复制粘贴表格排版炸裂，PDF 换行全碎，Token 烧了一堆还净胡说八道。\n\n顶级高手的 10 倍杠杆：全交由自动化管道搞定。\n\n微软开源的 MarkItDown，彻底干掉了杂乱格式的壁垒。只需几行 Python，万物皆可转为最干净的 Markdown：\n\n• Office 全家桶：PDF、Word、Excel、PPT 格式结构全保留\n• 多媒体通吃：音频自动转录文本、图片提取描述、YouTube 链接秒变文档\n• 压缩包穿透：ZIP 文件自动展开深度遍历解析\n\n无需复杂的私有解析器，极度轻量，专为 LLM 数据喂养量身打造。\n\n一人公司要想放大算力杠杆，就别在脏活累活上耗费青春。工具一换，生产力直接指数级飞跃！\n\nGitHub: https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具"
+        "content": "搞 AI 知识库和 RAG 最痛苦的是什么？不是选模型，而是清洗数据。\n\n普通人建企业私有库：天天肉身帮大模型洗数据，复制粘贴表格排版炸裂，PDF 换行全碎，Token 烧了一堆还净胡说八道。\n\n顶级高手的 10 倍杠杆：全交由自动化管道搞定。\n\n微软开源的 MarkItDown，彻底干掉了杂乱格式的壁垒。只需几行 Python，万物皆可转为最干净的 Markdown：\n\n• Office 全家桶：PDF、Word、Excel、PPT 格式结构全保留\n• 多媒体通吃：音频自动转录文本、图片提取描述、YouTube 链接秒变文档\n• 压缩包穿透：ZIP 文件自动展开深度遍历解析\n\n无需复杂的私有解析器，极度轻量，专为 LLM 数据喂养量身打造。\n\n一人公司要想放大算力杠杆，就别在脏活累活上耗费青春。工具一换，生产力直接指数级飞跃！\n\nGitHub: https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具",
+        "fail_count": 1,
+        "last_error_at": "2026-12-06T05:00:51.675377+00:00"
       },
       {
         "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -2706,8 +2713,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-06 17:00:00 CST",
-        "iso_time": "2026-12-06T17:00:00+08:00",
+        "scheduled_time": "2026-12-06 21:00:00 CST",
+        "iso_time": "2026-12-06T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2728,8 +2735,8 @@
         "stars": 38299,
         "stars_today": "420 stars today",
         "heat_score": 42038299,
-        "scheduled_time": "2026-12-06 21:00:00 CST",
-        "iso_time": "2026-12-06T21:00:00+08:00",
+        "scheduled_time": "2026-12-07 09:00:00 CST",
+        "iso_time": "2026-12-07T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2748,8 +2755,8 @@
         "stars": 12238,
         "stars_today": "412 stars today",
         "heat_score": 41212238,
-        "scheduled_time": "2026-12-07 09:00:00 CST",
-        "iso_time": "2026-12-07T09:00:00+08:00",
+        "scheduled_time": "2026-12-07 13:00:00 CST",
+        "iso_time": "2026-12-07T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

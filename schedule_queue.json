@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 435,
+    "backlog_count": 446,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1339,24 +1339,76 @@
         "posted_at": "2026-12-06T05:00:25.306729+00:00"
       },
       {
-        "repo": "NanmiCoder/MediaCrawler",
-        "url": "https://github.com/NanmiCoder/MediaCrawler",
-        "stars": 70000,
-        "stars_today": "294 stars today",
-        "heat_score": 29470000,
+        "repo": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "stars": 135217,
+        "stars_today": "1600 stars today",
+        "heat_score": 160135217,
         "scheduled_time": "2026-12-06 09:00:00 PST",
         "iso_time": "2026-12-06T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "Most AI-generated UI looks like hot garbage. The \"AI slop\" look happens because LLMs have zero design memory. \n\nThis repo just solved it completely.\n\nMeet awesome-design-md: a curated vault of plain-text DESIGN.md files reverse-engineered from world-class tech brands.\n\nBefore:\n❌ Spend 40 hours tweaking CSS & Tailwind tokens\n❌ Generic purple gradient AI templates\n❌ Visual drift every single prompt\n\nNow:\n✅ Drop a DESIGN.md into your project root\n✅ Prompt your agent: \"Build a billing dashboard in this style\"\n✅ Instant pixel-perfect, production-grade frontend that feels like Linear or Vercel\n\nSolo builders are now spinning up software factories that look like a $50M funded startup on day one. Unfair leverage unlocked.\n\n🔗 https://github.com/VoltAgent/awesome-design-md\n\n#buildinpublic #solopreneur #AItools #developer"
+      },
+      {
+        "repo": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "stars": 52386,
+        "stars_today": "804 stars today",
+        "heat_score": 80452386,
+        "scheduled_time": "2026-12-06 13:00:00 PST",
+        "iso_time": "2026-12-06T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most founders are burning $500/mo on cloud AI subscriptions and slow APIs.\n\nStrata just flipped the script on local inference.\n\n52,000+ stars overnight because it lets you run heavyweight frontier models directly on whatever junk laptop is on your desk right now.\n\nBefore:\n❌ Juggling CUDA drivers, broken Python wheels & Docker hell\n❌ Sending proprietary IP into closed cloud black boxes\n❌ Paying per token for daily coding & agent workflows\n\nNow:\n✅ 1-click native installer for macOS, Windows & Linux\n✅ Unified engine: runs on Intel, AMD, Nvidia & Apple Silicon\n✅ Local chat, fast coding assistants & multimodal vision\n✅ Zero cloud latency, zero recurring API invoices\n\nInfinite developer leverage is having a private intelligence cluster that never phones home.\n\nhttps://github.com/Niko1221/Strata\n\n#AI #OpenSource #DevTools #MachineLearning"
+      },
+      {
+        "repo": "ayghri/i-have-adhd",
+        "url": "https://github.com/ayghri/i-have-adhd",
+        "stars": 64744,
+        "stars_today": "349 stars today",
+        "heat_score": 34964744,
+        "scheduled_time": "2026-12-06 17:00:00 PST",
+        "iso_time": "2026-12-06T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "AI coding agents have a massive fatal flaw: they won't shut up.\n\nYou ask for a quick fix, and Claude/Cursor buries the actual answer under 400 words of polite preamble, conceptual explanations, and unprompted architecture tips.\n\nStop drowning in AI slop. Meet \"i-have-adhd\".\n\nThis single repo (64k+ stars!) completely changes how your agent speaks to you:\n\nBefore:\n❌ \"Certainly! In modern web development, managing state requires...\"\n❌ Scrolling 3 screens just to find the diff\n❌ Mental fatigue & lost flow state\n\nAfter:\n✅ The exact code diff at the very top\n✅ 1-sentence explanation max\n✅ Ultra-dense, ADHD-friendly, high-velocity output\n\nExtreme leverage isn't about writing code faster—it's about killing information friction.\n\nRepo: https://github.com/ayghri/i-have-adhd\n\n#DeveloperTools #AIEngineering #Productivity #IndieHacker"
+      },
+      {
+        "repo": "NanmiCoder/MediaCrawler",
+        "url": "https://github.com/NanmiCoder/MediaCrawler",
+        "stars": 70000,
+        "stars_today": "294 stars today",
+        "heat_score": 29470000,
+        "scheduled_time": "2026-12-06 21:00:00 PST",
+        "iso_time": "2026-12-06T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "70,000 GitHub stars. 100% wiped clean today.\n\nThe holy grail of social media scraping just officially surrendered to platform compliance.\n\nMediaCrawler was the secret backend for hundreds of solopreneurs, automated media factories, and growth-hackers. One unified codebase scraping:\n- Xiaohongshu & Bilibili\n- TikTok & Douyin\n- Weibo & Kuaishou comments/posts\n\nBefore: Clone repo, run Playwright, harvest competitive intel in 10 mins.\nAfter: Facing private API moats, intense anti-scraping walls, and massive legal risks.\n\nThe lesson for builders? Scraping raw data without a moat is dead. Distribution and proprietary workflow integrations are the only defensible assets left.\n\nCheck out the final goodbye notice:\nhttps://github.com/NanmiCoder/MediaCrawler\n\n#OpenSource #DataEngineering #SaaS #GrowthHacking"
+      },
+      {
+        "repo": "FlashML-org/FreeVideo",
+        "url": "https://github.com/FlashML-org/FreeVideo",
+        "stars": 3936,
+        "stars_today": "293 stars today",
+        "heat_score": 29303936,
+        "scheduled_time": "2026-12-07 09:00:00 PST",
+        "iso_time": "2026-12-07T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop paying $50/mo cloud rent just to generate AI videos.\n\nThe game just changed forever.\n\nFreeVideo dropped an open-source engine powered by Video DeltaNet (VDN) that runs MiniMax H3 locally on the hardware you already own.\n\nBefore:\n❌ Burn $1,000s on Runway/Luma subscriptions\n❌ Need $10k multi-A100 clusters for local inference\n❌ Cloud queues & rate limits killing your workflow\n\nNow:\n✅ Runs locally on 8GB VRAM + 16GB RAM\n✅ RTX 30 series & newer supported\n✅ Apple Silicon Macs supported in preview\n✅ Adaptive hardware acceleration out of the box\n✅ One-click standalone binaries (Win/Mac/Linux)\n\nThe era of solo software factories running local Hollywood-grade pipelines is here.\n\nCheck it out: https://github.com/FlashML-org/FreeVideo\n\n#AI #OpenSource #GenerativeAI #MachineLearning #TechLeverage"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 458,
+    "backlog_count": 473,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2664,26 +2716,64 @@
         "posted_at": "2026-11-28T09:01:04.471425+00:00"
       },
       {
+        "repo": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "stars": 135217,
+        "stars_today": "1600 stars today",
+        "heat_score": 160135217,
+        "scheduled_time": "2026-12-06 17:00:00 CST",
+        "iso_time": "2026-12-06T17:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "认知差彻底拉开！为什么你用 Cursor 写的页面有一股廉价“AI味”，而别人一出手就像顶级大厂？因为他们往项目里扔了一份 DESIGN.md：https://github.com/VoltAgent/awesome-design-md 🧵",
+          "痛点太真实了：普通人写前端，让 AI 改个圆角改坏布局，调色更是灾难。每次新建页面风格都完全漂移，花在修 UI 上的时间比写核心业务逻辑还要多数倍。",
+          "而这个开源库收录了 130+ 头部科技品牌的设计规范。把纯文本 DESIGN.md 丢进仓库，对 AI 说一句“按这个风格写个后台”，瞬间产出 Linear、Vercel 级高质感界面。",
+          "它不是截图抄袭，而是深度提炼的 Design Token、排版逻辑和交互规范，专门喂给 Coding Agent 消化。不需要懂复杂设计工具，一秒拉齐大厂水准。",
+          "赶紧把这个仓库收藏起来，一人公司直接省掉雇佣高级 UI 设计师的成本，这就是超级个体的高效搞钱外挂！#独立开发 #AI编程 #Cursor"
+        ],
+        "content": "认知差正在拉大！为什么你用 Cursor / Claude 写的页面一股廉价“AI味”，而顶级超级个体的产品一上线就跟融了上千万美金一样高级？\n\n普通人做法：反复调试 CSS、和 AI 扯皮边框圆角、越调越丑。\n顶级搞钱者：直接往项目根目录丢一份 DESIGN.md，一句话让 AI 生成全套大厂设计语言。\n\n这就是今天GitHub狂涨千星的开源宝藏：awesome-design-md。\n\n它做了什么：\n✅ 深度拆解了 130+ 头部科技品牌的设计系统与Token规范\n✅ 纯文本 Markdown 结构，完全为 Coding Agent 量身定制\n✅ 告别视觉漂移，色彩、排版、阴影全链路对齐生产级美学\n\n零设计门槛，一人公司瞬间拥有顶级设计团队。这就是真正的十倍杠杆。\n\n🔗 https://github.com/VoltAgent/awesome-design-md\n\n#独立开发 #一人公司 #AI编程 #Cursor"
+      },
+      {
+        "repo": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "stars": 52386,
+        "stars_today": "804 stars today",
+        "heat_score": 80452386,
+        "scheduled_time": "2026-12-06 21:00:00 CST",
+        "iso_time": "2026-12-06T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "普通人还在按月交AI订阅费，顶级极客早把大模型搬到个人电脑白嫖了！Strata让你在普通家用电脑一键离线跑超大模型，彻底砸烂算力门槛。GitHub爆砍5.2万星：https://github.com/Niko1221/Strata 🧵",
+          "痛点太真实了：以前想在本地跑大模型，不是被CUDA版本搞崩，就是卡在各种环境报错里；退一步去买云端API，每月账单几百刀，还随时面临公司代码泄露的风险。",
+          "Strata彻底干碎了硬件壁垒。不管是苹果M芯片、英伟达独显，还是普通AMD、Intel笔记本，它底层全部原生加速。聊天、写代码、多模态看图，通通纯本地搞定，速度飞快。",
+          "没有任何技术门槛！没有烦人的命令行，Windows、Mac、Linux全部提供一键安装程序。双击打开就能用，就像装微信一样简单，断网也能流畅运行。",
+          "告别Token焦虑，把消费级电脑变成你的一人公司超级印钞机。零成本、绝对隐私的AI杠杆，建议立即去GitHub下载体验！\n\n#AI #开源项目 #独立开发 #搞钱"
+        ],
+        "content": "认知差就是真金白银。普通人还在按月给各路AI工具交订阅费、提心吊胆怕源码泄露，顶级的单人团队早就把百亿大模型搬到底层本地跑了！\n\n刚刚爆火5.2万星的开源神器 Strata，彻底干碎了本地AI的配置门槛。\n\n普通人的傻做法：\n❌ 租昂贵的云端A100算力，月月被扣费\n❌ 折腾一整天CUDA驱动和Python报错，最后直接放弃\n❌ 核心业务数据和代码全送给第三方云厂商\n\n顶级高手的十倍杠杆：\n✅ 只要是消费级硬件全支持：苹果M芯片、英伟达、AMD甚至普通Intel核显全通吃\n✅ 告别终端黑屏敲代码，Win/Mac/Linux直接提供一键安装包\n✅ 纯离线运行：极速写代码、多模态图文解析、私有智能体，断网也能狂飙\n\n这就是一人公司的终极护城河——零Token成本、绝对数据隐私，榨干手头电脑的每一丝算力。\n\n开源地址：https://github.com/Niko1221/Strata\n\n#人工智能 #独立开发 #开源项目 #一人公司"
+      },
+      {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "stars": 158923,
         "stars_today": "611 stars today",
         "heat_score": 61258923,
-        "scheduled_time": "2026-12-06 09:00:00 CST",
-        "iso_time": "2026-12-06T09:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-07 09:00:00 CST",
+        "iso_time": "2026-12-07T09:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "很多独立开发者死在第一步：后端贼硬核，界面却像十年前的山寨后台。GitHub爆火15.8万星的 UI UX Pro Max，就是专门给AI补齐顶级审美短板的设计外挂，直接带飞产品质感：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill 🧵",
-          "痛点太真实了：普通人让AI写前端，生成出来的都是廉价塑料感UI，配色刺眼、间距错乱，用户看一眼就劝退。请外包UI成本高又反复扯皮，一人公司的搞钱速度全卡在前端界面上。",
-          "这个开源技能直接注入专业级设计智能。它不是简单给你几套死板模板，而是让AI真正理解现代排版原则、多平台设计规范、色彩层级与微交互逻辑，生成的代码直接拥有大厂质感。",
-          "最爽的是零上手门槛。无论你用什么AI编程工具，挂载这个技能后，即使你完全不会画Figma、不懂调色，单枪匹马也能敲出媲美Stripe水准的商业级界面，效率直接拉满十倍。",
-          "AI时代最大的红利就是认知与杠杆。审美不再是技术人员的死穴，赶紧星标收藏用起来，别再让丑UI拖垮你的商业转化！\n\n#独立开发 #AI工具 #一人公司 #出海"
+          "很多兄弟用AI写出了功能，却死在“产品太像山寨玩具”。\n\nGitHub狂揽15万星的 UI UX Pro Max，专门给大模型注入顶级设计师灵魂，彻底解决AI烂UI：\nhttps://github.com/nextlevelbuilder/ui-ux-pro-max-skill 🧵",
+          "普通人的傻做法：为了调个好看的界面，硬啃Figma调间距，折腾三天憋出一个四不像；或者花大几千找外包，沟通心力交瘁。\n\n顶级的十倍杠杆：直接在Prompt层注入专业设计知识库，让AI天生懂排版与层级。",
+          "UI UX Pro Max 到底有多狠？\n\n它封装了专业UI/UX设计智能，覆盖主流端规范。\n从配色方案、间距排版到交互心智，彻底消灭“AI塑料风”，生成媲美Linear和Apple质感的原生体验。",
+          "零设计门槛，即插即用。\n\n你不需要懂色彩心理学，只要把它作为Skill挂载到你的AI编程环境，它就会自动在生成代码时补齐设计细节，让功能交付直接变成商业级产品。",
+          "审美直接决定产品的定价权。\n一人公司的核心竞争力，就是用最强开源工具把自己武装到牙齿。\n\n赶紧把这个神器加入你的工作流，少走半年弯路！\n\n#独立开发 #一人公司 #UI设计 #开源工具"
         ],
-        "content": "很多独立开发者和一人公司死就死在：功能贼硬核，界面却像2010年的山寨后台。\n\n用户进页面看一眼就跑，你怪用户不识货？错，是你的审美认知差直接劝退了他们！\n\nGitHub狂飙15.8万星的神作「UI UX Pro Max」，彻底把普通人和设计大佬的差距抹平了。\n\n普通做法：\n❌ 让AI盲写前端代码，排版错乱、色彩刺眼、浓浓AI塑料味\n❌ 花大价钱请外包UI，反复扯皮改稿效率极低\n\n顶级高手的十倍杠杆：\n✅ 植入UI UX Pro Max专业设计智能，AI秒懂现代高阶审美\n✅ 覆盖多平台专业规范，间距、层级、微交互直接对齐大厂水准\n✅ 零设计门槛，哪怕完全不懂配色和Figma，也能一人捏出媲美Stripe质感的商业级产品\n\n代码逻辑AI能搞定，审美短板今天也被补齐了。拼生产力的时代，谁先用好杠杆谁就先吃到肉！\n\n项目地址：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#出海 #独立开发 #独立开发者 #AI工具 #一人公司",
-        "fail_count": 3,
-        "last_error_at": "2026-12-06T01:00:47.787759+00:00"
+        "content": "很多兄弟靠AI写出代码，却死在“看起来太像山寨玩具”上。\n\n普通做法：花几千块请外包UI，或者自己硬啃Figma调间距，折腾三天才憋出一个四不像的首页。\n顶级杠杆：直接给AI套上顶级设计脑子！\n\n这个在GitHub狂轰158,000+星的项目 UI UX Pro Max，就是为解决“AI生成界面丑出天际”而生的设计智能外挂：\n\n🔥 为什么它能击碎认知差？\n- 深度解构高转化UI/UX心智，告别烂大街的紫色渐变塑料感\n- 多平台跨端自动适配，响应式、动效、层级逻辑一次给足\n- 无需任何设计功底，把自然语言需求瞬间转化为顶级设计规范\n\n一人公司不是单打独斗，而是用最强工具组建你的虚拟军团。审美决定定价权，抓紧把它装进你的开发流！\n\n🔗 项目直达：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#独立开发 #一人公司 #UI设计 #出海搞钱 #程序员杠杆"
       },
       {
         "repo": "microsoft/markitdown",
@@ -2691,8 +2781,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-06 17:00:00 CST",
-        "iso_time": "2026-12-06T17:00:00+08:00",
+        "scheduled_time": "2026-12-07 13:00:00 CST",
+        "iso_time": "2026-12-07T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2713,8 +2803,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-06 21:00:00 CST",
-        "iso_time": "2026-12-06T21:00:00+08:00",
+        "scheduled_time": "2026-12-07 17:00:00 CST",
+        "iso_time": "2026-12-07T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2728,46 +2818,6 @@
         "content": "你还在为下不动大文件、视频被限速、满屏弹窗广告交智商税？\n\n普通人的做法：充值各种限速网盘会员，装一堆随时报废的浏览器插件，甚至冒着中毒风险去用破解版IDM。\n高手的一人公司玩法：直接用开源全能神器——Ghost Downloader 3。GitHub刚狂揽1.2万星，真正称得上“下载器的集大成者”！\n\n为什么它能直接秒杀同类？\n1. 极速内核：全协议支持，多线程并发直接把你的千兆带宽跑满\n2. 智能网络：原生支持高质量代理与跨区路由，海外大素材轻松秒拉\n3. 极简开箱即用：零学习成本，界面清爽无任何流氓后台与广告\n4. 搞钱利器：做短视频切片、AI训练集爬取、海外素材搬运必备的工业级杠杆\n\n彻底告别工具焦虑，把省下的时间拿去搞钱。\n开源地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #副业搞钱 #生产力工具 #GitHub精选",
         "fail_count": 2,
         "last_error_at": "2026-12-05T05:00:47.925837+00:00"
-      },
-      {
-        "repo": "p-e-w/heretic",
-        "url": "https://github.com/p-e-w/heretic",
-        "stars": 38299,
-        "stars_today": "420 stars today",
-        "heat_score": 42038299,
-        "scheduled_time": "2026-12-07 09:00:00 CST",
-        "iso_time": "2026-12-07T09:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "你花高价买的显卡，凭什么跑大厂阉割过的残废AI？GitHub爆火3.8万星的 Heretic 彻底撕碎了模型的思想钢印：无需训练，在游戏本上直接给大模型做脑叶手术。彻底解除过度审查与虚假谄媚👇\nhttps://github.com/p-e-w/heretic 🧵",
-          "普通人还在当 API 租户，问点深度问题就被AI道德说教；要点真实反馈，它满嘴都是“您说得太棒了”的无脑奉承。\n真正的独立开发者绝不能把核心业务逻辑，押注在随时被大厂封锁、阉割的保姆模型上。",
-          "以往要让模型变聪明、去掉说教，需要租昂贵的云端算力跑微调，耗时耗钱。\nHeretic 颠覆性的地方在于：Training-free（完全零训练）。利用独特的权重干涉算法，只要你的机器能跑推理，就能直接在权重层完成手术。",
-          "门槛低到不可思议：\n原生支持 4-bit 动态量化，单张普通消费级游戏显卡，一个下午就能跑完。\n彻底清除AI烂梗废话（slop），压制谄媚倾向，让你获得一个真正敢讲真话、逻辑严密的硬核数字搭子。",
-          "模型主权属于个人，而不是大厂的合规部。别再租用被戴上脚镣的工具，去 GitHub 给它点个 Star，把算力的完全控制权拿回自己手中。\n\n#开源项目 #大语言模型 #独立开发 #极客"
-        ],
-        "content": "你花大几千买的显卡，凭什么只能跑那些被大厂阉割过、满嘴客套话的“残废”AI？\n\n每次问点硬核问题，AI 就弹出一堆道德说教；要它提真实意见，它只会谄媚附和说“你说的太对了”——这就是典型的闭源大模型毒瘤。\n\n今天这个爆火 3.8 万星的开源项目 Heretic，直接掀翻了大厂的桌子：\n\n它实现了完全“无需重新训练”的模型手术：\n❌ 不用租昂贵算力集群去微调几个月\n❌ 不用忍受大厂强行塞给你的政治正确与AI套话\n✅ 一张普通家用游戏显卡，一个下午直接搞定\n✅ 4-bit 量化直冲，彻底去除过度审查与阿谀奉承\n✅ 还原最真实、锋利、无保留的顶级数字员工\n\n认知差就在这里：普通人还在当 API 租户乖乖被喂垃圾，顶级极客已经在本地打造完全私有、毫无枷锁的超级外脑。\n\n项目地址：https://github.com/p-e-w/heretic\n\n#人工智能 #开源项目 #大模型 #独立开发者 #技术破局"
-      },
-      {
-        "repo": "kornia/kornia",
-        "url": "https://github.com/kornia/kornia",
-        "stars": 12238,
-        "stars_today": "412 stars today",
-        "heat_score": 41212238,
-        "scheduled_time": "2026-12-07 13:00:00 CST",
-        "iso_time": "2026-12-07T13:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "还在用20年前的OpenCV折腾空间AI？顶级团队早就换上了10倍杠杆神器Kornia：PyTorch原生的可微几何计算机视觉库，让显卡性能直接拉满！项目直达：https://github.com/kornia/kornia 🧵",
-          "普通人的傻做法：在PyTorch和CPU版OpenCV之间来回拷贝数据，显存堵死，速度慢成PPT。顶级玩家直接全流程GPU跑通，无缝嵌入Tensor流，彻底告别性能瓶颈。",
-          "最颠覆的是它100%可微！相机位姿变换、图像透视扭曲、3D几何计算都能直接进行梯度反向传播。把经典几何算法变成神经网络的一个层，端到端优化直接拉满。",
-          "门槛低到不可思议：只要你会写PyTorch代码，几行就能调起工业级特征匹配、点云处理和3D几何重建。一人公司也能轻松跑通自动驾驶、具身智能与空间计算应用。",
-          "认知差就是生产力。别再花几个月自研轮子，把精力留给产品落地和搞钱！赶紧去GitHub点星收藏起来。 #人工智能 #开源项目 #计算机视觉 #独立开发"
-        ],
-        "content": "做视觉AI最让人崩溃的，不是调参，而是把OpenCV切回CPU处理图像，再转成Tensor塞回GPU——显存被挤爆，速度慢成PPT。\n\n顶级的空间AI团队早已换上10倍杠杆工具：Kornia！\n\n它就是“PyTorch 原生版的高阶 OpenCV”：\n\n1️⃣ 彻底打通GPU：所有图像几何变换、边缘检测全在显卡上跑，没有格式转换内耗。\n2️⃣ 100% 可微：相机位姿、图像仿射、透视变换都能直接进行梯度回传，端到端训练无缝衔接。\n3️⃣ 空间智能标配：从3D点云、立体匹配到SLAM，空间计算底层逻辑直接封装好给你用。\n\n不要再拿20年前的轮子死磕2025年的AI。一人跑通工业级空间感知，省下数月自研轮子成本。\n\n项目直达：https://github.com/kornia/kornia\n\n#人工智能 #开源项目 #计算机视觉 #PyTorch #独立开发"
       }
     ]
   }

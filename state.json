@@ -3569,8 +3569,113 @@
       "url": "https://github.com/likec4/likec4",
       "source": "Trending (TypeScript)",
       "posted": false
+    },
+    "VoltAgent/awesome-design-md": {
+      "date": "2026-12-06",
+      "stars": 135217,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "karpathy/autoresearch": {
+      "date": "2026-12-06",
+      "stars": 101462,
+      "url": "https://github.com/karpathy/autoresearch",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "datawhalechina/hello-agents": {
+      "date": "2026-12-06",
+      "stars": 88800,
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "ayghri/i-have-adhd": {
+      "date": "2026-12-06",
+      "stars": 64744,
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "Niko1221/Strata": {
+      "date": "2026-12-06",
+      "stars": 52386,
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "langfuse/langfuse": {
+      "date": "2026-12-06",
+      "stars": 38260,
+      "url": "https://github.com/langfuse/langfuse",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "jundot/omlx": {
+      "date": "2026-12-06",
+      "stars": 24569,
+      "url": "https://github.com/jundot/omlx",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "AgriciDaniel/claude-obsidian": {
+      "date": "2026-12-06",
+      "stars": 16985,
+      "url": "https://github.com/AgriciDaniel/claude-obsidian",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "Jakeschincariol/instagram-agent-skill": {
+      "date": "2026-12-06",
+      "stars": 12282,
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "trailhq/Trail-Code": {
+      "date": "2026-12-06",
+      "stars": 11654,
+      "url": "https://github.com/trailhq/Trail-Code",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "ArnasDon/wacrm": {
+      "date": "2026-12-06",
+      "stars": 3359,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "gamingwithhomie/larp": {
+      "date": "2026-12-06",
+      "stars": 3286,
+      "url": "https://github.com/gamingwithhomie/larp",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "lightseekorg/tokenspeed": {
+      "date": "2026-12-06",
+      "stars": 3031,
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "m14r41/PentestingEverything": {
+      "date": "2026-12-06",
+      "stars": 2464,
+      "url": "https://github.com/m14r41/PentestingEverything",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "figma/mcp-server-guide": {
+      "date": "2026-12-06",
+      "stars": 2455,
+      "url": "https://github.com/figma/mcp-server-guide",
+      "source": "Trending (All)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-05T08:51:58.125274"
+  "last_run": "2026-12-06T08:37:40.155693"
 }

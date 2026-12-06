@@ -8,6 +8,834 @@
 
 ---
 
+## 1. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Unknown` | ⭐ **135,217** (1,600 stars today)
+- **官方介绍**: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI-generated UI looks like generic purple-gradient garbage.
+
+Here’s the cheat code Silicon Valley builders are using to kill AI slop forever: DESIGN.md.
+
+Instead of praying Claude or Cursor guesses your aesthetic, you drop a single markdown file into your repo. Your coding agent reads the exact design tokens, typography scales, spacing rules, and component patterns of world-class brands.
+
+Before:
+❌ Vague prompts like "make it look modern and sleek"
+❌ 14 iterations fixing ugly paddings and weird borders
+❌ Cheap hackathon aesthetic
+
+Now:
+✅ Pick a brand style from 134+ analyzed systems
+✅ Drop DESIGN.md into your project root
+✅ Prompt: "Build the dashboard following DESIGN.md"
+✅ Pixel-perfect, production-grade UI on attempt #1
+
+This is the ultimate one-person software factory leverage.
+
+Repo: https://github.com/VoltAgent/awesome-design-md
+
+#buildinpublic #solopreneur #AItools #vibecoding
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20generating%20generic%20AI%20slop%20UI.%20%F0%9F%9B%91%0A%0ADrop%20a%20single%20DESIGN.md%20into%20your%20repo%20%26%20your%20coding%20agent%20copies%20top-tier%20brand%20aesthetics%20instantly.%0A%0A%E2%9C%A8%20130%2B%20brand%20design%20tokens%0A%E2%9A%A1%2010x%20visual%20polish%0A%F0%9F%94%A5%20135k%2B%20stars%0A%0APure%20solo-founder%20leverage%3A%0Ahttps%3A//github.com/VoltAgent/awesome-design-md)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多独立开发者搞钱失败，不是产品逻辑不行，而是UI一眼“廉价AI风”，用户看一眼就关掉了。
+
+普通人做法：反复调试Prompt，求AI“高级一点、间距大一点”，折腾两小时搞出一堆缝合怪。
+顶级玩家杠杆：直接往项目扔一份 DESIGN.md，Cursor / Claude 读完立刻变身顶尖UI团队！
+
+这个狂卷13.5万星的开源项目干了件极其性感的事：
+它把全球134家顶级科技产品的设计系统，全部逆向拆解成了AI能精准阅读的纯文本规则文件。
+
+它帮你解决了什么：
+✅ 精准色彩与阴影系统（告别满屏紫色渐变）
+✅ 严丝合缝的排版层级与间距规范
+✅ 统一的前端组件范式与响应式逻辑
+
+你完全不需要懂专业设计术语。挑一个你喜欢的风格，把md文件扔进项目根目录，一句话指令：“按 DESIGN.md 构建页面”，出图质感直接拉满。
+
+一人公司的本质是用顶级工具抹平团队差距，这项目必须收藏！
+
+项目地址：https://github.com/VoltAgent/awesome-design-md
+
+#独立开发 #一人公司 #AI全栈 #出海搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%AE%A9AI%E5%86%99%E9%82%A3%E7%A7%8D%E6%AF%AB%E6%97%A0%E8%B4%A8%E6%84%9F%E7%9A%84%E4%B8%91UI%E4%BA%86%EF%BC%81%0A%0A%E6%8A%8A%E9%A1%B6%E7%BA%A7%E5%9B%A2%E9%98%9F%E7%9A%84%20DESIGN.md%20%E6%89%94%E8%BF%9B%E9%A1%B9%E7%9B%AE%E6%A0%B9%E7%9B%AE%E5%BD%95%EF%BC%8CCursor/Claude%20%E7%9B%B4%E6%8E%A5%E7%A7%92%E5%8F%98%E8%AE%BE%E8%AE%A1%E6%80%BB%E7%9B%91%EF%BC%9A%0A%0A%E2%9C%85%20134%E5%A5%97%E9%A1%B6%E6%B5%81%E8%AE%BE%E8%AE%A1%E7%B3%BB%E7%BB%9F%E6%8B%86%E8%A7%A3%0A%E2%9C%85%20%E9%A2%9C%E8%89%B2%E3%80%81%E9%98%B4%E5%BD%B1%E3%80%81%E9%97%B4%E8%B7%9D%E5%85%A8%E6%A0%87%E5%AE%9A%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9E%AC%E9%97%B4%E6%8B%A5%E6%9C%89%E5%A4%A7%E5%8E%82%E5%AE%A1%E7%BE%8E%0A%0A%E9%93%BE%E6%8E%A5%EF%BC%9Ahttps%3A//github.com/VoltAgent/awesome-design-md)**
+
+---
+
+## 2. [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **101,462** (277 stars today)
+- **官方介绍**: AI agents running research on single-GPU nanochat training automatically
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop building AI wrappers. Karpathy just showed what true 100x developer leverage looks like.
+
+He released `autoresearch`:
+An autonomous swarm of AI agents that conducts LLM research entirely on its own overnight.
+
+Before:
+❌ Spend 12 hours tuning hyperparams
+❌ Waiting for training runs
+❌ Manually parsing eval logs
+
+Now:
+✅ Agent modifies the code
+✅ Trains for 5 min on a single GPU
+✅ Evaluates result -> keeps or discards
+✅ You wake up to a better model
+
+You don't touch Python files anymore. You program `program.md` to steer the AI agent swarm.
+
+The solo-researcher factory is officially here.
+
+Link: https://github.com/karpathy/autoresearch
+
+#AI #MachineLearning #BuildInPublic #OpenSource #LLM
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Karpathy%20just%20dropped%20the%20endgame%20for%20AI%20research%20%F0%9F%A4%AF%0A%0AAI%20agents%20modify%20code%2C%20train%2C%20evaluate%20%26%20repeat%20while%20you%20sleep.%0A%0A%E2%80%A2%20Zero%20Python%20coding%0A%E2%80%A2%20Pure%20Markdown%20prompt%20ops%0A%E2%80%A2%20100x%20researcher%20leverage%0A%0AStar%20it%20now%3A%20https%3A//github.com/karpathy/autoresearch)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差瞬间被击碎！当普通人还在熬夜调参、人肉写Prompt时，顶级大佬已经用AI替身通宵打工了。
+
+Karpathy最新开源的 autoresearch 正在彻底改写AI开发逻辑：
+
+你不再需要手敲任何一行Python代码。你只要在 Markdown 里写明研究方向，AI智能体就会在单张GPU上自动修改代码、训练5分钟、验证结果，有效就保留，失败就撤销，通宵疯狂闭环迭代！
+
+普通做法：
+❌ 盯监控屏熬红眼，手动改超参数
+❌ 团队开会拉齐进度，内耗拉满
+
+十倍杠杆：
+✅ AI夜间自驱跑几百轮实验
+✅ 早上醒来直接验收更强的模型
+✅ 只要一张卡，单人即是顶级算法实验室
+
+一人超级公司的时代来了，别做碳基牛马，去做操控Agent的架构师！
+
+项目：https://github.com/karpathy/autoresearch
+
+#AI创业 #独立开发 #大模型 #GitHub #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=Karpathy%E5%8F%88%E6%8E%80%E6%A1%8C%E5%AD%90%E4%BA%86%EF%BC%81%E5%BD%BB%E5%BA%95%E9%A2%A0%E8%A6%86AI%E7%A7%91%E7%A0%94%E8%AE%A4%E7%9F%A5%EF%BC%9A%0A%0A%E8%AE%A9AI%20Agent%E6%95%B4%E5%A4%9C%E8%87%AA%E5%8A%A8%E6%94%B9%E4%BB%A3%E7%A0%81%E3%80%81%E5%8D%95%E5%8D%A1%E8%AE%AD%E6%A8%A1%E5%9E%8B%E3%80%81%E6%AF%94%E5%AF%B9%E8%B7%91%E5%88%86%E3%80%81%E5%BE%AA%E7%8E%AF%E8%BF%AD%E4%BB%A3%EF%BC%81%0A%0A%E2%9C%85%20%E5%91%8A%E5%88%AB%E6%89%8B%E5%8A%A8%E8%B0%83%E5%8F%82%0A%E2%9C%85%20%E5%8F%AA%E5%86%99Markdown%E6%8C%87%E4%BB%A4%0A%E2%9C%85%20%E9%86%92%E6%9D%A5%E7%99%BD%E5%AB%96%E6%9B%B4%E5%BC%BA%E6%A8%A1%E5%9E%8B%0A%0A%E4%B8%80%E4%BA%BA%E9%A1%B6%E4%B8%80%E4%B8%AA%E7%AE%97%E6%B3%95%E7%BB%84%EF%BC%9Ahttps%3A//github.com/karpathy/autoresearch)**
+
+---
+
+## 3. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **88,800** (74 stars today)
+- **官方介绍**: 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most devs are still building toy wrappers while elite solo founders are spinning up autonomous software factories.
+
+2024 was about foundation models. 2025 is strictly about intelligent Agents that actually execute end-to-end work.
+
+If you want the ultimate playbook, bookmark this: Hello-Agents (88,000+ stars).
+
+Before vs After:
+❌ Manually babysitting LLM prompts and copy-pasting API outputs
+✅ Autonomous agents orchestrating tools, memory, and complex workflows
+
+What’s inside this open-source masterclass:
+• Zero-to-hero Agent system design & architecture
+• Planning, memory systems, and multi-agent coordination
+• Production-ready blueprints to replace 5-person dev teams
+
+Stop consuming AI slop and start building leverage.
+
+Repo: https://github.com/datawhalechina/hello-agents
+
+#AI #OpenSource #SoftwareEngineering #Solopreneur #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20building%20dead-end%20wrappers.%202025%20is%20the%20Agent%20Year.%20%F0%9F%A4%96%0A%0AHello-Agents%20just%20hit%2088k%2B%20stars%E2%80%94the%20ultimate%20zero-to-one%20guide%20to%20building%20autonomous%20AI%20systems.%0A%0A%E2%9A%A1%EF%B8%8F%20Architecture%20blueprints%0A%E2%9A%A1%EF%B8%8F%20Real-world%20tooling%0A%E2%9A%A1%EF%B8%8F%20Solo-scale%20leverage%0A%0A%F0%9F%94%97%20https%3A//github.com/datawhalechina/hello-agents)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+击碎你最大的认知差：2025年，还在玩API套壳和提示词调优的人，注定沦为炮灰。
+
+真正拉开十倍生产力差距的，是懂底层架构、能指挥多个AI协同干活的“智能体架构师”。
+
+普通人的傻做法：每天手动复制粘贴投喂AI，干得精疲力竭还觉得效率低。
+顶级的十倍杠杆：设计一套Autonomous Agent系统，让规划、反思、工具调用全自动流转，一个人活成一家软件工厂！
+
+GitHub刚刚狂揽8.8万星的硬核实战开源项目《Hello-Agents》来了：
+
+✔ 从零构建智能体核心架构，理论与工程彻底打通
+✔ 记忆检索机制（Memory）+ 工具使用（Tool Calling）闭环
+✔ 多智能体协作（Multi-Agent）前沿落地指南
+✔ 全中文手把手教学，连小白也能看懂并上手跑通
+
+这不仅是一本教程，更是你摆脱内卷、落地一人公司的技术破局底牌。别再等待被替代，现在就去掌握真正的技术杠杆！
+
+开源地址：https://github.com/datawhalechina/hello-agents
+
+#人工智能 #Agent #独立开发 #一人公司 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=2025%E8%BF%98%E5%9C%A8%E6%B2%89%E8%BF%B7%E5%A5%97%E5%A3%B3AI%EF%BC%9F%E9%A1%B6%E7%BA%A7%E7%8E%A9%E5%AE%B6%E5%B7%B2%E7%BB%8F%E9%9D%A0Agent%E6%90%AD%E5%BB%BA%E4%B8%80%E4%BA%BA%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%E4%BA%86%EF%BC%81%0A%0A8.8%E4%B8%87%E6%98%9F%E7%A5%9E%E7%BA%A7%E5%BC%80%E6%BA%90%E6%95%99%E7%A8%8B%E3%80%8AHello-Agents%E3%80%8B%E4%B8%8A%E7%BA%BF%EF%BC%9A%0A%E2%9C%85%20%E4%BB%8E%E9%9B%B6%E5%89%96%E6%9E%90%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%95%E5%B1%82%E9%80%BB%E8%BE%91%0A%E2%9C%85%20%E8%A7%84%E5%88%92/%E8%AE%B0%E5%BF%86/%E5%A4%9AAgent%E5%8D%8F%E5%90%8C%E5%AE%9E%E6%88%98%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E5%87%BB%E7%A2%8E%E6%8A%80%E6%9C%AF%E8%AE%A4%E7%9F%A5%E5%B7%AE%0A%0A%F0%9F%94%97%20https%3A//github.com/datawhalechina/hello-agents)**
+
+---
+
+## 4. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **64,744** (349 stars today)
+- **官方介绍**: A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+AI coding assistants are giving everyone ADHD.
+
+You ask a straightforward question:
+"Why is this Docker build failing?"
+
+Instead of the fix, Claude / Cursor vomits out:
+- 3 paragraphs explaining Docker philosophy
+- 4 potential unrelated edge cases
+- A 100-line code block buried at the bottom
+
+Your focus is killed. Momentum gone. 20 minutes wasted reading AI slop.
+
+Then I found `i-have-adhd` (64k+ ⭐):
+A drop-in prompt skill that forces your AI agent to STOP burying the lead.
+
+What it enforces:
+✅ Answer first, explanation never (unless asked)
+✅ Immediate diffs & 1-line commands
+✅ Scannable bullet points only
+✅ Zero AI politeness or preachy context
+
+No actual ADHD diagnosis required—just a relentless urge to ship faster without losing your sanity.
+
+Repo: https://github.com/ayghri/i-have-adhd
+
+#DeveloperTools #AIAgents #BuildInPublic #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Coding%20agents%20write%20500%20words%20of%20AI%20slop%20when%20you%20just%20need%20ONE%20line%20of%20fix.%0A%0AStop%20digging%20through%20the%20BS.%0A%0AMeet%20i-have-adhd%20%2864k%E2%AD%90%29%3A%0A%E2%9A%A1%20Cuts%20LLM%20fluff%20instantly%0A%E2%9A%A1%20Puts%20answer%20right%20at%20the%20top%0A%E2%9A%A1%20Max%20leverage%20for%20fast%20builders%0A%0A%F0%9F%94%97%20https%3A//github.com/ayghri/i-have-adhd)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+AI编程正在悄悄毁掉独立开发者的专注力。
+
+你一定经历过这种窒息时刻：
+跑项目卡住，随手把报错甩给 Cursor 或 Claude，本指望一秒给解法。
+结果它先给你科普500字底层原理，讲完架构再贴大段无用代码，真正能跑的一行改动死死埋在滚动条最深处。
+
+你本想借 AI 杠杆提速，结果全天都在给 AI 的“废话小作文”当阅读理解批卷人！
+
+刚刚爆火 6.4 万 Star 的神级开源插件「i-have-adhd」，就是来给大模型治病的：
+
+它用一套极度严苛的 Agent 技能注入，彻底重塑 AI 编码交互：
+1. 【结论置顶】：第一行直接给修改命令或关键Diff，拒绝任何寒暄
+2. 【结构脱水】：彻底杜绝长篇大论，仅保留极简要点与诊断依据
+3. 【无门槛集成】：配置只需几秒，支持主流编程智能体与多语言
+
+不管你有没有多动症，只要你想一个人当一个团队用，就绝不能容忍算力浪费在废话上。
+
+项目链接：https://github.com/ayghri/i-have-adhd
+
+#独立开发 #AI编程 #效率工具 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E7%94%A8AI%E7%BC%96%E7%A8%8B%E6%9C%80%E5%B4%A9%E6%BA%83%E7%9A%84%E6%97%B6%E5%88%BB%EF%BC%9A%E9%97%AE%E4%B8%80%E4%B8%AA%E6%8A%A5%E9%94%99%EF%BC%8C%E5%AE%83%E7%BB%99%E4%BD%A0%E6%B4%8B%E6%B4%8B%E6%B4%92%E6%B4%92%E5%86%99%E4%BA%86800%E5%AD%97%E5%BA%9F%E8%AF%9D%EF%BC%8C%E6%A0%B8%E5%BF%83%E6%94%B9%E5%8A%A8%E8%97%8F%E5%9C%A8%E6%9C%80%E5%BA%95%E4%B8%8B%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E5%9C%88%E6%9D%80%E5%87%BA%E9%BB%91%E9%A9%AC%E3%80%8Ci-have-adhd%E3%80%8D%2864k%E2%AD%90%29%EF%BC%9A%0A%E2%9C%85%20%E5%BA%9F%E8%AF%9D%E5%85%A8%E7%A0%8D%EF%BC%8C%E7%AD%94%E6%A1%88%E7%BD%AE%E9%A1%B6%0A%E2%9C%85%20%E5%BC%BA%E5%88%B6%E8%BE%93%E5%87%BA%E4%BB%A3%E7%A0%81%E5%B7%AE%E5%BC%82%E4%B8%8E%E7%BB%93%E8%AE%BA%0A%E2%9C%85%20%E4%BF%9D%E6%8A%A4%E4%B8%93%E6%B3%A8%E5%8A%9B%EF%BC%8C%E6%95%88%E7%8E%87%E7%BF%BB%E5%80%8D%0A%0A%F0%9F%94%97%20https%3A//github.com/ayghri/i-have-adhd)**
+
+---
+
+## 5. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `C++` | ⭐ **52,386** (804 stars today)
+- **官方介绍**: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The solo-founder software factory just got 10x cheaper.
+
+Most devs are burning thousands on API tokens, sending their proprietary IP into the cloud, and getting rate-limited during critical build sprints.
+
+Strata completely kills that bottleneck:
+
+• Run massive frontier-grade models locally
+• 1-click installer across Mac, Windows & Linux
+• Zero complex CUDA hell — natively supports Intel, AMD, Nvidia & Apple Silicon
+• Full multi-modal capability: chat, code intelligence, and image workflows completely offline
+
+No subscriptions. Zero data leaks. Pure unadulterated developer leverage.
+
+If you're building in 2025 without a local inference stack, you're competing with one hand tied behind your back.
+
+Star it before your competitors do:
+https://github.com/Niko1221/Strata
+
+#OpenSource #AI #BuildInPublic #LocalLLM #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20OpenAI%20%2420/mo%20per%20seat.%0A%0AStrata%20just%20cracked%20running%20giant%20local%20AI%20on%20ANY%20consumer%20laptop%3A%0A%E2%9A%A1%EF%B8%8F%201-click%20install%20%28Win/Mac/Linux%29%0A%E2%9A%A1%EF%B8%8F%20Intel%2C%20AMD%2C%20Nvidia%20%26%20Apple%20Silicon%0A%E2%9A%A1%EF%B8%8F%20Chat%2C%20code%20%26%20vision%20entirely%20offline%0A%0A52k%2B%20%E2%AD%90%3A%20https%3A//github.com/Niko1221/Strata)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是一人公司和普通人的致命认知差！
+
+普通人每个月为各种模型会员咬牙续费，核心代码和商业机密全盘裸奔上传，遇到网络波动直接停摆。
+
+顶级玩家早就把超大AI模型直接焊死在自己的破旧笔记本上：
+
+斩获52,000+星的开源神器 Strata，把本地大模型门槛彻底砸穿：
+
+1️⃣ 告别繁琐的显卡驱动配置，Windows/Mac/Linux 全平台一键安装
+2️⃣ 极致硬件榨汁机：无论你是苹果M芯片，还是老旧的Intel、AMD、Nvidia，统统全速跑满
+3️⃣ 本地极速处理：离线写代码、对话分析、图像处理，零Token成本
+
+你根本不需要价值数十万的A100集群，普通消费级电脑就是你的AI印钞机。真正的数据隐私，真正的无限算力自由。
+
+链接收好，赶紧去领你的开源杠杆：
+https://github.com/Niko1221/Strata
+
+#开源项目 #一人公司 #本地AI #独立开发 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%AF%8F%E6%9C%88%E7%BB%99%E4%BA%91%E7%AB%AF%E6%A8%A1%E5%9E%8B%E4%BA%A4%E5%87%A0%E5%8D%83%E5%9D%97%E4%BF%9D%E6%8A%A4%E8%B4%B9%E4%BA%86%EF%BC%81%0A%0AGitHub%E6%96%A9%E8%8E%B75.2%E4%B8%87%E6%98%9F%E7%9A%84%20Strata%20%E5%BD%BB%E5%BA%95%E6%89%93%E7%A0%B4%E7%AE%97%E5%8A%9B%E5%A3%81%E5%9E%92%EF%BC%9A%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%EF%BC%8C%E9%9B%B6%E4%BB%A3%E7%A0%81%E9%97%A8%E6%A7%9B%0A%E2%9C%85%20%E8%8B%B9%E6%9E%9C/Intel/AMD/N%E5%8D%A1%E5%85%A8%E9%80%9A%E5%90%83%0A%E2%9C%85%20%E7%A6%BB%E7%BA%BF%E8%B7%91%E5%AF%B9%E8%AF%9D%E3%80%81%E5%86%99%E4%BB%A3%E7%A0%81%E3%80%81%E6%90%9E%E5%9B%BE%E5%83%8F%0A%0A%E6%99%AE%E9%80%9A%E7%94%B5%E8%84%91%E7%A7%92%E5%8F%98%E6%9C%AC%E5%9C%B0AI%E8%B6%85%E7%AE%97%EF%BC%9Ahttps%3A//github.com/Niko1221/Strata)**
+
+---
+
+## 6. [langfuse/langfuse](https://github.com/langfuse/langfuse)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **38,260** (24 stars today)
+- **官方介绍**: 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI founders are flying completely blind.
+
+Tokens burn overnight. Agents hallucinate in production. Costs 10x with zero explanation.
+
+Then you realize the top 1% solopreneurs run an entire command center for every single LLM call.
+
+Meet Langfuse (38k+ ⭐) — the open-source AI engineering cockpit:
+
+🔥 AI Gateway + OpenTelemetry traces
+🔥 Live Agent step-by-step observability
+🔥 Prompt & skill versioning (never break prod again)
+🔥 Automated evals & latency/cost attribution
+
+Before: Staring at console logs praying your OpenAI bill doesn't wipe you out.
+After: Precise trace-level analytics and deterministic agent workflows.
+
+Self-host or spin up cloud in 5 mins.
+
+🔗 https://github.com/langfuse/langfuse
+
+#AI #OpenSource #DevTools #BuildInPublic #SoftwareEngineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20flying%20blind%20with%20your%20LLM%20calls%20%F0%9F%9B%91%0A%0ALangfuse%20is%20the%20open-source%20control%20room%20for%20AI%20builders%3A%0A%E2%9A%A1%EF%B8%8F%20Agent%20observability%20%26%20traces%0A%F0%9F%8E%AF%20Automated%20evals%0A%F0%9F%9B%A1%EF%B8%8F%20Prompt%20management%0A%0AScale%20to%20millions%20of%20users%20without%20melting%20down%3A%0A%F0%9F%91%89%20https%3A//github.com/langfuse/langfuse)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数搞 AI 出海和一人公司的人，死因其实就一个：根本不知道自己的 Agent 在干嘛。
+
+用户报错查不到上下文，Token 账单几百刀几千刀地烧，提示词改一下生产环境直接崩掉……这不叫创业，这叫盲人开飞机。
+
+顶尖团队早就不看控制台了，他们都在用这个 38k+ Star 的开源核武器：Langfuse。
+
+它是专为大模型打造的终极工程平台：
+🔹 毫秒级 Agent 步骤追踪：每次推理调了什么工具一清二楚
+🔹 精确到单次请求的成本归因：彻底告别糊涂账
+🔹 提示词与技能版本管理：像发代码一样灰度发布 Prompt
+🔹 自动化评估流水线：用数据说话，不再凭感觉调优
+
+完全开源，基于 OpenTelemetry，支持 Docker 一键自建，数据 100% 掌握在自己手里。
+
+别再用小作坊方式造 AI 了，给你的超级个体加上十倍杠杆。
+
+🔗 https://github.com/langfuse/langfuse
+
+#AI #独立开发 #开源项目 #出海 #副业搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=90%25%E7%9A%84%E4%BA%BA%E5%81%9AAI%E5%BA%94%E7%94%A8%E9%83%BD%E5%9C%A8%E2%80%9C%E8%A3%B8%E5%A5%94%E2%80%9D%EF%BC%81%F0%9F%92%B8%0A%0ALangfuse%20%E7%9B%B4%E6%8E%A5%E5%87%BB%E7%A2%8E%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%8C%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E7%BB%88%E6%9E%81%E7%9B%91%E6%8E%A7%E4%B8%AD%E5%8F%B0%EF%BC%9A%0A%E2%9C%85%20%E5%85%A8%E9%93%BE%E8%B7%AF%20Agent%20%E8%B0%83%E7%94%A8%E8%BF%BD%E8%B8%AA%0A%E2%9C%85%20%E5%AE%9E%E6%97%B6%E6%88%90%E6%9C%AC%E4%B8%8E%20Token%20%E7%9B%91%E6%8E%A7%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%8C%96%E8%AF%84%E4%BC%B0%20%2B%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%89%88%E6%9C%AC%E5%8C%96%0A%0A%E5%BC%80%E6%BA%90%E5%85%8D%E8%B4%B9%EF%BC%9Ahttps%3A//github.com/langfuse/langfuse)**
+
+---
+
+## 7. [jundot/omlx](https://github.com/jundot/omlx)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **24,569** (81 stars today)
+- **官方介绍**: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop burning $500/mo on cloud tokens when your M-series Mac has unified memory sitting idle.
+
+Before: Complex Docker setups, OOM crashes, single-stream lag, thermal throttling.
+After: Production-grade continuous batching running directly in your macOS menu bar.
+
+oMLX just changed the local LLM game forever:
+
+• Continuous batching on Apple Silicon (MLX native)
+• Tiered KV caching with NVMe SSD spillover
+• One-click control right from your Mac menu bar
+• Zero cloud dependency, pure privacy & speed
+
+Solo founders: your laptop is now a full-scale AI inference factory. 24k+ stars in days for a reason.
+
+Check the repo: https://github.com/jundot/omlx
+
+#MacDev #AI #OpenSource #AppleSilicon #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Turn%20your%20MacBook%20into%20an%20insane%20local%20AI%20inference%20cluster%20%E2%9A%A1%EF%B8%8F%0A%0AoMLX%20brings%20continuous%20batching%20%2B%20SSD%20caching%20to%20Apple%20Silicon%20straight%20from%20your%20menu%20bar.%0A%0APure%20developer%20leverage%3A%0Ahttps%3A//github.com/jundot/omlx)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你花两万买的M系列Mac，90%的算力其实都在睡觉！
+
+普通人搞AI：月月给OpenAI交保护费，网络一卡就抓狂，高并发直接把笔记本跑崩。
+顶级搞钱玩家：早已用本地统一内存做超级杠杆，把Mac变成私有算力服务器！
+
+刚在GitHub爆火2.4万星的神器 oMLX，直接击穿了本地大模型的天花板：
+
+✅ 状态栏极简常驻：像调音量一样启停推理服务，毫无心智负担
+✅ 连续批处理（Continuous Batching）：多并发并发吞吐暴涨，不再排队
+✅ NVMe SSD分级缓存：突破显存瓶颈，超长上下文不爆显存
+✅ 纯MLX深度优化：苹果生态原生狂暴性能，省电又冷静
+
+门槛直接打成零，不需要写繁杂脚本，一人公司的终极本地生产力底座就该这样！
+
+开源地址：https://github.com/jundot/omlx
+
+#人工智能 #独立开发 #Mac开发 #开源项目 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E4%BA%91%E7%AB%AFAPI%E4%BA%A4%E6%99%BA%E5%95%86%E7%A8%8E%E4%BA%86%EF%BC%81Mac%E7%9B%B4%E6%8E%A5%E5%8F%98%E8%BA%AB%E9%A1%B6%E7%BA%A7%E7%AE%97%E5%8A%9B%E4%B8%AD%E5%BF%83%20%F0%9F%9A%80%0A%0AoMLX%E6%8A%8A%E8%BF%9E%E7%BB%AD%E6%89%B9%E5%A4%84%E7%90%86%E5%92%8CSSD%E7%BC%93%E5%AD%98%E6%90%AC%E8%BF%9B%E8%8B%B9%E6%9E%9C%E7%8A%B6%E6%80%81%E6%A0%8F%EF%BC%9A%0A%E2%9C%85%20%E6%A6%A8%E5%B9%B2%E7%BB%9F%E4%B8%80%E5%86%85%E5%AD%98%0A%E2%9C%85%20%E5%90%9E%E5%90%90%E7%9B%B4%E6%8E%A5%E7%BF%BB%E5%80%8D%0A%E2%9C%85%20%E9%9B%B6%E4%BB%A3%E7%A0%81%E5%B8%B8%E9%A9%BB%E8%BF%90%E8%A1%8C%0A%0A%F0%9F%94%97%20https%3A//github.com/jundot/omlx)**
+
+---
+
+## 8. [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **16,985** (30 stars today)
+- **官方介绍**: Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most people use AI to generate endless digital slop they'll never read again.
+
+Top builders are doing the opposite: building compounding knowledge factories.
+
+Meet claude-obsidian (17,000 ⭐ on GitHub).
+
+It takes Andrej Karpathy's viral LLM Wiki pattern and gives Claude Code direct access to your Obsidian vault.
+
+Before:
+❌ Hundreds of messy, disconnected notes
+❌ Copy-pasting AI summaries into Notion
+❌ Information graveyard you never revisit
+
+After:
+✅ Drop raw PDFs, voice memos, or code in inbox/
+✅ Claude automatically reads, cross-links, and files them
+✅ 3 dedicated agents + 15 custom skills running locally
+✅ 100% plain Markdown you actually own
+
+Zero SaaS lock-in. Extreme leverage for solo operators.
+
+Repo: https://github.com/AgriciDaniel/claude-obsidian
+
+#AI #Obsidian #ClaudeCode #Productivity #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20wasting%20hours%20organizing%20your%20notes.%0A%0Aclaude-obsidian%20turns%20Claude%20Code%20%2B%20Obsidian%20into%20a%20self-building%20AI%20second%20brain%3A%0A%E2%80%A2%20Drops%20files%20into%20linked%20Markdown%0A%E2%80%A2%20Karpathy%27s%20LLM%20Wiki%20architecture%0A%E2%80%A2%20100%25%20local%20%26%20owned%0A%0A17k%20stars%3A%20https%3A//github.com/AgriciDaniel/claude-obsidian)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差正在拉开：99%的人用AI在制造信息垃圾，极少数一人公司在用AI铸造终身知识资产。
+
+普通人的傻做法：到处收藏文章、手动打标签、在Notion排版两小时，最后全成了死信息；
+顶级认知者的十倍杠杆：把资料往文件夹一扔，AI像数字管家一样自动通读、提取核心逻辑、打通双向链接，越用越聪明！
+
+开源爆火的 claude-obsidian 彻底把 Karpathy 的 LLM Wiki 架构落地了：
+✅ 丢进乱七八糟的碎片，Claude 自动提炼、打通关联、建立网状知识库
+✅ 15个专家技能 + 3大协作Agent，自动梳理体系
+✅ 纯本地 Markdown 格式，不被任何SaaS平台绑架
+✅ 支持 Claude Code、Gemini CLI、Cursor、Windsurf 随意调度
+
+不用再买任何智商税知识管理课，一人公司的最强外脑已现。开源免费，赶紧部署！
+
+传送门：https://github.com/AgriciDaniel/claude-obsidian
+
+#第二大脑 #Obsidian #人工智能 #一人公司 #知识管理
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BD%A0%E8%BF%98%E5%9C%A8%E6%89%8B%E5%8A%A8%E6%95%B4%E7%90%86%E7%AC%94%E8%AE%B0%EF%BC%9F%E9%A1%B6%E7%BA%A7%E7%8E%A9%E5%AE%B6%E6%97%A9%E7%94%A8AI%E5%85%A8%E8%87%AA%E5%8A%A8%E5%BB%BA%E6%9E%84%E7%AC%AC%E4%BA%8C%E5%A4%A7%E8%84%91%E4%BA%86%EF%BC%81%0AKarpathy%E5%8A%9B%E6%8E%A8%E6%9E%B6%E6%9E%84%EF%BC%8CClaude%20Code%2BObsidian%E5%BC%80%E6%BA%90%E6%9D%80%E7%96%AF%E4%BA%86%EF%BC%9A%0A%E2%9C%85%E6%8A%95%E5%96%82%E5%8D%B3%E8%87%AA%E5%8A%A8%E5%BD%92%E6%A1%A3%0A%E2%9C%85%E6%99%BA%E8%83%BD%E5%8F%8C%E9%93%BE%E7%BD%91%E7%8A%B6%E7%9F%A5%E8%AF%86%0A%E2%9C%85%E7%BA%AF%E6%9C%AC%E5%9C%B0Markdown%E5%B1%9E%E4%BA%8E%E4%BD%A0%0A1.7%E4%B8%87%E6%98%9F%EF%BC%9Ahttps%3A//github.com/AgriciDaniel/claude-obsidian)**
+
+---
+
+## 9. [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **12,282** (159 stars today)
+- **官方介绍**: Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop paying $3k/mo for an agency to post AI slop on Instagram.
+
+A solo developer just dropped the ultimate leverage cheat code:
+
+13 Claude Skills that run your entire Instagram growth engine for FREE.
+
+BEFORE:
+- Staring at a blank screen for Reel ideas
+- Sounding like ChatGPT wrote your captions
+- Guessing what beats the algorithm
+
+AFTER:
+- Reels generated from 26 viral hook formulas & pre-scored
+- Viral research finds outlier content in your exact niche
+- Built-in "humanizer" removes em dashes & AI watermarks
+- Caption linter optimizes cuts before the "...more" button
+
+No API keys. Zero setup. Full MIT license. You still keep 100% editorial control—it writes, you approve.
+
+This is what the modern one-person software factory looks like.
+
+Link: https://github.com/Jakeschincariol/instagram-agent-skill
+
+#BuildInPublic #AItools #IndieHacker #Solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20an%20Instagram%20empire%20solo%20used%20to%20take%2020%20hrs/week.%0A%0ANow%20Claude%20does%20it%20for%20free.%0A%0A%F0%9F%94%A5%2013%20Claude%20Skills%0A%F0%9F%8E%AF%2026%20scored%20Reels%20hooks%0A%F0%9F%A7%B9%20Strips%20AI%20slop%20%26%20watermark%0A%E2%9A%A1%20100%25%20human-approved%0A%0APure%20leverage%20for%20builders%3A%0Ahttps%3A//github.com/Jakeschincariol/instagram-agent-skill)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+别再傻傻花几万块找代运营做海外社媒了，认知差真的能吃死人。
+
+普通人做 Instagram：天天死磕文案、写出来的东西一股浓浓的“ChatGPT假人味”、发出去只有个位数播放；
+顶尖高手做一人公司：直接把 13 套 Claude Agent 技能接入工作流，全自动化跑通内容闭环。
+
+今天开源社区杀疯的项目 instagram-agent-skill，彻底干碎了海外运营的门槛：
+
+🔥 26个爆款钩子库：写之前先给文案打分，不做无用功
+🔥 逆向同行爆款：秒级挖掘细分赛道跑赢均值的黑马内容
+🔥 独创去AI味净化器：专门删掉em-dash长破折号、机翻废话和隐藏水印
+🔥 纯本地运行：MIT开源协议，无需API Key，没有订阅费
+
+它负责输出极高水准的弹药，最后由你一键审核发出。十倍杠杆就是这么建立的，信息差就是生产力。
+
+项目直达：https://github.com/Jakeschincariol/instagram-agent-skill
+
+#一人公司 #搞钱 #独立开发 #出海 #AI工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E6%99%AE%E9%80%9A%E4%BA%BA%E8%BF%98%E5%9C%A8%E4%B8%BA%E5%81%9AInstagram%E6%8A%93%E7%8B%82%EF%BC%8C%E9%AB%98%E6%89%8B%E5%B7%B2%E7%BB%8F%E7%94%A8Claude%E6%89%98%E7%AE%A1%E4%BA%86%E5%85%A8%E6%B5%81%E7%A8%8B%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E5%85%8D%E8%B4%B9%20Instagram%20Agent%20Skill%EF%BC%9A%0A%E2%9C%85%2026%E5%A5%97%E7%88%86%E6%AC%BE%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC%E6%A8%A1%E6%9D%BF%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%8E%BBAI%E5%91%B3%E4%B8%8E%E7%A0%B4%E6%8A%98%E5%8F%B7%0A%E2%9C%85%20%E9%80%86%E5%90%91%E5%AF%B9%E6%A0%87%E7%88%86%E6%AC%BE%E7%AE%97%E6%B3%95%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E9%92%B1%E7%A5%9E%E5%99%A8%EF%BC%9A%0Ahttps%3A//github.com/Jakeschincariol/instagram-agent-skill)**
+
+---
+
+## 10. [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **11,654** (18 stars today)
+- **官方介绍**: One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The biggest lie in AI coding right now is agent "intelligence".
+
+They don't fail because they're dumb—they fail because they suffer from permanent amnesia.
+
+Every time you open Cursor, Claude Code, or Codex, you're re-explaining the same architectural decisions, edge cases, and breaking changes. You're babysitting, not building.
+
+Trail-Code just fixed the missing link: a shared, persistent context layer across ALL your coding agents.
+
+Before vs After:
+❌ Before: Re-prompting 15 mins of context, agent breaks 4 unseen dependencies.
+✅ After: Agent instantly loads the full code map + every past architectural decision.
+
+What it actually delivers:
+→ Code graph: Maps every caller/dependency automatically
+→ Collective memory: Syncs past decisions across the whole team
+→ Multi-agent interoperability: Cursor, Claude Code, Codex share one brain
+
+11k+ stars for a reason. Real leverage.
+
+🔗 https://github.com/trailhq/Trail-Code
+
+#DevTools #AI #CodingAgents #SoftwareEngineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20letting%20AI%20agents%20wipe%20their%20memory%20clean%20every%20session.%0A%0ATrail-Code%20gives%20Claude%2C%20Cursor%20%26%20Codex%20a%20shared%20brain%20of%20your%20codebase%20%F0%9F%A7%A0%0A%0A%E2%80%A2%20Code%20map%20across%20every%20func%0A%E2%80%A2%20Remembers%20past%20team%20decisions%0A%E2%80%A2%20Zero%20context%20loss%0A%0A%F0%9F%94%97%20https%3A//github.com/trailhq/Trail-Code)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差拉开10倍效率：普通人还在天天给 Cursor 重复写 Prompt 交代上下文，顶尖开发者早就让 AI 共享一套持久记忆了！
+
+最让人崩溃的瞬间，不是 AI 写不出代码，而是它把你上一轮改好的核心逻辑直接推翻、一跑就炸。因为当前的 AI Agent 都是单兵作战且极度健忘。
+
+Trail-Code 就是专门解决这个致命痛点的开源神器（狂揽 11.6k+ 星）：
+
+1️⃣ 全局代码知识图谱：看懂每一个函数调用链，改动前就知道会影响哪几个文件
+2️⃣ 团队沉淀共享记忆：把你们过去的排坑记录、架构决定直接固化，换个 Agent 接着干
+3️⃣ 打通主流生态：Claude Code、Cursor、Codex 统一调度，绝不从零开始
+
+不需要复杂的云端运维，本地运行，开箱即用。一人公司的超级杠杆，赶紧配置上！
+
+🔗 https://github.com/trailhq/Trail-Code
+
+#AI编程 #Cursor #独立开发 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E7%94%A8%20Cursor%20%E5%92%8C%20Claude%20%E7%BC%96%E7%A8%8B%E6%9C%80%E5%B4%A9%E6%BA%83%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9FAI%20%E6%B0%B8%E8%BF%9C%E5%A4%B1%E5%BF%86%EF%BC%81%0A%0ATrail-Code%20%E5%BD%BB%E5%BA%95%E5%87%BB%E7%A2%8E%E8%BF%99%E4%B8%AA%E7%97%9B%E7%82%B9%EF%BC%8C%E7%BB%99%E6%89%80%E6%9C%89%20AI%20%E7%BC%96%E7%A8%8B%20Agent%20%E8%A3%85%E4%B8%8A%E3%80%8C%E5%9B%A2%E9%98%9F%E5%85%B1%E4%BA%AB%E5%A4%A7%E8%84%91%E3%80%8D%EF%BC%9A%0A%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E7%B4%A2%E5%BC%95%E8%B0%83%E7%94%A8%E9%93%BE%0A%E2%9C%85%20%E7%89%A2%E8%AE%B0%E6%9E%B6%E6%9E%84%E5%8E%86%E5%8F%B2%E5%86%B3%E7%AD%96%0A%E2%9C%85%20%E6%8D%A2%E5%B7%A5%E5%85%B7%E6%97%A0%E7%BC%9D%E6%8E%A5%E5%8A%9B%0A%0A%F0%9F%94%97%20https%3A//github.com/trailhq/Trail-Code)**
+
+---
+
+## 11. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **3,359** (167 stars today)
+- **官方介绍**: Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+SaaS pricing is out of control. Why are solopreneurs paying $300+/month for Kommo or Trengo just to chat on WhatsApp?
+
+Meet wacrm — a fully open-source WhatsApp CRM template that gives you extreme leverage.
+
+BEFORE:
+❌ Per-seat extortionate pricing
+❌ Locked into third-party servers
+❌ Fragile Chrome extensions getting numbers banned
+
+AFTER:
+✅ Next.js 16 + Supabase powerhouse
+✅ Built directly on the official WhatsApp Business API
+✅ Shared team inbox + visual sales pipeline
+✅ Bulk broadcasts & visual no-code automations
+✅ MIT Licensed: rebrand it, resell it, or self-host it forever
+
+This is how solo founders build $50k/mo software factories without monthly overhead.
+
+Clone the repo and ship this weekend 👇
+https://github.com/ArnasDon/wacrm
+
+#OpenSource #Solopreneur #Nextjs #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20%24500/mo%20for%20bloated%20CRMs.%20%F0%9F%9B%91%0A%0Awacrm%20turns%20official%20WhatsApp%20API%20into%20an%20open-source%20growth%20engine%3A%0A%0A%E2%9A%A1%20Shared%20inbox%20%26%20pipeline%0A%E2%9A%A1%20No-code%20automations%0A%E2%9A%A1%20100%25%20self-hosted%20%26%20MIT%0A%0AFork%20it%2C%20brand%20it%2C%20own%20your%20stack%3A%20https%3A//github.com/ArnasDon/wacrm)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+做海外私域和独立站搞钱最蠢的认知差，就是每月花几百美金去租又卡又贵的WhatsApp工具。
+
+直到我扒到这个GitHub爆火的开源神作：wacrm！
+
+普通人做法：
+买黑产外挂插件，客户聊着聊着号没了；或者硬吞SaaS按人头收费的溢价，毛利全被吃光。
+
+顶级搞钱玩家做法：
+直接Fork这套开源系统，一键部署属于自己的WhatsApp CRM：
+
+🔹官方API直连：再也不怕封号跑路
+🔹团队多人协同：共享收件箱，销售跟进无死角
+🔹成交管道看板：线索、跟进、成交一目了然
+🔹无代码自动化：定时群发、自动标签、工作流打通
+
+基于Next.js 16 + Supabase构建，MIT完全免费商用。换个Logo就是你自己的私域SAAS，甚至能直接打包卖给传统外贸老板！
+
+开源地址收好 👇
+https://github.com/ArnasDon/wacrm
+
+#出海搞钱 #独立开发 #开源项目 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%AF%8F%E6%9C%88%E7%BB%99%E6%B5%B7%E5%A4%96CRM%E7%99%BD%E9%80%81%E4%B8%8A%E5%8D%83%E5%9D%97%E4%BA%86%EF%BC%81%0A%F0%9F%94%A5%E5%BC%80%E6%BA%90WhatsApp%E7%A7%81%E5%9F%9F%E6%A0%B8%E6%AD%A6%E5%99%A8wacrm%EF%BC%9A%0A%E2%9C%85%E5%AE%98%E6%96%B9API%E9%98%B2%E5%B0%81%E5%8F%B7%0A%E2%9C%85%E5%A4%9A%E5%AE%A2%E6%9C%8D%E5%9B%A2%E9%98%9F%E6%94%B6%E4%BB%B6%E7%AE%B1%0A%E2%9C%85%E5%8F%AF%E8%A7%86%E5%8C%96%E5%95%86%E6%9C%BA%E7%9C%8B%E6%9D%BF%2B%E8%87%AA%E5%8A%A8%E5%8C%96%E7%BE%A4%E5%8F%91%0A%E2%9C%85Next.js%2BSupabase%E6%9E%81%E7%AE%80%E9%83%A8%E7%BD%B2%EF%BC%8C%E5%AE%8C%E5%85%A8%E8%87%AA%E4%B8%BB%E5%8F%AF%E6%8E%A7%EF%BC%81%0A%E5%BC%80%E6%BA%90%E9%93%BE%E6%8E%A5%EF%BC%9Ahttps%3A//github.com/ArnasDon/wacrm)**
+
+---
+
+## 12. [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `HLSL` | ⭐ **3,286** (~3286 (7天内新建))
+- **官方介绍**: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Reverse engineering hits another tier. Consoles are dead; platform-agnostic runtimes won.
+
+3,200+ stars in under a week. Meet 'larp'—an open-source compatibility layer running Xbox Series games natively on PC via D3D12.
+
+Before:
+❌ Wait 2-3 years for lazy PC ports
+❌ Suffer through choppy, resource-heavy emulators
+❌ Locked behind proprietary console hardware
+
+After:
+✅ Native Direct3D 12 translation with near-zero latency
+✅ Windows + Linux (Steam Deck / Proton) support on day 1
+✅ Granular VRAM presets (Series S vs Series X)
+✅ Pure code leverage: NO pirated assets, 100% legal compatibility layer
+
+Hardcore systems engineering is the ultimate alpha. Watch how fast platforms dissolve when open source builds native translation layers.
+
+Fork it before it's gone: https://github.com/gamingwithhomie/larp
+
+#OpenSource #SystemsEngineering #ReverseEngineering #GamingTech #LinuxGaming
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Xbox%20Series%20hardware%20locked%20no%20more.%20%E2%9A%A1%EF%B8%8F%0A%0A%27larp%27%20just%20dropped%3A%20Native%20D3D12%20compatibility%20layer%20running%20Xbox%20Series%20builds%20directly%20on%20Windows/Linux.%0A%0A%E2%80%A2%20Zero%20emulation%20overhead%0A%E2%80%A2%20Native%20D3D12%20mapping%0A%E2%80%A2%20NVIDIA/AMD/Proton%20ready%0A%0A%F0%9F%94%97%20https%3A//github.com/gamingwithhomie/larp)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+主机硬件的护城河，一夜之间被开源极客直接拆光了。
+
+普通玩家还在纠结花几千块买 Xbox 还是等三年移植，顶级技术玩家已经用底层转译把控制权夺回手中。
+
+最近开源社区彻底引爆的新项目「larp」，仅用 7 天狂揽 3200+ GitHub Stars！它不是笨重的虚拟机模拟器，而是直接将 Xbox Series 的底层调用映射到 Windows D3D12 的原生兼容层。
+
+这就是顶级的技术杠杆：
+✔ 零仿真延迟：原生 Direct3D 12 渲染管线，性能损耗趋近于零
+✔ 跨平台通吃：完美支持 Windows (N卡/A卡) 以及 Linux Proton (Steam Deck狂喜)
+✔ 灵活调校：自带 Series S/X 显存预设与崩溃修复方案
+✔ 纯净合规：不含任何游戏私有资产，纯靠编译与转译逻辑破局
+
+技术壁垒一旦被打通，所谓的独占生态瞬间变成开放沃土。底层极客的生产力，就是这么霸道暴力。
+
+源码地址：https://github.com/gamingwithhomie/larp
+
+#开源项目 #独立开发者 #硬核技术 #Xbox #PCGaming
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%B8%BB%E6%9C%BA%E7%8B%AC%E5%8D%A0%E6%AD%A3%E5%9C%A8%E6%B2%A6%E4%B8%BA%E5%8E%86%E5%8F%B2%E7%AC%91%E8%AF%9D%EF%BC%81%F0%9F%A4%AF%0A%0A%E4%BB%857%E5%A4%A9%E7%8B%82%E6%8F%BD3200%2B%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BD%9C%20larp%EF%BC%9A%E7%9B%B4%E6%8E%A5%E6%8A%8A%20Xbox%20Series%20%E6%B8%B8%E6%88%8F%E6%97%A0%E7%BC%9D%E8%BD%AC%E8%AF%91%E5%88%B0%20PC%20%E4%B8%8A%E5%8E%9F%E7%94%9F%E8%B7%91%EF%BC%81%0A%0A%E2%9C%94%20%E7%BA%AF%E5%8E%9F%E7%94%9F%20D3D12%20%E6%98%A0%E5%B0%84%0A%E2%9C%94%20%E6%94%AF%E6%8C%81%20N%E5%8D%A1/A%E5%8D%A1/Linux%0A%E2%9C%94%20%E9%9B%B6%E6%A8%A1%E6%8B%9F%E5%99%A8%E5%8D%A1%E9%A1%BF%0A%0A%F0%9F%91%89%20https%3A//github.com/gamingwithhomie/larp)**
+
+---
+
+## 13. [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **3,031** (9 stars today)
+- **官方介绍**: TokenSpeed is a speed-of-light LLM inference engine.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most builders are torching $10k+/mo on GPU bills because standard LLM engines choke on agent loops.
+
+Running multi-step agents on vanilla inference is like driving a Ferrari in 1st gear.
+
+Meet TokenSpeed: TRT-LLM raw horsepower paired with vLLM usability.
+
+Before:
+❌ Python overhead crippling low-latency agent calls
+❌ Fragile KV cache re-use & memory bottlenecks
+❌ Trapped between "easy to use" and "actually fast"
+
+After:
+✅ Zero Python on the hot request path (Rust + Dynamo)
+✅ Blazing fast MLA (Multi-head Latent Attention)
+✅ C++ control plane guaranteeing safe KV reuse at compile time
+
+Massive leverage for solo software factories building agent swarms.
+
+👉 https://github.com/lightseekorg/tokenspeed
+
+#AI #OpenSource #BuildInPublic #MachineLearning #LLM
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20burning%20cash%20on%20slow%20inference%20%F0%9F%92%B8%0A%0ATokenSpeed%20hits%20TRT-LLM%20speeds%20with%20vLLM%20simplicity%3A%0A%E2%9A%A1%20Zero-Python%20request%20path%20%28Rust%29%0A%E2%9A%A1%20Ultra-fast%20MLA%20for%20Agents%0A%E2%9A%A1%20C%2B%2B%20state%20machine%20scheduler%0A%0ACut%20your%20GPU%20bill%20in%20half%3A%0Ahttps%3A//github.com/lightseekorg/tokenspeed)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在给大模型厂商送钱，顶级独立黑客已经在把本地推理成本砍掉70%。
+
+做Agent最痛苦的不是写逻辑，而是多轮交互下：延迟高得感人、显存爆得诡异、API账单贵得心疼。你以为是显卡不行？其实是你的推理引擎根本不适合跑Agent。
+
+刚被PyTorch基金会力荐的开源核弹 TokenSpeed，专为Agent工作流重构：
+
+- 极致速度：兼具 TensorRT-LLM 极限吞吐与 vLLM 极简调用
+- 彻底去Python化：Rust + msgpack直通核心，请求路径零开销
+- 状态机调度：编译期死锁与KV Cache复用保障，跑满显卡最后1%算力
+- 顶级MLA优化：针对DeepSeek类多头潜在注意力打造最快内核
+
+别再让落后的基建拖垮你的一人公司生产力，工具降维打击往往只要换个引擎。
+
+传送门：https://github.com/lightseekorg/tokenspeed
+
+#大模型 #独立开发 #出海搞钱 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%B7%91Agent%E8%BF%98%E5%9C%A8%E5%BF%8D%E5%8F%97%E9%BE%9F%E9%80%9F%E5%92%8C%E5%A4%A9%E4%BB%B7GPU%E8%B4%A6%E5%8D%95%EF%BC%9FTokenSpeed%E5%BD%BB%E5%BA%95%E5%87%BB%E7%A9%BF%E6%8E%A8%E7%90%86%E5%BA%95%E4%BB%B7%E2%9A%A1%0A%0A%E2%9C%85%20TRT-LLM%E6%9E%81%E8%87%B4%E6%80%A7%E8%83%BD%2BvLLM%E4%B8%8A%E6%89%8B%E9%9A%BE%E5%BA%A6%0A%E2%9C%85%20Rust%E5%85%A8%E9%93%BE%E8%B7%AF%E9%9B%B6Python%E6%8D%9F%E8%80%97%0A%E2%9C%85%20Blackwell%E9%A1%B6%E7%BA%A7MLA%E5%8A%A0%E9%80%9F%0A%0A%E5%BC%80%E6%BA%90%EF%BC%9Ahttps%3A//github.com/lightseekorg/tokenspeed)**
+
+---
+
+## 14. [m14r41/PentestingEverything](https://github.com/m14r41/PentestingEverything)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **2,464** (43 stars today)
+- **官方介绍**: Complete Solution for VAPT/AppSec and Pentesting Guide: Web | Mobile | API | Thick Client | Source Code Review | DevSecOps | Wireless | Network Pentesting | SAST | DAST etc...
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most founders wait until their first data breach before taking security seriously. Then they burn $25k on a generic audit report full of PDF fluff.
+
+Here’s the extreme leverage move: Run your own offensive security before hackers do.
+
+Meet PentestingEverything—a brutal, production-grade knowledge base that turns any dev into an internal red team:
+
+🔥 23 security domains (Web, API, iOS, Android, Cloud)
+🔥 212+ curated pentesting tools mapped by attack vector
+🔥 121 docs + 104 reference PDFs ready to execute
+🔥 Dedicated modules for LLM security & DevSecOps
+🔥 Upcoming Agentic AI testing with Claude & Ollama
+
+If you're building solo, this is the cheat code to secure your stack without hiring a bloated sec team.
+
+Check it out: https://github.com/m14r41/PentestingEverything
+
+#DevSecOps #CyberSecurity #Solopreneur #OpenSource #InfoSec
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20%2420k%20for%20basic%20security%20audits.%20%F0%9F%9B%91%0A%0APentestingEverything%20just%20open-sourced%20the%20ultimate%20hacker%20playbook%3A%0A%0A%E2%9A%A1%2023%20security%20domains%0A%E2%9A%A1%20212%2B%20curated%20tools%0A%E2%9A%A1%20Web%2C%20Mobile%2C%20LLM%20%26%20API%20VAPT%0A%0APure%20leverage%20for%20builders%20%F0%9F%91%87%0Ahttps%3A//github.com/m14r41/PentestingEverything)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多做独立开发或小团队搞钱，最怕的就是辛辛苦苦把产品跑顺，结果被黑客一锅端，用户数据全泄露，几年心血一夜归零。
+
+普通人的傻做法：到处看零散教程，或者咬牙花几万块找第三方公司做表面文章；顶级的十倍杠杆：直接用黑客的攻击清单给自己的系统照镜子！
+
+GitHub 爆火的 PentestingEverything 把整个网安攻防体系打包送你：
+
+✅ 跨越 23 个安全领域：Web、API、移动端、网络渗透应有尽有
+✅ 212+ 精选实战工具库，拿来就能打
+✅ 121 份标准攻防文档 + 104 份参考指南
+✅ 紧跟 2026 前沿：加入大模型 (LLMs) 与 AI Agent 渗透测试模块
+
+零门槛查漏补缺，把安全护城河打在发布第一天。别等被勒索了才后悔没看！
+
+开源地址：https://github.com/m14r41/PentestingEverything
+
+#网络安全 #渗透测试 #独立开发 #开发者杠杆 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%8A%B1%E5%A4%A7%E5%87%A0%E4%B8%87%E8%AF%B7%E5%A4%96%E9%83%A8%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BD%9C%20PentestingEverything%20%E6%8A%8A%E9%BB%91%E5%AE%A2%E6%94%BB%E9%98%B2%E5%BA%95%E7%89%8C%E5%85%A8%E6%8E%80%E4%BA%86%EF%BC%9A%0A%E2%9C%85%20%E8%A6%86%E7%9B%9623%E4%B8%AA%E5%AE%89%E5%85%A8%E9%A2%86%E5%9F%9F%0A%E2%9C%85%20212%2B%E5%AE%9E%E7%94%A8%E6%B8%97%E9%80%8F%E5%B7%A5%E5%85%B7%0A%E2%9C%85%20Web/API/APP/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%85%A8%E6%90%9E%E5%AE%9A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E8%87%AA%E6%9F%A5%E7%A5%9E%E5%99%A8%F0%9F%91%87%0Ahttps%3A//github.com/m14r41/PentestingEverything)**
+
+---
+
+## 15. [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **2,455** (14 stars today)
+- **官方介绍**: A guide on how to use the Figma MCP server
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The handoff between design and code is officially DEAD. 💀
+
+Figma quietly launched their official MCP server guide, and almost nobody realizes how massive this is for solopreneurs.
+
+Before:
+❌ Export SVG/PNG -> Upload to Claude -> Pray it guesses the padding right -> Fix broken UI slop for 3 hours.
+
+Now with Figma MCP:
+✅ AI reads native layers, design tokens, & components directly
+✅ Agents can WRITE back to the Figma canvas
+✅ Zero hallucinated styles, 100% pixel-perfect React/Tailwind
+
+One founder can now operate like a 10-person product squad.
+
+Check the repo & start building: https://github.com/figma/mcp-server-guide
+
+#AI #Figma #MCP #Solopreneur #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Figma%20just%20officially%20dropped%20their%20MCP%20Server%21%20%F0%9F%94%A5%0A%0AAI%20agents%20can%20now%3A%0A%E2%9A%A1%EF%B8%8F%20Read%20full%20design%20context%0A%E2%9A%A1%EF%B8%8F%20Write%20directly%20to%20Figma%20canvas%0A%E2%9A%A1%EF%B8%8F%20Turn%20mockups%20into%20clean%20code%20in%20seconds%0A%0AThe%20solo-builder%20leverage%20is%20unreal.%0A%0ARepo%3A%20https%3A//github.com/figma/mcp-server-guide)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+设计到写代码的交付模式，今天彻底变天了。
+
+普通开发者的笨办法：反复截图给 Claude、量尺寸、猜 padding，最后改出一堆破烂的 AI 幻觉代码，两边反复折磨。
+
+顶级玩家已经把 Figma 接进了 MCP：
+这是 Figma 官方给 AI Agent 开的“超级后门”。模型不再隔着屏幕猜截图，而是直接读底层矢量、设计变量与组件，甚至能直接反写修改画布！
+
+它带来的破局杠杆：
+✅ 告别手动量像素：设计 Token 与层级完全结构化直出
+✅ 双向打通：代码 Agent 与设计稿无缝协同，消除返工
+✅ 真正的超级个体：一个人就是一条完整的高精产品产线
+
+认知差就是赚钱效率差。官方指南已开源，别等别人产品上线了你还在搬砖。
+
+项目地址：https://github.com/figma/mcp-server-guide
+
+#AI编程 #独立开发 #Figma #一人公司 #MCP
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%AE%BE%E8%AE%A1%E5%88%B0%E4%BB%A3%E7%A0%81%E7%9A%84%E9%B8%BF%E6%B2%9F%E8%A2%AB%E5%AE%98%E6%96%B9%E5%B9%B2%E7%A2%8E%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%0AFigma%20%E5%AE%98%E6%96%B9%E6%8E%A8%E5%87%BA%20MCP%20Server%20%E6%8C%87%E5%8D%97%EF%BC%9A%0A%E2%9C%85%20AI%20%E7%9B%B4%E8%AF%BB%E5%8E%9F%E7%94%9F%E8%AE%BE%E8%AE%A1%E7%A8%BF%E4%B8%8E%20Token%0A%E2%9C%85%20%E6%99%BA%E8%83%BD%E4%BD%93%E5%8F%AF%E7%9B%B4%E6%8E%A5%E5%8F%8D%E5%86%99%E7%94%BB%E5%B8%83%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E7%94%9F%E6%88%90%E7%B2%BE%E5%87%86%E5%89%8D%E7%AB%AF%E4%BB%A3%E7%A0%81%EF%BC%8C%E6%8B%92%E7%BB%9D%20AI%20%E5%B9%BB%E8%A7%89%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E5%8D%81%E5%80%8D%E6%9D%A0%E6%9D%86%EF%BC%9Ahttps%3A//github.com/figma/mcp-server-guide)**
+
+---
+
+
+---
+
+---
+
 ## 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **158,923** (611 stars today)
 - **官方介绍**: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.

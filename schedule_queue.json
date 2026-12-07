@@ -1400,10 +1400,15 @@
         "heat_score": 29470000,
         "scheduled_time": "2026-12-06 21:00:00 PST",
         "iso_time": "2026-12-06T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "70,000 GitHub stars. 100% wiped clean today.\n\nThe holy grail of social media scraping just officially surrendered to platform compliance.\n\nMediaCrawler was the secret backend for hundreds of solopreneurs, automated media factories, and growth-hackers. One unified codebase scraping:\n- Xiaohongshu & Bilibili\n- TikTok & Douyin\n- Weibo & Kuaishou comments/posts\n\nBefore: Clone repo, run Playwright, harvest competitive intel in 10 mins.\nAfter: Facing private API moats, intense anti-scraping walls, and massive legal risks.\n\nThe lesson for builders? Scraping raw data without a moat is dead. Distribution and proprietary workflow integrations are the only defensible assets left.\n\nCheck out the final goodbye notice:\nhttps://github.com/NanmiCoder/MediaCrawler\n\n#OpenSource #DataEngineering #SaaS #GrowthHacking"
+        "content": "70,000 GitHub stars. 100% wiped clean today.\n\nThe holy grail of social media scraping just officially surrendered to platform compliance.\n\nMediaCrawler was the secret backend for hundreds of solopreneurs, automated media factories, and growth-hackers. One unified codebase scraping:\n- Xiaohongshu & Bilibili\n- TikTok & Douyin\n- Weibo & Kuaishou comments/posts\n\nBefore: Clone repo, run Playwright, harvest competitive intel in 10 mins.\nAfter: Facing private API moats, intense anti-scraping walls, and massive legal risks.\n\nThe lesson for builders? Scraping raw data without a moat is dead. Distribution and proprietary workflow integrations are the only defensible assets left.\n\nCheck out the final goodbye notice:\nhttps://github.com/NanmiCoder/MediaCrawler\n\n#OpenSource #DataEngineering #SaaS #GrowthHacking",
+        "thread_ids": [
+          "2129803167567368313"
+        ],
+        "tweet_url": "https://x.com/i/status/2129803167567368313",
+        "posted_at": "2026-12-07T05:00:21.569855+00:00"
       },
       {
         "repo": "FlashML-org/FreeVideo",
@@ -2758,8 +2763,8 @@
         "stars": 52386,
         "stars_today": "804 stars today",
         "heat_score": 80452386,
-        "scheduled_time": "2026-12-07 13:00:00 CST",
-        "iso_time": "2026-12-07T13:00:00+08:00",
+        "scheduled_time": "2026-12-07 17:00:00 CST",
+        "iso_time": "2026-12-07T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2770,7 +2775,9 @@
           "没有任何技术门槛！没有烦人的命令行，Windows、Mac、Linux全部提供一键安装程序。双击打开就能用，就像装微信一样简单，断网也能流畅运行。",
           "告别Token焦虑，把消费级电脑变成你的一人公司超级印钞机。零成本、绝对隐私的AI杠杆，建议立即去GitHub下载体验！\n\n#AI #开源项目 #独立开发 #搞钱"
         ],
-        "content": "认知差就是真金白银。普通人还在按月给各路AI工具交订阅费、提心吊胆怕源码泄露，顶级的单人团队早就把百亿大模型搬到底层本地跑了！\n\n刚刚爆火5.2万星的开源神器 Strata，彻底干碎了本地AI的配置门槛。\n\n普通人的傻做法：\n❌ 租昂贵的云端A100算力，月月被扣费\n❌ 折腾一整天CUDA驱动和Python报错，最后直接放弃\n❌ 核心业务数据和代码全送给第三方云厂商\n\n顶级高手的十倍杠杆：\n✅ 只要是消费级硬件全支持：苹果M芯片、英伟达、AMD甚至普通Intel核显全通吃\n✅ 告别终端黑屏敲代码，Win/Mac/Linux直接提供一键安装包\n✅ 纯离线运行：极速写代码、多模态图文解析、私有智能体，断网也能狂飙\n\n这就是一人公司的终极护城河——零Token成本、绝对数据隐私，榨干手头电脑的每一丝算力。\n\n开源地址：https://github.com/Niko1221/Strata\n\n#人工智能 #独立开发 #开源项目 #一人公司"
+        "content": "认知差就是真金白银。普通人还在按月给各路AI工具交订阅费、提心吊胆怕源码泄露，顶级的单人团队早就把百亿大模型搬到底层本地跑了！\n\n刚刚爆火5.2万星的开源神器 Strata，彻底干碎了本地AI的配置门槛。\n\n普通人的傻做法：\n❌ 租昂贵的云端A100算力，月月被扣费\n❌ 折腾一整天CUDA驱动和Python报错，最后直接放弃\n❌ 核心业务数据和代码全送给第三方云厂商\n\n顶级高手的十倍杠杆：\n✅ 只要是消费级硬件全支持：苹果M芯片、英伟达、AMD甚至普通Intel核显全通吃\n✅ 告别终端黑屏敲代码，Win/Mac/Linux直接提供一键安装包\n✅ 纯离线运行：极速写代码、多模态图文解析、私有智能体，断网也能狂飙\n\n这就是一人公司的终极护城河——零Token成本、绝对数据隐私，榨干手头电脑的每一丝算力。\n\n开源地址：https://github.com/Niko1221/Strata\n\n#人工智能 #独立开发 #开源项目 #一人公司",
+        "fail_count": 1,
+        "last_error_at": "2026-12-07T05:00:47.607021+00:00"
       },
       {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -2778,8 +2785,8 @@
         "stars": 158923,
         "stars_today": "611 stars today",
         "heat_score": 61258923,
-        "scheduled_time": "2026-12-07 17:00:00 CST",
-        "iso_time": "2026-12-07T17:00:00+08:00",
+        "scheduled_time": "2026-12-07 21:00:00 CST",
+        "iso_time": "2026-12-07T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2798,8 +2805,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-07 21:00:00 CST",
-        "iso_time": "2026-12-07T21:00:00+08:00",
+        "scheduled_time": "2026-12-08 09:00:00 CST",
+        "iso_time": "2026-12-08T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2820,8 +2827,8 @@
         "stars": 12233,
         "stars_today": "432 stars today",
         "heat_score": 43212233,
-        "scheduled_time": "2026-12-08 09:00:00 CST",
-        "iso_time": "2026-12-08T09:00:00+08:00",
+        "scheduled_time": "2026-12-08 13:00:00 CST",
+        "iso_time": "2026-12-08T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 446,
+    "backlog_count": 457,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1411,24 +1411,76 @@
         "posted_at": "2026-12-07T05:00:21.569855+00:00"
       },
       {
-        "repo": "FlashML-org/FreeVideo",
-        "url": "https://github.com/FlashML-org/FreeVideo",
-        "stars": 3936,
-        "stars_today": "293 stars today",
-        "heat_score": 29303936,
+        "repo": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "stars": 7778,
+        "stars_today": "2723 stars today",
+        "heat_score": 272307778,
         "scheduled_time": "2026-12-07 09:00:00 PST",
         "iso_time": "2026-12-07T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "We spent 2 years over-engineering multi-agent frameworks with fragile orchestration loops, vector DB hell, and unreadable JSON state.\n\nThen this repo drops and gains +2,700 stars in 24 hours.\n\nicm-architect replaces bloated orchestration code with pure folder hierarchy:\n\n❌ Old way: 5 agents, LangGraph spaghetti, blackbox hallucinations, zero human visibility\n✅ ICM way: Numbered folders carry the sequence. Hierarchy defines context scope. Plain Markdown carries state.\n\nOne agent (Claude Code, Cursor, Codex) reading the right markdown at the right second does the work of an entire bloated multi-agent team.\n\nTwo killer modes:\n↳ Build: Turns messy brain dumps into self-executing agent workspaces\n↳ Restructure: Audits any legacy repo/vault, maps dead files, refactors into an autonomous workspace\n\nThe solopreneur software factory just got 10x simpler.\n\n🔗 https://github.com/RinDig/icm-architect\n\n#AI #Coding #Solopreneur #OpenSource #DevTools"
+      },
+      {
+        "repo": "jesdga95/basalt",
+        "url": "https://github.com/jesdga95/basalt",
+        "stars": 3686,
+        "stars_today": "304 stars today",
+        "heat_score": 30403686,
+        "scheduled_time": "2026-12-07 13:00:00 PST",
+        "iso_time": "2026-12-07T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop paying insane cloud API tolls when next-gen hardware is right here.\n\nBasalt just quietly dropped and it's absolute alpha for local AI builders.\n\nIt's an ultra-fast local inference engine explicitly optimized for NVIDIA Blackwell (sm_120) & DGX Spark.\n\nBefore: Choking VRAM trying to run massive MoE models locally, praying you don't hit OOM.\nAfter: Offload excess MoE experts straight to system RAM and stream tokens like water.\n\nWhy this is a gamechanger for solo software factories:\n• Runs bleeding-edge models (DeepSeek-V4.1-Flash, Qwen4-35B, Gemma 4)\n• Native drop-in replacement for OpenAI & Anthropic API routes\n• Linux & Windows x64 support\n• Pure local sovereignty with zero cloud lock-in\n\nRun frontier intelligence on your own metal.\n\n🔗 https://github.com/jesdga95/basalt\n\n#AI #OpenSource #NVIDIA #Blackwell #MachineLearning #TechStack"
+      },
+      {
+        "repo": "FlashML-org/FreeVideo",
+        "url": "https://github.com/FlashML-org/FreeVideo",
+        "stars": 3936,
+        "stars_today": "293 stars today",
+        "heat_score": 29303936,
+        "scheduled_time": "2026-12-07 17:00:00 PST",
+        "iso_time": "2026-12-07T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "Stop paying $50/mo cloud rent just to generate AI videos.\n\nThe game just changed forever.\n\nFreeVideo dropped an open-source engine powered by Video DeltaNet (VDN) that runs MiniMax H3 locally on the hardware you already own.\n\nBefore:\n❌ Burn $1,000s on Runway/Luma subscriptions\n❌ Need $10k multi-A100 clusters for local inference\n❌ Cloud queues & rate limits killing your workflow\n\nNow:\n✅ Runs locally on 8GB VRAM + 16GB RAM\n✅ RTX 30 series & newer supported\n✅ Apple Silicon Macs supported in preview\n✅ Adaptive hardware acceleration out of the box\n✅ One-click standalone binaries (Win/Mac/Linux)\n\nThe era of solo software factories running local Hollywood-grade pipelines is here.\n\nCheck it out: https://github.com/FlashML-org/FreeVideo\n\n#AI #OpenSource #GenerativeAI #MachineLearning #TechLeverage"
+      },
+      {
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "stars": 139520,
+        "stars_today": "290 stars today",
+        "heat_score": 29139520,
+        "scheduled_time": "2026-12-07 21:00:00 PST",
+        "iso_time": "2026-12-07T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop building AI slop. Garry Tan just leaked the exact playbook that lets one founder ship like a 20-person engineering team.\n\nHe open-sourced gstack: 23 opinionated tools built right into Claude Code.\n\nBefore: You prompt AI, copy-paste broken hallucinations, miss production bugs, and burn 8 hours fixing edge cases.\n\nAfter gstack:\n• /office-hours: AI pushes back on your PRD before writing code\n• /review: Catches 78.9% of planted bugs vs 42.2% from vanilla Claude\n• QA Lead: Actually fires up a headless browser to test flows\n• Release Eng: Automates verified PRs with full evidence\n\n1 founder merged 197 PRs in 14 days without shipping trash.\n\nFree & MIT licensed: https://github.com/garrytan/gstack\n\n#AI #Claude #BuildInPublic #Solopreneur #SoftwareEngineering"
+      },
+      {
+        "repo": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "stars": 8403,
+        "stars_today": "291 stars today",
+        "heat_score": 29108403,
+        "scheduled_time": "2026-12-08 09:00:00 PST",
+        "iso_time": "2026-12-08T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Solo founders are quietly firing their $60k/yr SDRs.\n\nMeet Sellbird: an open-source outbound sales machine that runs directly on your existing Claude or ChatGPT plan.\n\nBefore:\n• $300/mo Apollo + $200/mo Lemlist\n• Hours digging up decision-makers\n• Generic AI spam with 1% reply rates\n\nWith Sellbird:\n✅ Finds qualified companies matching your ICP\n✅ Uncovers decision-makers & verifies real emails\n✅ Crafts deeply researched personal cold emails\n✅ Sends & negotiates replies on autopilot\n✅ Runs locally on your machine (100% data privacy)\n\nZero SaaS bloat. Complete developer leverage.\n\nCode is AGPL-3.0:\n👉 https://github.com/ethanplusai/sellbird\n\n#SaaS #Solopreneur #BuildInPublic #AI #OpenSource"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 473,
+    "backlog_count": 488,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2736,26 +2788,44 @@
         "posted_at": "2026-11-28T09:01:04.471425+00:00"
       },
       {
+        "repo": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "stars": 7778,
+        "stars_today": "2723 stars today",
+        "heat_score": 272307778,
+        "scheduled_time": "2026-12-07 21:00:00 CST",
+        "iso_time": "2026-12-07T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "普通开发者还在死磕复杂的Agent编排框架，顶级搞钱玩家已经用“文件夹”降维打击了！单日狂揽2700星的爆款神作 icm-architect，把文件夹直接变成Agent架构：\nhttps://github.com/RinDig/icm-architect 🧵",
+          "传统搞法写一堆复杂的多智能体编排代码，动不动死循环还吞上下文。ICM核心就三句话：序号文件夹控制执行顺序，层级深度隔离上下文，纯Markdown文件记录运行状态。人类打开目录一目了然，彻底告别黑盒。",
+          "单Agent胜过庞大框架！配合 Cursor、Claude Code、Copilot，智能体只需按需读写当前目录文件，就能轻松跑完复杂全流程。不用改一行底座代码，完全靠文件系统实现超强自主交付。",
+          "支持两大核心功能：\n1. 新建模式：直接把你的商业想法、业务脑暴一键拆解成自运行工作区；\n2. 重构模式：扫描你的老项目、旧笔记，自动剔除冗余死文件，重建成标准化可交付资产。",
+          "一人公司真正的10倍杠杆，不在于堆砌臃肿的AI库，而在于极简结构带来的绝对确定性。零门槛上手，建议立刻把自己的老项目重构一遍跑跑看！\n\n#AI应用 #独立开发 #开源项目"
+        ],
+        "content": "认知被彻底击碎！普通开发者还在死磕几百行LangChain、Agent编排代码，被幻觉和无限死循环搞到崩溃；而顶级的搞钱玩家已经开始用「文件夹」替代多智能体系统了。\n\n今天在GitHub单日狂揽2700星的开源神器：icm-architect。\n\n它背后的 ICM（可解释上下文方法论）极其粗暴：\n• 序号文件夹 = 决定执行顺序\n• 层级目录 = 限制上下文范围\n• Markdown = 存储系统状态\n\n不需要复杂编排，单智能体只需在对的节点读对的文档，就能吊打臃肿的Multi-Agent框架！\n\n两大变态能力：\n1️⃣ 一键构建：把你的复杂脑暴和业务流程，直接生成最小化自主工作流\n2️⃣ 自动重构：扫描你吃灰的垃圾代码库或笔记库，剔除死文件并重组成自运行Agent工作区\n\n兼容 Cursor、Claude Code、Copilot 等任意支持 SKILL.md 的工具。一人公司用它把交付效率拉爆！\n\n源码：https://github.com/RinDig/icm-architect\n\n#AI #独立开发 #一人公司 #开源 #GitHub"
+      },
+      {
         "repo": "VoltAgent/awesome-design-md",
         "url": "https://github.com/VoltAgent/awesome-design-md",
         "stars": 135217,
         "stars_today": "1600 stars today",
         "heat_score": 160135217,
-        "scheduled_time": "2026-12-07 09:00:00 CST",
-        "iso_time": "2026-12-07T09:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-08 09:00:00 CST",
+        "iso_time": "2026-12-08T09:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "认知差彻底拉开！为什么你用 Cursor 写的页面有一股廉价“AI味”，而别人一出手就像顶级大厂？因为他们往项目里扔了一份 DESIGN.md：https://github.com/VoltAgent/awesome-design-md 🧵",
-          "痛点太真实了：普通人写前端，让 AI 改个圆角改坏布局，调色更是灾难。每次新建页面风格都完全漂移，花在修 UI 上的时间比写核心业务逻辑还要多数倍。",
-          "而这个开源库收录了 130+ 头部科技品牌的设计规范。把纯文本 DESIGN.md 丢进仓库，对 AI 说一句“按这个风格写个后台”，瞬间产出 Linear、Vercel 级高质感界面。",
-          "它不是截图抄袭，而是深度提炼的 Design Token、排版逻辑和交互规范，专门喂给 Coding Agent 消化。不需要懂复杂设计工具，一秒拉齐大厂水准。",
-          "赶紧把这个仓库收藏起来，一人公司直接省掉雇佣高级 UI 设计师的成本，这就是超级个体的高效搞钱外挂！#独立开发 #AI编程 #Cursor"
+          "别再让AI写出满屏地摊货审美的界面了！今天爆火的开源神器 awesome-design-md 彻底解决了这个痛点：把顶级设计系统浓缩为一份纯文本，直接扔给编码Agent就能秒出神级UI。\n\n开源直达：https://github.com/VoltAgent/awesome-design-md 🧵",
+          "普通开发者最大的痛：给 Cursor 或 Claude 输一堆“要高级感、要极简风”，调了两个小时圆角和阴影，生成出来的依然是一股劣质玩具味，丑到自己都不想打开，转化率直接归零。",
+          "而顶尖团队只用一个机制：DESIGN.md。它深度拆解了上百个一流大厂的视觉基因，包含精准的调色板Token、间距阶梯、排版网格和组件规范，全是AI能严格理解的硬规则，从源头杀死审美漂移。",
+          "用法极度无脑：直接复制一份对应风格的 Markdown 文件到项目根目录，对 AI Agent 说一句“参考 DESIGN.md 帮我写新页面”，十秒钟就能生成 Linear、Stripe 级别的极简工业级界面。",
+          "在一人公司的时代，工具杠杆就是商业竞争力。告别手调UI的低效地狱，赶紧把仓库标星存好，下一套产品立刻用上！\n\n#独立开发 #前端技术 #Cursor #AI时代"
         ],
-        "content": "认知差正在拉大！为什么你用 Cursor / Claude 写的页面一股廉价“AI味”，而顶级超级个体的产品一上线就跟融了上千万美金一样高级？\n\n普通人做法：反复调试 CSS、和 AI 扯皮边框圆角、越调越丑。\n顶级搞钱者：直接往项目根目录丢一份 DESIGN.md，一句话让 AI 生成全套大厂设计语言。\n\n这就是今天GitHub狂涨千星的开源宝藏：awesome-design-md。\n\n它做了什么：\n✅ 深度拆解了 130+ 头部科技品牌的设计系统与Token规范\n✅ 纯文本 Markdown 结构，完全为 Coding Agent 量身定制\n✅ 告别视觉漂移，色彩、排版、阴影全链路对齐生产级美学\n\n零设计门槛，一人公司瞬间拥有顶级设计团队。这就是真正的十倍杠杆。\n\n🔗 https://github.com/VoltAgent/awesome-design-md\n\n#独立开发 #一人公司 #AI编程 #Cursor",
-        "fail_count": 3,
-        "last_error_at": "2026-12-07T01:00:48.562036+00:00"
+        "content": "一个人做独立开发，最致命的不是代码写不出，而是做出来的界面一股浓浓的“程序员山寨味”。\n\n普通人做法：反复写提示词让AI“弄高级点、调圆角、换阴影”，折腾三小时还是丑得劝退用户。\n\n高手的做法：直接去扒大厂设计基因，扔一个 Markdown 文件给 AI Agent。\n\nGitHub 今天爆火的 awesome-design-md 彻底击碎了这个认知差：\n它深度拆解了上百个顶级科技品牌的设计规范，提炼出即插即用的 `DESIGN.md`。\n\n它给AI投喂的不是模糊描述，而是底层规则：\n✅ 精准色彩梯度与Token定义\n✅ 严苛的字阶、间距与组件层级\n✅ 真实可落地的交互模式\n\n零门槛：只需复制一份文件扔进项目，对Cursor或Claude说“照这个规范做”。原本廉价的玩具界面，瞬间变成估值千万的工业级质感。\n\n单兵作战的时代，审美就是生产力，赶紧先收藏下来！\n\n开源地址：https://github.com/VoltAgent/awesome-design-md\n\n#独立开发 #AI出海 #程序员 #前端开发"
       },
       {
         "repo": "Niko1221/Strata",
@@ -2763,8 +2833,8 @@
         "stars": 52386,
         "stars_today": "804 stars today",
         "heat_score": 80452386,
-        "scheduled_time": "2026-12-07 21:00:00 CST",
-        "iso_time": "2026-12-07T21:00:00+08:00",
+        "scheduled_time": "2026-12-08 13:00:00 CST",
+        "iso_time": "2026-12-08T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2785,8 +2855,8 @@
         "stars": 158923,
         "stars_today": "611 stars today",
         "heat_score": 61258923,
-        "scheduled_time": "2026-12-08 09:00:00 CST",
-        "iso_time": "2026-12-08T09:00:00+08:00",
+        "scheduled_time": "2026-12-08 17:00:00 CST",
+        "iso_time": "2026-12-08T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2805,8 +2875,8 @@
         "stars": 197111,
         "stars_today": "434 stars today",
         "heat_score": 43597111,
-        "scheduled_time": "2026-12-08 13:00:00 CST",
-        "iso_time": "2026-12-08T13:00:00+08:00",
+        "scheduled_time": "2026-12-08 21:00:00 CST",
+        "iso_time": "2026-12-08T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2820,28 +2890,6 @@
         "content": "搞 AI 知识库和 RAG 最痛苦的是什么？不是选模型，而是清洗数据。\n\n普通人建企业私有库：天天肉身帮大模型洗数据，复制粘贴表格排版炸裂，PDF 换行全碎，Token 烧了一堆还净胡说八道。\n\n顶级高手的 10 倍杠杆：全交由自动化管道搞定。\n\n微软开源的 MarkItDown，彻底干掉了杂乱格式的壁垒。只需几行 Python，万物皆可转为最干净的 Markdown：\n\n• Office 全家桶：PDF、Word、Excel、PPT 格式结构全保留\n• 多媒体通吃：音频自动转录文本、图片提取描述、YouTube 链接秒变文档\n• 压缩包穿透：ZIP 文件自动展开深度遍历解析\n\n无需复杂的私有解析器，极度轻量，专为 LLM 数据喂养量身打造。\n\n一人公司要想放大算力杠杆，就别在脏活累活上耗费青春。工具一换，生产力直接指数级飞跃！\n\nGitHub: https://github.com/microsoft/markitdown\n\n#人工智能 #开源项目 #独立开发 #生产力工具",
         "fail_count": 1,
         "last_error_at": "2026-12-06T05:00:51.675377+00:00"
-      },
-      {
-        "repo": "XiaoYouChR/Ghost-Downloader-3",
-        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-        "stars": 12233,
-        "stars_today": "432 stars today",
-        "heat_score": 43212233,
-        "scheduled_time": "2026-12-08 17:00:00 CST",
-        "iso_time": "2026-12-08T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "你还在为下不动大文件、视频被限速、满屏垃圾弹窗交智商税？GitHub狂揽1.2万星的 Ghost Downloader 3 来了，彻底终结所有下载痛点。开源地址：https://github.com/XiaoYouChR/Ghost-Downloader-3 🧵",
-          "普通人的做法：给各种流氓网盘充会员，电脑装四五个随时失效的浏览器插件，甚至冒着电脑中毒的风险去网上找破解版。\n高手的做法：一套顶级开源引擎通杀全网，彻底榨干你的千兆带宽。",
-          "它能为你做什么？不仅通杀主流音视频抓取，还内置高并发多线程下载与智能网络分流。做AI训练集采集、海外高清素材搬运、短视频切片的一人公司，效率直接翻倍。",
-          "零技术门槛，开箱即用。界面干净无广告，拒绝任何后台挖矿与流氓劫持。完全开源透明，直接替代你电脑里所有的同类老旧工具。",
-          "认知的差距就在于：别人还在忍受限速和弹窗，你已经把生产力工具拉满了。赶紧收藏备用，把节省下来的时间专注搞钱。\n\n#开源项目 #生产力工具 #技术出海"
-        ],
-        "content": "你还在为下不动大文件、视频被限速、满屏弹窗广告交智商税？\n\n普通人的做法：充值各种限速网盘会员，装一堆随时报废的浏览器插件，甚至冒着中毒风险去用破解版IDM。\n高手的一人公司玩法：直接用开源全能神器——Ghost Downloader 3。GitHub刚狂揽1.2万星，真正称得上“下载器的集大成者”！\n\n为什么它能直接秒杀同类？\n1. 极速内核：全协议支持，多线程并发直接把你的千兆带宽跑满\n2. 智能网络：原生支持高质量代理与跨区路由，海外大素材轻松秒拉\n3. 极简开箱即用：零学习成本，界面清爽无任何流氓后台与广告\n4. 搞钱利器：做短视频切片、AI训练集爬取、海外素材搬运必备的工业级杠杆\n\n彻底告别工具焦虑，把省下的时间拿去搞钱。\n开源地址：https://github.com/XiaoYouChR/Ghost-Downloader-3\n\n#开源神器 #副业搞钱 #生产力工具 #GitHub精选",
-        "fail_count": 2,
-        "last_error_at": "2026-12-05T05:00:47.925837+00:00"
       }
     ]
   }

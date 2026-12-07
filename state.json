@@ -3674,8 +3674,113 @@
       "url": "https://github.com/figma/mcp-server-guide",
       "source": "Trending (All)",
       "posted": false
+    },
+    "satnaing/shadcn-admin": {
+      "date": "2026-12-07",
+      "stars": 17164,
+      "url": "https://github.com/satnaing/shadcn-admin",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "krillinai/OpenCreator": {
+      "date": "2026-12-07",
+      "stars": 14928,
+      "url": "https://github.com/krillinai/OpenCreator",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "CodebuffAI/freebuff": {
+      "date": "2026-12-07",
+      "stars": 14521,
+      "url": "https://github.com/CodebuffAI/freebuff",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "inventree/InvenTree": {
+      "date": "2026-12-07",
+      "stars": 8054,
+      "url": "https://github.com/inventree/InvenTree",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "ml-explore/mlx-lm": {
+      "date": "2026-12-07",
+      "stars": 7870,
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "RinDig/icm-architect": {
+      "date": "2026-12-07",
+      "stars": 7778,
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "larpcity/larp": {
+      "date": "2026-12-07",
+      "stars": 7180,
+      "url": "https://github.com/larpcity/larp",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "date": "2026-12-07",
+      "stars": 5172,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "nickrunning/wechat-selkies": {
+      "date": "2026-12-07",
+      "stars": 4958,
+      "url": "https://github.com/nickrunning/wechat-selkies",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "jesdga95/basalt": {
+      "date": "2026-12-07",
+      "stars": 3686,
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "openai/mcpfs": {
+      "date": "2026-12-07",
+      "stars": 2751,
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "okimesem1983/blender-ai-mcp-addon": {
+      "date": "2026-12-07",
+      "stars": 1581,
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "HKUDS/Game-Anything": {
+      "date": "2026-12-07",
+      "stars": 1393,
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Hao0321/Editkin": {
+      "date": "2026-12-07",
+      "stars": 1264,
+      "url": "https://github.com/Hao0321/Editkin",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "seeARMS/keystone": {
+      "date": "2026-12-07",
+      "stars": 1233,
+      "url": "https://github.com/seeARMS/keystone",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-06T08:37:40.155693"
+  "last_run": "2026-12-07T09:33:10.445271"
 }

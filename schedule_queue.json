@@ -2800,7 +2800,7 @@
         "heat_score": 272307778,
         "scheduled_time": "2026-12-08 17:00:00 CST",
         "iso_time": "2026-12-08T17:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2811,8 +2811,8 @@
           "一人公司真正的10倍杠杆，不在于堆砌臃肿的AI库，而在于极简结构带来的绝对确定性。零门槛上手，建议立刻把自己的老项目重构一遍跑跑看！\n\n#AI应用 #独立开发 #开源项目"
         ],
         "content": "认知被彻底击碎！普通开发者还在死磕几百行LangChain、Agent编排代码，被幻觉和无限死循环搞到崩溃；而顶级的搞钱玩家已经开始用「文件夹」替代多智能体系统了。\n\n今天在GitHub单日狂揽2700星的开源神器：icm-architect。\n\n它背后的 ICM（可解释上下文方法论）极其粗暴：\n• 序号文件夹 = 决定执行顺序\n• 层级目录 = 限制上下文范围\n• Markdown = 存储系统状态\n\n不需要复杂编排，单智能体只需在对的节点读对的文档，就能吊打臃肿的Multi-Agent框架！\n\n两大变态能力：\n1️⃣ 一键构建：把你的复杂脑暴和业务流程，直接生成最小化自主工作流\n2️⃣ 自动重构：扫描你吃灰的垃圾代码库或笔记库，剔除死文件并重组成自运行Agent工作区\n\n兼容 Cursor、Claude Code、Copilot 等任意支持 SKILL.md 的工具。一人公司用它把交付效率拉爆！\n\n源码：https://github.com/RinDig/icm-architect\n\n#AI #独立开发 #一人公司 #开源 #GitHub",
-        "fail_count": 2,
-        "last_error_at": "2026-12-08T05:00:47.690584+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-08T09:00:29.773022+00:00"
       },
       {
         "repo": "VoltAgent/awesome-design-md",

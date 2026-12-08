@@ -1454,10 +1454,15 @@
         "heat_score": 57632528,
         "scheduled_time": "2026-12-08 13:00:00 PST",
         "iso_time": "2026-12-08T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The holy grail of AI automation just dropped, and almost nobody realizes how big this is.\n\nMost devs waste weeks building fragile headless scrapers or begging SaaS platforms for API keys.\n\nThe real 10x move? Turn your already-logged-in Chrome browser into an instant CLI for AI agents.\n\nEnter OpenCLI (32k+ ⭐):\n\nBefore:\n❌ Broken scrapers, captchas, 2FA hell\n❌ Manually clicking dashboards like a digital factory worker\n❌ Trapped in browser tabs\n\nNow with OpenCLI:\n✅ Connect Claude Code, Cursor, or MCP directly to your active Chrome\n✅ 170+ pre-built site adapters out of the box\n✅ Let AI navigate, fill forms, extract data & trigger workflows silently\n\nThis is how solo founders operate like 50-person enterprise teams. Extreme leverage at zero marginal cost.\n\n🔗 https://github.com/jackwener/OpenCLI\n\n#AI #BuildInPublic #OpenSource #Claude #DeveloperTools"
+        "content": "The holy grail of AI automation just dropped, and almost nobody realizes how big this is.\n\nMost devs waste weeks building fragile headless scrapers or begging SaaS platforms for API keys.\n\nThe real 10x move? Turn your already-logged-in Chrome browser into an instant CLI for AI agents.\n\nEnter OpenCLI (32k+ ⭐):\n\nBefore:\n❌ Broken scrapers, captchas, 2FA hell\n❌ Manually clicking dashboards like a digital factory worker\n❌ Trapped in browser tabs\n\nNow with OpenCLI:\n✅ Connect Claude Code, Cursor, or MCP directly to your active Chrome\n✅ 170+ pre-built site adapters out of the box\n✅ Let AI navigate, fill forms, extract data & trigger workflows silently\n\nThis is how solo founders operate like 50-person enterprise teams. Extreme leverage at zero marginal cost.\n\n🔗 https://github.com/jackwener/OpenCLI\n\n#AI #BuildInPublic #OpenSource #Claude #DeveloperTools",
+        "thread_ids": [
+          "2130407128754167823"
+        ],
+        "tweet_url": "https://x.com/i/status/2130407128754167823",
+        "posted_at": "2026-12-08T21:00:17.190597+00:00"
       },
       {
         "repo": "jesdga95/basalt",

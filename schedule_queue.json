@@ -1436,10 +1436,15 @@
         "heat_score": 81018553,
         "scheduled_time": "2026-12-08 09:00:00 PST",
         "iso_time": "2026-12-08T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most AI agents are trapped in walled gardens.\n\nWant live X sentiment? $100/mo API.\nReddit data? Blocked.\nYouTube transcripts or Xiaohongshu insights? Good luck.\n\nEnter Agent Reach—the open-source superpower trending at 118k+ stars.\n\nBefore:\n❌ Burning $1,000s on platform API access\n❌ Hallucinating stale pre-trained answers\n❌ Scraping scripts constantly breaking\n\nAfter:\n✅ 1 CLI interface for all social platforms\n✅ Read/Search X, Reddit, YouTube, Bilibili, RED\n✅ $0 API fees, zero platform extortion\n\nGive your autonomous agents eyes to perceive the real world in real-time.\n\nPure extreme leverage for solo founders:\nhttps://github.com/Panniantong/Agent-Reach\n\n#AI #OpenSource #DevTools #Solopreneur #BuildInPublic"
+        "content": "Most AI agents are trapped in walled gardens.\n\nWant live X sentiment? $100/mo API.\nReddit data? Blocked.\nYouTube transcripts or Xiaohongshu insights? Good luck.\n\nEnter Agent Reach—the open-source superpower trending at 118k+ stars.\n\nBefore:\n❌ Burning $1,000s on platform API access\n❌ Hallucinating stale pre-trained answers\n❌ Scraping scripts constantly breaking\n\nAfter:\n✅ 1 CLI interface for all social platforms\n✅ Read/Search X, Reddit, YouTube, Bilibili, RED\n✅ $0 API fees, zero platform extortion\n\nGive your autonomous agents eyes to perceive the real world in real-time.\n\nPure extreme leverage for solo founders:\nhttps://github.com/Panniantong/Agent-Reach\n\n#AI #OpenSource #DevTools #Solopreneur #BuildInPublic",
+        "thread_ids": [
+          "2130346756806500727"
+        ],
+        "tweet_url": "https://x.com/i/status/2130346756806500727",
+        "posted_at": "2026-12-08T17:00:23.156641+00:00"
       },
       {
         "repo": "jackwener/OpenCLI",

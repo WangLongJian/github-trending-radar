@@ -3779,8 +3779,113 @@
       "url": "https://github.com/seeARMS/keystone",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "vinta/awesome-python": {
+      "date": "2026-12-08",
+      "stars": 338753,
+      "url": "https://github.com/vinta/awesome-python",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "Panniantong/Agent-Reach": {
+      "date": "2026-12-08",
+      "stars": 118553,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "ruvnet/ruflo": {
+      "date": "2026-12-08",
+      "stars": 83178,
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "elastic/elasticsearch": {
+      "date": "2026-12-08",
+      "stars": 79003,
+      "url": "https://github.com/elastic/elasticsearch",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "apache/superset": {
+      "date": "2026-12-08",
+      "stars": 75838,
+      "url": "https://github.com/apache/superset",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "virattt/ai-hedge-fund": {
+      "date": "2026-12-08",
+      "stars": 65044,
+      "url": "https://github.com/virattt/ai-hedge-fund",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "laurent22/joplin": {
+      "date": "2026-12-08",
+      "stars": 57521,
+      "url": "https://github.com/laurent22/joplin",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "prettier/prettier": {
+      "date": "2026-12-08",
+      "stars": 52533,
+      "url": "https://github.com/prettier/prettier",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "sickn33/agentic-awesome-skills": {
+      "date": "2026-12-08",
+      "stars": 51086,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "TanStack/query": {
+      "date": "2026-12-08",
+      "stars": 50885,
+      "url": "https://github.com/TanStack/query",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "mattermost/mattermost": {
+      "date": "2026-12-08",
+      "stars": 39827,
+      "url": "https://github.com/mattermost/mattermost",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "jackwener/OpenCLI": {
+      "date": "2026-12-08",
+      "stars": 32528,
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "helm/helm": {
+      "date": "2026-12-08",
+      "stars": 30647,
+      "url": "https://github.com/helm/helm",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "goharbor/harbor": {
+      "date": "2026-12-08",
+      "stars": 29890,
+      "url": "https://github.com/goharbor/harbor",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "yamadashy/repomix": {
+      "date": "2026-12-08",
+      "stars": 29731,
+      "url": "https://github.com/yamadashy/repomix",
+      "source": "Trending (TypeScript)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-07T09:33:10.445271"
+  "last_run": "2026-12-08T11:42:25.192870"
 }

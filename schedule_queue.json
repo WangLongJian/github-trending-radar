@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 471,
+    "backlog_count": 482,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1501,24 +1501,76 @@
         "posted_at": "2026-12-09T05:00:19.797717+00:00"
       },
       {
-        "repo": "FlashML-org/FreeVideo",
-        "url": "https://github.com/FlashML-org/FreeVideo",
-        "stars": 3936,
-        "stars_today": "293 stars today",
-        "heat_score": 29303936,
+        "repo": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "stars": 14027,
+        "stars_today": "1585 stars today",
+        "heat_score": 158514027,
         "scheduled_time": "2026-12-09 09:00:00 PST",
         "iso_time": "2026-12-09T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "You are wasting thousands of dollars renting cloud GPUs every month.\n\nThe biggest bottleneck in modern AI isn't model intelligence—it's VRAM poverty.\n\nEnter Magnitude (14k stars in days).\n\nInstead of crashing with \"CUDA Out of Memory\", it intelligently distributes model weights across your entire hardware stack:\n→ GPU VRAM (fast compute)\n→ System RAM (high-speed fallback)\n→ Fast NVMe SSD (dynamic streaming)\n\nBefore: Forced to pay $3/hr on RunPod or stuck with 8B toy models.\nAfter: Running 70B+ beasts on the MacBook or PC you already own.\n\nWorks with:\n✅ Apple Silicon (M1/M2/M3/M4)\n✅ NVIDIA RTX & AMD Radeon\n✅ Pure CPU setups\n\nAbsolute game-changer for solo founders building local agent swarms without burning runway.\n\n🔗 https://github.com/magnitudedev/magnitude\n\n#AI #OpenSource #DevTools #MachineLearning #BuildInPublic"
+      },
+      {
+        "repo": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "stars": 66952,
+        "stars_today": "1563 stars today",
+        "heat_score": 156366952,
+        "scheduled_time": "2026-12-09 13:00:00 PST",
+        "iso_time": "2026-12-09T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The brutal truth about 99% of AI agents right now:\n\nThey have goldfish memory. Every single run starts from zero. You're basically burning API credits retraining the exact same context over and over again.\n\nEnter Hindsight. It just went viral (+1.5k stars in 24h) for a reason: it gives autonomous agents memory that actually learns over time.\n\nBefore:\n❌ Bloated prompt dumps\n❌ Hallucinating repeated mistakes\n❌ Brittle vector search that misses context\n\nAfter Hindsight:\n✅ Continuous self-updating memory\n✅ Autonomous reflection on past runs\n✅ Drops straight into Python & Node pipelines\n✅ Slashes token costs by 10x\n\nIf you're building solo software factories or agent swarms, this is your unfair leverage for 2025.\n\nOpen-source on GitHub:\nhttps://github.com/hindsightai/hindsight\n\n#AI #OpenSource #SoftwareEngineering #Solopreneur"
+      },
+      {
+        "repo": "monid-ai/monid",
+        "url": "https://github.com/monid-ai/monid",
+        "stars": 6818,
+        "stars_today": "437 stars today",
+        "heat_score": 43706818,
+        "scheduled_time": "2026-12-09 17:00:00 PST",
+        "iso_time": "2026-12-09T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "OpenRouter solved LLM routing.\nMonid just solved the AI Agent tool stack.\n\nOld way to build autonomous agents:\n❌ Manage 40+ different API subscriptions\n❌ Write endless glue code for tool calling\n❌ Fix breaking schemas every single week\n\nNew way with Monid (just dropped):\n✅ 1 unified Base URL\n✅ 1 universal API key\n✅ Instant access to 2,000+ tools across 72+ providers\n\nWeb scraping, company enrichment, market data, image & voice generation—routed through a single declarative layer.\n\nIf you're building agents, fetching `SKILL.md` gives your bot instant superpowers without rewiring your backend.\n\nThis is peak software factory leverage. Don't build glue code in 2025.\n\nRepo: https://github.com/monid-ai/monid\n\n#AIAgents #OpenSource #DevTools #BuildInPublic"
+      },
+      {
+        "repo": "FlashML-org/FreeVideo",
+        "url": "https://github.com/FlashML-org/FreeVideo",
+        "stars": 3936,
+        "stars_today": "293 stars today",
+        "heat_score": 29303936,
+        "scheduled_time": "2026-12-09 21:00:00 PST",
+        "iso_time": "2026-12-09T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "Stop paying $50/mo cloud rent just to generate AI videos.\n\nThe game just changed forever.\n\nFreeVideo dropped an open-source engine powered by Video DeltaNet (VDN) that runs MiniMax H3 locally on the hardware you already own.\n\nBefore:\n❌ Burn $1,000s on Runway/Luma subscriptions\n❌ Need $10k multi-A100 clusters for local inference\n❌ Cloud queues & rate limits killing your workflow\n\nNow:\n✅ Runs locally on 8GB VRAM + 16GB RAM\n✅ RTX 30 series & newer supported\n✅ Apple Silicon Macs supported in preview\n✅ Adaptive hardware acceleration out of the box\n✅ One-click standalone binaries (Win/Mac/Linux)\n\nThe era of solo software factories running local Hollywood-grade pipelines is here.\n\nCheck it out: https://github.com/FlashML-org/FreeVideo\n\n#AI #OpenSource #GenerativeAI #MachineLearning #TechLeverage"
+      },
+      {
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "stars": 139520,
+        "stars_today": "290 stars today",
+        "heat_score": 29139520,
+        "scheduled_time": "2026-12-10 09:00:00 PST",
+        "iso_time": "2026-12-10T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop letting AI write unverified slop into production.\n\nGarry Tan (President & CEO of Y Combinator) just dropped his exact daily Claude Code workflow, and it’s pure leverage.\n\nMeet gstack: 23 opinionated tools that turn one solo founder into a full-blown engineering org inside your CLI.\n\nBefore:\n❌ Blindly merging hallucinated code\n❌ Breaking prod on edge cases\n❌ Hours wasted writing PR notes & manual testing\n\nAfter with gstack:\n✅ /office-hours: AI partner tears down your idea before writing 1 line\n✅ Automated code review catches 78.9% of planted bugs (vs 42% raw LLM)\n✅ Headless browser QA tests live before commit\n✅ /gstack-ship: instant tested, self-evidenced PRs\n\nOne builder merged 197 PRs in 14 days with this.\n\n100% Free & MIT-licensed. The bar for solopreneurs just moved 10x.\n\n🔗 https://github.com/garrytan/gstack\n\n#AI #Coding #Solopreneur #YCombinator"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 503,
+    "backlog_count": 518,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2831,21 +2883,19 @@
         "stars": 7778,
         "stars_today": "2723 stars today",
         "heat_score": 272307778,
-        "scheduled_time": "2026-12-09 13:00:00 CST",
-        "iso_time": "2026-12-09T13:00:00+08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-09 21:00:00 CST",
+        "iso_time": "2026-12-09T21:00:00+08:00",
+        "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "普通开发者还在写几千行代码死磕多智能体编排，顶级极客已经直接用「文件夹」当架构了！单日暴涨2700星的开源神器，带你用最简单的结构吃透AI十倍杠杆：https://github.com/RinDig/icm-architect 🧵",
-          "你做AI Agent最痛苦的是什么？框架层层封装、状态藏在黑盒JSON里、动不动死循环幻觉。传统做法是堆更复杂的代码去修代码，结果越改越崩，彻底沦为技术债务的奴隶。",
-          "icm-architect 换了降维打法：编号文件夹代表执行时序，目录层级代表上下文隔离，普通Markdown负责存状态。一个Agent读对文件夹，直接干翻臃肿的Multi-Agent编排系统！",
-          "不需要学新框架！它基于开放Agent Skills标准，原生兼容Cursor、Claude Code与Gemini CLI。既能一键将模糊想法生成轻量工作区，也能重构杂乱老项目，小白也能秒上手。",
-          "信息差就是利润，认知维度决定了你的单位生产力。一人公司不需要庞大架构，极简才是终极杀器。现在就去GitHub星标备用，开启你的自动化杠杆！\n\n#独立开发 #AI工具 #开源项目"
+          "干掉所有臃肿的 Multi-Agent 编排框架，只需退回最朴素的文件系统。\n\n今天狂砍 2700+ 星的 icm-architect 直接击穿认知差：把文件夹结构变成 Agent 架构，单人跑通超级工作流！\n\n开源地址：https://github.com/RinDig/icm-architect 🧵",
+          "普通人写 AI 应用还在堆几万行 LangChain/CrewAI 胶水代码，不仅调试像开盲盒，还疯狂消耗无意义的 Token。\n\n而高手发现：编号文件夹天然搞定执行先后顺序，目录层级天然隔绝上下文作用域。根本不需要复杂编排层！",
+          "icm-architect 核心提供两大能力：\n\n1. 一键将任何复杂业务与流程重构成 ICM 极简工作区；\n2. 自动诊断清洗老旧代码库，把混乱资产分类为标准化文件系统，让 Agent 随时调阅执行。",
+          "门槛为零！它遵循开放的 Agent Skills 标准，不需要部署复杂后端。\n\n只要你的开发工具支持读取 SKILL.md（比如 Claude Code、Cursor、Copilot、Gemini CLI），甩给它就能原地起飞。",
+          "一人公司的终极护城河就是极致的结构化杠杆，少写胶水代码，多做高价值交付！\n\n立即去 GitHub 给项目点个 Star 体验降维打击：\nhttps://github.com/RinDig/icm-architect\n\n#AI工具 #独立开发 #GitHub #一人公司"
         ],
-        "content": "普通开发者还在写几千行臃肿的编排代码，顶级的独立开发者已经直接拿「文件夹」当多智能体架构了！\n\nGitHub 单日狂揽 2700+ 星的 icm-architect 彻底击碎了认知差。\n\n你做 AI 应用最痛苦的是什么？框架层层封装、状态全在黑盒里、动不动死循环幻觉。而 ICM（可解释上下文方法论）换了个降维思路：\n- 编号文件夹 = 执行先后时序\n- 层级结构 = 上下文作用域隔离\n- 纯 Markdown = 透明持久化状态机\n\n一个普通 Agent 读取对的文件夹，直接干翻复杂的 Multi-Agent 系统！人类点开文件夹一眼看懂进度，再无黑盒。\n\n更狠的是它完全遵循开放 Agent Skills 规范，零迁移成本：\n• 原生适配 Cursor、Claude Code、Gemini CLI\n• 一键把任何业务重构为超轻量智能体工作流\n• 自动审计旧代码库，剔除死代码\n\n认知一变，算力和成本直接省下 90%。做一人公司的朋友，赶紧吃下这波底层认知红利！\n\n项目：https://github.com/RinDig/icm-architect\n\n#独立开发 #AI工具 #一人公司 #开源项目",
-        "fail_count": 3,
-        "last_error_at": "2026-12-09T05:00:46.016564+00:00"
+        "content": "干掉所有臃肿的 Multi-Agent 编排框架，只需退回最纯粹的文件系统。\n\n今天狂砍 2700+ 星的 icm-architect 彻底击碎了行业认知：普通开发者还在死磕几万行 CrewAI/LangChain 胶水代码，顶级的单人军团已经把「文件夹」当成了 Agent 架构！\n\n这就是 ICM（可解释上下文方法论）：\n❌ 普通人：造轮子维护消息总线、复杂的上下文注入、抓瞎的调试黑盒。\n⚡️ 降维打击：\n1️⃣ 编号目录（01_调研、02_生成）天然搞定执行时序\n2️⃣ 文件夹层级天然锁定上下文作用域，彻底告别 Token 污染\n3️⃣ 纯 Markdown 文件承载运行状态，人肉随时点开审查\n\n不需要魔改任何底层，只要遵循开源的 Agent Skills 规范，Claude Code、Cursor、Copilot 扔进去就能跑。单模型+好结构，直接秒杀一堆伪多智能体！\n\n一人公司的终极形态就是自动化工作区。\n\n🔗 https://github.com/RinDig/icm-architect\n\n#AI搞钱 #独立开发 #一人公司 #GitHub #开源"
       },
       {
         "repo": "VoltAgent/awesome-design-md",
@@ -2853,8 +2903,8 @@
         "stars": 135217,
         "stars_today": "1600 stars today",
         "heat_score": 160135217,
-        "scheduled_time": "2026-12-09 21:00:00 CST",
-        "iso_time": "2026-12-09T21:00:00+08:00",
+        "scheduled_time": "2026-12-10 09:00:00 CST",
+        "iso_time": "2026-12-10T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2870,13 +2920,53 @@
         "last_error_at": "2026-12-09T09:00:29.963104+00:00"
       },
       {
+        "repo": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "stars": 14027,
+        "stars_today": "1585 stars today",
+        "heat_score": 158514027,
+        "scheduled_time": "2026-12-10 13:00:00 CST",
+        "iso_time": "2026-12-10T13:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "99% 做 AI 搞钱的人，利润都被云端算力吃光了。开源神器 Magnitude 狂砍 1.4 万星，彻底打破算力壁垒：让普通 Mac 和破电脑也能跑起顶级大模型！\n\nhttps://github.com/magnitudedev/magnitude 🧵",
+          "痛点太真实了：本地跑大模型一报显存不足，大家就傻傻花钱去租云算力，每月账单几千块。其实不是你电脑不行，是传统架构只认 GPU 显存，把几十 G 的系统内存和极速 SSD 全浪费了。",
+          "Magnitude 的核心绝招：智能多级调度。它把模型参数动态拆解，优先塞满 GPU，超出的无缝分流到 RAM，再不够就流式读写 SSD。彻底告别内存溢出，直接把现有设备性能榨干到极致。",
+          "门槛几乎是零：不需要万元工作站！不管是苹果 M 系列芯片、英伟达显卡、AMD 还是纯 CPU 笔记本，装上就能用。一人公司和独立开发者不用掏一分钱硬件更新费，就能私有化跑大模型。",
+          "想做 AI 应用、跑本地智能体却被硬件卡脖子的朋友，立刻去 Github 给它点个 Star 下载体验。把算力成本打下来，才是真正的净利润！\n\n#AI搞钱 #独立开发 #开源项目 #Mac技巧"
+        ],
+        "content": "99% 做独立开发和 AI 搞钱的人，死因只有一个：云端算力账单把利润全吃光了。\n\n只要在本地跑大模型，弹出 \"CUDA Out of Memory\" 就能让你破防。大家总以为跑顶尖开源模型必须配几万块的专业工作站。\n\n最近狂飙 14,000 星的开源神器 Magnitude，直接掀了这块桌子！\n\n普通做法：显存不够就上云租机器，每小时花真金白银当韭菜。\n高手做法：用 Magnitude 把模型切片，直接打通 GPU 显存 + 电脑 RAM + 固态 SSD 缓存三层架构！\n\n为什么说是顶级降本杠杆：\n✅ 榨干现有硬件：手里的日常 MacBook、家用台式机直接变身本地 AI 工作站\n✅ 全平台通吃：支持 Apple Silicon、NVIDIA、AMD，甚至连纯 CPU 都能硬扛\n✅ 零数据泄漏：所有敏感业务、私有知识库全部本地跑，隐私与安全性拉满\n\n一人公司最需要的就是这种极限杠杆。硬件成本降为 0，才叫真正的净利润。\n\n🔗 源码见评论区/原链接：https://github.com/magnitudedev/magnitude\n\n#开源项目 #独立开发 #AI搞钱 #本地大模型 #程序员副业"
+      },
+      {
+        "repo": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "stars": 66952,
+        "stars_today": "1563 stars today",
+        "heat_score": 156366952,
+        "scheduled_time": "2026-12-10 17:00:00 CST",
+        "iso_time": "2026-12-10T17:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "为什么你做的 AI Agent 像个金鱼脑每次都在犯蠢，而顶级高手的 Agent 却越用越聪明？开源项目 Hindsight 正在颠覆 Agent 记忆架构，单日狂揽 1500 星！\nhttps://github.com/hindsightai/hindsight 🧵",
+          "痛点太真实了：普通人做智能体，每次都在硬塞几十万字 Prompt。不仅 API 账单直接爆表，模型还经常顾头不顾尾、重复犯同样的逻辑错误。这种低效搞法该结束了。",
+          "Hindsight 的解法是“能自我进化的经验层”。Agent 跑完任务会自动反思复盘，把教训沉淀为长期记忆。下次遇到类似问题，自动调用历史经验，直接规避错误。",
+          "极低的使用门槛！完全开源（MIT），提供标准的 Python 与 Node 客户端，几行代码就能接入你现有的工作流。一人公司直接省下大几千的开发成本与 Token 浪费。",
+          "2025 年最大的技术杠杆，就是拥有会自我成长的数字员工。赶紧去 GitHub 标星收藏，抢先打破信息差！\n\n#人工智能 #开源项目 #独立开发"
+        ],
+        "content": "认知差往往就差在这一个工具上：为什么你做的 AI Agent 像个金鱼脑，每次调用都在重复犯蠢，而顶级极客的 Agent 却越用越聪明、还能自我进化？\n\n普通人的做法：每次对话疯狂塞历史记录、硬塞超长 Prompt，不仅费 Token、速度奇慢，还经常幻觉。\n\n顶级的十倍杠杆：直接外挂自学习记忆层！\n\n今天狂揽 1500+ Star 的开源神器 Hindsight，直接颠覆了传统 Agent 的死板逻辑：\n\n• 真正的自我进化：自动复盘每次任务的失败原因并固化记忆\n• 告别无效 RAG：只保留高信噪比经验，告别几十万 Token 刷屏\n• 开箱即用：Python/Node 几行代码直接集成，完全开源免费\n\n一人公司不需要招十个人，你需要的是能自我沉淀经验的数字员工。彻底终结低级 AI 烂活！\n\n源码直达：https://github.com/hindsightai/hindsight\n\n#独立开发 #人工智能 #AI降本增效 #Github开源"
+      },
+      {
         "repo": "Panniantong/Agent-Reach",
         "url": "https://github.com/Panniantong/Agent-Reach",
         "stars": 118553,
         "stars_today": "809 stars today",
         "heat_score": 81018553,
-        "scheduled_time": "2026-12-10 09:00:00 CST",
-        "iso_time": "2026-12-10T09:00:00+08:00",
+        "scheduled_time": "2026-12-10 21:00:00 CST",
+        "iso_time": "2026-12-10T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2888,48 +2978,6 @@
           "认知差被抹平的时候，拼的就是执行速度。别再手动搜素材了，赶紧去部署给自己的AI提效吧！\n\n#AI应用 #独立开发 #出海搞钱 #开源"
         ],
         "content": "绝大多数人的AI Agent，其实都是瞎子。\n\n想让Agent做全网情报监控？推特API每月大几百刀，小红书抓取分分钟封IP，Reddit直接关门收保护费。普通开发者连第一步都迈不出去。\n\n直到这个在GitHub狂揽11万星的开源神器杀疯了：Agent-Reach！\n\n它直接打破各大平台的信息高墙：\n\n🔹 一个统一 CLI，零 API 费用\n🔹 轻松让 Agent 读取并检索 X (Twitter)、Reddit、YouTube\n🔹 甚至能直接看懂小红书、B站\n🔹 无论搞跨境选品、舆情监控、还是一人公司自动化矩阵，全盘通吃\n\n无需昂贵订阅，只要 Python 3.10+，一行命令给你的 AI 接上全网视网膜。\n\n技术壁垒一旦被抹平，剩下的全是信息差的红利。\n\n开源地址：https://github.com/Panniantong/Agent-Reach\n\n#AI应用 #出海搞钱 #独立开发 #Agent #开源神器"
-      },
-      {
-        "repo": "Niko1221/Strata",
-        "url": "https://github.com/Niko1221/Strata",
-        "stars": 52386,
-        "stars_today": "804 stars today",
-        "heat_score": 80452386,
-        "scheduled_time": "2026-12-10 13:00:00 CST",
-        "iso_time": "2026-12-10T13:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "普通人还在按月交AI订阅费，顶级极客早把大模型搬到个人电脑白嫖了！Strata让你在普通家用电脑一键离线跑超大模型，彻底砸烂算力门槛。GitHub爆砍5.2万星：https://github.com/Niko1221/Strata 🧵",
-          "痛点太真实了：以前想在本地跑大模型，不是被CUDA版本搞崩，就是卡在各种环境报错里；退一步去买云端API，每月账单几百刀，还随时面临公司代码泄露的风险。",
-          "Strata彻底干碎了硬件壁垒。不管是苹果M芯片、英伟达独显，还是普通AMD、Intel笔记本，它底层全部原生加速。聊天、写代码、多模态看图，通通纯本地搞定，速度飞快。",
-          "没有任何技术门槛！没有烦人的命令行，Windows、Mac、Linux全部提供一键安装程序。双击打开就能用，就像装微信一样简单，断网也能流畅运行。",
-          "告别Token焦虑，把消费级电脑变成你的一人公司超级印钞机。零成本、绝对隐私的AI杠杆，建议立即去GitHub下载体验！\n\n#AI #开源项目 #独立开发 #搞钱"
-        ],
-        "content": "认知差就是真金白银。普通人还在按月给各路AI工具交订阅费、提心吊胆怕源码泄露，顶级的单人团队早就把百亿大模型搬到底层本地跑了！\n\n刚刚爆火5.2万星的开源神器 Strata，彻底干碎了本地AI的配置门槛。\n\n普通人的傻做法：\n❌ 租昂贵的云端A100算力，月月被扣费\n❌ 折腾一整天CUDA驱动和Python报错，最后直接放弃\n❌ 核心业务数据和代码全送给第三方云厂商\n\n顶级高手的十倍杠杆：\n✅ 只要是消费级硬件全支持：苹果M芯片、英伟达、AMD甚至普通Intel核显全通吃\n✅ 告别终端黑屏敲代码，Win/Mac/Linux直接提供一键安装包\n✅ 纯离线运行：极速写代码、多模态图文解析、私有智能体，断网也能狂飙\n\n这就是一人公司的终极护城河——零Token成本、绝对数据隐私，榨干手头电脑的每一丝算力。\n\n开源地址：https://github.com/Niko1221/Strata\n\n#人工智能 #独立开发 #开源项目 #一人公司",
-        "fail_count": 2,
-        "last_error_at": "2026-12-07T09:00:28.108797+00:00"
-      },
-      {
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "stars": 158923,
-        "stars_today": "611 stars today",
-        "heat_score": 61258923,
-        "scheduled_time": "2026-12-10 17:00:00 CST",
-        "iso_time": "2026-12-10T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "很多兄弟用AI写出了功能，却死在“产品太像山寨玩具”。\n\nGitHub狂揽15万星的 UI UX Pro Max，专门给大模型注入顶级设计师灵魂，彻底解决AI烂UI：\nhttps://github.com/nextlevelbuilder/ui-ux-pro-max-skill 🧵",
-          "普通人的傻做法：为了调个好看的界面，硬啃Figma调间距，折腾三天憋出一个四不像；或者花大几千找外包，沟通心力交瘁。\n\n顶级的十倍杠杆：直接在Prompt层注入专业设计知识库，让AI天生懂排版与层级。",
-          "UI UX Pro Max 到底有多狠？\n\n它封装了专业UI/UX设计智能，覆盖主流端规范。\n从配色方案、间距排版到交互心智，彻底消灭“AI塑料风”，生成媲美Linear和Apple质感的原生体验。",
-          "零设计门槛，即插即用。\n\n你不需要懂色彩心理学，只要把它作为Skill挂载到你的AI编程环境，它就会自动在生成代码时补齐设计细节，让功能交付直接变成商业级产品。",
-          "审美直接决定产品的定价权。\n一人公司的核心竞争力，就是用最强开源工具把自己武装到牙齿。\n\n赶紧把这个神器加入你的工作流，少走半年弯路！\n\n#独立开发 #一人公司 #UI设计 #开源工具"
-        ],
-        "content": "很多兄弟靠AI写出代码，却死在“看起来太像山寨玩具”上。\n\n普通做法：花几千块请外包UI，或者自己硬啃Figma调间距，折腾三天才憋出一个四不像的首页。\n顶级杠杆：直接给AI套上顶级设计脑子！\n\n这个在GitHub狂轰158,000+星的项目 UI UX Pro Max，就是为解决“AI生成界面丑出天际”而生的设计智能外挂：\n\n🔥 为什么它能击碎认知差？\n- 深度解构高转化UI/UX心智，告别烂大街的紫色渐变塑料感\n- 多平台跨端自动适配，响应式、动效、层级逻辑一次给足\n- 无需任何设计功底，把自然语言需求瞬间转化为顶级设计规范\n\n一人公司不是单打独斗，而是用最强工具组建你的虚拟军团。审美决定定价权，抓紧把它装进你的开发流！\n\n🔗 项目直达：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#独立开发 #一人公司 #UI设计 #出海搞钱 #程序员杠杆"
       }
     ]
   }

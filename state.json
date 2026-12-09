@@ -3884,8 +3884,113 @@
       "url": "https://github.com/yamadashy/repomix",
       "source": "Trending (TypeScript)",
       "posted": false
+    },
+    "hindsightai/hindsight": {
+      "date": "2026-12-09",
+      "stars": 66952,
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "makeplane/plane": {
+      "date": "2026-12-09",
+      "stars": 64005,
+      "url": "https://github.com/makeplane/plane",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "rancher/rancher": {
+      "date": "2026-12-09",
+      "stars": 26299,
+      "url": "https://github.com/rancher/rancher",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "monkeytypegame/monkeytype": {
+      "date": "2026-12-09",
+      "stars": 21153,
+      "url": "https://github.com/monkeytypegame/monkeytype",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "langbot-app/LangBot": {
+      "date": "2026-12-09",
+      "stars": 20286,
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "ahmedkhaleel2004/gitdiagram": {
+      "date": "2026-12-09",
+      "stars": 19482,
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "cactus-compute/cactus": {
+      "date": "2026-12-09",
+      "stars": 15308,
+      "url": "https://github.com/cactus-compute/cactus",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "magnitudedev/magnitude": {
+      "date": "2026-12-09",
+      "stars": 14027,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "genspark-ai/genoffice": {
+      "date": "2026-12-09",
+      "stars": 13717,
+      "url": "https://github.com/genspark-ai/genoffice",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "CursorTouch/Windows-MCP": {
+      "date": "2026-12-09",
+      "stars": 12651,
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "XiaomingX/ai-money-maker-handbook": {
+      "date": "2026-12-09",
+      "stars": 9328,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "monid-ai/monid": {
+      "date": "2026-12-09",
+      "stars": 6818,
+      "url": "https://github.com/monid-ai/monid",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "AienTech/dossier": {
+      "date": "2026-12-09",
+      "stars": 5694,
+      "url": "https://github.com/AienTech/dossier",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "BytePioneer-AI/codex-host": {
+      "date": "2026-12-09",
+      "stars": 3900,
+      "url": "https://github.com/BytePioneer-AI/codex-host",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "RitOnchain/awesome-claude-trading": {
+      "date": "2026-12-09",
+      "stars": 2452,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-08T11:42:25.192870"
+  "last_run": "2026-12-09T12:25:46.372995"
 }

@@ -1472,10 +1472,15 @@
         "heat_score": 30403686,
         "scheduled_time": "2026-12-08 17:00:00 PST",
         "iso_time": "2026-12-08T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop paying insane cloud API tolls when next-gen hardware is right here.\n\nBasalt just quietly dropped and it's absolute alpha for local AI builders.\n\nIt's an ultra-fast local inference engine explicitly optimized for NVIDIA Blackwell (sm_120) & DGX Spark.\n\nBefore: Choking VRAM trying to run massive MoE models locally, praying you don't hit OOM.\nAfter: Offload excess MoE experts straight to system RAM and stream tokens like water.\n\nWhy this is a gamechanger for solo software factories:\n• Runs bleeding-edge models (DeepSeek-V4.1-Flash, Qwen4-35B, Gemma 4)\n• Native drop-in replacement for OpenAI & Anthropic API routes\n• Linux & Windows x64 support\n• Pure local sovereignty with zero cloud lock-in\n\nRun frontier intelligence on your own metal.\n\n🔗 https://github.com/jesdga95/basalt\n\n#AI #OpenSource #NVIDIA #Blackwell #MachineLearning #TechStack"
+        "content": "Stop paying insane cloud API tolls when next-gen hardware is right here.\n\nBasalt just quietly dropped and it's absolute alpha for local AI builders.\n\nIt's an ultra-fast local inference engine explicitly optimized for NVIDIA Blackwell (sm_120) & DGX Spark.\n\nBefore: Choking VRAM trying to run massive MoE models locally, praying you don't hit OOM.\nAfter: Offload excess MoE experts straight to system RAM and stream tokens like water.\n\nWhy this is a gamechanger for solo software factories:\n• Runs bleeding-edge models (DeepSeek-V4.1-Flash, Qwen4-35B, Gemma 4)\n• Native drop-in replacement for OpenAI & Anthropic API routes\n• Linux & Windows x64 support\n• Pure local sovereignty with zero cloud lock-in\n\nRun frontier intelligence on your own metal.\n\n🔗 https://github.com/jesdga95/basalt\n\n#AI #OpenSource #NVIDIA #Blackwell #MachineLearning #TechStack",
+        "thread_ids": [
+          "2130467521308623229"
+        ],
+        "tweet_url": "https://x.com/i/status/2130467521308623229",
+        "posted_at": "2026-12-09T01:00:15.922770+00:00"
       },
       {
         "repo": "vinta/awesome-python",
@@ -2821,8 +2826,8 @@
         "stars": 7778,
         "stars_today": "2723 stars today",
         "heat_score": 272307778,
-        "scheduled_time": "2026-12-09 09:00:00 CST",
-        "iso_time": "2026-12-09T09:00:00+08:00",
+        "scheduled_time": "2026-12-09 13:00:00 CST",
+        "iso_time": "2026-12-09T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2834,8 +2839,8 @@
           "信息差就是利润，认知维度决定了你的单位生产力。一人公司不需要庞大架构，极简才是终极杀器。现在就去GitHub星标备用，开启你的自动化杠杆！\n\n#独立开发 #AI工具 #开源项目"
         ],
         "content": "普通开发者还在写几千行臃肿的编排代码，顶级的独立开发者已经直接拿「文件夹」当多智能体架构了！\n\nGitHub 单日狂揽 2700+ 星的 icm-architect 彻底击碎了认知差。\n\n你做 AI 应用最痛苦的是什么？框架层层封装、状态全在黑盒里、动不动死循环幻觉。而 ICM（可解释上下文方法论）换了个降维思路：\n- 编号文件夹 = 执行先后时序\n- 层级结构 = 上下文作用域隔离\n- 纯 Markdown = 透明持久化状态机\n\n一个普通 Agent 读取对的文件夹，直接干翻复杂的 Multi-Agent 系统！人类点开文件夹一眼看懂进度，再无黑盒。\n\n更狠的是它完全遵循开放 Agent Skills 规范，零迁移成本：\n• 原生适配 Cursor、Claude Code、Gemini CLI\n• 一键把任何业务重构为超轻量智能体工作流\n• 自动审计旧代码库，剔除死代码\n\n认知一变，算力和成本直接省下 90%。做一人公司的朋友，赶紧吃下这波底层认知红利！\n\n项目：https://github.com/RinDig/icm-architect\n\n#独立开发 #AI工具 #一人公司 #开源项目",
-        "fail_count": 1,
-        "last_error_at": "2026-12-08T13:00:37.329002+00:00"
+        "fail_count": 2,
+        "last_error_at": "2026-12-09T01:00:41.969628+00:00"
       },
       {
         "repo": "VoltAgent/awesome-design-md",
@@ -2843,8 +2848,8 @@
         "stars": 135217,
         "stars_today": "1600 stars today",
         "heat_score": 160135217,
-        "scheduled_time": "2026-12-09 13:00:00 CST",
-        "iso_time": "2026-12-09T13:00:00+08:00",
+        "scheduled_time": "2026-12-09 17:00:00 CST",
+        "iso_time": "2026-12-09T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2863,8 +2868,8 @@
         "stars": 118553,
         "stars_today": "809 stars today",
         "heat_score": 81018553,
-        "scheduled_time": "2026-12-09 17:00:00 CST",
-        "iso_time": "2026-12-09T17:00:00+08:00",
+        "scheduled_time": "2026-12-09 21:00:00 CST",
+        "iso_time": "2026-12-09T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2883,8 +2888,8 @@
         "stars": 52386,
         "stars_today": "804 stars today",
         "heat_score": 80452386,
-        "scheduled_time": "2026-12-09 21:00:00 CST",
-        "iso_time": "2026-12-09T21:00:00+08:00",
+        "scheduled_time": "2026-12-10 09:00:00 CST",
+        "iso_time": "2026-12-10T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2905,8 +2910,8 @@
         "stars": 158923,
         "stars_today": "611 stars today",
         "heat_score": 61258923,
-        "scheduled_time": "2026-12-10 09:00:00 CST",
-        "iso_time": "2026-12-10T09:00:00+08:00",
+        "scheduled_time": "2026-12-10 13:00:00 CST",
+        "iso_time": "2026-12-10T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

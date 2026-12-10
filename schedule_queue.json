@@ -1562,10 +1562,15 @@
         "heat_score": 43706818,
         "scheduled_time": "2026-12-10 13:00:00 PST",
         "iso_time": "2026-12-10T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "OpenRouter solved LLM routing.\nMonid just solved the AI Agent tool stack.\n\nOld way to build autonomous agents:\n❌ Manage 40+ different API subscriptions\n❌ Write endless glue code for tool calling\n❌ Fix breaking schemas every single week\n\nNew way with Monid (just dropped):\n✅ 1 unified Base URL\n✅ 1 universal API key\n✅ Instant access to 2,000+ tools across 72+ providers\n\nWeb scraping, company enrichment, market data, image & voice generation—routed through a single declarative layer.\n\nIf you're building agents, fetching `SKILL.md` gives your bot instant superpowers without rewiring your backend.\n\nThis is peak software factory leverage. Don't build glue code in 2025.\n\nRepo: https://github.com/monid-ai/monid\n\n#AIAgents #OpenSource #DevTools #BuildInPublic"
+        "content": "OpenRouter solved LLM routing.\nMonid just solved the AI Agent tool stack.\n\nOld way to build autonomous agents:\n❌ Manage 40+ different API subscriptions\n❌ Write endless glue code for tool calling\n❌ Fix breaking schemas every single week\n\nNew way with Monid (just dropped):\n✅ 1 unified Base URL\n✅ 1 universal API key\n✅ Instant access to 2,000+ tools across 72+ providers\n\nWeb scraping, company enrichment, market data, image & voice generation—routed through a single declarative layer.\n\nIf you're building agents, fetching `SKILL.md` gives your bot instant superpowers without rewiring your backend.\n\nThis is peak software factory leverage. Don't build glue code in 2025.\n\nRepo: https://github.com/monid-ai/monid\n\n#AIAgents #OpenSource #DevTools #BuildInPublic",
+        "thread_ids": [
+          "2131131896700788968"
+        ],
+        "tweet_url": "https://x.com/i/status/2131131896700788968",
+        "posted_at": "2026-12-10T21:00:15.215941+00:00"
       },
       {
         "repo": "NousResearch/hermes-agent",

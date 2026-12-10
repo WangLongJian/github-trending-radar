@@ -1544,10 +1544,15 @@
         "heat_score": 91804197,
         "scheduled_time": "2026-12-10 09:00:00 PST",
         "iso_time": "2026-12-10T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop building desktop apps that chew 2GB of RAM just to render a login screen.\n\nThe Zed team just extracted and open-sourced GPUI—the secret weapon behind the fastest code editor on the planet.\n\nBefore: Sluggish Electron wrappers, clunky web views, 30fps stutter.\nAfter: Native 120fps GPU rendering directly via Metal, DirectX, and wgpu in pure Rust.\n\nWhy this gives solo builders 10x leverage:\n• 120 FPS native performance out of the box\n• Declarative React-style mental model without the virtual DOM overhead\n• Flexbox + Tailwind-style ergonomics written as clean Rust method calls\n• Cross-platform: macOS, Windows, Linux, and WebAssembly\n\nIf you're building native software in 2025, ditch the AI slop wrappers. Build high-performance craft.\n\n🔗 https://github.com/zed-industries/gpui\n\n#RustLang #BuildInPublic #SoftwareEngineering #TechTrends"
+        "content": "Stop building desktop apps that chew 2GB of RAM just to render a login screen.\n\nThe Zed team just extracted and open-sourced GPUI—the secret weapon behind the fastest code editor on the planet.\n\nBefore: Sluggish Electron wrappers, clunky web views, 30fps stutter.\nAfter: Native 120fps GPU rendering directly via Metal, DirectX, and wgpu in pure Rust.\n\nWhy this gives solo builders 10x leverage:\n• 120 FPS native performance out of the box\n• Declarative React-style mental model without the virtual DOM overhead\n• Flexbox + Tailwind-style ergonomics written as clean Rust method calls\n• Cross-platform: macOS, Windows, Linux, and WebAssembly\n\nIf you're building native software in 2025, ditch the AI slop wrappers. Build high-performance craft.\n\n🔗 https://github.com/zed-industries/gpui\n\n#RustLang #BuildInPublic #SoftwareEngineering #TechTrends",
+        "thread_ids": [
+          "2131071530797084893"
+        ],
+        "tweet_url": "https://x.com/i/status/2131071530797084893",
+        "posted_at": "2026-12-10T17:00:22.951624+00:00"
       },
       {
         "repo": "monid-ai/monid",

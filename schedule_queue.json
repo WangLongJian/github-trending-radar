@@ -1526,10 +1526,15 @@
         "heat_score": 156366952,
         "scheduled_time": "2026-12-09 21:00:00 PST",
         "iso_time": "2026-12-09T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The brutal truth about 99% of AI agents right now:\n\nThey have goldfish memory. Every single run starts from zero. You're basically burning API credits retraining the exact same context over and over again.\n\nEnter Hindsight. It just went viral (+1.5k stars in 24h) for a reason: it gives autonomous agents memory that actually learns over time.\n\nBefore:\n❌ Bloated prompt dumps\n❌ Hallucinating repeated mistakes\n❌ Brittle vector search that misses context\n\nAfter Hindsight:\n✅ Continuous self-updating memory\n✅ Autonomous reflection on past runs\n✅ Drops straight into Python & Node pipelines\n✅ Slashes token costs by 10x\n\nIf you're building solo software factories or agent swarms, this is your unfair leverage for 2025.\n\nOpen-source on GitHub:\nhttps://github.com/hindsightai/hindsight\n\n#AI #OpenSource #SoftwareEngineering #Solopreneur"
+        "content": "The brutal truth about 99% of AI agents right now:\n\nThey have goldfish memory. Every single run starts from zero. You're basically burning API credits retraining the exact same context over and over again.\n\nEnter Hindsight. It just went viral (+1.5k stars in 24h) for a reason: it gives autonomous agents memory that actually learns over time.\n\nBefore:\n❌ Bloated prompt dumps\n❌ Hallucinating repeated mistakes\n❌ Brittle vector search that misses context\n\nAfter Hindsight:\n✅ Continuous self-updating memory\n✅ Autonomous reflection on past runs\n✅ Drops straight into Python & Node pipelines\n✅ Slashes token costs by 10x\n\nIf you're building solo software factories or agent swarms, this is your unfair leverage for 2025.\n\nOpen-source on GitHub:\nhttps://github.com/hindsightai/hindsight\n\n#AI #OpenSource #SoftwareEngineering #Solopreneur",
+        "thread_ids": [
+          "2130890329398366667"
+        ],
+        "tweet_url": "https://x.com/i/status/2130890329398366667",
+        "posted_at": "2026-12-10T05:00:21.071425+00:00"
       },
       {
         "repo": "monid-ai/monid",
@@ -2890,7 +2895,7 @@
         "heat_score": 272307778,
         "scheduled_time": "2026-12-10 13:00:00 CST",
         "iso_time": "2026-12-10T13:00:00+08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2901,8 +2906,8 @@
           "一人公司的终极护城河就是极致的结构化杠杆，少写胶水代码，多做高价值交付！\n\n立即去 GitHub 给项目点个 Star 体验降维打击：\nhttps://github.com/RinDig/icm-architect\n\n#AI工具 #独立开发 #GitHub #一人公司"
         ],
         "content": "干掉所有臃肿的 Multi-Agent 编排框架，只需退回最纯粹的文件系统。\n\n今天狂砍 2700+ 星的 icm-architect 彻底击碎了行业认知：普通开发者还在死磕几万行 CrewAI/LangChain 胶水代码，顶级的单人军团已经把「文件夹」当成了 Agent 架构！\n\n这就是 ICM（可解释上下文方法论）：\n❌ 普通人：造轮子维护消息总线、复杂的上下文注入、抓瞎的调试黑盒。\n⚡️ 降维打击：\n1️⃣ 编号目录（01_调研、02_生成）天然搞定执行时序\n2️⃣ 文件夹层级天然锁定上下文作用域，彻底告别 Token 污染\n3️⃣ 纯 Markdown 文件承载运行状态，人肉随时点开审查\n\n不需要魔改任何底层，只要遵循开源的 Agent Skills 规范，Claude Code、Cursor、Copilot 扔进去就能跑。单模型+好结构，直接秒杀一堆伪多智能体！\n\n一人公司的终极形态就是自动化工作区。\n\n🔗 https://github.com/RinDig/icm-architect\n\n#AI搞钱 #独立开发 #一人公司 #GitHub #开源",
-        "fail_count": 2,
-        "last_error_at": "2026-12-10T01:00:45.271078+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-10T05:00:47.161864+00:00"
       },
       {
         "repo": "VoltAgent/awesome-design-md",

@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 482,
+    "backlog_count": 495,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1537,17 +1537,43 @@
         "posted_at": "2026-12-10T05:00:21.071425+00:00"
       },
       {
-        "repo": "monid-ai/monid",
-        "url": "https://github.com/monid-ai/monid",
-        "stars": 6818,
-        "stars_today": "437 stars today",
-        "heat_score": 43706818,
+        "repo": "zed-industries/gpui",
+        "url": "https://github.com/zed-industries/gpui",
+        "stars": 4197,
+        "stars_today": "918 stars today",
+        "heat_score": 91804197,
         "scheduled_time": "2026-12-10 09:00:00 PST",
         "iso_time": "2026-12-10T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "Stop building desktop apps that chew 2GB of RAM just to render a login screen.\n\nThe Zed team just extracted and open-sourced GPUI—the secret weapon behind the fastest code editor on the planet.\n\nBefore: Sluggish Electron wrappers, clunky web views, 30fps stutter.\nAfter: Native 120fps GPU rendering directly via Metal, DirectX, and wgpu in pure Rust.\n\nWhy this gives solo builders 10x leverage:\n• 120 FPS native performance out of the box\n• Declarative React-style mental model without the virtual DOM overhead\n• Flexbox + Tailwind-style ergonomics written as clean Rust method calls\n• Cross-platform: macOS, Windows, Linux, and WebAssembly\n\nIf you're building native software in 2025, ditch the AI slop wrappers. Build high-performance craft.\n\n🔗 https://github.com/zed-industries/gpui\n\n#RustLang #BuildInPublic #SoftwareEngineering #TechTrends"
+      },
+      {
+        "repo": "monid-ai/monid",
+        "url": "https://github.com/monid-ai/monid",
+        "stars": 6818,
+        "stars_today": "437 stars today",
+        "heat_score": 43706818,
+        "scheduled_time": "2026-12-10 13:00:00 PST",
+        "iso_time": "2026-12-10T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "OpenRouter solved LLM routing.\nMonid just solved the AI Agent tool stack.\n\nOld way to build autonomous agents:\n❌ Manage 40+ different API subscriptions\n❌ Write endless glue code for tool calling\n❌ Fix breaking schemas every single week\n\nNew way with Monid (just dropped):\n✅ 1 unified Base URL\n✅ 1 universal API key\n✅ Instant access to 2,000+ tools across 72+ providers\n\nWeb scraping, company enrichment, market data, image & voice generation—routed through a single declarative layer.\n\nIf you're building agents, fetching `SKILL.md` gives your bot instant superpowers without rewiring your backend.\n\nThis is peak software factory leverage. Don't build glue code in 2025.\n\nRepo: https://github.com/monid-ai/monid\n\n#AIAgents #OpenSource #DevTools #BuildInPublic"
+      },
+      {
+        "repo": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 269975,
+        "stars_today": "376 stars today",
+        "heat_score": 37869975,
+        "scheduled_time": "2026-12-10 17:00:00 PST",
+        "iso_time": "2026-12-10T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most AI agents today are glorified python scripts that forget everything the second you close the terminal.\n\nNous Research just changed the game forever: Hermes Agent.\n\nIt doesn't just execute prompts—it learns from its mistakes, creates new skills autonomously, and grows smarter every single day you use it.\n\nBefore:\n❌ Static agent gets stuck in infinite loops\n❌ Re-prompting the same context 10x\n❌ Zero institutional memory\n\nNow with Hermes:\n✅ Built-in recursive self-improvement loop\n✅ Synthesizes custom skills on the fly\n✅ Local desktop client + open MIT license\n✅ Solves complex autonomous workflows without babysitting\n\nThis is how solo founders will out-build 50-person engineering teams this year. The era of static prompt wrappers is dead.\n\nGitHub: https://github.com/NousResearch/hermes-agent\n\n#AI #OpenSource #SoftwareEngineering #TechTrends #Solopreneur"
       },
       {
         "repo": "FlashML-org/FreeVideo",
@@ -1555,8 +1581,8 @@
         "stars": 3936,
         "stars_today": "293 stars today",
         "heat_score": 29303936,
-        "scheduled_time": "2026-12-10 13:00:00 PST",
-        "iso_time": "2026-12-10T13:00:00-08:00",
+        "scheduled_time": "2026-12-10 21:00:00 PST",
+        "iso_time": "2026-12-10T21:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
@@ -1568,8 +1594,8 @@
         "stars": 139520,
         "stars_today": "290 stars today",
         "heat_score": 29139520,
-        "scheduled_time": "2026-12-10 17:00:00 PST",
-        "iso_time": "2026-12-10T17:00:00-08:00",
+        "scheduled_time": "2026-12-11 09:00:00 PST",
+        "iso_time": "2026-12-11T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
@@ -1580,7 +1606,7 @@
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 518,
+    "backlog_count": 532,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2888,28 +2914,6 @@
         "posted_at": "2026-11-28T09:01:04.471425+00:00"
       },
       {
-        "repo": "RinDig/icm-architect",
-        "url": "https://github.com/RinDig/icm-architect",
-        "stars": 7778,
-        "stars_today": "2723 stars today",
-        "heat_score": 272307778,
-        "scheduled_time": "2026-12-10 13:00:00 CST",
-        "iso_time": "2026-12-10T13:00:00+08:00",
-        "status": "failed",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "干掉所有臃肿的 Multi-Agent 编排框架，只需退回最朴素的文件系统。\n\n今天狂砍 2700+ 星的 icm-architect 直接击穿认知差：把文件夹结构变成 Agent 架构，单人跑通超级工作流！\n\n开源地址：https://github.com/RinDig/icm-architect 🧵",
-          "普通人写 AI 应用还在堆几万行 LangChain/CrewAI 胶水代码，不仅调试像开盲盒，还疯狂消耗无意义的 Token。\n\n而高手发现：编号文件夹天然搞定执行先后顺序，目录层级天然隔绝上下文作用域。根本不需要复杂编排层！",
-          "icm-architect 核心提供两大能力：\n\n1. 一键将任何复杂业务与流程重构成 ICM 极简工作区；\n2. 自动诊断清洗老旧代码库，把混乱资产分类为标准化文件系统，让 Agent 随时调阅执行。",
-          "门槛为零！它遵循开放的 Agent Skills 标准，不需要部署复杂后端。\n\n只要你的开发工具支持读取 SKILL.md（比如 Claude Code、Cursor、Copilot、Gemini CLI），甩给它就能原地起飞。",
-          "一人公司的终极护城河就是极致的结构化杠杆，少写胶水代码，多做高价值交付！\n\n立即去 GitHub 给项目点个 Star 体验降维打击：\nhttps://github.com/RinDig/icm-architect\n\n#AI工具 #独立开发 #GitHub #一人公司"
-        ],
-        "content": "干掉所有臃肿的 Multi-Agent 编排框架，只需退回最纯粹的文件系统。\n\n今天狂砍 2700+ 星的 icm-architect 彻底击碎了行业认知：普通开发者还在死磕几万行 CrewAI/LangChain 胶水代码，顶级的单人军团已经把「文件夹」当成了 Agent 架构！\n\n这就是 ICM（可解释上下文方法论）：\n❌ 普通人：造轮子维护消息总线、复杂的上下文注入、抓瞎的调试黑盒。\n⚡️ 降维打击：\n1️⃣ 编号目录（01_调研、02_生成）天然搞定执行时序\n2️⃣ 文件夹层级天然锁定上下文作用域，彻底告别 Token 污染\n3️⃣ 纯 Markdown 文件承载运行状态，人肉随时点开审查\n\n不需要魔改任何底层，只要遵循开源的 Agent Skills 规范，Claude Code、Cursor、Copilot 扔进去就能跑。单模型+好结构，直接秒杀一堆伪多智能体！\n\n一人公司的终极形态就是自动化工作区。\n\n🔗 https://github.com/RinDig/icm-architect\n\n#AI搞钱 #独立开发 #一人公司 #GitHub #开源",
-        "fail_count": 3,
-        "last_error_at": "2026-12-10T05:00:47.161864+00:00"
-      },
-      {
         "repo": "VoltAgent/awesome-design-md",
         "url": "https://github.com/VoltAgent/awesome-design-md",
         "stars": 135217,
@@ -2940,13 +2944,34 @@
         "posted_at": "2026-12-10T13:01:09.772621+00:00"
       },
       {
+        "repo": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "stars": 7778,
+        "stars_today": "2723 stars today",
+        "heat_score": 272307778,
+        "scheduled_time": "2026-12-11 09:00:00 CST",
+        "iso_time": "2026-12-11T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "普通开发者还在死磕几千行多Agent编排代码，顶尖玩家直接把“文件夹结构”当AI架构！单日暴涨2700星的 icm-architect 彻底颠覆了玩法，一人公司超级杠杆来了 🧵\nhttps://github.com/RinDig/icm-architect",
+          "痛点太真实了：用传统框架写多Agent系统，代码又臭又长，调试像开盲盒，改个Prompt全盘崩溃。ICM架构直接掀桌子：编号文件夹管执行顺序，目录层级管上下文隔离，纯Markdown记录状态，彻底消灭编排代码！",
+          "不用写复杂的调度逻辑，一个普通Agent按顺序读取指定文件夹，就能完美平替整个臃肿的多Agent团队。项目进展到哪一步，人类点开目录一秒看懂，真正的透明、无黑盒、零失控。",
+          "它提供两大杀手功能：一是把任意点子/业务一键转化成标准化Agent工作区；二是直接扫描审计老旧混乱代码库，清除僵尸文件，一键全自动迁移重构成高可用的Agent架构。",
+          "完全零学习门槛！它遵循开放的 Agent Skills 标准，你的 Cursor、Claude Code、Codex 或 Copilot 扔进去就能直接运行，直接化身全天候自动打工的超级员工。",
+          "认知差就是最大的生产力，别在无效的重复造轮子里耗尽精力。赶紧去 GitHub 点个 Star 跑起来，搭建属于你的一人软件工厂！\n\n#AI编程 #独立开发 #一人公司 #出海"
+        ],
+        "content": "普通开发者还在写几千行代码死磕多Agent工作流，顶尖一人公司早就开始用“文件目录”当架构了！\n\n今天彻底被刚冲上 GitHub 趋势榜首的 icm-architect 震撼到了。单日暴涨近3000星，它直接击碎了传统AI架构的认知差：\n\n传统方式：LangChain/CrewAI写一大堆编排代码，黑盒调试到天灵盖发麻，稍微改个提示词整个流程全崩；\n顶级杠杆：用可解释上下文方法（ICM），用编号文件夹做顺序调度，用目录层级做上下文隔离，用纯Markdown记录状态！\n\n一个Agent读对文件夹，就能干掉一整个多Agent框架。任何人点开目录，系统状态一目了然。\n\n🔥 核心杀招：\n✅ Build模式：一句话把你的业务需求直接编译成标准Agent工作流\n✅ Restructure模式：自动清洗老旧项目，标记坏账，一键重组成高可用架构\n✅ 零门槛：遵循Agent Skills规范，Cursor、Claude Code、Copilot通通即插即用\n\n技术不是堆砌出来的，认知差才是最大的搞钱壁垒。赶快星标研究：\n🔗 https://github.com/RinDig/icm-architect\n\n#独立开发 #一人公司 #AI编程 #出海搞钱"
+      },
+      {
         "repo": "magnitudedev/magnitude",
         "url": "https://github.com/magnitudedev/magnitude",
         "stars": 14027,
         "stars_today": "1585 stars today",
         "heat_score": 158514027,
-        "scheduled_time": "2026-12-11 09:00:00 CST",
-        "iso_time": "2026-12-11T09:00:00+08:00",
+        "scheduled_time": "2026-12-11 13:00:00 CST",
+        "iso_time": "2026-12-11T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2965,8 +2990,8 @@
         "stars": 66952,
         "stars_today": "1563 stars today",
         "heat_score": 156366952,
-        "scheduled_time": "2026-12-11 13:00:00 CST",
-        "iso_time": "2026-12-11T13:00:00+08:00",
+        "scheduled_time": "2026-12-11 17:00:00 CST",
+        "iso_time": "2026-12-11T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -2980,13 +3005,33 @@
         "content": "认知差往往就差在这一个工具上：为什么你做的 AI Agent 像个金鱼脑，每次调用都在重复犯蠢，而顶级极客的 Agent 却越用越聪明、还能自我进化？\n\n普通人的做法：每次对话疯狂塞历史记录、硬塞超长 Prompt，不仅费 Token、速度奇慢，还经常幻觉。\n\n顶级的十倍杠杆：直接外挂自学习记忆层！\n\n今天狂揽 1500+ Star 的开源神器 Hindsight，直接颠覆了传统 Agent 的死板逻辑：\n\n• 真正的自我进化：自动复盘每次任务的失败原因并固化记忆\n• 告别无效 RAG：只保留高信噪比经验，告别几十万 Token 刷屏\n• 开箱即用：Python/Node 几行代码直接集成，完全开源免费\n\n一人公司不需要招十个人，你需要的是能自我沉淀经验的数字员工。彻底终结低级 AI 烂活！\n\n源码直达：https://github.com/hindsightai/hindsight\n\n#独立开发 #人工智能 #AI降本增效 #Github开源"
       },
       {
+        "repo": "zed-industries/gpui",
+        "url": "https://github.com/zed-industries/gpui",
+        "stars": 4197,
+        "stars_today": "918 stars today",
+        "heat_score": 91804197,
+        "scheduled_time": "2026-12-11 21:00:00 CST",
+        "iso_time": "2026-12-11T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "你的客户端还在开机吃2G内存、疯狂掉帧吗？全网最快的Zed编辑器把核心引擎 GPUI 开源了，纯Rust驱动、直连GPU跑满120帧！地址：https://github.com/zed-industries/gpui 🧵",
+          "普通人的做法：打包一个几十兆甚至上百兆的 Electron，把浏览器当客户端卖，用户开两个窗口电脑就发烫。顶级极客的做法：用 GPUI 直接调用系统的 Metal 和 DirectX，榨干硬件性能，内存占用低到发指。",
+          "别以为 Rust 写界面很痛苦。GPUI 把 React 的声明式状态驱动，和类似 Tailwind 的 Flexbox 排版语法完美融合。用写前端的心智，写出顶级工业软件的丝滑体验。",
+          "支持 macOS、Windows、Linux，甚至能通过 WebAssembly 跑在浏览器里。一个人、一套代码，做全平台桌面端软件的门槛被彻底打碎。",
+          "一人公司要赚到认知差的钱，靠的就是顶级工具带来的十倍杠杆。放弃臃肿套壳，用极致性能碾压竞品！\n\n#独立开发 #Rust语言 #开源项目 #出海赚钱"
+        ],
+        "content": "你的桌面客户端还在开机吃2G内存、滑动疯狂掉帧吗？时代彻底变了。\n\n全网爆火的极速编辑器Zed，正式将其核心渲染框架 GPUI 独立开源。这是顶尖黑客给独立开发者递上的一把“性能核武器”！\n\n普通人的做法：用 Electron 塞整个 Chromium，写一堆臃肿的前端代码，用户开三个窗口电脑风扇就起飞。\n顶级极客的打法：用 GPUI 直接调 Metal/DirectX 跑 GPU 渲染，120帧丝滑流畅，内存占用压缩到极限，兼顾 React 式声明式开发与 Tailwind 般的丝滑排版。\n\n为什么一人公司必须关注它？\n• 极速原生：告别 Webview 枷锁，底层直连平台图形 API\n• 认知降维：用写前端的 Flexbox 直觉写 Rust 桌面端\n• 多端通吃：macOS、Windows、Linux、Wasm 一网打尽\n\n别在低效的技术栈里内耗了，用十倍性能差碾压对手。立刻体验：\nhttps://github.com/zed-industries/gpui\n\n#独立开发 #Rust语言 #一人公司 #开源项目 #开发者工具"
+      },
+      {
         "repo": "Panniantong/Agent-Reach",
         "url": "https://github.com/Panniantong/Agent-Reach",
         "stars": 118553,
         "stars_today": "809 stars today",
         "heat_score": 81018553,
-        "scheduled_time": "2026-12-11 17:00:00 CST",
-        "iso_time": "2026-12-11T17:00:00+08:00",
+        "scheduled_time": "2026-12-12 09:00:00 CST",
+        "iso_time": "2026-12-12T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

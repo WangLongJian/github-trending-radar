@@ -3989,8 +3989,113 @@
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "NousResearch/hermes-agent": {
+      "date": "2026-12-10",
+      "stars": 269975,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "honojs/hono": {
+      "date": "2026-12-10",
+      "stars": 33495,
+      "url": "https://github.com/honojs/hono",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "apify/apify-mcp-server": {
+      "date": "2026-12-10",
+      "stars": 20196,
+      "url": "https://github.com/apify/apify-mcp-server",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "google/artemis": {
+      "date": "2026-12-10",
+      "stars": 18877,
+      "url": "https://github.com/google/artemis",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "elie222/inbox-zero": {
+      "date": "2026-12-10",
+      "stars": 13295,
+      "url": "https://github.com/elie222/inbox-zero",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "bookorbit/bookorbit": {
+      "date": "2026-12-10",
+      "stars": 7456,
+      "url": "https://github.com/bookorbit/bookorbit",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "vercel/eve": {
+      "date": "2026-12-10",
+      "stars": 6247,
+      "url": "https://github.com/vercel/eve",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "zed-industries/gpui": {
+      "date": "2026-12-10",
+      "stars": 4197,
+      "url": "https://github.com/zed-industries/gpui",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "tiann/iDroid": {
+      "date": "2026-12-10",
+      "stars": 3912,
+      "url": "https://github.com/tiann/iDroid",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Ar9av/obsidian-wiki": {
+      "date": "2026-12-10",
+      "stars": 3908,
+      "url": "https://github.com/Ar9av/obsidian-wiki",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "majidmanzarpour/threejs-game-skills": {
+      "date": "2026-12-10",
+      "stars": 3620,
+      "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "MiniMax-AI/minimax-code": {
+      "date": "2026-12-10",
+      "stars": 2858,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "xikhar/pixelcore": {
+      "date": "2026-12-10",
+      "stars": 2364,
+      "url": "https://github.com/xikhar/pixelcore",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "51bodila/quant-trading-math": {
+      "date": "2026-12-10",
+      "stars": 2260,
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "sai2fast/zword": {
+      "date": "2026-12-10",
+      "stars": 2034,
+      "url": "https://github.com/sai2fast/zword",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-09T12:25:46.372995"
+  "last_run": "2026-12-10T15:08:39.499140"
 }

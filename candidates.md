@@ -8,6 +8,831 @@
 
 ---
 
+## 1. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **269,975** (376 stars today)
+- **官方介绍**: The agent that grows with you
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI agents are stateless toys: you pay thousands in API fees, they forget everything in 10 minutes, and you keep babysitting their mistakes.
+
+Nous Research just completely flipped the game with Hermes Agent. ☤
+
+It is the first autonomous agent with a built-in continuous learning loop. It doesn't just run tools—it literally creates, refines, and saves its own execution skills as you work.
+
+Before: Re-prompting the exact same workflow every single morning.
+Now: An agent that compounds knowledge and grows alongside your business.
+
+🔥 Why this changes developer leverage:
+• Built-in self-improvement architecture
+• Open-source & fully hackable (MIT)
+• Desktop app + CLI readiness
+• Zero vendor lock-in
+
+This is how solo founders will outpace 50-person engineering teams this year.
+
+Repo: https://github.com/NousResearch/hermes-agent
+
+#AI #OpenSource #SoftwareEngineering #Solopreneur #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20renting%20dumb%20AI%20wrappers.%0A%0ANous%20Research%20just%20dropped%20Hermes%20Agent%E2%80%94the%20first%20open-source%20agent%20with%20a%20built-in%20learning%20loop%20that%20actually%20creates%20skills.%0A%0A%E2%9A%A1%20Learns%20continuously%0A%E2%9A%A1%20Open%20%26%20self-improving%0A%E2%9A%A1%20True%2010x%20leverage%0A%0A%F0%9F%94%97%20https%3A//github.com/NousResearch/hermes-agent)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数人搞AI还在干傻事：每天反复贴长提示词，每次开新窗口AI就重度失忆，钱花光了效率还是0增长。
+
+真正拉开认知差距的底层杠杆来了——Nous Research 刚刚开源了 Hermes Agent（希尔墨斯）。
+
+它最颠覆的地方只有一句话：这是全球首个拥有「内置自主学习闭环」的AI Agent！它不再是一次性执行脚本，而是在处理复杂任务时，自己提炼方法论、写出新工具并固化进技能库。你用得越久，它就越像你的专属技术合伙人。
+
+普通人做法 vs 顶级极客搞法：
+❌ 普通人：反复Copy提示词，遇到报错抓耳挠腮手动修
+✅ 极客：给 Hermes Agent 一个目标，它边跑边学、自写技能、终身复用
+
+完全开源（MIT协议），支持多语言，自带桌面客户端，非硬核码农也能迅速跑起来。未来一人公司的终极形态，就是一个人带着一群自进化的智能体卷死大厂。
+
+项目地址：https://github.com/NousResearch/hermes-agent
+
+#人工智能 #开源项目 #独立开发 #一人公司 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%8E%A9%E7%94%A8%E5%AE%8C%E5%B0%B1%E5%BF%98%E7%9A%84%E6%99%BA%E9%9A%9CAI%E4%BA%86%EF%BC%81%E5%BC%80%E6%BA%90%E7%95%8C%E7%8E%8B%E7%82%B8%20Hermes%20Agent%20%E6%9D%A5%E4%BA%86%EF%BC%9A%E8%87%AA%E5%B8%A6%E8%87%AA%E6%84%88%E6%88%90%E9%95%BF%E9%97%AD%E7%8E%AF%EF%BC%8C%E8%B6%8A%E7%94%A8%E8%B6%8A%E8%81%AA%E6%98%8E%EF%BC%81%0A%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E6%B2%89%E6%B7%80%E6%8A%80%E8%83%BD%E6%A0%91%0A%E2%9C%85%20%E6%9C%AC%E5%9C%B0%E8%87%AA%E4%B8%BB%E8%BF%9B%E5%8C%96%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E7%BB%88%E7%BB%93%E9%87%8D%E5%A4%8D%E6%8F%90%E7%A4%BA%E8%AF%8D%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E9%A1%B6%E7%BA%A7%E6%9D%A0%E6%9D%86%F0%9F%91%87%0Ahttps%3A//github.com/NousResearch/hermes-agent)**
+
+---
+
+## 2. [honojs/hono](https://github.com/honojs/hono)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **33,495** (20 stars today)
+- **官方介绍**: Web framework built on Web Standards
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop building bloated Node.js backends like it's 2018. 
+
+The modern solo founder stack just changed forever.
+
+Meet Hono🔥 — the ultrafast web framework built entirely on Web Standards.
+
+BEFORE:
+❌ Heavy Express bundles dragging response times
+❌ Cloud vendor lock-in breaking edge deployments
+❌ Messy router hacks just to support modern TS
+
+AFTER:
+✅ Ultra-lightweight footprint (<14KB)
+✅ Write once, deploy anywhere: Cloudflare Workers, Bun, Deno, AWS Lambda, Node
+✅ Native TypeScript support with full type-safety out of the box
+✅ Zero dependencies, raw Web Fetch API speed
+
+If you're building high-margin micro-SaaS or edge APIs, this gives you ridiculous leverage.
+
+Ship at lightspeed: https://github.com/honojs/hono
+
+#buildinpublic #solopreneur #javascript #webdev #edgecomputing
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Express%20is%20dead.%20Hono%20is%20eating%20backend%20dev%20alive.%20%F0%9F%94%A5%0A%0ABuild%20apps%20that%20run%20ANYWHERE%20with%20zero%20config%3A%0A%E2%9A%A1%20Ultra-fast%20%26%20tiny%20%28%3C14kB%29%0A%F0%9F%8C%90%20Standard%20Web%20Fetch%20API%0A%F0%9F%9A%80%20Cloudflare%2C%20Bun%2C%20Deno%2C%20Node%0A%0AThe%2010x%20builder%20stack%3A%0A%F0%9F%91%89%20https%3A//github.com/honojs/hono)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是生产力：90%的开发者还在死磕臃肿笨重的传统框架，而顶尖独立黑客早就换上 Hono 跑通全球边缘网络了！🔥
+
+普通做法 vs 顶级杠杆：
+❌ 傻傻配服务器环境，冷启动卡成狗，月月给云厂商送几十刀服务器费
+❌ 框架被锁死在 Node.js，想上边缘计算得把架构重写一遍
+
+用 Hono 的一人公司打法：
+✅ 基于原生 Web 标准，零依赖，极简到极致
+✅ 代码写完直接扔上 Cloudflare Workers、Bun、Deno 或 Vercel，全球毫秒级响应
+✅ 极致类型安全，API 路由自动补全，一个人写出大厂级接口
+✅ 极低算力消耗，几乎白嫖免费云额度，把运营成本直接压到零！
+
+不用学复杂的新语法，熟悉 JS/TS 的人半小时就能上手写接口上线。在一人公司时代，用最轻的武器，才能打出最暴利的现金流产品。
+
+项目地址：https://github.com/honojs/hono
+
+#独立开发 #一人公司 #技术破局 #程序员副业 #出海
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E8%87%83%E8%82%BF%E7%AC%A8%E9%87%8D%E7%9A%84%E4%BC%A0%E7%BB%9F%E5%90%8E%E7%AB%AF%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%0A%E8%B6%85%E7%BA%A7%E4%B8%AA%E4%BD%93%E5%BF%85%E5%A4%87%E7%9A%84%E4%B8%8B%E4%B8%80%E4%BB%A3%E6%9E%81%E9%80%9F%20Web%20%E6%A1%86%E6%9E%B6%EF%BC%9A%0A%E2%9C%85%20%E4%BD%93%E7%A7%AF%E4%BB%85%E5%8D%81%E5%87%A0KB%EF%BC%8C%E8%BD%BB%E9%87%8F%E5%88%B0%E6%9E%81%E8%87%B4%0A%E2%9C%85%20%E4%B8%80%E5%A5%97%E4%BB%A3%E7%A0%81%E8%B7%91%E9%81%8D%20Cloudflare/Bun/Node%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E6%9E%81%E9%80%9F%20TS%20%E6%94%AF%E6%8C%81%EF%BC%8C0%E5%86%97%E4%BD%99%E4%BE%9D%E8%B5%96%0A%0A%E7%A0%B4%E5%B1%80%E5%88%A9%E5%99%A8%F0%9F%91%89%20https%3A//github.com/honojs/hono)**
+
+---
+
+## 3. [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **20,196** (203 stars today)
+- **官方介绍**: The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI agents today are basically living in a sandbox. They can talk, but they can't touch real-world live data without breaking.
+
+That just changed forever.
+
+Apify released their official Model Context Protocol (MCP) server, and it turns any MCP client (Claude Desktop, Cursor, Zed) into an autonomous web-scraping beast.
+
+Before:
+❌ Spend 3 days writing brittle Playwright scripts
+❌ Fight Cloudflare, IP blocks, and headless browser captchas
+❌ Keep rebuilding when DOM changes
+
+Now:
+✅ Plug 3,000+ battle-tested scrapers directly into your AI
+✅ Fetch live tweets, Amazon prices, Google Maps leads on command
+✅ Solo developers running multi-million dollar data pipelines via prompt
+
+This is the ultimate asymmetric developer leverage for 2025.
+
+🔗 https://github.com/apify/apify-mcp-server
+
+#AI #MCP #Anthropic #Solopreneur #OpenSource #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Your%20AI%20agent%20is%20blind%20without%20live%20data.%20%0A%0AApify%20just%20dropped%20their%20MCP%20Server%3A%0A%E2%9A%A1%EF%B8%8F%20Connect%20Claude/Cursor%20to%203%2C000%2B%20scrapers%0A%E2%9A%A1%EF%B8%8F%20Scrape%20X%2C%20Amazon%2C%20Google%20%26%20Maps%20live%0A%E2%9A%A1%EF%B8%8F%20Zero%20custom%20scraping%20code%0A%0AStop%20building%20crawlers%20manually%3A%0Ahttps%3A//github.com/apify/apify-mcp-server)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是赚钱的核心。很多人还在费尽心思手写 Python 爬虫、调试代理 IP、折腾反爬对抗，而顶级的一人公司早就让 AI 自己去全网抓数据变现了！
+
+Apify 刚刚开源的 MCP Server，直接击碎了传统数据抓取的门槛。
+
+普通人的做法：
+❌ 复制粘贴网页内容喂给 GPT
+❌ 维护脆弱的爬虫脚本，页面一改全盘报废
+❌ 每天浪费数小时在毫无复利的脏活累活上
+
+十倍杠杆玩家的做法：
+✅ 给 Claude 或 Cursor 配上 Apify MCP
+✅ 3000+ 现成工业级爬虫即插即用（X、小红书、亚马逊、Google Maps、LinkedIn）
+✅ 一句自然语言，AI 自动爬取竞品价格、挖掘潜客线索、监控全网舆情并输出深度研报
+
+不需要你成为逆向工程大师，极简几行配置就能把你的本地 AI 升级为全自动商业情报中心。这才是技术人的终极生产力跃迁！
+
+开源直达：https://github.com/apify/apify-mcp-server
+
+#AI应用 #MCP #一人公司 #独立开发 #数据抓取 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E6%89%8B%E5%86%99%E7%88%AC%E8%99%AB%E4%BA%86%EF%BC%81Apify%20%E6%8E%A8%E5%87%BA%E5%AE%98%E6%96%B9%20MCP%20Server%EF%BC%9A%0A%E2%9C%85%20%E8%AE%A9%20Claude/Cursor%20%E7%9B%B4%E8%BF%9E%203000%2B%20%E5%BC%80%E7%AE%B1%E5%8D%B3%E7%94%A8%E7%88%AC%E8%99%AB%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E6%8A%93%E5%8F%96%E6%8E%A8%E7%89%B9%E3%80%81%E4%BA%9A%E9%A9%AC%E9%80%8A%E3%80%81%E8%B0%B7%E6%AD%8C%E5%9C%B0%E5%9B%BE%E5%85%A8%E7%BD%91%E5%AE%9E%E6%97%B6%E6%95%B0%E6%8D%AE%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E6%89%93%E9%80%9A%20AI%20%E4%B8%8E%E7%9C%9F%E5%AE%9E%E4%BA%92%E8%81%94%E7%BD%91%E7%9A%84%E6%9C%80%E5%90%8E%E4%B8%80%E5%85%AC%E9%87%8C%0A%0A%E5%BC%80%E6%BA%90%E5%9C%B0%E5%9D%80%EF%BC%9A%0Ahttps%3A//github.com/apify/apify-mcp-server)**
+
+---
+
+## 4. [google/artemis](https://github.com/google/artemis)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **18,877** (119 stars today)
+- **官方介绍**: ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop wasting 40 hours a week tapping screens and writing fragile Appium scripts.
+
+Google just open-sourced ARTEMIS, and it unlocks pure 10x solo-founder leverage.
+
+Before: Fragile XPath selectors breaking every UI tweak, brittle mock tests, manual QA draining your sanity.
+Now: Tell Claude Code or Codex "Buy 3 items and test checkout edge cases" in plain English. Done with a 99%+ success rate on AndroidWorld.
+
+Why this is absolute builder alpha:
+- Native MCP support (plugs directly into your IDE agent)
+- Multimodal vision (works with Gemini, GPT-4o, Claude 3.5, Qwen)
+- Zero brittle selectors—acts on the phone exactly like a real human
+- Complete log capture & workflow debugging
+
+Your IDE can now pilot physical phones end-to-end.
+
+🔗 https://github.com/google/artemis
+
+#AI #DevTools #MobileDev #OpenSource #ClaudeCode
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Google%20quietly%20dropped%20ARTEMIS%20and%20mobile%20automation%20is%20changed%20forever.%0A%0ATurns%20plain%20English%20into%2099%25%2B%20reliable%20Android%20actions%20via%20MCP.%0A%0A%E2%9A%A1%EF%B8%8F%20Antigravity%20%26%20Claude%20Code%20native%0A%E2%9A%A1%EF%B8%8F%20Multi-modal%20%28GPT-4o/Gemini%29%0A%E2%9A%A1%EF%B8%8F%2018k%2B%20stars%0A%0A%F0%9F%94%97%20https%3A//github.com/google/artemis)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你还在雇一堆QA测手机App，或者自己熬夜点屏幕测业务流？认知差彻底被击碎了。
+
+Google悄悄开源的 ARTEMIS，给所有一人公司和独立开发者送上了真正的十倍杠杆。
+
+普通人的傻做法：写几十页脆弱的UI脚本，界面一改全盘崩溃，每天疲于奔命人工点点点。
+顶级高手的打法：接入 ARTEMIS + Claude Code / Codex，一句人话直接下达指令，AI像真人一样操纵真实安卓设备，跑完完整交易闭环并自动抓取日志，在 AndroidWorld 基准上干出了惊人的 99%+ 成功率！
+
+核心王炸能力：
+• 原生 MCP 协议支持：让你的 IDE AI 助手直接接管真机
+• 多模态视觉驱动：兼容 Gemini、GPT-4o、Claude 与 Qwen-VL，告别死板 XPath
+• 端到端闭环执行：跨应用操作、异常捕获、自动回归测试
+
+零门槛上手，Python 3.12 即可跑通，完全开源免费。别让低效的手工操作拖垮你的生产力，赶紧用起来！
+
+🔗 项目地址：https://github.com/google/artemis
+
+#AI工具 #独立开发 #出海搞钱 #程序员
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E4%BA%BA%E5%B7%A5%E7%BB%99App%E7%82%B9%E7%82%B9%E7%82%B9%E4%BA%86%EF%BC%81Google%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BD%9C%20ARTEMIS%20%E5%BD%BB%E5%BA%95%E5%87%BB%E7%A2%8E%E4%BC%A0%E7%BB%9F%E8%87%AA%E5%8A%A8%E5%8C%96%EF%BC%9A%0A%0A%E2%9C%85%2099%25%2B%E8%B6%85%E7%A5%9E%E4%BB%BB%E5%8A%A1%E5%AE%8C%E6%88%90%E7%8E%87%0A%E2%9C%85%20%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E7%9B%B4%E6%8E%A7%E7%9C%9F%E6%9C%BA%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E6%8E%A5%E5%85%A5MCP/Claude%0A%E2%9C%85%20%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%85%A8%E5%85%BC%E5%AE%B9%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E7%BB%88%E6%9E%81%E5%A4%96%E6%8C%82%E6%9D%A5%E4%BA%86%F0%9F%91%87%0Ahttps%3A//github.com/google/artemis)**
+
+---
+
+## 5. [elie222/inbox-zero](https://github.com/elie222/inbox-zero)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **13,295** (15 stars today)
+- **官方介绍**: The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Email is the ultimate productivity killer for builders.
+
+Founders spend 10+ hours a week sifting through spam, scheduling links, and writing the same replies.
+
+Inbox Zero just open-sourced the Superhuman + AI executive assistant stack.
+
+Before: 2 hours every morning clearing 140 unreads.
+After: You review pre-drafted AI replies and approve them from Telegram.
+
+What it handles:
+⚡ Pre-drafts replies matching your voice
+⚡ Auto-sorts attachments & calendar invites
+⚡ Interacts natively via Slack/Telegram
+⚡ Full self-hosted privacy (no data selling)
+
+Pure extreme leverage for solopreneurs.
+
+Codebase: https://github.com/elie222/inbox-zero
+
+#buildinpublic #solopreneur #AItools #opensource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20wasting%202h/day%20reading%20emails.%0A%0AInbox%20Zero%20is%20an%20open-source%20AI%20email%20agent%20that%20acts%20like%20a%2024/7%20Chief%20of%20Staff%3A%0A%0A%E2%80%A2%20Auto-drafts%20contextual%20replies%0A%E2%80%A2%20Manages%20calendar%20%26%20attachments%0A%E2%80%A2%20Control%20via%20Slack%20/%20Telegram%0A%0A13.2k%E2%98%85%20on%20GitHub%20%F0%9F%91%87%0Ahttps%3A//github.com/elie222/inbox-zero)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+90%的独立开发者和一人公司，都死在琐碎的沟通内耗里。
+
+每天睁眼就是几十封未读邮件：催进度的、要发票的、约会议的。你以为你在做业务，其实你在给人肉当邮件客服。
+
+顶级高手的做法是把重复劳动全部“Agent化”。
+
+刚刚在GitHub爆火1.3万星的开源项目 Inbox Zero，就是直接对标Superhuman的AI邮件外脑：
+
+✅ 自动理解邮件上下文，预先写好拟真回复
+✅ 智能提取附件并自动管理日历日程
+✅ 绑定Telegram/Slack，手机发句语音就能批复邮件
+✅ 100%开源可自托管，敏感商业数据绝不泄露
+
+普通人拿时间换回复，一人公司用开源Agent搞降维打击。别再当收件箱的奴隶了。
+
+项目地址：https://github.com/elie222/inbox-zero
+
+#独立开发 #AI创业 #一人公司 #效率工具 #开源
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%AF%8F%E5%A4%A9%E8%8A%B12%E5%B0%8F%E6%97%B6%E4%BA%BA%E8%82%89%E5%9B%9E%E9%82%AE%E4%BB%B6%E4%BA%86%EF%BC%81%0A%0AGitHub%E6%96%A9%E8%8E%B71.3%E4%B8%87%E6%98%9F%E7%9A%84%20Inbox%20Zero%EF%BC%8C%E7%9B%B4%E6%8E%A5%E6%8A%8AAI%E6%89%93%E9%80%A0%E6%88%90%E4%BD%A0%E7%9A%8424%E5%B0%8F%E6%97%B6%E6%95%B0%E5%AD%97%E5%8A%A9%E7%90%86%EF%BC%9A%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E6%A8%A1%E4%BB%BF%E8%AF%AD%E6%B0%94%E6%8B%9F%E5%86%99%E5%9B%9E%E4%BF%A1%0A%E2%9C%85%20Slack/TG%E7%9B%B4%E6%8E%A5%E9%81%A5%E6%8E%A7%E6%94%B6%E4%BB%B6%E7%AE%B1%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E5%BC%80%E6%BA%90%E5%8F%AF%E7%A7%81%E6%9C%89%E5%8C%96%E9%83%A8%E7%BD%B2%0A%0A%E5%BC%80%E6%BA%90%E5%9C%B0%E5%9D%80%F0%9F%91%87%0Ahttps%3A//github.com/elie222/inbox-zero)**
+
+---
+
+## 6. [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **7,456** (155 stars today)
+- **官方介绍**: BookOrbit: Your Reading Space
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+You don't own your Kindle books. Amazon can wipe them anytime.
+
+The real solo-builder alpha in 2025 isn't just generating content—it's owning your knowledge infrastructure.
+
+Enter BookOrbit: a sleek, self-hosted personal media empire.
+
+Before:
+❌ Juggling 4 different paid apps for Kindle, Audible, PDFs & comics
+❌ Clunky UI and constant subscription creep
+❌ Cloud services throttling or locking your library
+
+After:
+✅ Unified dashboard for EPUB, PDF, CBZ/CBR & Audiobooks
+✅ Docker deployment in 60 seconds on any cheap VPS
+✅ Beautiful reader on desktop, tablet, and mobile
+✅ 100% privacy, zero recurring fees
+
+Over 7.4k+ builders are ditching walled gardens.
+
+👉 https://github.com/bookorbit/bookorbit
+
+#SelfHosted #OpenSource #DevTools #Productivity
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20letting%20Big%20Tech%20lock%20your%20digital%20library%20behind%20closed%20walls%20%F0%9F%9A%AB%0A%0AMeet%20BookOrbit%3A%20an%20open-source%2C%20self-hosted%20powerhouse%20for%20ALL%20your%20media.%0A%0A%F0%9F%93%9A%20Ebooks%20%26%20PDFs%0A%F0%9F%8E%A7%20Audiobooks%0A%F0%9F%92%A5%20Comics%0A%E2%9A%A1%20100%25%20owned%20by%20you%0A%0ATake%20control%3A%20https%3A//github.com/bookorbit/bookorbit)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在给 Kindle、微信读书、喜马拉雅每年交几千块年费，结果平台一旦下架版权，或者账号被封，你的核心数字资产直接归零！
+
+顶级的一人公司操盘手，早就把个人知识库和数字图书馆彻底“私有化”了。
+
+今天挖到一个 GitHub 爆火 7.4k+ 星的项目：BookOrbit，一键部署属于你的全能阅读空间。
+
+痛点对比：
+传统做法：书看微信读书、PDF塞网盘、有声书在Audible、漫画用第三方App，数据极度割裂。
+破局打法：BookOrbit 一个平台全部打通，真正实现阅读自由：
+
+⚡ 全格式制霸：EPUB、PDF、Audiobook、漫画无缝阅读
+⚡ 纯私有化部署：单条 Docker 命令，一分钟在便宜云主机上跑起来
+⚡ 跨端体验天花板：手机、平板、电脑自适应，随时随地同步进度
+⚡ 零订阅费：彻底砍掉所有知识流氓软件的年度扣款
+
+搞钱先武装大脑，别让平台控制你的知识资产。
+
+开源地址：https://github.com/bookorbit/bookorbit
+
+#开源项目 #知识管理 #独立开发 #自建服务
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BD%A0%E8%8A%B1%E5%87%A0%E5%8D%83%E5%9D%97%E4%B9%B0%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%8C%E5%B9%B3%E5%8F%B0%E5%B0%81%E5%8F%B7%E5%85%A8%E6%89%93%E6%B0%B4%E6%BC%82%EF%BC%9F%E8%AE%A4%E7%9F%A5%E5%B7%AE%E5%B0%B1%E5%9C%A8%E8%BF%99%EF%BC%81%0A%0A%F0%9F%94%A5%207.4k%E6%98%9F%E7%A5%9E%E5%99%A8%20BookOrbit%EF%BC%9A%E6%8A%8AKindle%2BAudible%E6%90%AC%E5%9B%9E%E8%87%AA%E5%B7%B1%E7%9A%84%E7%A7%81%E6%9C%89%E4%BA%91%0A%0A%E2%9C%85%20%E7%94%B5%E5%AD%90%E4%B9%A6%2BPDF%0A%E2%9C%85%20%E6%9C%89%E5%A3%B0%E4%B9%A6%E8%87%AA%E5%8A%A8%E4%B8%B2%E6%B5%81%0A%E2%9C%85%20%E6%BC%AB%E7%94%BB%E7%A7%92%E7%BA%A7%E5%8A%A0%E8%BD%BD%0A%0A%E6%90%9E%E9%92%B1%E8%AE%A4%E7%9F%A5%E5%BA%93%EF%BC%9Ahttps%3A//github.com/bookorbit/bookorbit)**
+
+---
+
+## 7. [vercel/eve](https://github.com/vercel/eve)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **6,247** (8 stars today)
+- **官方介绍**: The Open Framework for Building Agents
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop building brittle AI agent spaghetti. Vercel quietly launched the ultimate fix: eve. ⚡️
+
+Before:
+❌ 500-line wrapper classes just to trigger an LLM tool call
+❌ Unmaintainable prompt state hidden in dynamic Python dictionaries
+❌ Impossible to debug when production agents fail midway
+
+With eve:
+✅ The filesystem IS your agent interface
+✅ instructions.md handles your system prompt natively
+✅ tools/ holds pure, type-safe functions
+✅ Durable, inspectable, and instantly deployable
+
+This is what real developer leverage looks like. Turn a single repo folder into an autonomous software workforce without the framework bloat.
+
+Open source: https://github.com/vercel/eve
+
+#AI #DevTools #BuildInPublic #OpenSource #SoftwareEngineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Vercel%20just%20dropped%20eve%20%E2%80%94%20and%20it%20completely%20rethinks%20AI%20agents.%20%F0%9F%A4%AF%0A%0ANo%20more%20tangled%20LangChain%20slop%3A%0A%E2%80%A2%20Filesystem-first%20architecture%0A%E2%80%A2%20Prompts%20as%20simple%20markdown%0A%E2%80%A2%20Typed%20TS%20tools%0A%E2%80%A2%20Durable%20production%20runtime%0A%0AExtreme%20leverage%20for%20solo%20builders.%0A%F0%9F%94%97%20https%3A//github.com/vercel/eve)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多人做AI Agent走进了死胡同：引入一堆复杂框架，代码写了上万行，线上跑两次就崩溃崩溃断流，根本无法商业化变现。
+
+真正顶级的杠杆，永远是“返璞归真”。
+
+Vercel刚刚放出的 eve 彻底颠覆了玩法——它提出“Filesystem-first”（文件系统即接口）：
+
+❌ 普通人做法：硬啃臃肿框架，把Prompt和业务逻辑死死纠缠，出了Bug连上下文都理不清。
+⭕️ 高手的降维打击：直接用文件夹组织Agent。
+• instructions.md 掌管持久系统提示词
+• tools/ 目录随写随用TypeScript类型函数
+• 状态可见、透明、可调试、能扛高并发
+
+没有任何高深门槛，懂基础前端的独立开发者半小时就能跑通。一人公司跑自动化获客、内容矩阵和代码工厂，这就是目前最干净的底座。
+
+开源地址：https://github.com/vercel/eve
+
+#AI应用 #独立开发 #一人公司 #开源项目 #技术变现
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E5%87%A0%E5%8D%81%E5%B1%82%E5%B0%81%E8%A3%85%E5%86%99%E5%BC%B1%E6%99%BAAgent%E4%BA%86%EF%BC%81Vercel%E5%BC%80%E6%BA%90%E7%9A%84eve%E7%9B%B4%E6%8E%A5%E5%87%BB%E7%A2%8E%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%9A%0A%E6%8A%8A%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E5%81%9A%E6%88%90Agent%E6%9E%B6%E6%9E%84%E3%80%82%0A%0A%E2%9C%85%20instructions.md%E5%B0%B1%E6%98%AF%E6%8F%90%E7%A4%BA%E8%AF%8D%0A%E2%9C%85%20tools%E6%96%87%E4%BB%B6%E5%A4%B9%E5%B0%B1%E6%98%AF%E5%87%BD%E6%95%B0%E5%B7%A5%E5%85%B7%0A%E2%9C%85%20%E5%B9%B2%E5%87%80%E5%BE%97%E5%83%8F%E6%99%AE%E9%80%9ATS%E9%A1%B9%E7%9B%AE%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E9%92%B1%E6%96%B0%E6%AD%A6%E5%99%A8%EF%BC%9A%0A%F0%9F%94%97%20https%3A//github.com/vercel/eve)**
+
+---
+
+## 8. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `Rust` | ⭐ **4,197** (918 stars today)
+- **官方介绍**: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop building desktop software with Chromium wrappers in 2024. 
+
+The Zed team just open-sourced GPUI, and it completely changes the game for indie builders.
+
+Before:
+❌ 500MB RAM eaten on idle
+❌ Clunky 60fps animations
+❌ Battery-draining Electron apps
+
+After GPUI:
+✅ Pure GPU-rendered at 120fps (Metal / DX11 / wgpu)
+✅ Tailwind CSS-style syntax directly in Rust
+✅ React-like declarative tree, zero virtual DOM overhead
+✅ Cross-platform: macOS, Windows, Linux & Wasm
+
+One solo developer can now ship native desktop apps that feel faster than Apple's own software. This is true 100x leverage.
+
+Repo: https://github.com/zed-industries/gpui
+
+#RustLang #SoftwareEngineering #TechStack #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Zed%20just%20open-sourced%20the%20secret%20sauce%20behind%20its%20120fps%20speed%3A%20GPUI%20%F0%9F%9A%80%0A%0AGPU-accelerated%20UI%20framework%20for%20Rust%3A%0A%E2%9A%A1%20Native%20Metal/DX11/wgpu%0A%E2%9A%A1%20Tailwind-like%20layout%0A%E2%9A%A1%200%25%20Electron%20bloat%0A%0AGoodbye%20sluggish%20apps%3A%0A%F0%9F%91%89%20https%3A//github.com/zed-industries/gpui)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通开发者还在纠结打包一个几十兆的 Electron 壳子，顶尖黑客已经在用 GPU 降维打击了。
+
+全球最快代码编辑器 Zed 正式把底层核武器独立开源：GPUI —— 一个专为 Rust 设计的 GPU 直推 UI 框架！
+
+为什么这关乎一人公司的超级杠杆？
+❌ 普通做法：用网页套壳写客户端，卡顿、内存吃爆、用户骂声一片。
+✅ 顶级解法：直接压榨 Metal/DirectX/wgpu，全程 120fps 硬件加速渲染，功耗极低。
+
+🔥 核心亮点：
+1️⃣ 声明式组件：像 React 一样写状态，但没有虚拟 DOM 损耗
+2️⃣ 语法极简：Rust 原生调用，手感酷似 Tailwind CSS
+3️⃣ 真正跨端：全平台原生跑通，还支持 WebAssembly
+
+哪怕你现在不懂 Rust，也必须看一眼它怎么重构桌面端。认知早一步，产品快十倍。
+
+源码：https://github.com/zed-industries/gpui
+
+#独立开发 #Rust语言 #技术出海 #程序员
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%20Electron%20%E7%82%92%E5%86%B7%E9%A5%AD%E4%BA%86%EF%BC%81Zed%20%E5%BD%BB%E5%BA%95%E5%BC%80%E6%BA%90%E4%BA%86%E5%AE%83%E7%9A%84%E6%A0%B8%E5%BF%83%E5%BC%95%E6%93%8E%20GPUI%20%F0%9F%9A%80%0A%0A%E7%BA%AF%20GPU%20%E5%8A%A0%E9%80%9F%E7%9A%84%20Rust%20UI%20%E6%A1%86%E6%9E%B6%EF%BC%9A%0A%E2%9A%A1%20120fps%20%E4%B8%9D%E6%BB%91%E6%B8%B2%E6%9F%93%0A%E2%9A%A1%20%E7%B1%BB%E4%BC%BC%20Tailwind%20%E6%A0%B7%E5%BC%8F%E5%86%99%E6%B3%95%0A%E2%9A%A1%20%E5%90%8A%E6%89%93%E8%87%83%E8%82%BF%E7%9A%84%E7%BD%91%E9%A1%B5%E5%A3%B3%0A%0A%E6%89%93%E7%A0%B4%E6%8A%80%E6%9C%AF%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%9Ahttps%3A//github.com/zed-industries/gpui)**
+
+---
+
+## 9. [tiann/iDroid](https://github.com/tiann/iDroid)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C++` | ⭐ **3,912** (~3912 (7天内新建))
+- **官方介绍**: Open an app. You're in iOS.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Silicon Valley is losing its mind over this right now.
+
+For 15 years, running iOS required Apple silicon, closed hardware, or painfully slow cloud emulators.
+
+A solo developer just broke Apple's walled garden wide open.
+
+Meet iDroid: run unmodified iOS directly on any Android phone as a regular app.
+
+How it works:
+⚡ Zero CPU emulation (runs natively on ARM64)
+⚡ Zero hypervisor needed
+⚡ Zero root or ROM flashing
+⚡ Uses ikernel to bridge Apple's XNU kernel calls
+⚡ Downloads pure firmware directly from Apple
+
+Before: Buy a $1,200 Mac + iPhone farm just to test mobile builds.
+Now: Open an APK on a $200 Android device and boot iOS.
+
+The leverage here for solo devs and mobile teams is absurd.
+
+Over 3,900 ⭐ in less than a week.
+
+Check the repo: https://github.com/tiann/iDroid
+
+#SoftwareEngineering #iOS #Android #OpenSource #TechAlpha
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Holy%20s%2A%2At.%20iOS%20is%20running%20NATIVELY%20on%20Android.%0A%0ANo%20root.%20No%20hypervisor.%20No%20CPU%20emulation.%0A%0AJust%20download%20the%20APK%20and%20open%20it.%0A%0A4%2C000%2B%20%E2%AD%90%20in%207%20days.%0A%0AThis%20changes%20cross-platform%20testing%20forever%20%F0%9F%91%87%0Ahttps%3A//github.com/tiann/iDroid)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+苹果构筑了十几年的硬件围墙，今天被彻底凿穿了。
+
+普通开发者的笨办法：买上万元的 Mac Studio，搞几台真机 iPhone 连机房，测试成本高到吐血。
+
+顶级高手的降维解法：写个 ikernel 替身层，让未修改的原生 iOS 系统直接在安卓 ARM64 芯片上狂奔！
+
+刚刚开源的 iDroid 彻底引爆全网：
+✅ 不用 Root 手机
+✅ 不需要刷机折腾系统
+✅ 没有慢吞吞的 CPU 模拟器
+✅ 不装任何盗版，直接从苹果服务器拉取官方固件
+
+以前一个人搞跨平台开发测试，硬件门槛直接劝退。
+现在装一个普通 APK，一台千元安卓机秒变 iOS 开发测试机！
+
+这就是硬核技术带来的十倍杠杆——认知差一破，整个行业的成本直接打到骨折。
+
+项目 7 天狂飙近 4000 星，绝对值得星标收藏。
+
+源码地址：https://github.com/tiann/iDroid
+
+#iOS #Android #开源神器 #程序员 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BD%BB%E5%BA%95%E7%82%B8%E8%A3%82%EF%BC%81Android%20%E5%B1%85%E7%84%B6%E8%83%BD%E5%85%8D%20Root%20%E5%8E%9F%E7%94%9F%E8%B7%91%20iOS%20%E4%BA%86%EF%BC%81%0A%0A%E4%B8%8D%E7%94%A8%E5%88%B7%E6%9C%BA%EF%BC%8C%E6%B2%A1%E6%9C%89%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%8D%9F%E8%80%97%EF%BC%8C%E8%A3%85%E4%B8%AA%20APK%20%E5%B0%B1%E8%83%BD%E7%9B%B4%E6%8E%A5%E8%BF%9B%20iOS%20%E6%A1%8C%E9%9D%A2%E3%80%82%0A%0A%E4%B8%8A%E7%BA%BF7%E5%A4%A9%E7%8B%82%E6%8F%BD%E8%BF%914000%E6%98%9F%EF%BC%8C%E4%B8%80%E4%BA%BA%E6%90%9E%E5%AE%9A%E8%8B%B9%E6%9E%9C%E5%8D%81%E5%87%A0%E5%B9%B4%E9%AB%98%E5%A2%99%EF%BC%81%0A%0A%E8%B7%A8%E5%B9%B3%E5%8F%B0%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%EF%BC%9Ahttps%3A//github.com/tiann/iDroid)**
+
+---
+
+## 10. [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **3,908** (20 stars today)
+- **官方介绍**: Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop letting your AI agents suffer from amnesia.
+
+The #1 bottleneck stopping solo founders from running 24/7 AI software factories isn't reasoning—it's persistent, structured context.
+
+Enter obsidian-wiki.
+
+It gives your agents a unified digital brain directly inside your Obsidian vault:
+
+❌ Before:
+• Re-explaining company context in every prompt
+• Vector DBs stuffed with unsearchable AI slop
+• Agent hallucinations breaking production pipelines
+
+✅ After:
+• Continuous memory: agents write, link, and groom knowledge
+• Bidirectional graph: connects new discoveries to what you already know
+• Grounded Q&A: cites exact notes with zero guesswork
+• Native MCP & Python SDK ready to plug into your stack
+
+True 10x leverage is when your agents wake up smarter tomorrow than they were today.
+
+Repo: https://github.com/Ar9av/obsidian-wiki
+
+#AI #DevTools #Obsidian #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Your%20AI%20agents%20are%20goldfish.%20They%20forget%20everything%20across%20sessions.%20%F0%9F%9B%91%0A%0AObsidian-Wiki%20just%20solved%20agentic%20memory%3A%0A%E2%80%A2%20Turns%20Obsidian%20into%20persistent%20AI%20memory%0A%E2%80%A2%20Auto-links%20new%20insights%0A%E2%80%A2%20Zero-slop%20RAG%20citations%0A%0APure%20developer%20leverage%3A%20https%3A//github.com/Ar9av/obsidian-wiki)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差往往就差在一个“记忆”上。
+
+普通人玩 AI：每次开新对话都要重新复制一堆背景提示词，聊完即丢，越用越累，本质上还是在当 AI 的搬运工。
+
+顶级的一人公司搞法：把 Obsidian 变成 AI Agent 的共享第二大脑，让智能体自己写知识库、自己打双链、自己查缺补漏！
+
+开源黑马 obsidian-wiki 刚刚爆火：
+✅ 真正长久记忆：Agent 自动将解题思路和业务规则沉淀进 Markdown
+✅ 自动化知识图谱：新旧知识自动建立双链，彻底告别碎片化垃圾数据
+✅ 穿透式精准问答：内置本地检索，回答问题必带笔记引用出处
+✅ 极致轻量：无需庞大向量库运维，支持 MCP 协议无缝接入现有工作流
+
+门槛极低，只要会用 Python 或 Obsidian，本地几分钟就能跑起来。
+
+你睡着时它在帮你整理资产，这才是能持续变现的技术杠杆。
+
+项目：https://github.com/Ar9av/obsidian-wiki
+
+#独立开发 #AI工具 #知识管理 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%8A%8AAI%E5%BD%93%E9%87%91%E9%B1%BC%E4%BD%BF%E4%BA%86%EF%BC%81%E6%AF%8F%E6%AC%A1%E5%AF%B9%E8%AF%9D%E9%83%BD%E4%BB%8E%E9%9B%B6%E6%95%99%E8%B5%B7%EF%BC%9F%0A%0A%E5%88%9A%E6%8C%96%E5%88%B0%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BD%9C%20obsidian-wiki%EF%BC%8C%E7%9B%B4%E6%8E%A5%E6%8A%8A%20Obsidian%20%E5%8F%98%E6%88%90%20AI%20Agent%20%E7%9A%84%E6%B0%B8%E4%B9%85%E7%AC%AC%E4%BA%8C%E5%A4%A7%E8%84%91%EF%BC%9A%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E6%B2%89%E6%B7%80%E6%80%9D%E8%80%83%0A%E2%9C%85%20%E5%8F%8C%E9%93%BE%E5%85%B3%E8%81%94%E4%B8%8A%E4%B8%8B%E6%96%87%0A%E2%9C%85%20%E5%B8%A6%E5%BC%95%E7%94%A8%E7%B2%BE%E5%87%86%E8%B0%83%E7%94%A8%0A%0A%E5%9C%B0%E5%9D%80%EF%BC%9Ahttps%3A//github.com/Ar9av/obsidian-wiki)**
+
+---
+
+## 11. [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **3,620** (77 stars today)
+- **官方介绍**: Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The barrier to building 3D browser games just collapsed to zero.
+
+Most people think AI can only generate toy scripts and broken HTML canvas demos.
+
+This open-source repo completely shatters that.
+
+Meet Three.js Game Skills: a complete 10-skill agent suite for Claude Code, Codex, and Antigravity that turns prompts into playable, polished 3D games.
+
+Before: 6 months learning WebGL, shaders, collision logic, and sound rigging.
+Now: One agent director orchestrates the entire production line.
+
+What it handles autonomously:
+- AAA-style VFX & custom shaders
+- Dynamic gameplay & UI design
+- Automated Playwright bot playtesting & visual regression
+- Deterministic RNG so tests never lie
+- Zero paid API keys required
+
+Solo developers are building what used to take a 10-person indie team.
+
+GitHub: https://github.com/majidmanzarpour/threejs-game-skills
+
+#ThreeJS #AI #GameDev #IndieHacker #WebDev
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=The%20solo%20game%20studio%20just%20became%20real.%20%F0%9F%8E%AE%0A%0AAI%20agents%20can%20now%20build%20full%203D%20Three.js%20browser%20games%20from%20scratch%3A%0A%0A%E2%9A%A1%EF%B8%8F%20AAA%20VFX%20%26%20gameplay%0A%E2%9A%A1%EF%B8%8F%20Auto%20UI%20%26%20sound%20design%0A%E2%9A%A1%EF%B8%8F%20Bot%20playtesting%20via%20Playwright%0A%0ANo%20paid%20API%20keys%20needed%3A%0Ahttps%3A//github.com/majidmanzarpour/threejs-game-skills)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差往往就是降维打击：你还在纠结学WebGL要掉多少头发，别人已经靠AI跑通3D游戏全自动流水线了！
+
+普通人做独立网页游戏：查无数文档、手搓着色器、修不好物理碰撞，熬夜三个月最后烂尾。
+顶级一人公司的打法：直接用开源 agent skills 给 Claude Code 装上“游戏总监大脑”。
+
+开源爆火的 threejs-game-skills 彻底打破壁垒：
+- 自动化总监：一句需求自动拆解图形、音效、UI与玩法
+- 工业级交付：自带 Vite+TS 脚手架与 AAA 级特效预设
+- 自动化质检：集成 Playwright 模拟机器人自测找 Bug
+- 极致零门槛：不绑死闭源模型，完全无需额外付费API
+
+2025年真正值钱的能力不是手写每行代码，而是调动Agent军团为你打工。想做网页小游戏出海变现的，这个开源项目必看！
+
+源码直达：https://github.com/majidmanzarpour/threejs-game-skills
+
+#独立开发 #AI编程 #Threejs #游戏出海 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E5%81%9A3D%E6%B8%B8%E6%88%8F%E6%9C%89%E5%A4%9A%E9%9A%BE%EF%BC%9F%E4%BB%A5%E5%89%8D%E8%A6%81%E4%B8%80%E4%B8%AA%E5%9B%A2%E9%98%9F%EF%BC%8C%E7%8E%B0%E5%9C%A8%E5%8F%AA%E8%A6%81%E4%B8%80%E4%B8%AAAI%E6%8C%87%E4%BB%A4%EF%BC%81%0A%0A%E4%B8%89%E7%BB%B4%E7%89%B9%E6%95%88%2B%E9%9F%B3%E6%95%88%2BUI%2B%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%E4%B8%80%E7%AB%99%E6%90%9E%E5%AE%9A%EF%BC%9A%0A%E2%9C%85%20%E6%8E%A5%E5%85%A5%20Claude/Codex%20%E8%87%AA%E5%8A%A8%E7%BB%9F%E7%AD%B9%0A%E2%9C%85%20Playwright%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9C%9F%E6%9C%BA%E8%B7%91%E6%B5%8B%0A%E2%9C%85%200%E9%97%A8%E6%A7%9B%E5%85%8D%E4%BB%98%E8%B4%B9API%0A%0A%E6%90%9E%E9%92%B1%E7%A5%9E%E5%99%A8%E9%80%9F%E5%8F%96%EF%BC%9Ahttps%3A//github.com/majidmanzarpour/threejs-game-skills)**
+
+---
+
+## 12. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **2,858** (200 stars today)
+- **官方介绍**: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The era of burning $500/mo on hallucinating AI coding agents is officially dead.
+
+MiniMax just dropped MiniMax Code—a fully open-source agentic coding harness designed under strict cost & attention constraints.
+
+Old way:
+• Babysitting sluggish web chatbots
+• Context window exhaustion & runaway API bills
+• Single-thread copy-pasting hell
+
+New reality (MiniMax Code):
+⚡️ High-speed Terminal TUI & Headless CLI
+⚡️ "Bunny" coordinator managing parallel multi-workline tasks
+⚡️ Native TypeScript & Python SDKs + ACP server
+⚡️ Built for real production codebases, not toy scripts
+
+This is pure solo-founder leverage. You don't need a 10-person dev team anymore—you need a deterministic agent orchestrator.
+
+Check the repo: https://github.com/MiniMax-AI/minimax-code
+
+#DevTools #BuildInPublic #AI #Solopreneur #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20burning%20%24500/mo%20on%20useless%20AI%20coding%20slop.%20%E2%9A%A1%EF%B8%8F%0A%0AMiniMax%20just%20open-sourced%20MiniMax%20Code%3A%0A%E2%80%A2%20Terminal%20TUI%20%26%20headless%20CLI%0A%E2%80%A2%20Multi-workline%20Bunny%20coordinator%0A%E2%80%A2%20Extreme%20token%20%26%20cost%20efficiency%0A%0ARun%20your%201-person%20software%20factory%3A%0Ahttps%3A//github.com/MiniMax-AI/minimax-code)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是财富差距！很多人还在守着网页窗口一遍遍复制粘贴提示词，真正的一人公司早就把代码生产线自动化了。
+
+MiniMax刚开源了王炸工具：MiniMax Code。不是玩具Demo，而是专门在极端成本和注意力约束下打造的Agentic编程引擎！
+
+普通人做法 vs 顶级破局者：
+❌ 普通人：买几百块昂贵订阅，等AI写出一堆报错垃圾，反复肉身debug
+✅ 破局者：本地跑MiniMax Code，启动Bunny多任务协调器，多条开发流并发推进
+
+它到底有多狠？
+⚡ 终端TUI + 无头CLI：敲一行命令直接扫盘重构，无缝嵌进你的日常工作流
+⚡ Bunny多工作线协同：同时修Bug、写测试、重构架构，AI自己协调不打架
+⚡ TS/Python双SDK支持：随时把它的能力集成到你自己的商业产品里
+⚡ 专注极致成本：把上下文注意力榨干，拒绝无脑烧Token
+
+零门槛上手，Node.js环境装上就能跑。代码面前人人平等，但工具杠杆能让你以一当十！
+
+开源地址：https://github.com/MiniMax-AI/minimax-code
+
+#一人公司 #搞钱 #独立开发 #开源项目 #人工智能
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BE%88%E5%A4%9A%E4%BA%BA%E8%BF%98%E5%9C%A8%E7%BB%99AI%E5%86%99%E4%B8%80%E4%B8%87%E5%AD%97%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%8C%E9%A1%B6%E7%BA%A7%E7%8E%A9%E5%AE%B6%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%E6%89%B9%E9%87%8F%E4%B8%8B%E5%8D%95%E4%BB%A3%E7%A0%81%E4%BA%86%EF%BC%81MiniMax%E5%88%9A%E5%BC%80%E6%BA%90%E4%BA%86%E5%85%A8%E5%A5%97Agentic%E7%BC%96%E7%A8%8B%E5%BC%95%E6%93%8EMiniMax%20Code%EF%BC%9A%E7%BB%88%E7%AB%AFTUI%E3%80%81%E5%A4%9A%E6%B5%81%E6%B0%B4%E7%BA%BF%E5%8D%8F%E5%90%8C%E3%80%81%E6%88%90%E6%9C%AC%E7%9B%B4%E6%8E%A5%E6%89%93%E9%AA%A8%E6%8A%98%EF%BC%8C%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E8%B6%85%E7%BA%A7%E6%9D%A0%E6%9D%86%E6%9D%A5%E4%BA%86%EF%BC%9Ahttps%3A//github.com/MiniMax-AI/minimax-code)**
+
+---
+
+## 13. [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **2,364** (~2364 (7天内新建))
+- **官方介绍**: An Agent Skill for making pixel art games and animations
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop settling for blurry AI slop. Solo indie game dev just changed forever.
+
+Most generative pixel art is mushy junk with inconsistent lighting and zero coherence.
+
+Meet pixelcore (2.3k+ stars in 7 days) — an Agent Skill that renders lit, living pixel art games and seamless loops from pure prompts, sketches, or photos.
+
+How it works:
+❌ No static sprite sheets
+❌ No hand-painting shadows
+✅ Deconstructs scenes into depth planes & materials
+✅ Bundled zero-dependency WebGL2 engine computes real-time light/bloom
+✅ Snaps dynamically to custom palettes
+
+One solo builder can now output studio-grade retro aesthetic loops in seconds.
+
+Extreme leverage is here.
+
+Repo: https://github.com/xikhar/pixelcore
+
+#IndieDev #GameDev #AI #Solopreneur #WebGL
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=AI%20slop%20pixel%20art%20is%20dead.%20%F0%9F%91%BE%0A%0Apixelcore%20turns%20raw%20prompts/sketches%20into%20lit%2C%20layered%202D%20pixel%20animations%20via%20zero-dep%20WebGL2%3A%0A%0A%E2%9A%A1%EF%B8%8F%20Dynamic%20lighting%20%26%20shadow%0A%E2%9A%A1%EF%B8%8F%20Zero%20sprite%20sheets%0A%E2%9A%A1%EF%B8%8F%20100%25%20Agent-driven%0A%0ASolo%20game%20devs%20just%20got%2010x%20leverage%3A%0Ahttps%3A//github.com/xikhar/pixelcore)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人做独立游戏：花几万找美术画Sprite贴图，或者用AI生一堆光影穿帮的像素废片。
+
+顶级搞钱玩家：直接用 Agent Skill 跑实时光影引擎！
+
+刚上线7天斩获2300+星的 pixelcore 彻底击碎了游戏美术的门槛：
+它根本不是生静态图，而是把草图、一句话甚至照片解构成深度平面与材质，靠自带的零依赖 WebGL2 引擎实时计算直射光、阴影、体积光和辉光，秒级输出电影级像素循环动画！
+
+✨ 核心杀手锏：
+• 彻底告别传统Sprite逐帧硬画
+• 动态光影与自定义调色板硬核贴合
+• 随身打包无头工具链，全自动导出游戏资产
+
+不用学复杂的着色器，一句指令就能让AI为你全自动出片。一人做Steam独立神作的时代真的来了。
+
+开源地址：https://github.com/xikhar/pixelcore
+
+#独立开发 #一人公司 #游戏开发 #开源项目 #出海搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8Midjourney%E6%90%93%E7%B3%8A%E6%88%90%E4%B8%80%E5%9B%A2%E7%9A%84%E5%83%8F%E7%B4%A0%E5%9B%BE%E4%BA%86%EF%BC%81%0A%0A%E6%96%B0%E5%BC%80%E6%BA%90%E7%88%86%E7%81%AB%E7%9A%84%20pixelcore%20%E5%BD%BB%E5%BA%95%E9%A2%A0%E8%A6%86%E7%8B%AC%E7%AB%8B%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%EF%BC%9A%0A%E2%9C%85%20WebGL2%E5%8A%A8%E6%80%81%E5%85%89%E5%BD%B1%E6%B8%B2%E6%9F%93%0A%E2%9C%85%20%E8%8D%89%E5%9B%BE/%E6%96%87%E6%9C%AC%E7%9B%B4%E6%8E%A5%E7%94%9F%E6%88%90%E6%97%A0%E7%BC%9D%E5%BE%AA%E7%8E%AF%E5%8A%A8%E7%94%BB%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E6%8A%9B%E5%BC%83%E4%BD%8E%E6%95%88%E8%B4%B4%E5%9B%BE%0A%0A%E4%B8%80%E4%BA%BA%E6%B8%B8%E6%88%8F%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%A0%B8%E6%AD%A6%E5%99%A8%F0%9F%91%87%0Ahttps%3A//github.com/xikhar/pixelcore)**
+
+---
+
+## 14. [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **2,260** (~2260 (7天内新建))
+- **官方介绍**: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most retail traders burn their cash trading on 'vibes' and lagging indicators.
+
+Hedge funds don't trade vibes. They trade cold, hard applied mathematics.
+
+Someone just open-sourced the entire Wall Street quant playbook: 'quant-trading-math' went from zero to 2,200+ stars in 7 days.
+
+Here is pure developer leverage for your trading bots:
+
+• 10 progressive tiers (from Kelly Criterion to HFT execution)
+• 50 production-grade quant formulas
+• 148 tested Python functions ready to drop into your bot
+• 205 passing unit tests (zero bloated dependencies, just NumPy & SciPy)
+• Real quant interview questions included
+
+Stop rebuilding the wheel with buggy math. Plug this directly into your automated trading stack.
+
+Check the repo: https://github.com/51bodila/quant-trading-math
+
+#QuantTrading #Python #AlgorithmicTrading #OpenSource #FinTech
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Wall%20Street%20won%27t%20share%20their%20math%E2%80%94so%20an%20engineer%20open-sourced%20all%20of%20it.%0A%0A%F0%9F%94%A5%2010%20levels%0A%F0%9F%93%90%2050%20quant%20formulas%0A%E2%9A%A1%20148%20tested%20Python%20functions%0A%F0%9F%A7%AA%20205%20unit%20tests%0A%0ABuild%20automated%20trading%20bots%20with%20mathematical%20edge%3A%0Ahttps%3A//github.com/51bodila/quant-trading-math)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通交易者最残酷的真相：你每天盯盘熬夜凭直觉下单，本质上是在用血肉之躯硬接顶级量化基金的数学炮火。
+
+华尔街和顶级对冲基金从来不信玄学，他们只信数学期望与统计套利。
+
+刚刚在 GitHub 爆火的开源神器 quant-trading-math，上线7天狂揽2200+ Stars，彻底打破了量化高墙：
+
+它不是纸上谈兵的晦涩论文，而是直接能塞进代码里的武器库：
+- 10个完整进阶梯度（从仓位控制到高频做市）
+- 50个量化交易核心公式直接推导
+- 148个经过完整测试的纯Python函数（仅依赖NumPy/SciPy）
+- 205个单元测试用例，杜绝实盘爆仓Bug
+- 甚至附带顶级基金的量化面试真题
+
+零黑盒、无多余依赖，无论做加密货币自动做市还是A股量化回测，拿来就能当底座。
+
+认知差就是利润差，把直觉交给数学，把执行交给代码。
+
+开源地址：https://github.com/51bodila/quant-trading-math
+
+#量化交易 #Python #开源项目 #独立开发 #搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E6%95%A3%E6%88%B7%E7%9C%8BK%E7%BA%BF%E5%87%AD%E6%84%9F%E8%A7%89%E4%BA%8F%E6%8D%9F%EF%BC%8C%E9%A1%B6%E7%BA%A7%E9%87%8F%E5%8C%96%E9%9D%A0%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B%E6%94%B6%E5%89%B2%E3%80%82%0A%0A%E5%88%9A%E5%BC%80%E6%BA%90%E5%B0%B1%E7%8B%82%E6%8F%BD2200%2B%E6%98%9F%E7%9A%84%E9%87%8F%E5%8C%96%E4%BD%9C%E5%BC%8A%E7%A0%81%EF%BC%9A%0A%E2%9C%85%2010%E4%B8%AA%E6%99%8B%E7%BA%A7%E9%98%B6%E6%A2%AF%0A%E2%9C%85%2050%E4%B8%AA%E6%A0%B8%E5%BF%83%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F%0A%E2%9C%85%20148%E4%B8%AA%E5%B7%B2%E6%B5%8BPython%E5%87%BD%E6%95%B0%0A%0A%E7%9B%B4%E6%8E%A5%E6%8A%84%E9%A1%B6%E7%BA%A7%E5%9F%BA%E9%87%91%E7%9A%84%E5%BA%95%E7%89%8C%EF%BC%9Ahttps%3A//github.com/51bodila/quant-trading-math)**
+
+---
+
+## 15. [sai2fast/zword](https://github.com/sai2fast/zword)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Rust` | ⭐ **2,034** (~2034 (7天内新建))
+- **官方介绍**: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Reverse engineering used to be a dark art locked behind $5,000 IDA Pro licenses and weeks of manual pseudocode stitching.
+
+That moat just vanished.
+
+Meet Zword — the reverse engineering engine built specifically for AI agents:
+
+• Decompiles entire binaries into typed C in seconds
+• Grounded truth: every single answer is backed by original bytes (no AI hallucinations)
+• Native MCP server: wire it directly into Claude, Cursor, or your agent swarm
+• Built in Rust: zero runtime dependencies, cross-platform (Linux/macOS/Win)
+
+Before: 40 hours auditing binary malware, proprietary firmware, or undocumented SDKs.
+After: Point your agent at the .exe, ask "What does this network payload do?", and get exact C code with callers in one shot.
+
+Extreme leverage for solo security researchers and binary auditors.
+
+GitHub: https://github.com/sai2fast/zword #RustLang #AIAgents #ReverseEngineering #CyberSecurity
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Reverse%20engineering%20used%20to%20take%20weeks%20of%20IDA%20Pro%20misery.%0A%0ANow%20AI%20agents%20decompile%20whole%20binaries%20in%20SECONDS.%0A%0AMeet%20Zword%3A%20Written%20in%20Rust%2C%20native%20MCP%20server%2C%20zero%20runtime.%0A%0A%E2%9A%A1%202k%2B%20stars%20in%207%20days%0A%F0%9F%94%97%20https%3A//github.com/sai2fast/zword)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+逆向工程这个暴利且封闭的黑客领域，认知差被彻底击碎了。
+
+以前逆向一个固件或可执行文件：花几万买IDA Pro，盯着十六进制代码啃几天几夜，普通团队连门槛都摸不到。
+
+顶级的十倍杠杆怎么玩？直接上AI Agent专属反编译引擎：Zword（上线7天狂揽2000+ Stars）！
+
+它做了什么狠活？
+1. 闪电反编译：数秒内将整个二进制文件逆向成带类型的整洁C语言。
+2. 拒绝幻觉：AI每一个分析结论，都直接绑定原始字节证据，绝对保真。
+3. 原生MCP支持：无缝接入Claude、Cursor或自研Agent，直接问它“这段代码在偷传什么数据”。
+4. 纯Rust编写：零运行时依赖，单文件二进制随下随跑。
+
+技术壁垒在AI工具链面前正在光速崩塌。一人公司做安全审计、协议逆向、竞品分析的时代已经到来。
+
+开源地址：https://github.com/sai2fast/zword
+
+#AI工具 #逆向工程 #独立开发 #安全审计 #Rust
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%B9%B2%E7%BF%BB%E4%B8%87%E5%85%83%E9%80%86%E5%90%91%E5%B7%A5%E5%85%B7%EF%BC%81AI%20Agent%E4%B8%93%E5%B1%9E%E5%8F%8D%E7%BC%96%E8%AF%91%E5%BC%95%E6%93%8EZword%E7%88%86%E7%81%AB%EF%BC%9A%0A%0A%E2%9C%85%20%E5%87%A0%E7%A7%92%E5%85%A8%E9%87%8F%E5%8F%8D%E7%BC%96%E8%AF%91%E4%B8%BA%E5%BC%BA%E7%B1%BB%E5%9E%8BC%0A%E2%9C%85%20%E7%AD%94%E6%A1%88100%25%E5%AF%B9%E7%85%A7%E5%8E%9F%E5%A7%8B%E5%AD%97%E8%8A%82%EF%BC%8C%E6%8B%92%E7%BB%9D%E5%B9%BB%E8%A7%89%0A%E2%9C%85%20%E5%8E%9F%E7%94%9FMCP%E6%94%AF%E6%8C%81%EF%BC%8C%E7%9B%B4%E8%BF%9ECursor/Claude%0A%0A7%E5%A4%A9%E6%96%A9%E8%8E%B72000%E6%98%9F%EF%BC%8C%E9%80%86%E5%90%91%E9%BB%91%E5%AE%A2%E8%A6%81%E5%A4%B1%E4%B8%9A%E4%BA%86%F0%9F%91%87%0Ahttps%3A//github.com/sai2fast/zword)**
+
+---
+
+
+---
+
+---
+
 ## 1. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **66,952** (1,563 stars today)
 - **官方介绍**: Hindsight: Agent Memory That Learns

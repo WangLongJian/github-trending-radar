@@ -3029,8 +3029,8 @@
         "stars": 66952,
         "stars_today": "1563 stars today",
         "heat_score": 156366952,
-        "scheduled_time": "2026-12-11 17:00:00 CST",
-        "iso_time": "2026-12-11T17:00:00+08:00",
+        "scheduled_time": "2026-12-11 21:00:00 CST",
+        "iso_time": "2026-12-11T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3041,7 +3041,16 @@
           "极低的使用门槛！完全开源（MIT），提供标准的 Python 与 Node 客户端，几行代码就能接入你现有的工作流。一人公司直接省下大几千的开发成本与 Token 浪费。",
           "2025 年最大的技术杠杆，就是拥有会自我成长的数字员工。赶紧去 GitHub 标星收藏，抢先打破信息差！\n\n#人工智能 #开源项目 #独立开发"
         ],
-        "content": "认知差往往就差在这一个工具上：为什么你做的 AI Agent 像个金鱼脑，每次调用都在重复犯蠢，而顶级极客的 Agent 却越用越聪明、还能自我进化？\n\n普通人的做法：每次对话疯狂塞历史记录、硬塞超长 Prompt，不仅费 Token、速度奇慢，还经常幻觉。\n\n顶级的十倍杠杆：直接外挂自学习记忆层！\n\n今天狂揽 1500+ Star 的开源神器 Hindsight，直接颠覆了传统 Agent 的死板逻辑：\n\n• 真正的自我进化：自动复盘每次任务的失败原因并固化记忆\n• 告别无效 RAG：只保留高信噪比经验，告别几十万 Token 刷屏\n• 开箱即用：Python/Node 几行代码直接集成，完全开源免费\n\n一人公司不需要招十个人，你需要的是能自我沉淀经验的数字员工。彻底终结低级 AI 烂活！\n\n源码直达：https://github.com/hindsightai/hindsight\n\n#独立开发 #人工智能 #AI降本增效 #Github开源"
+        "content": "认知差往往就差在这一个工具上：为什么你做的 AI Agent 像个金鱼脑，每次调用都在重复犯蠢，而顶级极客的 Agent 却越用越聪明、还能自我进化？\n\n普通人的做法：每次对话疯狂塞历史记录、硬塞超长 Prompt，不仅费 Token、速度奇慢，还经常幻觉。\n\n顶级的十倍杠杆：直接外挂自学习记忆层！\n\n今天狂揽 1500+ Star 的开源神器 Hindsight，直接颠覆了传统 Agent 的死板逻辑：\n\n• 真正的自我进化：自动复盘每次任务的失败原因并固化记忆\n• 告别无效 RAG：只保留高信噪比经验，告别几十万 Token 刷屏\n• 开箱即用：Python/Node 几行代码直接集成，完全开源免费\n\n一人公司不需要招十个人，你需要的是能自我沉淀经验的数字员工。彻底终结低级 AI 烂活！\n\n源码直达：https://github.com/hindsightai/hindsight\n\n#独立开发 #人工智能 #AI降本增效 #Github开源",
+        "thread_ids": [
+          "2131313086141481417",
+          "2131313141808337189",
+          "2131313191473102974",
+          "2131313242475811080"
+        ],
+        "tweet_url": "https://x.com/i/status/2131313086141481417",
+        "fail_count": 1,
+        "last_error_at": "2026-12-11T09:01:03.667804+00:00"
       },
       {
         "repo": "zed-industries/gpui",
@@ -3049,8 +3058,8 @@
         "stars": 4197,
         "stars_today": "918 stars today",
         "heat_score": 91804197,
-        "scheduled_time": "2026-12-11 21:00:00 CST",
-        "iso_time": "2026-12-11T21:00:00+08:00",
+        "scheduled_time": "2026-12-12 09:00:00 CST",
+        "iso_time": "2026-12-12T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3069,8 +3078,8 @@
         "stars": 118553,
         "stars_today": "809 stars today",
         "heat_score": 81018553,
-        "scheduled_time": "2026-12-12 09:00:00 CST",
-        "iso_time": "2026-12-12T09:00:00+08:00",
+        "scheduled_time": "2026-12-12 13:00:00 CST",
+        "iso_time": "2026-12-12T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",

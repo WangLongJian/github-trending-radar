@@ -1616,10 +1616,15 @@
         "heat_score": 64709055,
         "scheduled_time": "2026-12-11 09:00:00 PST",
         "iso_time": "2026-12-11T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The dirty secret of AI coding: it generates bloated slop you’ll be debugging for the next 6 months.\n\nJunior devs write 300 lines of code.\nAI agents write 800 lines of hallucinations.\nA Staff Engineer deletes 50 lines and writes ONE.\n\nMeet Ponytail: the prompt/framework that turns your AI agent into the laziest, most terrifyingly efficient Senior Dev on earth.\n\nBefore Ponytail:\n❌ Over-engineered microservices\n❌ Hallucinated utility packages\n❌ Tech debt on day one\n\nAfter Ponytail:\n✅ Ruthlessly rejects useless scope\n✅ Uses battle-tested stdlib solutions\n✅ The best code is the code you never wrote\n\nIf you run an AI agent software factory, this is your quality gate.\n\n🔗 https://github.com/DietrichGebert/ponytail\n\n#AI #Coding #SoftwareEngineering #Solopreneur #OpenSource"
+        "content": "The dirty secret of AI coding: it generates bloated slop you’ll be debugging for the next 6 months.\n\nJunior devs write 300 lines of code.\nAI agents write 800 lines of hallucinations.\nA Staff Engineer deletes 50 lines and writes ONE.\n\nMeet Ponytail: the prompt/framework that turns your AI agent into the laziest, most terrifyingly efficient Senior Dev on earth.\n\nBefore Ponytail:\n❌ Over-engineered microservices\n❌ Hallucinated utility packages\n❌ Tech debt on day one\n\nAfter Ponytail:\n✅ Ruthlessly rejects useless scope\n✅ Uses battle-tested stdlib solutions\n✅ The best code is the code you never wrote\n\nIf you run an AI agent software factory, this is your quality gate.\n\n🔗 https://github.com/DietrichGebert/ponytail\n\n#AI #Coding #SoftwareEngineering #Solopreneur #OpenSource",
+        "thread_ids": [
+          "2131433914841629080"
+        ],
+        "tweet_url": "https://x.com/i/status/2131433914841629080",
+        "posted_at": "2026-12-11T17:00:21.981258+00:00"
       },
       {
         "repo": "xtool-org/xtool",

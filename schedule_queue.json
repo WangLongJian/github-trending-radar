@@ -1634,10 +1634,15 @@
         "heat_score": 53117285,
         "scheduled_time": "2026-12-11 13:00:00 PST",
         "iso_time": "2026-12-11T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Apple’s $1,500 \"Mac tax\" for indie devs just got vaporized.\n\nFor 15 years, building iOS apps meant one thing: buying a Mac and wrestling with the 40GB bloated beast that is Xcode.\n\nxtool changes the entire game:\nIt's an open-source, cross-platform Xcode replacement that lets you build, sign, and deploy native iOS apps right from Linux, Windows (WSL), or macOS.\n\nWhy this is a paradigm shift for solo founders:\n- Compile native SwiftPM packages into iOS apps\n- Code from cheap cloud VMs or budget ThinkPads\n- Automate real CI/CD pipelines without expensive Mac mini racks\n- Hot reload + Xcode project support in 2.0 beta\n\nExtreme leverage belongs to builders who ditch closed ecosystems.\n\nCheck it out: https://github.com/xtool-org/xtool\n\n#iOSDev #SwiftLang #IndieHacker #OpenSource #SoftwareEngineering"
+        "content": "Apple’s $1,500 \"Mac tax\" for indie devs just got vaporized.\n\nFor 15 years, building iOS apps meant one thing: buying a Mac and wrestling with the 40GB bloated beast that is Xcode.\n\nxtool changes the entire game:\nIt's an open-source, cross-platform Xcode replacement that lets you build, sign, and deploy native iOS apps right from Linux, Windows (WSL), or macOS.\n\nWhy this is a paradigm shift for solo founders:\n- Compile native SwiftPM packages into iOS apps\n- Code from cheap cloud VMs or budget ThinkPads\n- Automate real CI/CD pipelines without expensive Mac mini racks\n- Hot reload + Xcode project support in 2.0 beta\n\nExtreme leverage belongs to builders who ditch closed ecosystems.\n\nCheck it out: https://github.com/xtool-org/xtool\n\n#iOSDev #SwiftLang #IndieHacker #OpenSource #SoftwareEngineering",
+        "thread_ids": [
+          "2131494289054265802"
+        ],
+        "tweet_url": "https://x.com/i/status/2131494289054265802",
+        "posted_at": "2026-12-11T21:00:16.732076+00:00"
       },
       {
         "repo": "usemoss/moss",

@@ -1598,10 +1598,15 @@
         "heat_score": 29303936,
         "scheduled_time": "2026-12-10 21:00:00 PST",
         "iso_time": "2026-12-10T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop paying $50/mo cloud rent just to generate AI videos.\n\nThe game just changed forever.\n\nFreeVideo dropped an open-source engine powered by Video DeltaNet (VDN) that runs MiniMax H3 locally on the hardware you already own.\n\nBefore:\n❌ Burn $1,000s on Runway/Luma subscriptions\n❌ Need $10k multi-A100 clusters for local inference\n❌ Cloud queues & rate limits killing your workflow\n\nNow:\n✅ Runs locally on 8GB VRAM + 16GB RAM\n✅ RTX 30 series & newer supported\n✅ Apple Silicon Macs supported in preview\n✅ Adaptive hardware acceleration out of the box\n✅ One-click standalone binaries (Win/Mac/Linux)\n\nThe era of solo software factories running local Hollywood-grade pipelines is here.\n\nCheck it out: https://github.com/FlashML-org/FreeVideo\n\n#AI #OpenSource #GenerativeAI #MachineLearning #TechLeverage"
+        "content": "Stop paying $50/mo cloud rent just to generate AI videos.\n\nThe game just changed forever.\n\nFreeVideo dropped an open-source engine powered by Video DeltaNet (VDN) that runs MiniMax H3 locally on the hardware you already own.\n\nBefore:\n❌ Burn $1,000s on Runway/Luma subscriptions\n❌ Need $10k multi-A100 clusters for local inference\n❌ Cloud queues & rate limits killing your workflow\n\nNow:\n✅ Runs locally on 8GB VRAM + 16GB RAM\n✅ RTX 30 series & newer supported\n✅ Apple Silicon Macs supported in preview\n✅ Adaptive hardware acceleration out of the box\n✅ One-click standalone binaries (Win/Mac/Linux)\n\nThe era of solo software factories running local Hollywood-grade pipelines is here.\n\nCheck it out: https://github.com/FlashML-org/FreeVideo\n\n#AI #OpenSource #GenerativeAI #MachineLearning #TechLeverage",
+        "thread_ids": [
+          "2131252715288428576"
+        ],
+        "tweet_url": "https://x.com/i/status/2131252715288428576",
+        "posted_at": "2026-12-11T05:00:20.559992+00:00"
       },
       {
         "repo": "garrytan/gstack",
@@ -2997,7 +3002,7 @@
         "heat_score": 158514027,
         "scheduled_time": "2026-12-11 13:00:00 CST",
         "iso_time": "2026-12-11T13:00:00+08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -3007,7 +3012,16 @@
           "门槛几乎是零：不需要万元工作站！不管是苹果 M 系列芯片、英伟达显卡、AMD 还是纯 CPU 笔记本，装上就能用。一人公司和独立开发者不用掏一分钱硬件更新费，就能私有化跑大模型。",
           "想做 AI 应用、跑本地智能体却被硬件卡脖子的朋友，立刻去 Github 给它点个 Star 下载体验。把算力成本打下来，才是真正的净利润！\n\n#AI搞钱 #独立开发 #开源项目 #Mac技巧"
         ],
-        "content": "99% 做独立开发和 AI 搞钱的人，死因只有一个：云端算力账单把利润全吃光了。\n\n只要在本地跑大模型，弹出 \"CUDA Out of Memory\" 就能让你破防。大家总以为跑顶尖开源模型必须配几万块的专业工作站。\n\n最近狂飙 14,000 星的开源神器 Magnitude，直接掀了这块桌子！\n\n普通做法：显存不够就上云租机器，每小时花真金白银当韭菜。\n高手做法：用 Magnitude 把模型切片，直接打通 GPU 显存 + 电脑 RAM + 固态 SSD 缓存三层架构！\n\n为什么说是顶级降本杠杆：\n✅ 榨干现有硬件：手里的日常 MacBook、家用台式机直接变身本地 AI 工作站\n✅ 全平台通吃：支持 Apple Silicon、NVIDIA、AMD，甚至连纯 CPU 都能硬扛\n✅ 零数据泄漏：所有敏感业务、私有知识库全部本地跑，隐私与安全性拉满\n\n一人公司最需要的就是这种极限杠杆。硬件成本降为 0，才叫真正的净利润。\n\n🔗 源码见评论区/原链接：https://github.com/magnitudedev/magnitude\n\n#开源项目 #独立开发 #AI搞钱 #本地大模型 #程序员副业"
+        "content": "99% 做独立开发和 AI 搞钱的人，死因只有一个：云端算力账单把利润全吃光了。\n\n只要在本地跑大模型，弹出 \"CUDA Out of Memory\" 就能让你破防。大家总以为跑顶尖开源模型必须配几万块的专业工作站。\n\n最近狂飙 14,000 星的开源神器 Magnitude，直接掀了这块桌子！\n\n普通做法：显存不够就上云租机器，每小时花真金白银当韭菜。\n高手做法：用 Magnitude 把模型切片，直接打通 GPU 显存 + 电脑 RAM + 固态 SSD 缓存三层架构！\n\n为什么说是顶级降本杠杆：\n✅ 榨干现有硬件：手里的日常 MacBook、家用台式机直接变身本地 AI 工作站\n✅ 全平台通吃：支持 Apple Silicon、NVIDIA、AMD，甚至连纯 CPU 都能硬扛\n✅ 零数据泄漏：所有敏感业务、私有知识库全部本地跑，隐私与安全性拉满\n\n一人公司最需要的就是这种极限杠杆。硬件成本降为 0，才叫真正的净利润。\n\n🔗 源码见评论区/原链接：https://github.com/magnitudedev/magnitude\n\n#开源项目 #独立开发 #AI搞钱 #本地大模型 #程序员副业",
+        "thread_ids": [
+          "2131252762012995828",
+          "2131252818485150197",
+          "2131252869223583744",
+          "2131252920180162616",
+          "2131252970159497479"
+        ],
+        "tweet_url": "https://x.com/i/status/2131252762012995828",
+        "posted_at": "2026-12-11T05:01:21.065725+00:00"
       },
       {
         "repo": "hindsightai/hindsight",

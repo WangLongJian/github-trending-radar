@@ -4094,8 +4094,113 @@
       "url": "https://github.com/sai2fast/zword",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "DietrichGebert/ponytail": {
+      "date": "2026-12-11",
+      "stars": 209055,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "freqtrade/freqtrade": {
+      "date": "2026-12-11",
+      "stars": 57838,
+      "url": "https://github.com/freqtrade/freqtrade",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "can1357/oh-my-pi": {
+      "date": "2026-12-11",
+      "stars": 40986,
+      "url": "https://github.com/can1357/oh-my-pi",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "browser-use/video-use": {
+      "date": "2026-12-11",
+      "stars": 32230,
+      "url": "https://github.com/browser-use/video-use",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "KKKKhazix/khazix-skills": {
+      "date": "2026-12-11",
+      "stars": 23382,
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "tradingview/lightweight-charts": {
+      "date": "2026-12-11",
+      "stars": 18255,
+      "url": "https://github.com/tradingview/lightweight-charts",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "xtool-org/xtool": {
+      "date": "2026-12-11",
+      "stars": 17285,
+      "url": "https://github.com/xtool-org/xtool",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "MervinPraison/PraisonAI": {
+      "date": "2026-12-11",
+      "stars": 9980,
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "vllm-project/vllm-omni": {
+      "date": "2026-12-11",
+      "stars": 8294,
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "netease-youdao/LobsterAI": {
+      "date": "2026-12-11",
+      "stars": 6542,
+      "url": "https://github.com/netease-youdao/LobsterAI",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Kruk2/jasna": {
+      "date": "2026-12-11",
+      "stars": 6330,
+      "url": "https://github.com/Kruk2/jasna",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "weave-os/router": {
+      "date": "2026-12-11",
+      "stars": 5911,
+      "url": "https://github.com/weave-os/router",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "usemoss/moss": {
+      "date": "2026-12-11",
+      "stars": 4443,
+      "url": "https://github.com/usemoss/moss",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "51bodila/all-uncensored-ai": {
+      "date": "2026-12-11",
+      "stars": 4039,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "arduino/arduino-ide": {
+      "date": "2026-12-11",
+      "stars": 3506,
+      "url": "https://github.com/arduino/arduino-ide",
+      "source": "Trending (TypeScript)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-10T15:08:39.499140"
+  "last_run": "2026-12-11T16:09:22.163437"
 }

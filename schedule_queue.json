@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 495,
+    "backlog_count": 506,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1609,24 +1609,76 @@
         "posted_at": "2026-12-11T05:00:20.559992+00:00"
       },
       {
-        "repo": "garrytan/gstack",
-        "url": "https://github.com/garrytan/gstack",
-        "stars": 139520,
-        "stars_today": "290 stars today",
-        "heat_score": 29139520,
+        "repo": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 209055,
+        "stars_today": "645 stars today",
+        "heat_score": 64709055,
         "scheduled_time": "2026-12-11 09:00:00 PST",
         "iso_time": "2026-12-11T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "The dirty secret of AI coding: it generates bloated slop you’ll be debugging for the next 6 months.\n\nJunior devs write 300 lines of code.\nAI agents write 800 lines of hallucinations.\nA Staff Engineer deletes 50 lines and writes ONE.\n\nMeet Ponytail: the prompt/framework that turns your AI agent into the laziest, most terrifyingly efficient Senior Dev on earth.\n\nBefore Ponytail:\n❌ Over-engineered microservices\n❌ Hallucinated utility packages\n❌ Tech debt on day one\n\nAfter Ponytail:\n✅ Ruthlessly rejects useless scope\n✅ Uses battle-tested stdlib solutions\n✅ The best code is the code you never wrote\n\nIf you run an AI agent software factory, this is your quality gate.\n\n🔗 https://github.com/DietrichGebert/ponytail\n\n#AI #Coding #SoftwareEngineering #Solopreneur #OpenSource"
+      },
+      {
+        "repo": "xtool-org/xtool",
+        "url": "https://github.com/xtool-org/xtool",
+        "stars": 17285,
+        "stars_today": "531 stars today",
+        "heat_score": 53117285,
+        "scheduled_time": "2026-12-11 13:00:00 PST",
+        "iso_time": "2026-12-11T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Apple’s $1,500 \"Mac tax\" for indie devs just got vaporized.\n\nFor 15 years, building iOS apps meant one thing: buying a Mac and wrestling with the 40GB bloated beast that is Xcode.\n\nxtool changes the entire game:\nIt's an open-source, cross-platform Xcode replacement that lets you build, sign, and deploy native iOS apps right from Linux, Windows (WSL), or macOS.\n\nWhy this is a paradigm shift for solo founders:\n- Compile native SwiftPM packages into iOS apps\n- Code from cheap cloud VMs or budget ThinkPads\n- Automate real CI/CD pipelines without expensive Mac mini racks\n- Hot reload + Xcode project support in 2.0 beta\n\nExtreme leverage belongs to builders who ditch closed ecosystems.\n\nCheck it out: https://github.com/xtool-org/xtool\n\n#iOSDev #SwiftLang #IndieHacker #OpenSource #SoftwareEngineering"
+      },
+      {
+        "repo": "usemoss/moss",
+        "url": "https://github.com/usemoss/moss",
+        "stars": 4443,
+        "stars_today": "516 stars today",
+        "heat_score": 51604443,
+        "scheduled_time": "2026-12-11 17:00:00 PST",
+        "iso_time": "2026-12-11T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop duct-taping vector DBs to slow inference APIs and wondering why your voice agents feel like dial-up.\n\nEvery builder hit the same wall: real-time voice and long-running autonomous agents need sub-second thinking, not bloated multi-step latency.\n\nMoss just solved this at the infra layer:\n\n⚡ Ultra-low latency LLM inference\n🧠 Native built-in retrieval (goodbye messy RAG spaghetti)\n🔌 Pure 1-line OpenAI-compatible drop-in\n🛠️ First-class Python & TypeScript SDKs\n\nBefore: 3 different services, 1200ms roundtrips, broken voice calls.\nNow: One unified infra layer built for speed.\n\nThis is how solo founders ship production-grade agents in an afternoon.\n\n⭐ 4.4k stars and flying today.\n\nCheck the repo: https://github.com/usemoss/moss\n\n#AI #BuildInPublic #SoftwareEngineering #OpenSource #DevTools"
+      },
+      {
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "stars": 139520,
+        "stars_today": "290 stars today",
+        "heat_score": 29139520,
+        "scheduled_time": "2026-12-11 21:00:00 PST",
+        "iso_time": "2026-12-11T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "Stop letting AI write unverified slop into production.\n\nGarry Tan (President & CEO of Y Combinator) just dropped his exact daily Claude Code workflow, and it’s pure leverage.\n\nMeet gstack: 23 opinionated tools that turn one solo founder into a full-blown engineering org inside your CLI.\n\nBefore:\n❌ Blindly merging hallucinated code\n❌ Breaking prod on edge cases\n❌ Hours wasted writing PR notes & manual testing\n\nAfter with gstack:\n✅ /office-hours: AI partner tears down your idea before writing 1 line\n✅ Automated code review catches 78.9% of planted bugs (vs 42% raw LLM)\n✅ Headless browser QA tests live before commit\n✅ /gstack-ship: instant tested, self-evidenced PRs\n\nOne builder merged 197 PRs in 14 days with this.\n\n100% Free & MIT-licensed. The bar for solopreneurs just moved 10x.\n\n🔗 https://github.com/garrytan/gstack\n\n#AI #Coding #Solopreneur #YCombinator"
+      },
+      {
+        "repo": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "stars": 8403,
+        "stars_today": "291 stars today",
+        "heat_score": 29108403,
+        "scheduled_time": "2026-12-12 09:00:00 PST",
+        "iso_time": "2026-12-12T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Solo founders are quietly replacing $50,000/year SDR teams with open-source local agents.\n\nMeet Sellbird (formerly Harvey).\n\nInstead of paying insane SaaS subscriptions for Apollo + Lemlist + Hunter, this runs directly on your existing ChatGPT or Claude plan on your local machine.\n\nWhat it handles end-to-end:\n• Scrapes ICP companies & decision makers\n• Verifies live business emails\n• Crafts hyper-personalized cold emails (zero AI slop)\n• Sends & monitors replies with human-in-the-loop approval\n\nNo API credit gouging. Full privacy. You approve every email before it fires.\n\nThe 1-person software factory is finally here.\n\nCheck it out: https://github.com/ethanplusai/sellbird\n\n#buildinpublic #solopreneur #opensource #SDR #AItools"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 532,
+    "backlog_count": 544,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3092,6 +3144,66 @@
           "认知差被抹平的时候，拼的就是执行速度。别再手动搜素材了，赶紧去部署给自己的AI提效吧！\n\n#AI应用 #独立开发 #出海搞钱 #开源"
         ],
         "content": "绝大多数人的AI Agent，其实都是瞎子。\n\n想让Agent做全网情报监控？推特API每月大几百刀，小红书抓取分分钟封IP，Reddit直接关门收保护费。普通开发者连第一步都迈不出去。\n\n直到这个在GitHub狂揽11万星的开源神器杀疯了：Agent-Reach！\n\n它直接打破各大平台的信息高墙：\n\n🔹 一个统一 CLI，零 API 费用\n🔹 轻松让 Agent 读取并检索 X (Twitter)、Reddit、YouTube\n🔹 甚至能直接看懂小红书、B站\n🔹 无论搞跨境选品、舆情监控、还是一人公司自动化矩阵，全盘通吃\n\n无需昂贵订阅，只要 Python 3.10+，一行命令给你的 AI 接上全网视网膜。\n\n技术壁垒一旦被抹平，剩下的全是信息差的红利。\n\n开源地址：https://github.com/Panniantong/Agent-Reach\n\n#AI应用 #出海搞钱 #独立开发 #Agent #开源神器"
+      },
+      {
+        "repo": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "stars": 52386,
+        "stars_today": "804 stars today",
+        "heat_score": 80452386,
+        "scheduled_time": "2026-12-12 17:00:00 CST",
+        "iso_time": "2026-12-12T17:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "别再每个月给云端大模型交昂贵的过路费了！GitHub狂揽5.2万星的开源神作 Strata，让你在普通电脑上一键离线跑大模型，完全免费且私密：\nhttps://github.com/Niko1221/Strata 🧵",
+          "普通人的傻做法：花几万租云服务器，折腾几天驱动配置，一报错就抓瞎。\n顶级个体的十倍杠杆：用 Strata 一个安装包，直接榨干手头电脑的全部算力，零成本搭建属于自己的AI外脑。",
+          "硬件完全不挑食！不管你是苹果Mac的M芯片、Nvidia游戏本，还是AMD甚至Intel集成显卡，Strata都能全自动调度硬件加速，让大模型顺畅狂飙。",
+          "它不仅能聊天，还能写代码、识别并生成图像。全程离线运行，没有网络延迟，更不担心商业机密和个人代码被云厂商拿去当训练料。",
+          "一人公司的终极竞争力，就是拥有最低边际成本的生产力工具。赶紧下载装进电脑，别让信息差拖慢你的搞钱节奏！\n\n#开源项目 #独立开发 #本地大模型 #AI工具"
+        ],
+        "content": "绝大部分搞AI的人，第一步就踩进大坑：天天担心API被封、隐私泄露，每个月还在给云厂商当打工人。\n\n真正聪明的超级个体，早已把大模型装进了自己的破笔记本里。\n\nGitHub斩获52,000+星的开源黑马 Strata，直接掀了云端AI的桌子：\n\n普通人傻做法：花大几万租算力服务器，折腾半个月环境配置，最后CUDA报错放弃。\n顶级的十倍杠杆：一个安装包解决所有问题，让日常消费级显卡甚至核显直接爆发生产力！\n\n🔥 核心杀手锏：\n- 跨平台通吃：全自动适配 Windows / macOS / Linux\n- 硬件零门槛：不管你是Nvidia、苹果M系列，还是AMD、Intel，全部自动硬件加速\n- 全功能闭环：离线聊天、写代码、多模态修图，0网络延迟，0隐私泄露\n\n一人公司的终极护城河，就是拥有属于自己的离线智能工厂。\n\n开源地址：https://github.com/Niko1221/Strata\n\n#人工智能 #独立开发 #开源项目 #超级个体 #搞钱"
+      },
+      {
+        "repo": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 209055,
+        "stars_today": "645 stars today",
+        "heat_score": 64709055,
+        "scheduled_time": "2026-12-12 21:00:00 CST",
+        "iso_time": "2026-12-12T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "绝大部分独立开发者，正在被AI生成的“垃圾代码”活活拖垮。刚爆火的开源神器 Ponytail，直接把你的AI Agent调教成全公司最懒但最致命的顶级架构师：只写一行，立即生效。源码：https://github.com/DietrichGebert/ponytail 🧵",
+          "痛点太真实了：普通人给AI提需求，AI给你吐出500行过度设计的微服务代码，满屏花架子，后期维护和Debug成本直接爆炸。你以为赚了效率，其实欠了一屁股技术债。",
+          "顶级扫地僧的心法截然相反：最好的代码，就是你压根不需要写的代码。Ponytail让Agent学会说“不”，主动砍掉伪需求，优先调用标准库，用极简的一行逻辑干掉冗余架构。",
+          "完全零上手门槛，直接适配主流Agent框架。不用改底层模型，装上就能瞬间压制AI的“代码废话综合征”，把一人公司的维护成本彻底压缩到极致。",
+          "告别无脑堆代码，靠极简架构跑出真正的十倍杠杆。想做轻资产、低维护的一人公司，建议立刻标星收藏跑起来。\n\n#独立开发 #AI编程 #开源项目"
+        ],
+        "content": "绝大部分一人团队和独立开发者，正在被AI生成的“垃圾代码”活活拖垮！\n\n普通人让AI写代码：提个需求，AI立马吐出300行密密麻麻的过度设计，看似很爽，跑起来全是隐藏Bug，维护成本翻十倍。\n\n顶尖黑客的做法：极简、偷懒、精准打击。\n\n刚发现一个开源神作 Ponytail（扎马步的扫地僧），它的核心逻辑只有一条：把你的AI Agent调教成全公司“最懒、话最少但一针见血”的资深技术专家！\n\n他不会盲目满足你的每一个低级想法，而是：\n1️⃣ 严厉驳回伪需求，扼杀不必要的复杂度\n2️⃣ 拒绝乱引第三方包，首选成熟标准库\n3️⃣ 能用1行脚本解决，绝不建3个类\n\n“最好的代码，就是你从来不用写的那行代码。”\n一人公司搞钱不是拼代码行数，而是拼交付效率与零维护负担。\n\n开源地址：https://github.com/DietrichGebert/ponytail\n\n#独立开发 #AI编程 #一人公司 #技术出海 #开源"
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "stars": 158923,
+        "stars_today": "611 stars today",
+        "heat_score": 61258923,
+        "scheduled_time": "2026-12-13 09:00:00 CST",
+        "iso_time": "2026-12-13T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "击碎程序员独立出海搞钱的，从来不是算法架构，而是丑到劝退的“土味UI”。\n\nUI UX Pro Max 正在GitHub彻底爆火，把资深UI/UX设计智能直接注入你的AI编程流：\nhttps://github.com/nextlevelbuilder/ui-ux-pro-max-skill 🧵",
+          "普通人的做法：功能写完了，到处东拼西凑白嫖模板，或者任由AI生成粗糙的默认界面。结果就是满屏廉价工业塑料感，用户进站3秒直接关闭跑路，根本没有转化率。",
+          "而顶级的十倍杠杆：用这套设计技能树武装你的大模型。从配色方案、间距规范到交互动线，瞬间拥有硅谷顶尖产品团队的设计直觉，彻底摆脱千篇一律的AI套壳感。",
+          "它甚至原生支持跨端交互逻辑，不管是Web端自适应还是移动端布局，全部自动遵循专业设计规范。你只管负责业务核心，美学和转化留存交给设计智能。",
+          "没有任何使用门槛，只要你在用AI写代码就能无缝接入。一人公司的时代，别让糟糕的审美吃掉你的商业天花板。建议立即收藏学习！\n\n#独立开发 #AI编程 #出海 #开源"
+        ],
+        "content": "击碎大部分程序员出海搞钱幻想的，从来不是底层代码，而是极其劝退的“土味UI”。\n\n普通人做法：功能写完，去偷几套模板东拼西凑，或者让Claude乱搓界面，最后出来的产品一眼“廉价AI玩具”，用户进站5秒关掉。\n\n顶级一人公司的十倍杠杆：把 UI UX Pro Max 直接挂载进你的AI开发流，让大模型一秒具备资深UI/UX设计总监的审美与规划直觉！\n\n它帮你搞定什么？\n✔️ 彻底消灭廉价“AI味”UI，自带高级品牌质感\n✔️ 跨端原生交互规范（Web、移动端、自适应）\n✔️ 像素级排版、色彩方案与高转化留存动线\n✔️ 全球十几种语言多生态深度适配\n\n没有任何高深门槛，只要你会用AI写代码，就能把它当成你的专属首席设计师。\n\n代码值钱的前提是长得高级。别让丑界面拖垮了你的绝妙产品：\n🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#独立开发 #一人公司 #UI设计 #出海搞钱 #GitHub"
       }
     ]
   }

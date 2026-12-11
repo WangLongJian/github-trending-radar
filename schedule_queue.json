@@ -1580,10 +1580,15 @@
         "heat_score": 37869975,
         "scheduled_time": "2026-12-10 17:00:00 PST",
         "iso_time": "2026-12-10T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most AI agents today are glorified python scripts that forget everything the second you close the terminal.\n\nNous Research just changed the game forever: Hermes Agent.\n\nIt doesn't just execute prompts—it learns from its mistakes, creates new skills autonomously, and grows smarter every single day you use it.\n\nBefore:\n❌ Static agent gets stuck in infinite loops\n❌ Re-prompting the same context 10x\n❌ Zero institutional memory\n\nNow with Hermes:\n✅ Built-in recursive self-improvement loop\n✅ Synthesizes custom skills on the fly\n✅ Local desktop client + open MIT license\n✅ Solves complex autonomous workflows without babysitting\n\nThis is how solo founders will out-build 50-person engineering teams this year. The era of static prompt wrappers is dead.\n\nGitHub: https://github.com/NousResearch/hermes-agent\n\n#AI #OpenSource #SoftwareEngineering #TechTrends #Solopreneur"
+        "content": "Most AI agents today are glorified python scripts that forget everything the second you close the terminal.\n\nNous Research just changed the game forever: Hermes Agent.\n\nIt doesn't just execute prompts—it learns from its mistakes, creates new skills autonomously, and grows smarter every single day you use it.\n\nBefore:\n❌ Static agent gets stuck in infinite loops\n❌ Re-prompting the same context 10x\n❌ Zero institutional memory\n\nNow with Hermes:\n✅ Built-in recursive self-improvement loop\n✅ Synthesizes custom skills on the fly\n✅ Local desktop client + open MIT license\n✅ Solves complex autonomous workflows without babysitting\n\nThis is how solo founders will out-build 50-person engineering teams this year. The era of static prompt wrappers is dead.\n\nGitHub: https://github.com/NousResearch/hermes-agent\n\n#AI #OpenSource #SoftwareEngineering #TechTrends #Solopreneur",
+        "thread_ids": [
+          "2131192294355431783"
+        ],
+        "tweet_url": "https://x.com/i/status/2131192294355431783",
+        "posted_at": "2026-12-11T01:00:14.959488+00:00"
       },
       {
         "repo": "FlashML-org/FreeVideo",
@@ -2961,7 +2966,7 @@
         "heat_score": 272307778,
         "scheduled_time": "2026-12-11 09:00:00 CST",
         "iso_time": "2026-12-11T09:00:00+08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -2972,7 +2977,17 @@
           "完全零学习门槛！它遵循开放的 Agent Skills 标准，你的 Cursor、Claude Code、Codex 或 Copilot 扔进去就能直接运行，直接化身全天候自动打工的超级员工。",
           "认知差就是最大的生产力，别在无效的重复造轮子里耗尽精力。赶紧去 GitHub 点个 Star 跑起来，搭建属于你的一人软件工厂！\n\n#AI编程 #独立开发 #一人公司 #出海"
         ],
-        "content": "普通开发者还在写几千行代码死磕多Agent工作流，顶尖一人公司早就开始用“文件目录”当架构了！\n\n今天彻底被刚冲上 GitHub 趋势榜首的 icm-architect 震撼到了。单日暴涨近3000星，它直接击碎了传统AI架构的认知差：\n\n传统方式：LangChain/CrewAI写一大堆编排代码，黑盒调试到天灵盖发麻，稍微改个提示词整个流程全崩；\n顶级杠杆：用可解释上下文方法（ICM），用编号文件夹做顺序调度，用目录层级做上下文隔离，用纯Markdown记录状态！\n\n一个Agent读对文件夹，就能干掉一整个多Agent框架。任何人点开目录，系统状态一目了然。\n\n🔥 核心杀招：\n✅ Build模式：一句话把你的业务需求直接编译成标准Agent工作流\n✅ Restructure模式：自动清洗老旧项目，标记坏账，一键重组成高可用架构\n✅ 零门槛：遵循Agent Skills规范，Cursor、Claude Code、Copilot通通即插即用\n\n技术不是堆砌出来的，认知差才是最大的搞钱壁垒。赶快星标研究：\n🔗 https://github.com/RinDig/icm-architect\n\n#独立开发 #一人公司 #AI编程 #出海搞钱"
+        "content": "普通开发者还在写几千行代码死磕多Agent工作流，顶尖一人公司早就开始用“文件目录”当架构了！\n\n今天彻底被刚冲上 GitHub 趋势榜首的 icm-architect 震撼到了。单日暴涨近3000星，它直接击碎了传统AI架构的认知差：\n\n传统方式：LangChain/CrewAI写一大堆编排代码，黑盒调试到天灵盖发麻，稍微改个提示词整个流程全崩；\n顶级杠杆：用可解释上下文方法（ICM），用编号文件夹做顺序调度，用目录层级做上下文隔离，用纯Markdown记录状态！\n\n一个Agent读对文件夹，就能干掉一整个多Agent框架。任何人点开目录，系统状态一目了然。\n\n🔥 核心杀招：\n✅ Build模式：一句话把你的业务需求直接编译成标准Agent工作流\n✅ Restructure模式：自动清洗老旧项目，标记坏账，一键重组成高可用架构\n✅ 零门槛：遵循Agent Skills规范，Cursor、Claude Code、Copilot通通即插即用\n\n技术不是堆砌出来的，认知差才是最大的搞钱壁垒。赶快星标研究：\n🔗 https://github.com/RinDig/icm-architect\n\n#独立开发 #一人公司 #AI编程 #出海搞钱",
+        "thread_ids": [
+          "2131192344049483976",
+          "2131192400236396762",
+          "2131192449431388392",
+          "2131192499020746819",
+          "2131192548941303910",
+          "2131192600732516516"
+        ],
+        "tweet_url": "https://x.com/i/status/2131192344049483976",
+        "posted_at": "2026-12-11T01:01:27.874824+00:00"
       },
       {
         "repo": "magnitudedev/magnitude",

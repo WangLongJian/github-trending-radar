@@ -1670,10 +1670,15 @@
         "heat_score": 29139520,
         "scheduled_time": "2026-12-11 21:00:00 PST",
         "iso_time": "2026-12-11T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop letting AI write unverified slop into production.\n\nGarry Tan (President & CEO of Y Combinator) just dropped his exact daily Claude Code workflow, and it’s pure leverage.\n\nMeet gstack: 23 opinionated tools that turn one solo founder into a full-blown engineering org inside your CLI.\n\nBefore:\n❌ Blindly merging hallucinated code\n❌ Breaking prod on edge cases\n❌ Hours wasted writing PR notes & manual testing\n\nAfter with gstack:\n✅ /office-hours: AI partner tears down your idea before writing 1 line\n✅ Automated code review catches 78.9% of planted bugs (vs 42% raw LLM)\n✅ Headless browser QA tests live before commit\n✅ /gstack-ship: instant tested, self-evidenced PRs\n\nOne builder merged 197 PRs in 14 days with this.\n\n100% Free & MIT-licensed. The bar for solopreneurs just moved 10x.\n\n🔗 https://github.com/garrytan/gstack\n\n#AI #Coding #Solopreneur #YCombinator"
+        "content": "Stop letting AI write unverified slop into production.\n\nGarry Tan (President & CEO of Y Combinator) just dropped his exact daily Claude Code workflow, and it’s pure leverage.\n\nMeet gstack: 23 opinionated tools that turn one solo founder into a full-blown engineering org inside your CLI.\n\nBefore:\n❌ Blindly merging hallucinated code\n❌ Breaking prod on edge cases\n❌ Hours wasted writing PR notes & manual testing\n\nAfter with gstack:\n✅ /office-hours: AI partner tears down your idea before writing 1 line\n✅ Automated code review catches 78.9% of planted bugs (vs 42% raw LLM)\n✅ Headless browser QA tests live before commit\n✅ /gstack-ship: instant tested, self-evidenced PRs\n\nOne builder merged 197 PRs in 14 days with this.\n\n100% Free & MIT-licensed. The bar for solopreneurs just moved 10x.\n\n🔗 https://github.com/garrytan/gstack\n\n#AI #Coding #Solopreneur #YCombinator",
+        "thread_ids": [
+          "2131615079225503957"
+        ],
+        "tweet_url": "https://x.com/i/status/2131615079225503957",
+        "posted_at": "2026-12-12T05:00:14.801114+00:00"
       },
       {
         "repo": "ethanplusai/sellbird",
@@ -3157,7 +3162,7 @@
         "heat_score": 81018553,
         "scheduled_time": "2026-12-12 13:00:00 CST",
         "iso_time": "2026-12-12T13:00:00+08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -3167,7 +3172,16 @@
           "上手门槛极低，Python 3.10+ 环境下一行命令搞定。无需申请复杂的企业级开发者权限，省去上万刀的API账单，个人玩家也能立刻跑起自动化情报系统。",
           "认知差被抹平的时候，拼的就是执行速度。别再手动搜素材了，赶紧去部署给自己的AI提效吧！\n\n#AI应用 #独立开发 #出海搞钱 #开源"
         ],
-        "content": "绝大多数人的AI Agent，其实都是瞎子。\n\n想让Agent做全网情报监控？推特API每月大几百刀，小红书抓取分分钟封IP，Reddit直接关门收保护费。普通开发者连第一步都迈不出去。\n\n直到这个在GitHub狂揽11万星的开源神器杀疯了：Agent-Reach！\n\n它直接打破各大平台的信息高墙：\n\n🔹 一个统一 CLI，零 API 费用\n🔹 轻松让 Agent 读取并检索 X (Twitter)、Reddit、YouTube\n🔹 甚至能直接看懂小红书、B站\n🔹 无论搞跨境选品、舆情监控、还是一人公司自动化矩阵，全盘通吃\n\n无需昂贵订阅，只要 Python 3.10+，一行命令给你的 AI 接上全网视网膜。\n\n技术壁垒一旦被抹平，剩下的全是信息差的红利。\n\n开源地址：https://github.com/Panniantong/Agent-Reach\n\n#AI应用 #出海搞钱 #独立开发 #Agent #开源神器"
+        "content": "绝大多数人的AI Agent，其实都是瞎子。\n\n想让Agent做全网情报监控？推特API每月大几百刀，小红书抓取分分钟封IP，Reddit直接关门收保护费。普通开发者连第一步都迈不出去。\n\n直到这个在GitHub狂揽11万星的开源神器杀疯了：Agent-Reach！\n\n它直接打破各大平台的信息高墙：\n\n🔹 一个统一 CLI，零 API 费用\n🔹 轻松让 Agent 读取并检索 X (Twitter)、Reddit、YouTube\n🔹 甚至能直接看懂小红书、B站\n🔹 无论搞跨境选品、舆情监控、还是一人公司自动化矩阵，全盘通吃\n\n无需昂贵订阅，只要 Python 3.10+，一行命令给你的 AI 接上全网视网膜。\n\n技术壁垒一旦被抹平，剩下的全是信息差的红利。\n\n开源地址：https://github.com/Panniantong/Agent-Reach\n\n#AI应用 #出海搞钱 #独立开发 #Agent #开源神器",
+        "thread_ids": [
+          "2131615126201807256",
+          "2131615182715859190",
+          "2131615232850370602",
+          "2131615286772260918",
+          "2131615336856432957"
+        ],
+        "tweet_url": "https://x.com/i/status/2131615126201807256",
+        "posted_at": "2026-12-12T05:01:16.177158+00:00"
       },
       {
         "repo": "Niko1221/Strata",

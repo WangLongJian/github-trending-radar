@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 506,
+    "backlog_count": 517,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1681,24 +1681,76 @@
         "posted_at": "2026-12-12T05:00:14.801114+00:00"
       },
       {
-        "repo": "ethanplusai/sellbird",
-        "url": "https://github.com/ethanplusai/sellbird",
-        "stars": 8403,
-        "stars_today": "291 stars today",
-        "heat_score": 29108403,
+        "repo": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "stars": 9360,
+        "stars_today": "1638 stars today",
+        "heat_score": 163809360,
         "scheduled_time": "2026-12-12 09:00:00 PST",
         "iso_time": "2026-12-12T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "Proof that solving raw, unaddressed human demand is the ultimate distribution cheat code.\n\nWhile Silicon Valley pours billions into wrapper apps, this repo quietly exploded to 9.3k stars (+1.6k today).\n\nWhy? It solves a massive multi-media UX nightmare:\n\nBEFORE:\n- 10+ sketchy tabs open with zero privacy\n- Broken links, fragmented catalogs across formats\n- Zero offline caching or cross-device syncing\n\nAFTER:\n- Unified cross-platform engine with native search\n- Local-first privacy safeguards & offline pipeline\n- Integrated reader, player, and subscription feeds\n\nPure product leverage built for an underserved market. Study this architecture.\n\nRepo: https://github.com/twobirdsfly/Hentai-Park\n\n#OpenSource #SoftwareArchitecture #ProductStrategy #DevTools"
+      },
+      {
+        "repo": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "stars": 38730,
+        "stars_today": "1501 stars today",
+        "heat_score": 150138730,
+        "scheduled_time": "2026-12-12 13:00:00 PST",
+        "iso_time": "2026-12-12T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Security testing just had its ChatGPT moment.\n\nTraditional pentesting is broken:\n❌ Pay security firms $25,000+ for a PDF\n❌ Wait 4 weeks for outdated surface scans\n❌ Zero continuous coverage when shipping daily\n\nEnter ARTEX. A completely autonomous, self-hosted AI penetration testing system that just crossed 38k stars.\n\nHere is how the architecture gives solo founders an enterprise red team:\n\n• Multi-Agent Engine: Planner maps attack surfaces while worker agents run real offensive tools\n• Receipts Included: Every single finding is linked to real asset responses & HTTP traffic evidence\n• Model-Agnostic: Plug in Claude 3.5 Sonnet, GPT-4o, or local Ollama\n• 100% Self-Hosted: Your vulnerability data never leaves your infrastructure\n\nExtreme leverage for builders shipping in public.\n\n🔗 https://github.com/BaaRai/ARTEX\n\n#DevSecOps #OpenSource #AI #CyberSecurity #BuildInPublic"
+      },
+      {
+        "repo": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "stars": 8403,
+        "stars_today": "291 stars today",
+        "heat_score": 29108403,
+        "scheduled_time": "2026-12-12 17:00:00 PST",
+        "iso_time": "2026-12-12T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "Solo founders are quietly replacing $50,000/year SDR teams with open-source local agents.\n\nMeet Sellbird (formerly Harvey).\n\nInstead of paying insane SaaS subscriptions for Apollo + Lemlist + Hunter, this runs directly on your existing ChatGPT or Claude plan on your local machine.\n\nWhat it handles end-to-end:\n• Scrapes ICP companies & decision makers\n• Verifies live business emails\n• Crafts hyper-personalized cold emails (zero AI slop)\n• Sends & monitors replies with human-in-the-loop approval\n\nNo API credit gouging. Full privacy. You approve every email before it fires.\n\nThe 1-person software factory is finally here.\n\nCheck it out: https://github.com/ethanplusai/sellbird\n\n#buildinpublic #solopreneur #opensource #SDR #AItools"
+      },
+      {
+        "repo": "DeanChensj/jiangshan-map",
+        "url": "https://github.com/DeanChensj/jiangshan-map",
+        "stars": 7423,
+        "stars_today": "288 stars today",
+        "heat_score": 28807423,
+        "scheduled_time": "2026-12-12 21:00:00 PST",
+        "iso_time": "2026-12-12T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most devs spend 6 months shipping another GPT wrapper nobody asked for.\n\nThen a solo builder drops this masterpiece and breaks GitHub:\n\nJiangshan Map — an interactive, 60fps historical atlas scrubbable across 2,400+ years (403 BCE to present).\n\nBefore:\n❌ Static textbook maps\n❌ Zero context on historical city evolution\n❌ Clunky Wikipedia deep-dives\n\nNow:\n✅ Smooth dynastic timeline scrubbing across 18 dynasties\n✅ 198 high-precision territory snapshots\n✅ Ancient-to-modern place genealogy & poetry paths\n✅ Pure client-side performance, zero bloat\n\nThis is the antidote to AI slop: deep domain depth meets uncompromising frontend craft.\n\nCheck out the repo (7.4k+ stars, trending #1):\nhttps://github.com/DeanChensj/jiangshan-map\n\n#OpenSource #WebDev #BuildInPublic #DataViz"
+      },
+      {
+        "repo": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "stars": 20286,
+        "stars_today": "282 stars today",
+        "heat_score": 28220286,
+        "scheduled_time": "2026-12-13 09:00:00 PST",
+        "iso_time": "2026-12-13T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The solo-founder software factory just got a massive upgrade.\n\nBefore: You waste 3 weeks wrestling with fragmented bot APIs, authentication, and webhooks across Slack, Discord, and Telegram.\n\nAfter: You deploy autonomous AI agents everywhere in 5 minutes flat.\n\nMeet LangBot (20k+ stars) — the open-source production hub that turns any LLM into multi-platform IM agents:\n\n✅ Universal Chat Ops: Discord, Slack, Telegram, WeChat, Lark, QQ\n✅ Brains included: DeepSeek, Claude, GPT, Ollama, Dify, n8n\n✅ Knowledge base orchestration & plugin runtime built-in\n✅ 100% self-hostable with enterprise-grade stability\n\nStop coding the glue. Automate customer ops, community moderation, and team workflows on autopilot.\n\n🔗 https://github.com/langbot-app/LangBot\n\n#AI #OpenSource #Solopreneur #BuildInPublic #DevTools"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 544,
+    "backlog_count": 555,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3242,13 +3294,53 @@
         "posted_at": "2026-12-12T13:01:12.491365+00:00"
       },
       {
+        "repo": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "stars": 9360,
+        "stars_today": "1638 stars today",
+        "heat_score": 163809360,
+        "scheduled_time": "2026-12-13 09:00:00 CST",
+        "iso_time": "2026-12-13T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "一天狂涨 1600+ Star，直接冲上 GitHub 趋势榜！Hentai-Park 把分散全网的长尾多媒体资源做成了一站式跨平台客户端，真正用极致技术解决刚需痛点。源码地址：https://github.com/twobirdsfly/Hentai-Park 🧵",
+          "对比一下认知差：普通人还在浏览器收藏夹存几十个失效链接，冒着广告和安全风险到处翻找；而顶级开发者用爬虫聚合与本地渲染，直接把全网资源做成无缝沉浸式体验。",
+          "这个客户端能干什么？它把图集、视频、音声和小说做了统一搜索与排行，支持本地离线下载、订阅追更与原生播放，所有数据隐私完全留在本地，杜绝云端泄露。",
+          "门槛低到极致。目前主推 Android 手机版，原生微调打磨，安装即可使用，完全不需要复杂的配置流程，直接解决设备碎片化痛点。",
+          "直击刚需的产品永远有最大杠杆，做产品就该学习这种破局思路。快去 GitHub 收藏研究它的架构设计！\n\n#开源项目 #独立开发 #效率工具"
+        ],
+        "content": "一天狂揽 1600+ Star！这才是击碎全网认知差的技术硬实力。\n\n普通人的傻做法：\n浏览器收藏夹塞满几十个容易失效的网址，看个内容在弹窗和钓鱼广告里疲于奔命，稍微换个设备就全部丢失。\n\n顶级的一人软件工厂打法：\n直接造一个本地跨平台超级客户端，跨站聚合检索、离线下载、阅读播放、订阅追更一气呵成，还把隐私完全锁在本地！\n\n它做对了什么：\n- 全聚合检索：把高度分散的长尾资源直接拉平成统一信息流\n- 离线无缝体验：自带播放与排版引擎，无广告纯净阅读\n- 零门槛开箱即用：Android 原生优化到位，免去折腾\n\n真正的搞钱与做产品思维，永远是直面人性最底层的强烈刚需，把体验做到极致。\n\n项目链接：https://github.com/twobirdsfly/Hentai-Park\n\n#独立开发 #开源项目 #开发杠杆 #效率工具"
+      },
+      {
+        "repo": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "stars": 38730,
+        "stars_today": "1501 stars today",
+        "heat_score": 150138730,
+        "scheduled_time": "2026-12-13 13:00:00 CST",
+        "iso_time": "2026-12-13T13:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "认知差瞬间击穿！网络安全圈这次真被AI掀了桌子。\n\n开源黑马 ARTEX 打造了全自动AI渗透测试系统，让一人团队也能免费拥有大厂顶级红队战斗力。\n\n开源地址：https://github.com/BaaRai/ARTEX 🧵",
+          "痛点太真实了。\n\n普通人辛辛苦苦憋出一个产品，上线最怕被脱裤、被刷接口、被漏洞勒索。但请一次专业白帽渗透测试，动辄几万块起步，小团队根本吃不消，只能裸奔碰运气。",
+          "而 ARTEX 彻底重构了安全流程。\n\n它采用多智能体协作：Planner自主侦察业务面、拆解攻击链路，Worker智能体调用真实实战工具渗透。更绝的是杜绝幻觉，每一处漏洞都绑定完整的HTTP请求证据。",
+          "没有任何门槛限制。\n\n系统采用 Go 开发，支持 Docker 一键自托管，安全数据完全留存在自己手里。底座模型随心换，不管是 Claude、GPT-4o 还是本地跑的开源大模型，插上Key就能干活。",
+          "用最极客的开源工具，把天价服务成本打到零，这就是技术带来的最大杠杆。\n\n赶紧 Star 收藏部署，别等系统被黑才后悔！\n\n#开源神器 #网络安全 #独立开发 #AI"
+        ],
+        "content": "认知差瞬间被击碎！安全圈这次真被AI推平了。\n\n普通开发者的噩梦：\n应用上线战战兢兢，怕被薅接口、怕SQL注入、怕勒索病毒；想找专业渗透团队，报价随随便便好几万，还得等上一个月。\n\n顶级高手的降维打击：\n直接在服务器跑起开源的 ARTEX，相当于配了一个24小时不睡觉的AI顶级黑客军团！\n\n为什么它在 GitHub 爆火揽星 3.8 万？\n\n1️⃣ 真打实测：Planner自主规划攻击路径，Workers调度实战工具深入利用\n2️⃣ 拒绝AI幻觉：每个漏洞精准绑定HTTP流量抓包与现场证据，指哪打哪\n3️⃣ 绝对掌控：完全开源自托管（AGPL-3.0），敏感数据不漏给第三方\n4️⃣ 模型任意切：接入Claude、GPT或本地大模型，按需调遣\n\n用顶级的技术杠杆，解决原本最昂贵的问题。这就是属于一人公司的破局红利。\n\n开源地址：https://github.com/BaaRai/ARTEX\n\n#开源神器 #网络安全 #独立开发 #一人公司 #AI黑客"
+      },
+      {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "stars": 158923,
         "stars_today": "611 stars today",
         "heat_score": 61258923,
-        "scheduled_time": "2026-12-13 09:00:00 CST",
-        "iso_time": "2026-12-13T09:00:00+08:00",
+        "scheduled_time": "2026-12-13 17:00:00 CST",
+        "iso_time": "2026-12-13T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3260,6 +3352,46 @@
           "没有任何使用门槛，只要你在用AI写代码就能无缝接入。一人公司的时代，别让糟糕的审美吃掉你的商业天花板。建议立即收藏学习！\n\n#独立开发 #AI编程 #出海 #开源"
         ],
         "content": "击碎大部分程序员出海搞钱幻想的，从来不是底层代码，而是极其劝退的“土味UI”。\n\n普通人做法：功能写完，去偷几套模板东拼西凑，或者让Claude乱搓界面，最后出来的产品一眼“廉价AI玩具”，用户进站5秒关掉。\n\n顶级一人公司的十倍杠杆：把 UI UX Pro Max 直接挂载进你的AI开发流，让大模型一秒具备资深UI/UX设计总监的审美与规划直觉！\n\n它帮你搞定什么？\n✔️ 彻底消灭廉价“AI味”UI，自带高级品牌质感\n✔️ 跨端原生交互规范（Web、移动端、自适应）\n✔️ 像素级排版、色彩方案与高转化留存动线\n✔️ 全球十几种语言多生态深度适配\n\n没有任何高深门槛，只要你会用AI写代码，就能把它当成你的专属首席设计师。\n\n代码值钱的前提是长得高级。别让丑界面拖垮了你的绝妙产品：\n🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n#独立开发 #一人公司 #UI设计 #出海搞钱 #GitHub"
+      },
+      {
+        "repo": "jackwener/OpenCLI",
+        "url": "https://github.com/jackwener/OpenCLI",
+        "stars": 32528,
+        "stars_today": "576 stars today",
+        "heat_score": 57632528,
+        "scheduled_time": "2026-12-13 21:00:00 CST",
+        "iso_time": "2026-12-13T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "普通人的AI还在聊天，高手的AI已经在接管互联网了！OpenCLI 直接把任意网页变成命令行，让 Claude/Cursor 直接操控你已登录的浏览器：https://github.com/jackwener/OpenCLI 🧵",
+          "痛点太真实了：手写爬虫要对抗反爬、破验证码、天天被封号。而 OpenCLI 直接复用你本地 Chrome 的登录态和 Cookie，免登录无痛调用，降维打击所有脏活累活！",
+          "它能做什么？内置 170+ 主流网站适配器，从自动化抓取、表单提交到跨网页协同，全部打包成极其轻量的 CLI 原语，甚至完美支持 MCP 协议供大模型无缝调度。",
+          "门槛低到发指：只需装一个 Chrome 扩展配合 Node 命令，不需要搞复杂的无头浏览器配置。一人公司直接省掉数万元的外包成本与维护时间。",
+          "赶紧去 Star 收藏备用，别再做低效的体力活，把杠杆拉满才是一人公司的唯一解！\n\n#AI应用 #独立开发 #效率工具 #GitHub"
+        ],
+        "content": "很多人的AI Agent还停留在“陪聊玩具”，而顶尖的独角兽玩家已经用它接管整个互联网了！\n\n普通人做法：手写Selenium脚本、买代理IP、被验证码封号折磨到崩溃。\n高手做法：直接用已登录的个人Chrome，把所有网站降维成CLI命令给AI调用！\n\nGitHub斩获3.2万星的超级神器 OpenCLI：\n🔹 170+ 内置网站适配器，开箱即用\n🔹 完美复用真实浏览器Cookie，彻底告别反爬与二次验证\n🔹 原生接入 Claude Code、Cursor 和 MCP 协议\n🔹 自动填表、网页提取、静默执行，一人顶一个外包团队\n\n无需从零配置环境，只要装上配套Chrome插件+Node环境，普通小白也能让AI替你干脏活累活。这就是2025年极客的降维打击！\n\n开源地址：https://github.com/jackwener/OpenCLI\n\n#AI应用 #独立开发 #GitHub #Cursor #效率工具"
+      },
+      {
+        "repo": "xtool-org/xtool",
+        "url": "https://github.com/xtool-org/xtool",
+        "stars": 17285,
+        "stars_today": "531 stars today",
+        "heat_score": 53117285,
+        "scheduled_time": "2026-12-14 09:00:00 CST",
+        "iso_time": "2026-12-14T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "苹果最狠的硬件垄断，被这个开源神器彻底击碎了！xtool 让你直接在 Linux 和 Windows 上编译、签名并发布原生 iOS 应用，彻底甩掉臃肿的 Xcode。一人开发出海门槛降为零：https://github.com/xtool-org/xtool 🧵",
+          "普通人的认知：想做苹果应用赚美金，先掏一两万买 MacBook，忍受 40GB 疯狂卡死的 Xcode。\n顶手的打法：用廉价 Linux 云服务器跑自动化流水线，在 Windows 下开着 VS Code 直接极速出包！",
+          "xtool 到底有多硬核？\n不仅能把 SwiftPM 包直接编译成真实 iOS App，还完全打通了苹果证书签名、真机部署与开发者后台对接。最新 2.0 甚至支持了代码热重载，写界面的效率反超官方！",
+          "零门槛上手：官方提供跨平台一键安装脚本与极简 CLI。你不再需要为团队每人配一台高配 Mac，几台低成本云主机就能搭建工业级 iOS 持续集成系统，省下大笔纯利润！",
+          "一人公司的核心是极度压缩边际成本。别再给硬件巨头交税，用最高效的轮子抢占全球生态位！赶紧 Star 收藏起来开始出海：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #出海 #程序员"
+        ],
+        "content": "苹果构筑了十几年的硬件税，被开源狠人一锅端了！\n\n普通开发者的认知：做 iOS 必须买两万的 Mac，忍受 40GB 卡顿成狗的 Xcode，CI/CD 必须租死贵的 Mac mini。\n顶尖高手的杠杆：用 xtool，直接在 Linux、Windows 或几块钱的云服务器上编译、打包、签名原生 iOS 应用！\n\nxtool 凭什么击碎生态垄断？\n• 全平台跑通：SwiftPM 直出 iOS 原生包，彻底抛弃笨重 IDE\n• 自动化打满：命令行打通苹果开发者账号，无缝签名与真机安装\n• 极客生产力：2.0 甚至支持了代码热重载，VS Code 直接写爽\n\n一人公司的本质是用最小成本撬动最高溢价。没有 Mac 不再是借口，全球 App Store 的美元红利，用你手头的垃圾电脑就能直接收割！\n\n开源地址：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #iOS开发 #开源项目 #出海赚钱"
       }
     ]
   }

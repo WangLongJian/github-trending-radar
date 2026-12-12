@@ -4199,8 +4199,113 @@
       "url": "https://github.com/arduino/arduino-ide",
       "source": "Trending (TypeScript)",
       "posted": false
+    },
+    "mitmproxy/mitmproxy": {
+      "date": "2026-12-12",
+      "stars": 47574,
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "BaaRai/ARTEX": {
+      "date": "2026-12-12",
+      "stars": 38730,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "NVIDIA/Megatron-LM": {
+      "date": "2026-12-12",
+      "stars": 18698,
+      "url": "https://github.com/NVIDIA/Megatron-LM",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "datahub-project/datahub": {
+      "date": "2026-12-12",
+      "stars": 13083,
+      "url": "https://github.com/datahub-project/datahub",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "twobirdsfly/Hentai-Park": {
+      "date": "2026-12-12",
+      "stars": 9360,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "kaifcodec/user-scanner": {
+      "date": "2026-12-12",
+      "stars": 5982,
+      "url": "https://github.com/kaifcodec/user-scanner",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "skuza-oss/vodka": {
+      "date": "2026-12-12",
+      "stars": 4865,
+      "url": "https://github.com/skuza-oss/vodka",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Prism-Shadow/penguin-harness": {
+      "date": "2026-12-12",
+      "stars": 3811,
+      "url": "https://github.com/Prism-Shadow/penguin-harness",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "EthanYoQ/Pagekin": {
+      "date": "2026-12-12",
+      "stars": 3259,
+      "url": "https://github.com/EthanYoQ/Pagekin",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Misakago/langcore-live2d-studio": {
+      "date": "2026-12-12",
+      "stars": 2835,
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "anshpay/simbox": {
+      "date": "2026-12-12",
+      "stars": 2670,
+      "url": "https://github.com/anshpay/simbox",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "davidondrej/cloudroom": {
+      "date": "2026-12-12",
+      "stars": 2447,
+      "url": "https://github.com/davidondrej/cloudroom",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "RitOnchain/awesome-free-ai-apis": {
+      "date": "2026-12-12",
+      "stars": 2435,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "atomsprout/vphone-windows": {
+      "date": "2026-12-12",
+      "stars": 2042,
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "QwinkleTee/fastsh": {
+      "date": "2026-12-12",
+      "stars": 2032,
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-11T16:09:22.163437"
+  "last_run": "2026-12-12T15:25:54.860824"
 }

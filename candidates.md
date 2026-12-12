@@ -8,6 +8,817 @@
 
 ---
 
+## 1. [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **47,574** (134 stars today)
+- **官方介绍**: An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop guessing how proprietary APIs actually work under the hood.
+
+The top 1% of solopreneurs don't wait for API docs that don't exist. They inspect the raw wire.
+
+Enter mitmproxy: the ultimate intercepting HTTP/TLS proxy that acts like an X-ray for your entire network stack.
+
+BEFORE:
+- Blindly trial-and-erroring mysterious 403 errors
+- Staring at encrypted mobile traffic with zero clues
+- Paying for expensive commercial proxy tools
+
+AFTER:
+- Decrypt, inspect & tamper with SSL/TLS on the fly
+- Script automated request mocks in clean Python
+- Intercept any iOS, Android, or desktop app in seconds
+
+Pure leverage for builders who reverse-engineer faster than competitors build.
+
+Check the repo (47.5k ⭐): https://github.com/mitmproxy/mitmproxy
+
+#DeveloperTools #CyberSecurity #BuildInPublic #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20guessing%20what%20third-party%20APIs%20are%20hiding.%0A%0Amitmproxy%20gives%20you%20superpowers%20over%20TLS/HTTP%20traffic%3A%0A%0A%E2%9A%A1%20Intercept%20%26%20modify%20on%20the%20fly%0A%E2%9A%A1%20Reverse%20engineer%20any%20mobile/web%20app%0A%E2%9A%A1%2010x%20your%20dev%20speed%0A%0A47k%2B%20%E2%AD%90%20open-source%20beast%3A%0Ahttps%3A//github.com/mitmproxy/mitmproxy)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+别再把时间浪费在猜竞品接口和抓瞎调试上了，这就是认知差距。
+
+普通开发者调接口：看半天文档、猜字段、遇到加签加密直接抓狂放弃。
+顶级一人黑客：直接挂上 mitmproxy，网络请求像透视眼一样全盘裸奔。
+
+mitmproxy（4.7万星标）是全球顶尖黑客和独立开发者的网络瑞士军刀：
+
+✅ 实时解密 HTTPS/TLS 加密流量，数据包一览无余
+✅ 动态拦截和重写请求，不改源码就能篡改客户端行为
+✅ Python 原生脚本支持，一键自动化批量测试与爬取
+✅ 终端交互界面 + Web UI 双加持，操作丝滑顺手
+
+以前做爬虫和逆向分析要配好几天商业抓包工具，现在开源且零成本。用技术杠杆破局，信息差直接抹平！
+
+项目地址：https://github.com/mitmproxy/mitmproxy
+
+#独立开发 #程序员搞钱 #黑客技术 #开源神器
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E7%8C%9C%E7%AB%9E%E5%93%81%E7%9A%84%E6%8E%A5%E5%8F%A3%E6%80%8E%E4%B9%88%E4%BC%A0%E5%8F%82%E4%BA%86%EF%BC%81%0A%0A%E6%90%9E%E9%80%86%E5%90%91%E5%92%8C%E6%8A%93%E5%8C%85%EF%BC%8C4.7%E4%B8%87%E6%98%9F%E7%9A%84%20mitmproxy%20%E6%89%8D%E6%98%AF%E9%A1%B6%E7%BA%A7%E7%A5%9E%E5%85%B5%EF%BC%9A%0A%0A%E2%9C%85%20%E5%AE%9E%E6%97%B6%E8%A7%A3%E5%AF%86%20TLS/HTTPS%0A%E2%9C%85%20%E4%BB%BB%E6%84%8F%E6%8B%A6%E6%88%AA%E3%80%81%E7%AF%A1%E6%94%B9%E8%AF%B7%E6%B1%82%0A%E2%9C%85%20Python%20%E8%84%9A%E6%9C%AC%E5%85%A8%E8%87%AA%E5%8A%A8%20Mock%0A%0A%E5%AE%8C%E5%85%A8%E5%BC%80%E6%BA%90%E5%85%8D%E8%B4%B9%EF%BC%9A%0Ahttps%3A//github.com/mitmproxy/mitmproxy)**
+
+---
+
+## 2. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Go` | ⭐ **38,730** (1,501 stars today)
+- **官方介绍**: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The entire $20B cybersecurity consulting industry is about to get disrupted.
+
+Before: You pay an elite pentest firm $60,000 to run vulnerability scans for 3 weeks and deliver an outdated PDF report.
+
+After: You run ARTEX locally. Autonomous AI agents systematically attack your stack, execute real exploits, and log cryptographic-level HTTP proof for every single vulnerability.
+
+Why this is trending +1,500 stars today:
+
+• Multi-Agent Hierarchy: A planner strategizes while worker agents fire real security tools
+• Model-Agnostic: Plug in Claude 3.5, GPT-4o, or local LLMs
+• Zero Slop / Real Proofs: Every vulnerability is bound to the exact network traffic and raw assets
+• 100% Self-Hosted: AGPL-3.0, your sensitive security infra stays on your box
+
+Extreme leverage for solo founders and modern security teams.
+
+Check the repo: https://github.com/BaaRai/ARTEX
+
+#Cybersecurity #AI #DevSecOps #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Hiring%20a%20red%20team%20costs%20%2450k/audit.%20AI%20changed%20that%20forever.%0A%0AARTEX%20just%20dropped%3A%20autonomous%20multi-agent%20penetration%20testing.%0A%0A%E2%9A%A1%EF%B8%8F%20Self-hosted%20%26%20model-agnostic%0A%E2%9A%A1%EF%B8%8F%20Planner%20%2B%20Worker%20agent%20architecture%0A%E2%9A%A1%EF%B8%8F%20Evidence-backed%20proofs%0A%0A%F0%9F%94%97%20https%3A//github.com/BaaRai/ARTEX)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差瞬间被击碎！安全圈正在经历降维打击。
+
+过去独立开发者做SaaS，最怕上线被黑，请一次专业渗透测试起步几万块，普通团队根本扛不住。而低手还在手动拿BurpSuite一个个爬接口，顶级的极客早就在用AI黑客军团自动化收割漏洞了！
+
+刚刚爆火 GitHub 的开源项目 ARTEX（单日狂涨1500星），直接把自主渗透门槛打成废纸：
+
+💥 真正懂攻击的多Agent架构：规划大脑定策略，工蜂Agent执行真实漏洞利用工具。
+💥 拒绝AI扯淡幻觉：每个发现的漏洞，都会强绑定原始网络流量和资产证据，绝无假警报。
+💥 彻底自托管与模型无关：DeepSeek、Claude、本地模型随你切，核心资产数据绝不外泄。
+💥 AGPL-3.0完全开源：一人团队也能拥有顶级红队战斗力。
+
+别再拿肉身对抗时代杠杆了，赶紧Star部署起来给自己的系统体检一次！
+
+🔗 https://github.com/BaaRai/ARTEX
+
+#AI安全 #网络安全 #开源项目 #出海开发者 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%8A%B15%E4%B8%87%E6%89%BE%E7%99%BD%E5%B8%BD%E6%B8%97%E9%80%8F%EF%BC%9F%E5%A4%A7%E5%86%A4%E7%A7%8D%EF%BC%81%E5%BC%80%E6%BA%90%E8%87%AA%E4%B8%BBAI%E9%BB%91%E5%AE%A2%E7%B3%BB%E7%BB%9F%20ARTEX%20%E6%9D%80%E7%96%AF%E4%BA%86%F0%9F%94%A5%0A%0A%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E8%87%AA%E4%B8%BB%E8%BF%9B%E6%94%BB%EF%BC%8C%E6%AF%8F%E6%9D%A1%E6%BC%8F%E6%B4%9E%E8%87%AA%E5%8A%A8%E9%99%84%E5%B8%A6%E5%AE%8C%E6%95%B4HTTP%E6%B5%81%E9%87%8F%E8%AF%81%E6%8D%AE%E9%93%BE%EF%BC%81%0A%0A%E2%9C%85%20%E6%9C%AC%E5%9C%B0%E8%87%AA%E9%83%A8%E7%BD%B2%E4%B8%8D%E6%B3%84%E5%AF%86%0A%E2%9C%85%20%E8%A7%84%E5%88%92%2B%E6%89%93%E6%89%8B%E5%8F%8CAgent%0A%E2%9C%85%20%E9%80%82%E9%85%8D%E5%85%A8%E6%A8%A1%E5%9E%8B%0A%0Ahttps%3A//github.com/BaaRai/ARTEX)**
+
+---
+
+## 3. [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **18,698** (10 stars today)
+- **官方介绍**: Framework for distributed pre-training and post-training of generative AI models.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop training large models like it's 2022. You’re burning compute and hitting OOM walls while top labs silently scale to 100B+ params.
+
+The real secret? NVIDIA’s Megatron-LM and Megatron Core.
+
+Most devs rely on basic DDP and pray. Insiders use Megatron's modular architecture to squeeze 10x throughput from raw silicon.
+
+Why this is absolute builder leverage:
+✅ Full parallelism suite: Tensor, Pipeline, Expert & Context Parallelism
+✅ Next-gen precision: native FP16, BF16, FP8, down to FP4
+✅ Megatron Bridge: Instant bidirectional Hugging Face checkpoint conversion
+✅ Plug-and-play recipes for lightning-fast distributed pre-training
+
+If you want to move from API wrapper to serious AI infra, study this repo.
+
+🔗 https://github.com/NVIDIA/Megatron-LM
+
+#AI #MachineLearning #LLM #OpenSource #NVIDIA
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=How%20frontier%20labs%20train%20100B%2B%20models%20without%20melting%20GPUs%20%E2%9A%A1%EF%B8%8F%0A%0ANVIDIA%27s%20Megatron-LM%20just%20dropped%20massive%20updates%3A%0A%E2%80%A2%20TP/PP/EP/CP%20parallelism%0A%E2%80%A2%20FP8/FP4%20support%0A%E2%80%A2%20Native%20HF%20conversion%0A%0APure%20infra%20leverage%3A%20https%3A//github.com/NVIDIA/Megatron-LM)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级AI团队和普通调包侠的认知鸿沟。
+
+普通人租了几台机器跑大模型训练，显存动不动OOM，卡间通讯疯狂卡死，白白烧光几十万算力费；而真正懂行的团队，底层全用英伟达自研的 Megatron-LM。
+
+这根本不是普通工具库，而是全球顶级千亿模型训练的工业级母机！
+
+击碎认知差的硬核实力：
+⚡️ 极致并行矩阵：张量、流水线、专家(MoE)、上下文并行全拉满
+⚡️ 极低精度黑科技：全面支持 FP8 甚至 FP4，算力吞吐直接翻倍
+⚡️ 无缝双向桥接：通过 Megatron Bridge 一键转换 Hugging Face 权重
+⚡️ 工业级生产配方：直接复用顶级大厂万卡集群验证过的训练架构
+
+门槛其实没有你想得那么高，官方已提供预配置脚本，直接跑通分布式训练。
+
+掌控算力底层，才能吃下AI时代最大的溢价。
+
+🔗 https://github.com/NVIDIA/Megatron-LM
+
+#人工智能 #大模型 #算力 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%BF%98%E5%9C%A8%E6%8B%BF%E4%BC%A0%E7%BB%9F%E5%8D%95%E5%8D%A1%E8%84%9A%E6%9C%AC%E5%BE%AE%E8%B0%83%E5%A4%A7%E6%A8%A1%E5%9E%8B%EF%BC%9F%E7%AE%97%E5%8A%9B%E6%88%90%E6%9C%AC%E8%83%BD%E6%8A%8A%E4%BD%A0%E4%BA%8F%E5%93%AD%EF%BC%81%0A%0A%E9%A1%B6%E7%BA%A7%E5%A4%A7%E5%8E%82%E5%BA%95%E5%BA%A7%E5%85%A8%E9%83%A8%E8%B7%91%E5%9C%A8%E8%8B%B1%E4%BC%9F%E8%BE%BE%20Megatron-LM%20%E4%B8%8A%EF%BC%9A%0A%F0%9F%94%A5%20%E6%9E%81%E8%87%B4GPU%E5%90%9E%E5%90%90%0A%F0%9F%94%A5%20TP/PP/EP%E6%B7%B7%E5%90%88%E5%B9%B6%E8%A1%8C%0A%F0%9F%94%A5%20%E6%94%AF%E6%8C%81%E6%9C%80%E6%96%B0FP8/FP4%0A%0A%E8%AE%A4%E7%9F%A5%E5%B7%AE%E7%9B%B4%E6%8E%A5%E6%8B%89%E5%BC%8010%E5%80%8D%E6%95%88%E7%8E%87%EF%BC%9Ahttps%3A//github.com/NVIDIA/Megatron-LM)**
+
+---
+
+## 4. [datahub-project/datahub](https://github.com/datahub-project/datahub)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **13,083** (11 stars today)
+- **官方介绍**: The Context Platform for your Data and AI Stack
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The brutal truth about 90% of failed enterprise AI agents?
+
+They hallucinate not because of the LLM, but because their context graph is complete garbage.
+
+Your engineers waste 40% of their week just asking:
+- Where is this table defined?
+- Who broke the pipeline?
+- Can our model actually trust this feature?
+
+DataHub fixes this instantly:
+
+Before: Messy pipelines, fragmented silos, broken RAG pipelines, zero lineage.
+After: A unified context platform built for modern data & AI.
+
+What it unlocks:
+• Instant data discovery & automated search
+• End-to-end data lineage across your entire stack
+• Observability + Governance for enterprise-grade AI models
+• Native connectors for dbt, Snowflake, Airflow, and BigQuery
+
+Top Silicon Valley teams don't rebuild this in-house anymore.
+
+Grab the repo: https://github.com/datahub-project/datahub
+
+#DataEngineering #AI #OpenSource #DevTools #MLOps
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Your%20AI%20stack%20is%20flying%20blind%20without%20unified%20data%20context.%0A%0AMeet%20DataHub%20%2813k%E2%98%85%29%3A%0A%E2%9A%A1%20Real-time%20metadata%20graph%0A%E2%9A%A1%20Automated%20lineage%20%26%20discovery%0A%E2%9A%A1%20End-to-end%20AI%20governance%0A%0AStop%20rebuilding%20governance%20from%20scratch%3A%0A%F0%9F%91%89%20https%3A//github.com/datahub-project/datahub)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+90%的团队做大模型落地，都死在了最隐蔽的暗礁上。
+
+大家都在狂卷Prompt和Agent框架，结果系统上线天天吐假数据——根本原因在于：你的数据资产是一盘散沙，AI压根拿不到可信的上下文！
+
+普通做法：招几个数据分析师天天肉眼查表、写文档同步Schema，数据一改模型全崩。
+顶级杠杆：直接上开源标准 DataHub，把整套数据和AI资产做成活的拓扑图。
+
+DataHub 给你带来的降维打击：
+
+1️⃣ 全链路自动血缘：上游哪个字段改动，下游受影响的报表和模型一秒预警
+2️⃣ 统一上下文中心：打通Snowflake、dbt、Kafka，AI拿到的都是可信数据
+3️⃣ 自动化元数据治理：不再靠人传人，彻底解放开发者生产力
+
+不要再用最贵的人力做最杂的打扫工作了，真正的技术破局永远是把基建标准化。
+
+开源地址：https://github.com/datahub-project/datahub
+
+#大模型 #人工智能 #独立开发 #开源项目 #数据治理
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%81%9AAI%E6%99%BA%E8%83%BD%E4%BD%93%E8%80%81%E7%BF%BB%E8%BD%A6%EF%BC%9F%E5%B7%AE%E7%9A%84%E4%B8%8D%E6%98%AF%E6%A8%A1%E5%9E%8B%EF%BC%8C%E6%98%AF%E5%BA%95%E5%B1%82%E6%95%B0%E6%8D%AE%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20DataHub%20%2813k%2B%E2%98%85%29%EF%BC%9A%0A%E2%9C%85%20%E5%85%A8%E9%93%BE%E8%B7%AF%E8%A1%80%E7%BC%98%E8%BF%BD%E8%B8%AA%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%8C%96%E5%85%83%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86%0A%E2%9C%85%20%E6%AF%AB%E7%A7%92%E7%BA%A7%E6%95%B0%E6%8D%AE%E6%A3%80%E7%B4%A2%0A%0A%E7%AB%8B%E5%88%BB%E8%A7%A3%E9%94%81%E9%A1%B6%E7%BA%A7%E5%9B%A2%E9%98%9F%E7%9A%84%E5%BA%95%E5%B1%82%E6%9D%A0%E6%9D%86%F0%9F%91%87%0Ahttps%3A//github.com/datahub-project/datahub)**
+
+---
+
+## 5. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+- **分类领域**: `🎬 AI 视频 / 视觉与多媒体` | **语言**: `TypeScript` | ⭐ **9,360** (1,638 stars today)
+- **官方介绍**: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The ultimate test for client-side architecture isn't SaaS dashboards. It's handling high-throughput, multi-source distributed media under zero-latency demands.
+
+Look at twobirdsfly/Hentai-Park: +1,638 GitHub stars today alone (surpassing 9.3k total).
+
+Before:
+- Juggling dozens of fragmented scraper scrapers
+- Botched UI states, broken trackers & zero privacy
+
+After:
+- Unified cross-platform scraper client
+- Native audio/novel/video playback engines in one repo
+- Smart background sync, updates tracking & local vault isolation
+
+No server bloat. Just ruthless local-first execution and extreme client engineering leverage.
+
+Check out the repo here:
+https://github.com/twobirdsfly/Hentai-Park
+
+#OpenSource #MobileDev #SoftwareEngineering #TechTrends #AndroidDev
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=GitHub%20exploded%20today%3A%201%2C600%2B%20stars%20in%2024h%20for%20an%20all-in-one%20media%20aggregation%20engine.%0A%0A%F0%9F%94%A5%20Unified%20cross-platform%20search%0A%F0%9F%94%A5%20Offline%20sync%20%26%20playback%0A%F0%9F%94%A5%20Privacy-first%20local%20controls%0A%0APure%20client-side%20dev%20leverage%3A%0Ahttps%3A//github.com/twobirdsfly/Hentai-Park)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是最懂人性的技术暴力美学：今天GitHub单日暴涨1638星，直接冲破9300大关！
+
+普通人找垂直内容还在干什么？
+收藏夹塞满50个网址、天天忍受垃圾弹窗、换个设备记录全丢、看个资源手机发烫心惊胆颤。
+
+高手做产品直接降维打击——用极客精神做聚合客户端：
+✅ 跨源聚合引擎：一键打通全网图集、番剧、小说与音声
+✅ 极致离线管理：追更订阅、后台下载、丝滑本地解析
+✅ 极致隐私护城河：纯客户端驱动，零痕迹无中转
+
+真正的硬核开源从不玩虚的，把底层工程体验死磕到极致，就是绝对的用户统治力。Android手机端体验极度丝滑，开箱即用。
+
+源码与体验：
+https://github.com/twobirdsfly/Hentai-Park
+
+#开源神器 #GitHub #效率神器 #独立开发 #Android
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BB%8A%E5%A4%A9GitHub%E5%BD%BB%E5%BA%95%E7%82%B8%E4%BA%86%EF%BC%81%E5%8D%95%E6%97%A5%E7%8B%82%E9%A3%991600%2B%E6%98%9F%E7%9A%84%E8%81%9A%E5%90%88%E9%BB%91%E7%A7%91%E6%8A%80%EF%BC%9A%0A%E2%9C%85%20%E5%85%A8%E7%BD%91%E8%B7%A8%E7%AB%99%E7%BB%9F%E4%B8%80%E6%A3%80%E7%B4%A2%0A%E2%9C%85%20%E6%BC%AB%E7%94%BB/%E8%A7%86%E9%A2%91/%E5%B0%8F%E8%AF%B4%E4%B8%80%E7%AB%99%E6%90%9E%E5%AE%9A%0A%E2%9C%85%20%E7%A6%BB%E7%BA%BF%E7%BC%93%E5%AD%98%2B%E9%A1%B6%E7%BA%A7%E9%9A%90%E7%A7%81%E4%BF%9D%E6%8A%A4%0A%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E5%88%87%E5%B1%8F%E6%89%BE%E8%B5%84%E6%BA%90%E7%9A%84%E6%8A%98%E7%A3%A8%EF%BC%9A%0Ahttps%3A//github.com/twobirdsfly/Hentai-Park)**
+
+---
+
+## 6. [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **5,982** (44 stars today)
+- **官方介绍**: 🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop doing manual background checks like it's 2018.
+
+If you want true solopreneur leverage, your AI agents need real-world eyes. 
+
+Meet User Scanner: a 2-in-1 OSINT intelligence beast that just added native MCP (Model Context Protocol) support.
+
+Old way:
+• Open 30 tabs
+• Search GitHub, Reddit, Twitter, obscure forums
+• Waste 3 hours stitching digital crumbs
+
+New way:
+• Feed Claude/Cursor 1 email or username
+• Auto-scans 2,720+ active vectors in parallel
+• 2,510+ username databases cross-referenced
+• 210+ email lookup endpoints triggered
+• Instant digital footprint & metadata graph
+
+Whether you're vetting pseudonymous cofounders, conducting security research, or enriching leads—this is pure alpha.
+
+Free & open-source:
+https://github.com/kaifcodec/user-scanner
+
+#OSINT #AI #MCP #CyberSecurity #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Give%20an%20AI%20agent%201%20email%2C%20get%20their%20entire%20digital%20life.%0A%0AUser%20Scanner%20just%20dropped%20native%20MCP%20support%3A%0A%E2%80%A2%202%2C720%2B%20active%20scan%20vectors%0A%E2%80%A2%202%2C510%2B%20username%20platforms%0A%E2%80%A2%20210%2B%20email%20services%0A%0AInstant%20OSINT%20superpowers%20for%20builders%3A%0Ahttps%3A//github.com/kaifcodec/user-scanner)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你可能不知道，你随手留下的一个网名，早把你的底裤扒光了。
+
+绝大多数普通人查一个人背景：百度搜一圈、翻翻微博、再看下朋友圈，折腾两小时，啥有价值的线索都没捞到。
+
+真正厉害的高手，直接用 OSINT 认知差碾压：
+开源神器 User Scanner 彻底杀疯了，甚至原生支持了 MCP 协议，让 AI 直接接管全网人肉侦察！
+
+它的恐怖之处在于：
+1️⃣ 狂揽 2720+ 扫描向量：2510+ 用户名库 + 210+ 邮箱注册节点。
+2️⃣ 一键起底：只要给一个常用 ID 或邮箱，秒级输出全网关联账号、兴趣图谱、元数据。
+3️⃣ 接入 AI 智能体：配合 Claude / Cursor 自动执行调查分析，零人工盯盘。
+
+做海外背调、项目尽调、防骗排雷、商务获客，这就是顶级的降维打击武器。完全开源，本地直接跑，保护隐私还免费。
+
+项目地址：https://github.com/kaifcodec/user-scanner
+
+#独立开发 #AI工具 #网络安全 #认知差 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%AE%A4%E7%9F%A5%E5%B7%AE%E6%8B%89%E6%BB%A1%EF%BC%81%E5%8F%AA%E5%87%AD%E4%B8%80%E4%B8%AA%E9%82%AE%E7%AE%B1/ID%EF%BC%8C%E7%A7%92%E6%8C%96%E5%85%A8%E7%BD%91%E6%95%B0%E5%AD%97%E8%B6%B3%E8%BF%B9%E3%80%82%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20User%20Scanner%20%E6%8E%A5%E5%85%A5%20MCP%EF%BC%9A%0A%E2%9C%85%20%E8%A6%86%E7%9B%96%202720%2B%20%E5%B9%B3%E5%8F%B0%0A%E2%9C%85%202510%2B%20%E7%A4%BE%E4%BA%A4%E8%B4%A6%E5%8F%B7%E7%A7%92%E6%9F%A5%0A%E2%9C%85%20%E6%94%AF%E6%8C%81%20AI%20Agent%20%E8%87%AA%E5%8A%A8%E5%8C%96%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%B0%BD%E8%B0%83%E7%A5%9E%E5%99%A8%EF%BC%9A%0Ahttps%3A//github.com/kaifcodec/user-scanner)**
+
+---
+
+## 7. [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `HLSL` | ⭐ **4,865** (~4865 (7天内新建))
+- **官方介绍**: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The holy grail of systems engineering just went open source.
+
+4,800+ stars in under 7 days. Meet VODKA — a high-performance Direct3D 12 compatibility layer running Xbox Series binaries straight on Windows x64.
+
+Before: Locked consoles, locked framerates, zero hardware freedom.
+After: Desktop launcher, native RTX optimization, raw silicon unlocked.
+
+Why this is absolute technical crack:
+✅ Hand-tuned HLSL replacement shaders
+✅ Custom shader translation output
+✅ Ruthless VRAM stability optimizations
+✅ Zero proprietary SDK binaries or legal slop
+
+This is what peak solo developer leverage looks like. No massive team. Just pure low-level genius bypassing platform moats.
+
+Link: https://github.com/skuza-oss/vodka
+
+#GameDev #Emulation #DirectX12 #Engineering #OpenSource #NVIDIA
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=%F0%9F%94%A5%20Insane%20engineering%20leverage%3A%20VODKA%20just%20dropped.%20An%20Xbox%20Series%20compatibility%20layer%20on%20PC%20delivering%20max%20FPS%20%26%20VRAM%20stability%20over%20pure%20D3D12.%0A%0A%E2%9A%A1%204.8k%20stars%20in%207%20days%0A%E2%9A%A1%20Hand-written%20HLSL%20shaders%0A%E2%9A%A1%20Zero%20SDK%20bloat%0A%0ACheck%20it%3A%20https%3A//github.com/skuza-oss/vodka)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级极客的技术杠杆！普通玩家还在花几千买主机抢独占，顶级黑客已经把Xbox Series搬上了PC桌面。
+
+上线仅7天狂揽4800+ Stars，开源黑马 VODKA 彻底爆了！它是一个专为Windows x64打造的超高性能D3D12兼容层。
+
+普通人只能被动接受硬件绑定和30帧限制，而真正的极客直接手撕底层：
+✅ 全手写HLSL替换着色器，避开驱动崩溃
+✅ 深度挖掘RTX显卡算力，稳爆显存与帧率
+✅ 无任何官方SDK侵权代码，纯逆向工程兼容
+✅ 告别繁琐配置，自带桌面Launcher开箱即用
+
+门槛极其纯粹：只要你有一张RTX显卡和AVX2处理器，PC就能直接变身次世代主机。技术破局永远比消费崇拜更有威慑力！
+
+项目地址：https://github.com/skuza-oss/vodka
+
+#开源项目 #独立开发 #逆向工程 #Xbox #PC游戏 #硬核技术
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%87%BB%E7%A2%8E%E7%A1%AC%E4%BB%B6%E5%A3%81%E5%9E%92%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD4800%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BD%9CVODKA%F0%9F%94%A5%E7%9B%B4%E6%8E%A5%E5%9C%A8PC%E8%BF%90%E8%A1%8CXbox%20Series%E6%B8%B8%E6%88%8F%EF%BC%9A%0A%0A%E2%9C%85%20%E7%BA%AFD3D12%E5%BA%95%E5%B1%82%E9%87%8D%E6%9E%84%0A%E2%9C%85%20%E5%8E%8B%E6%A6%A8RTX%E6%98%BE%E5%8D%A1%E6%9E%81%E9%99%90%E6%80%A7%E8%83%BD%0A%E2%9C%85%20%E6%89%8B%E5%86%99HLSL%E7%9D%80%E8%89%B2%E5%99%A8%E6%9B%BF%E6%8D%A2%0A%0A%E9%93%BE%E6%8E%A5%EF%BC%9Ahttps%3A//github.com/skuza-oss/vodka)**
+
+---
+
+## 8. [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **3,811** (210 stars today)
+- **官方介绍**: 🐧 Self-Evolving Harness OS for RSI
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most founders are burning thousands on brittle LLM wrappers that break on edge cases.
+
+The real alpha? Recursive Self-Improvement (RSI).
+
+Meet PenguinHarness (@Prism-Shadow): an open-source self-evolving harness OS built to run agent apps dozens of times cheaper.
+
+Before vs After:
+❌ Before: Infinite API bills, static prompts, agents failing silently at 2 AM
+✅ After: Self-evolving loops, extreme token compression, self-healing execution
+
+What makes this terrifyingly good:
+• Unified foundation for autonomous agent workflows
+• Built-in RSI loops that optimize prompts & paths automatically
+• Cuts execution costs by an order of magnitude
+• Desktop + Core engine ready to deploy
+
+If you're building solo or running an agent empire, bookmark this before your competitors do.
+
+🔗 https://github.com/Prism-Shadow/penguin-harness
+
+#AI #BuildInPublic #OpenSource #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20burning%20cash%20on%20dumb%20AI%20wrappers.%20%F0%9F%90%A7%20PenguinHarness%20just%20flipped%20the%20script%3A%0A%0A%E2%9A%A1%20Self-evolving%20harness%20OS%0A%E2%9A%A1%2010x%20cheaper%20agent%20runtime%0A%E2%9A%A1%20Recursive%20self-improvement%20%28RSI%29%0A%0AThe%20true%20solo%20software%20factory%20is%20here.%0A%F0%9F%91%89%20https%3A//github.com/Prism-Shadow/penguin-harness)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+大部分搞AI的人还在拼命烧API额度、写又臭又长的Prompt，结果Agent跑两步就死循环。
+
+顶级的极客早就换上了“递归自我进化（RSI）”系统！
+
+刚在GitHub爆火的 PenguinHarness（企鹅线束），彻底颠覆了Agent开发规则：
+
+【普通人的傻做法 vs 顶级破局解法】
+❌ 普通做法：堆提示词，调一次断一次，账单爆表还产出AI工业垃圾
+✅ 顶级解法：用 PenguinHarness 作为统一自进化底座，成本直接砍掉几十倍，Agent自己跑飞轮进化！
+
+核心杀手锏：
+🔹 专为 RSI（递归自我改良）打造的统一 Harness OS 底座
+🔹 运行成本直降数十倍，专为一人超级公司量身定制
+🔹 开箱即用的跨平台核心与应用架构，拒绝折腾环境
+
+你和AI超级个体的差距，从来不是代码量，而是选没选对底层放大器！零门槛直接玩，趁还没全面烂大街赶紧星标。
+
+🔗 项目地址：https://github.com/Prism-Shadow/penguin-harness
+
+#AI破局 #一人公司 #独立开发 #GitHub精选
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E7%83%A7%E9%92%B1%E8%B0%83%E7%8E%A9%E5%85%B7Agent%E4%BA%86%EF%BC%81%F0%9F%90%A7PenguinHarness%20%E7%9B%B4%E6%8E%A5%E6%8A%8AAI%E6%88%90%E6%9C%AC%E6%89%93%E4%B8%8B%E5%87%A0%E5%8D%81%E5%80%8D%EF%BC%9A%0A%0A%E2%9C%85%20%E7%9C%9F%E6%AD%A3%E8%87%AA%E6%88%91%E6%BC%94%E5%8C%96%E7%9A%84Harness%E5%BA%95%E5%B1%82%0A%E2%9C%85%20RSI%E9%80%92%E5%BD%92%E8%87%AA%E6%88%91%E8%BF%9B%E5%8C%96%E6%9E%B6%E6%9E%84%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E9%A1%B6%E4%B8%80%E4%B8%AA%E8%87%AA%E5%8A%A8%E5%8C%96%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%8E%82%0A%0A%E8%AE%A4%E7%9F%A5%E5%B7%AE%E5%BC%80%E6%BA%90%E7%9B%B4%E8%BE%BE%F0%9F%91%87%0Ahttps%3A//github.com/Prism-Shadow/penguin-harness)**
+
+---
+
+## 9. [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `TypeScript` | ⭐ **3,259** (13 stars today)
+- **官方介绍**: 书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most people try writing long novels with raw LLMs and hit a hard wall at chapter 10.
+
+Why? Context rot. Characters forget their traits, plot holes explode, and AI slop replaces plot tension.
+
+Pagekin just solved the multi-chapter state problem for fiction writers:
+
+• Character Timelines: Dynamically extracts who knows what at Ch. 50 vs Ch. 3
+• Foreshadowing Engine: Reminds you when hidden clues are due to trigger
+• Chapter Blueprints: Visual planning before generating prose
+• Diff-Based Editing: AI suggests, side-by-side diffs, you decide
+• Local-First: Stores via SQLite on your machine; plug in Ollama, DeepSeek, or Claude.
+
+This isn't an 'AI novel slop generator'—it's an IDE built for long-form narrative consistency.
+
+Stop wasting context windows. Build worlds properly.
+
+🔗 https://github.com/EthanYoQ/Pagekin
+
+#AIWriting #OpenSource #CreativeTech #IndieDev #LocalLLM
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20using%20raw%20ChatGPT%20for%20long-form%20fiction.%0A%0AContext%20breaks%20at%20chapter%2010.%0A%0AMeet%20Pagekin%3A%20Open-source%20AI%20workspace%20with%20character%20timeline%20tracking%20%26%20foreshadowing%20alerts.%0A%0ABYO%20models%20%28Ollama/DeepSeek/Claude%29.%0A%0A100%25%20local%20SQLite.%0A%0A%F0%9F%91%89%20https%3A//github.com/EthanYoQ/Pagekin)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+99%拿AI写长篇小说的人，都在犯同一个低级错误：把几十万字硬塞进对话框，结果写到第20章，反派忘了仇恨，主角战力崩塌。
+
+长篇连载的核心从来不是“文笔生成”，而是【状态机管理】。
+
+GitHub斩获3.2k星的开源黑马「书童 Pagekin」，把写作真正变成了“AI辅助开发”：
+
+🔹 按章回溯时间线：第100章能精确锚定第3章的人物关系与知识盲区
+🔹 伏笔到期提示：埋下的暗线绝不会被忘掉，到点准时弹窗提醒
+🔹 差异对比审修：AI逐段提出修改建议，留哪版由你一键拍板
+🔹 绝对隐私安全：工程纯本地SQLite，可直连Ollama跑本地大模型或DeepSeek/Claude
+
+一人公司写短剧剧本、网文爆款的终极生产力底座。
+
+代码开源，下载即用：https://github.com/EthanYoQ/Pagekin
+
+#AI写作 #网文破局 #开源工具 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%8B%BF%E5%8D%95%E7%AA%97%E5%8F%A3%E5%86%99%E9%95%BF%E7%AF%87%E7%BD%91%E6%96%87%E4%BA%86%EF%BC%8C%E7%AC%AC10%E7%AB%A0%E5%BF%85%E5%B4%A9%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Pagekin%20%E5%BD%BB%E5%BA%95%E9%A2%A0%E8%A6%86%E5%B0%8F%E8%AF%B4%E5%86%99%E4%BD%9C%EF%BC%9A%0A%E2%9C%85%20%E5%8A%A8%E6%80%81%E4%BA%BA%E7%89%A9%E7%8A%B6%E6%80%81%E8%A1%A8%EF%BC%88%E7%AC%AC100%E7%AB%A0%E8%BF%98%E8%AE%B0%E5%BE%97%E7%AC%AC3%E7%AB%A0%EF%BC%89%0A%E2%9C%85%20%E4%BC%8F%E7%AC%94%E5%88%B0%E6%9C%9F%E8%87%AA%E5%8A%A8%E9%A2%84%E8%AD%A6%0A%E2%9C%85%20%E5%85%A8%E7%A8%8B%E6%9C%AC%E5%9C%B0SQLite%E5%AD%98%E5%82%A8%0A%E2%9C%85%20%E6%94%AF%E6%8C%81Ollama/DeepSeek%0A%0A%F0%9F%91%89%20https%3A//github.com/EthanYoQ/Pagekin)**
+
+---
+
+## 10. [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **2,835** (~2835 (7天内新建))
+- **官方介绍**: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop paying thousands for proprietary VTuber engines. The solo-founder AI avatar stack just dropped:
+
+LangCore Live2D Studio reached 2.8k stars in just 7 days—and it's pure developer leverage.
+
+BEFORE:
+❌ Clunky proprietary Live2D SDKs with licensing hell
+❌ Heavy desktop software eating 4GB RAM
+❌ Laggy remote face tracking
+
+NOW (Zero-SDK WebGL2):
+✅ 47-part Nano Banana 3 rig runs instantly in browser
+✅ 100% local ARKit 52 privacy face tracking
+✅ Physics3 built-in + cross-platform mobile UI
+✅ Built-in Agent Skill to plug directly into LLMs
+
+Run your own interactive AI companion or VTuber agent from a static web worker. Total gamechanger.
+
+🔗 https://github.com/Misakago/langcore-live2d-studio
+
+#AI #WebDev #OpenSource #IndieHacker #VTuber
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Zero-SDK%20Live2D%20in%20your%20browser%20is%20finally%20here.%20%E2%9A%A1%EF%B8%8F%0A%0A%E2%80%A2%2047-part%20dynamic%20rig%0A%E2%80%A2%20Local%20ARKit%2052%20face%20tracking%0A%E2%80%A2%20WebGL2%20physics%2C%20zero%20bloat%0A%E2%80%A2%20Agent%20Skill%20ready%0A%0A2.8k%20%E2%AD%90%20in%207%20days.%20Virtual%20AI%20avatars%20just%20changed%20forever%20%F0%9F%91%87%0Ahttps%3A//github.com/Misakago/langcore-live2d-studio)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+别再花几万块找团队做虚拟人外包了，真正的技术黑客早就用开源抹平了认知差！
+
+上线仅7天爆砍2800星的 LangCore Live2D Studio，直接把做AI虚拟伴侣的门槛砸穿到地板价：
+
+普通人的傻做法：
+❌ 苦等Live2D商业授权审批
+❌ 依赖笨重的桌面端软件
+❌ 跑云端面捕既烧钱又泄露隐私
+
+顶级的一人公司杠杆：
+✅ 纯浏览器原生 WebGL2，零官方SDK依赖
+✅ 单张设定图拆成47层Nano Banana绑定
+✅ 本地直接跑 ARKit 52 面部捕捉，隐私100%在本地
+✅ 自带 Agent Skill 接口，对话+动作直接打通大模型
+
+一部手机或浏览器就能跑，直接部署在 Cloudflare Worker 上。无论你是想做AI陪伴、出海VTuber，还是搞一人IP矩阵，这套工作流就是你弯道超车的超级印钞机！
+
+🔗 https://github.com/Misakago/langcore-live2d-studio
+
+#AI应用 #独立开发 #开源项目 #一人公司 #Live2D
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E6%90%9E%E8%99%9A%E6%8B%9F%E4%BA%BA%E8%BF%98%E5%9C%A8%E8%8A%B1%E5%87%A0%E4%B8%87%E6%89%BE%E5%A4%96%E5%8C%85%EF%BC%9F%E8%AE%A4%E7%9F%A5%E5%B7%AE%E7%9B%B4%E6%8E%A5%E6%8A%B9%E5%B9%B3%EF%BC%81%0A7%E5%A4%A9%E7%8B%82%E6%8F%BD2800%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%E2%9C%85%20%E7%BA%AF%E6%B5%8F%E8%A7%88%E5%99%A8%E8%B7%9147%E5%9B%BE%E5%B1%82Live2D%0A%E2%9C%85%20%E6%9C%AC%E5%9C%B0ARKit%2052%E9%9D%A2%E6%8D%95%EF%BC%8C%E9%9B%B6%E9%9A%90%E7%A7%81%E9%A3%8E%E9%99%A9%0A%E2%9C%85%20%E9%9B%B6SDK/%E9%9B%B6%E6%88%90%E6%9C%AC%E6%8E%A5AI%20Agent%0A%E6%9E%81%E9%80%9F%E5%9B%B4%E8%A7%82%F0%9F%91%87%0Ahttps%3A//github.com/Misakago/langcore-live2d-studio)**
+
+---
+
+## 11. [anshpay/simbox](https://github.com/anshpay/simbox)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `Python` | ⭐ **2,670** (~2670 (7天内新建))
+- **官方介绍**: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Holy leverage. The Apple hardware moat just cracked wide open for solo founders.
+
+Meet simbox: Run Apple's entire ecosystem at near-native speed directly on Linux — zero macOS VM required.
+
+BEFORE:
+- Locked into $3k+ Mac Studio farms for CI/CD
+- Sluggish slow-boot emulators draining your cloud bill
+- Forced ecosystem lock-in just to compile SwiftUI
+
+AFTER:
+- Unmodified ARM64 iOS / iPadOS / watchOS / visionOS 27.2 on Linux
+- Mac-free SwiftUI, XCTest, React Native & Flutter builds
+- 316ms instant-wake macOS KVM layer behind a single CLI
+
+One cheap Linux box now acts as your entire iOS dev factory. This is peak 10x engineering leverage.
+
+Repo: https://github.com/anshpay/simbox
+
+#iOSDev #OpenSource #DevOps #Solopreneur #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Wildest%20dev%20leverage%20drop%20this%20week%3A%20Run%20iOS%20%26%20macOS%20stacks%20natively%20on%20Linux.%20Zero-VM%20required.%20%E2%9A%A1%EF%B8%8F%0A%0A%E2%80%A2%20Zero-VM%20iOS%2027.2%20simulator%0A%E2%80%A2%20Mac-free%20SwiftUI%20%26%20XCTest%0A%E2%80%A2%20316ms%20instant-wake%20macOS%20KVM%0A%0APure%20solo%20builder%20alpha%3A%20https%3A//github.com/anshpay/simbox)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是真金白银！独立开发者最贵的一笔账，今天被开源彻底掀翻了。
+
+过去做iOS出海：
+普通人傻乎乎花上万买Mac甚至租昂贵Mac云主机跑CI/CD，稍微上点并发，服务器账单直接爆表。
+
+顶级的十倍杠杆玩家怎么玩？
+直接在几十块钱的廉价Linux服务器上，把整个苹果生态榨干！
+
+刚刚爆火的 simbox 颠覆了所有人的认知：
+• 零macOS虚拟机：直接在Linux原生跑ARM64 iOS/iPadOS/tvOS/visionOS 27.2
+• 完全摆脱Mac：纯Linux环境秒级编译SwiftUI、XCTest、React Native与Flutter
+• 极致性能：316毫秒瞬时唤醒macOS KVM，单CLI搞定自动化构建
+
+没有任何硬件门槛，直接把Linux变成高吞吐的苹果软件工厂。一人公司出海的基建成本瞬间归零！
+
+项目：https://github.com/anshpay/simbox
+
+#独立开发 #一人公司 #出海 #开源项目 #iOS开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%8B%B9%E6%9E%9C%E7%A8%8E%E7%9B%B4%E6%8E%A5%E8%A2%AB%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BB%99%E5%B9%B2%E7%A2%8E%E4%BA%86%EF%BC%81%E4%B8%8D%E7%94%A8%E4%B9%B0Mac%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9C%A8Linux%E4%B8%8A%E5%8E%9F%E7%94%9F%E8%B7%91iOS%E7%94%9F%E6%80%81%EF%BC%9A%0A%0A%E2%9C%85%20%E9%9B%B6%E8%99%9A%E6%8B%9F%E6%9C%BA%E7%9B%B4%E8%B7%91iOS/iPadOS%2027.2%0A%E2%9C%85%20%E7%BA%AFLinux%E7%BC%96%E8%AF%91SwiftUI/React%20Native%0A%E2%9C%85%20316ms%E6%9E%81%E9%80%9F%E5%94%A4%E9%86%92macOS%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9B%B4%E6%8E%A5%E7%9C%81%E6%8E%89%E6%95%B0%E4%B8%87%E5%86%9C%E5%9C%BA%E6%88%90%E6%9C%AC%EF%BC%9Ahttps%3A//github.com/anshpay/simbox)**
+
+---
+
+## 12. [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **2,447** (41 stars today)
+- **官方介绍**: Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most devs are running coding agents like Claude Code or Codex completely wrong.
+
+You launch a CLI, close your laptop lid, and the agent dies mid-refactor. Worse: you're locked into one vendor's web UI.
+
+Cloudroom just solved the entire agent harness problem:
+
+• Run Claude Code, Codex, Pi, OpenCode in isolated cloud sandboxes
+• Seamlessly teleport running sessions between your Mac and the cloud
+• Dedicated git branches per agent sandbox with zero env conflicts
+• Fully self-hostable with clean HTTP APIs
+
+Before: Baby-sitting one local terminal waiting for prompts to finish.
+After: A persistent fleet of parallel AI engineers shipping 24/7 while you sleep.
+
+This is what real solo-founder leverage looks like.
+
+Repo: https://github.com/davidondrej/cloudroom
+
+#AI #CodingAgents #SoftwareEngineering #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20Claude%20Code%20on%20your%20laptop%20is%20amateur%20hour.%20%F0%9F%9B%91%0A%0AMeet%20Cloudroom%3A%20Run%20Claude%20Code%2C%20Codex%2C%20Pi%20in%20isolated%20cloud%20sandboxes.%0A%0A%E2%9A%A1%20Teleport%20sessions%20Mac%20%E2%87%84%20Cloud%0A%E2%9A%A1%20Zero%20sleep%20interruptions%0A%E2%9A%A1%20Independent%20git%20branches%0A%0A%F0%9F%94%97%20https%3A//github.com/davidondrej/cloudroom)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差往往就差在这一步：普通人还在本地开终端人肉盯 Claude Code，高手早就把整个 AI 团队扔上云端自动跑了！
+
+最大的痛点是什么？本地跑 Coding Agent，电脑休眠就断、换台机器全废、多个 Agent 还会搞烂本地环境。
+
+刚爆火的开源神器 Cloudroom 彻底打破这个死局：
+
+✅ 全能兼容：Claude Code、Codex、Pi、OpenCode 都能塞进独立沙箱
+✅ 无缝穿梭：同一个开发会话，在你的 Mac 本地和云端之间随时瞬移
+✅ 干净隔离：每个 Agent 独占独立 Git 分支，互不污染
+✅ 极低门槛：支持一键自建服务，提供完整 HTTP API
+
+合上电脑去睡觉，云端沙箱里的数十个 AI Agent 仍在帮你重构代码、修 bug。一人公司的终极十倍杠杆，这就是未来！
+
+项目直达：https://github.com/davidondrej/cloudroom
+
+#一人公司 #人工智能 #独立开发 #ClaudeCode #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%90%88%E4%B8%8A%E7%94%B5%E8%84%91%EF%BC%8CAI%E4%BB%A3%E7%A0%81%E5%B0%B1%E4%B8%AD%E6%96%AD%EF%BC%9F%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E5%AE%88%E7%9D%80%E6%9C%AC%E5%9C%B0%E7%BB%88%E7%AB%AF%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Cloudroom%20%E5%BD%BB%E5%BA%95%E8%A7%A3%E6%94%BE%E5%8F%8C%E6%89%8B%EF%BC%9A%0A%E2%9C%85%20Claude%20Code/Codex%20%E4%BA%91%E7%AB%AF%E6%B2%99%E7%AE%B1%E8%B7%91%0A%E2%9C%85%20Mac%E4%B8%8E%E4%BA%91%E7%AB%AF%E5%AE%9E%E6%97%B6%E6%97%A0%E7%BC%9D%E7%A9%BF%E6%A2%AD%0A%E2%9C%85%20%E7%8B%AC%E7%AB%8BGit%E5%88%86%E6%94%AF%E7%BB%9D%E4%B8%8D%E5%86%B2%E7%AA%81%0A%0A%E6%90%9E%E9%92%B1%E5%88%A9%E5%99%A8%EF%BC%9Ahttps%3A//github.com/davidondrej/cloudroom)**
+
+---
+
+## 13. [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **2,435** (~2435 (7天内新建))
+- **官方介绍**: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop burning $500/month on OpenAI API bills.
+
+Most solo founders are quietly running their entire software factories on $0. The secret? They aren't paying OpenAI full price—they're chaining verified free-tier endpoints.
+
+Someone just built the ultimate cheat code:
+👉 RitOnchain/awesome-free-ai-apis
+
+What's inside this goldmine:
+• 89 verified AI API providers
+• 458 free LLM models available right now
+• 82 providers requiring ZERO credit card
+• Up to 200,000 free requests per month
+• Pre-configured setups for Claude Code & Cursor
+
+Before: You enter your credit card on day 1, get slapped with surprise rate-limit bills, and kill your side project's margin.
+
+After: You spin up 5+ models with fallbacks, test agentic loops all night, and ship production MVPs at pure $0 cost.
+
+Extreme leverage belongs to builders who know where the free compute lives.
+
+⭐ Star this immediately: https://github.com/RitOnchain/awesome-free-ai-apis
+
+#AI #BuildInPublic #OpenSource #IndieHacker #Solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20burning%20%24500/mo%20on%20OpenAI%20API%20bills%20%F0%9F%9A%A8%0A%0AThis%20repo%20curated%20EVERY%20verified%20free%20AI%20API%20on%20earth%3A%0A%0A%E2%80%A2%2089%20Providers%0A%E2%80%A2%20458%20Free%20Models%0A%E2%80%A2%2082%20Need%20NO%20Credit%20Card%0A%E2%80%A2%20Up%20to%20200k%20free%20reqs/mo%0A%0APure%20builder%20gold%3A%20https%3A//github.com/RitOnchain/awesome-free-ai-apis)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是真金白银。普通人做AI产品还在每月充几百刀API，顶级玩家早就0成本跑通商业闭环了！
+
+GitHub刚爆火的项目 RitOnchain/awesome-free-ai-apis，直接把全球所有的「免费AI底牌」全掀了：
+
+🔥 为什么它能在7天内被疯狂星标2400+：
+• 整理了89家经过实测验证的免费AI API供应商
+• 涵盖458个开源与商业大模型，随时无缝切换
+• 82家彻底不需要绑信用卡，注册就能拿Key
+• 每月累计最高可薅200,000次免费API请求！
+• 甚至自带Claude Code和自动化测试配置
+
+普通做法：刚写两行代码就绑卡，半夜调试跑个死循环被扣成百上千刀，心痛到想弃坑。
+高阶玩法：多节点轮询+免费算力兜底，一人公司从原型验证到MVP上线，总成本为0！
+
+别让高昂的API成本拖垮你的执行力。做独立开发、跑Agent工作流、搞副业赚钱，算力永远不该成为门槛。
+
+项目直达：https://github.com/RitOnchain/awesome-free-ai-apis
+
+#独立开发 #一人公司 #开源项目 #出海搞钱 #副业变现
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E7%BB%99OpenAI%E5%85%85%E9%92%B1%E4%BA%86%EF%BC%81%0A%0A%E5%85%A8%E7%BD%91%E6%9C%80%E7%8B%A0%E7%9A%84%E3%80%8C%E7%99%BD%E5%AB%96AI%E5%B7%A5%E5%8E%82%E3%80%8D%E5%BC%80%E6%BA%90%E4%BA%86%EF%BC%9A%0A%E2%9C%85%2089%E5%AE%B6%E9%AA%8C%E8%AF%81%E8%BF%87%E7%9A%84API%E6%9C%8D%E5%8A%A1%E5%95%86%0A%E2%9C%85%20458%E4%B8%AA%E5%85%8D%E8%B4%B9%E5%A4%A7%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%2082%E5%AE%B6%E6%97%A0%E9%9C%80%E7%BB%91%E5%AE%9A%E4%BF%A1%E7%94%A8%E5%8D%A1%0A%E2%9C%85%20%E6%AF%8F%E6%9C%88%E7%8B%82%E9%80%8120%E4%B8%87%E6%AC%A1%E8%B0%83%E7%94%A8%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E9%92%B1%E7%A5%9E%E5%99%A8%EF%BC%9Ahttps%3A//github.com/RitOnchain/awesome-free-ai-apis)**
+
+---
+
+## 14. [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Swift` | ⭐ **2,042** (~2042 (7天内新建))
+- **官方介绍**: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The "You need an expensive Mac to build or test for iOS" era is officially on life support.
+
+A crazy new project just went live: vphone-windows.
+
+It runs full iOS as a native, windowed app directly on x86-64 Windows. Not an API wrapper. Not a web viewer. Real virtualized iPhone OS rendered on your host GPU via Vulkan.
+
+Before:
+❌ Forced to buy Mac Studio/MacBook just for iOS dev
+❌ Cloud phone farms draining $100s/mo
+❌ Clunky black-box remote simulators
+
+Now:
+✅ Boot full iOS inside Windows QEMU
+✅ Host GPU acceleration via Vulkan
+✅ Extreme dev leverage for solo builders
+
+Over 2,000 stars in under 7 days. Proof of concept is real, and the implications for cross-platform automation and app development are wild.
+
+Check it out before Apple's lawyers wake up: https://github.com/atomsprout/vphone-windows
+
+#iOS #Windows #OpenSource #DevTools #TechNews
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20FULL%20iOS%20directly%20inside%20Windows%3F%21%20%F0%9F%A4%AF%0A%0Avphone-windows%20just%20dropped%3A%0A%E2%80%A2%20Full%20iOS%20on%20x86-64%20QEMU%0A%E2%80%A2%20GPU-rendered%20via%20Vulkan%0A%E2%80%A2%20Normal%20windowed%20app%20on%20desktop%0A%0ANo%20Mac%20required.%202%2C000%2B%20stars%20in%20days.%20Insane%20leverage.%0A%0A%F0%9F%94%97%20https%3A//github.com/atomsprout/vphone-windows)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+苹果最恐惧的事还是发生了：在 Windows 上直接跑完整的 iOS 系统！
+
+开源仅仅7天，狂砍 2000+ Stars。atomsprout 搞出来的 vphone-windows，彻底击碎了苹果的生态围墙。
+
+普通开发者的笨办法：
+为了做个 iOS 调试或挂机脚本，掏上万元买 Mac，或者每月几百刀租云手机服务，死死被平台卡脖子。
+
+顶级高手的十倍杠杆：
+直接在 x86-64 Windows 上通过 QEMU 模拟完整 iPhone，配合 Vulkan 榨干独立显卡性能，像打开记事本一样在 Windows 桌面窗口化运行 iOS！
+
+🔥 核心亮点：
+• 真正的全功能虚拟 iPhone，非残血 Web 壳
+• 宿主 GPU 硬件渲染，告别幻灯片掉帧
+• 自带环境安装器，个人开发者直接白嫖底层能力
+
+虽然目前还是早期可行性验证阶段（需自行准备系统镜像），但这绝对是打破苹果硬件绑架、搞跨端自动化和一人开发公司的超级破局点。
+
+赶紧 Star 防走丢：https://github.com/atomsprout/vphone-windows
+
+#独立开发 #开源项目 #出海搞钱 #程序员 #iOS开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=Windows%20%E4%B8%8A%E7%AB%9F%E7%84%B6%E8%83%BD%E7%9B%B4%E6%8E%A5%E8%B7%91%E5%AE%8C%E6%95%B4%20iOS%20%E5%8E%9F%E7%94%9F%E7%B3%BB%E7%BB%9F%E4%BA%86%EF%BC%9F%EF%BC%81%F0%9F%A4%AF%0A%0A%E5%88%9A%E5%BC%80%E6%BA%907%E5%A4%A9%E7%8B%82%E6%8F%BD2000%2B%E6%98%9F%EF%BC%9A%0A%E2%9C%85%20QEMU%E8%99%9A%E6%8B%9F%E5%8C%96%E5%AE%8C%E6%95%B4iPhone%0A%E2%9C%85%20Vulkan%E8%B0%83%E7%94%A8%E6%98%BE%E5%8D%A1%E7%A1%AC%E4%BB%B6%E5%8A%A0%E9%80%9F%0A%E2%9C%85%20%E7%AA%97%E5%8F%A3%E5%8C%96%E8%BF%90%E8%A1%8C%EF%BC%8C%E5%91%8A%E5%88%AB%E5%A4%A9%E4%BB%B7Mac%0A%0A%E6%B5%B7%E5%A4%96%E5%BC%80%E5%8F%91%E8%80%85%E7%9A%84%E5%8D%81%E5%80%8D%E6%9D%A0%E6%9D%86%E7%A5%9E%E5%99%A8%F0%9F%91%87%0A%F0%9F%94%97%20https%3A//github.com/atomsprout/vphone-windows)**
+
+---
+
+## 15. [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Rust` | ⭐ **2,032** (~2032 (7天内新建))
+- **官方介绍**: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop letting Windows throttle your AI coding agents.
+
+Every time Claude or Cline runs a bash tool on Windows, process creation + Defender scans burn 150ms+. Worse: open pipes trigger brutal 30-60s hangs. It destroys your flow.
+
+fastsh just solved this with pure engineering leverage in a single Rust .exe:
+
+• Zero-spawn persistent execution (no PowerShell overhead)
+• Kills 25-60s pipe-hang timeouts permanently
+• 59 built-in tools (rg, fd, jq, awk, sed) in 64MB RAM cache
+• Native MCP server out of the box
+
+Before: 2-minute sluggish prompt loops.
+After: Instant Linux-tier tool execution on Windows 10/11.
+
+Over 2k stars in under 7 days. Solopreneurs running local agent swarms: grab this immediately.
+
+🔗 https://github.com/QwinkleTee/fastsh
+
+#DevTools #BuildInPublic #AIAgents #RustLang
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20AI%20agents%20on%20Windows%20is%20painfully%20slow.%20%40QwinkleTee%20fixed%20it%20with%20fastsh%3A%20single%20Rust%20.exe%20gives%20Linux-level%20speed%20%E2%9A%A1%EF%B8%8F%0A%0A-%200ms%20startup%20delay%0A-%20No%2060s%20EOF%20hangs%0A-%2059%20built-in%20Unix%20tools%20%2B%20MCP%0A%0APure%20developer%20leverage%3A%20https%3A//github.com/QwinkleTee/fastsh)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多在 Windows 上跑 AI Agent 的人，还在忍受极其愚蠢的效率内耗。
+
+普通做法：Cline 或 Cursor 每执行一条命令，就重新启动一次 PowerShell。Windows Defender 狂扫、进程疯狂建，动不动触发 30-60 秒无响应假死。你以为是模型卡了，其实是系统底层在拖你后腿。
+
+高手打法：用一个仅几兆的独立 Rust .exe，直接击穿性能壁垒——fastsh。
+
+它做了三件极其粗暴的事情：
+1. 常驻运行引擎：彻底消灭每步 150ms 启动耗时和恶心的 EOF 挂起
+2. 内存集成了 rg、fd、jq、awk 等 59 个高频命令，自带 64MB 高速缓存
+3. 开箱即用 MCP Server，一键接入现有 AI 编程框架
+
+门槛低到极致：不需要装臃肿环境，双击单个 .exe 就能用。AI 一人公司的核心就是消灭执行延迟。不到 7 天狂揽 2000 星，聪明人都在换装。
+
+传送门：https://github.com/QwinkleTee/fastsh
+
+#独立开发 #AI编程 #效率工具 #程序员
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BE%88%E5%A4%9A%E5%9C%A8%20Windows%20%E4%B8%8A%E8%B7%91%20AI%20Agent%20%E7%9A%84%E4%BA%BA%E6%A0%B9%E6%9C%AC%E4%B8%8D%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E8%A2%AB%E5%9D%91%E6%83%A8%E4%BA%86%EF%BC%81%E5%90%AF%E5%8A%A8%E5%8D%A1%E6%AD%BB%E3%80%81%E9%A2%91%E7%B9%81%E5%81%87%E6%AD%BB%EF%BC%8C%E6%8D%A2%E4%B8%8A%E5%8D%95%E4%B8%AA%20Rust%20.exe%20%E7%9B%B4%E6%8E%A5%E8%B5%B7%E9%A3%9E%20%F0%9F%9A%80%0A%0A%E2%9C%85%20%E6%B6%88%E9%99%A4%2060%20%E7%A7%92%E7%AE%A1%E9%81%93%E5%8D%A1%E6%AD%BB%0A%E2%9C%85%20%E5%86%85%E7%BD%AE%2059%20%E4%B8%AA%E5%8E%9F%E7%94%9F%20Linux%20%E5%B7%A5%E5%85%B7%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%20MCP%20%E5%8D%8F%E8%AE%AE%0A%0A%E5%8D%81%E5%80%8D%E5%BC%80%E5%8F%91%E6%9D%A0%E6%9D%86%EF%BC%9Ahttps%3A//github.com/QwinkleTee/fastsh)**
+
+---
+
+
+---
+
+---
+
 ## 1. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **209,055** (645 stars today)
 - **官方介绍**: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.

@@ -1688,10 +1688,15 @@
         "heat_score": 163809360,
         "scheduled_time": "2026-12-12 09:00:00 PST",
         "iso_time": "2026-12-12T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Proof that solving raw, unaddressed human demand is the ultimate distribution cheat code.\n\nWhile Silicon Valley pours billions into wrapper apps, this repo quietly exploded to 9.3k stars (+1.6k today).\n\nWhy? It solves a massive multi-media UX nightmare:\n\nBEFORE:\n- 10+ sketchy tabs open with zero privacy\n- Broken links, fragmented catalogs across formats\n- Zero offline caching or cross-device syncing\n\nAFTER:\n- Unified cross-platform engine with native search\n- Local-first privacy safeguards & offline pipeline\n- Integrated reader, player, and subscription feeds\n\nPure product leverage built for an underserved market. Study this architecture.\n\nRepo: https://github.com/twobirdsfly/Hentai-Park\n\n#OpenSource #SoftwareArchitecture #ProductStrategy #DevTools"
+        "content": "Proof that solving raw, unaddressed human demand is the ultimate distribution cheat code.\n\nWhile Silicon Valley pours billions into wrapper apps, this repo quietly exploded to 9.3k stars (+1.6k today).\n\nWhy? It solves a massive multi-media UX nightmare:\n\nBEFORE:\n- 10+ sketchy tabs open with zero privacy\n- Broken links, fragmented catalogs across formats\n- Zero offline caching or cross-device syncing\n\nAFTER:\n- Unified cross-platform engine with native search\n- Local-first privacy safeguards & offline pipeline\n- Integrated reader, player, and subscription feeds\n\nPure product leverage built for an underserved market. Study this architecture.\n\nRepo: https://github.com/twobirdsfly/Hentai-Park\n\n#OpenSource #SoftwareArchitecture #ProductStrategy #DevTools",
+        "thread_ids": [
+          "2131796315822760160"
+        ],
+        "tweet_url": "https://x.com/i/status/2131796315822760160",
+        "posted_at": "2026-12-12T17:00:24.738327+00:00"
       },
       {
         "repo": "BaaRai/ARTEX",

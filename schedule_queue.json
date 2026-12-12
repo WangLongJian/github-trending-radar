@@ -1652,10 +1652,15 @@
         "heat_score": 51604443,
         "scheduled_time": "2026-12-11 17:00:00 PST",
         "iso_time": "2026-12-11T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop duct-taping vector DBs to slow inference APIs and wondering why your voice agents feel like dial-up.\n\nEvery builder hit the same wall: real-time voice and long-running autonomous agents need sub-second thinking, not bloated multi-step latency.\n\nMoss just solved this at the infra layer:\n\n⚡ Ultra-low latency LLM inference\n🧠 Native built-in retrieval (goodbye messy RAG spaghetti)\n🔌 Pure 1-line OpenAI-compatible drop-in\n🛠️ First-class Python & TypeScript SDKs\n\nBefore: 3 different services, 1200ms roundtrips, broken voice calls.\nNow: One unified infra layer built for speed.\n\nThis is how solo founders ship production-grade agents in an afternoon.\n\n⭐ 4.4k stars and flying today.\n\nCheck the repo: https://github.com/usemoss/moss\n\n#AI #BuildInPublic #SoftwareEngineering #OpenSource #DevTools"
+        "content": "Stop duct-taping vector DBs to slow inference APIs and wondering why your voice agents feel like dial-up.\n\nEvery builder hit the same wall: real-time voice and long-running autonomous agents need sub-second thinking, not bloated multi-step latency.\n\nMoss just solved this at the infra layer:\n\n⚡ Ultra-low latency LLM inference\n🧠 Native built-in retrieval (goodbye messy RAG spaghetti)\n🔌 Pure 1-line OpenAI-compatible drop-in\n🛠️ First-class Python & TypeScript SDKs\n\nBefore: 3 different services, 1200ms roundtrips, broken voice calls.\nNow: One unified infra layer built for speed.\n\nThis is how solo founders ship production-grade agents in an afternoon.\n\n⭐ 4.4k stars and flying today.\n\nCheck the repo: https://github.com/usemoss/moss\n\n#AI #BuildInPublic #SoftwareEngineering #OpenSource #DevTools",
+        "thread_ids": [
+          "2131554681566683243"
+        ],
+        "tweet_url": "https://x.com/i/status/2131554681566683243",
+        "posted_at": "2026-12-12T01:00:14.947692+00:00"
       },
       {
         "repo": "garrytan/gstack",
@@ -3123,7 +3128,7 @@
         "heat_score": 91804197,
         "scheduled_time": "2026-12-12 09:00:00 CST",
         "iso_time": "2026-12-12T09:00:00+08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -3133,7 +3138,16 @@
           "支持 macOS、Windows、Linux，甚至能通过 WebAssembly 跑在浏览器里。一个人、一套代码，做全平台桌面端软件的门槛被彻底打碎。",
           "一人公司要赚到认知差的钱，靠的就是顶级工具带来的十倍杠杆。放弃臃肿套壳，用极致性能碾压竞品！\n\n#独立开发 #Rust语言 #开源项目 #出海赚钱"
         ],
-        "content": "你的桌面客户端还在开机吃2G内存、滑动疯狂掉帧吗？时代彻底变了。\n\n全网爆火的极速编辑器Zed，正式将其核心渲染框架 GPUI 独立开源。这是顶尖黑客给独立开发者递上的一把“性能核武器”！\n\n普通人的做法：用 Electron 塞整个 Chromium，写一堆臃肿的前端代码，用户开三个窗口电脑风扇就起飞。\n顶级极客的打法：用 GPUI 直接调 Metal/DirectX 跑 GPU 渲染，120帧丝滑流畅，内存占用压缩到极限，兼顾 React 式声明式开发与 Tailwind 般的丝滑排版。\n\n为什么一人公司必须关注它？\n• 极速原生：告别 Webview 枷锁，底层直连平台图形 API\n• 认知降维：用写前端的 Flexbox 直觉写 Rust 桌面端\n• 多端通吃：macOS、Windows、Linux、Wasm 一网打尽\n\n别在低效的技术栈里内耗了，用十倍性能差碾压对手。立刻体验：\nhttps://github.com/zed-industries/gpui\n\n#独立开发 #Rust语言 #一人公司 #开源项目 #开发者工具"
+        "content": "你的桌面客户端还在开机吃2G内存、滑动疯狂掉帧吗？时代彻底变了。\n\n全网爆火的极速编辑器Zed，正式将其核心渲染框架 GPUI 独立开源。这是顶尖黑客给独立开发者递上的一把“性能核武器”！\n\n普通人的做法：用 Electron 塞整个 Chromium，写一堆臃肿的前端代码，用户开三个窗口电脑风扇就起飞。\n顶级极客的打法：用 GPUI 直接调 Metal/DirectX 跑 GPU 渲染，120帧丝滑流畅，内存占用压缩到极限，兼顾 React 式声明式开发与 Tailwind 般的丝滑排版。\n\n为什么一人公司必须关注它？\n• 极速原生：告别 Webview 枷锁，底层直连平台图形 API\n• 认知降维：用写前端的 Flexbox 直觉写 Rust 桌面端\n• 多端通吃：macOS、Windows、Linux、Wasm 一网打尽\n\n别在低效的技术栈里内耗了，用十倍性能差碾压对手。立刻体验：\nhttps://github.com/zed-industries/gpui\n\n#独立开发 #Rust语言 #一人公司 #开源项目 #开发者工具",
+        "thread_ids": [
+          "2131554731399196738",
+          "2131554786520760322",
+          "2131554836009418757",
+          "2131554885741244423",
+          "2131554936462995806"
+        ],
+        "tweet_url": "https://x.com/i/status/2131554731399196738",
+        "posted_at": "2026-12-12T01:01:15.561497+00:00"
       },
       {
         "repo": "Panniantong/Agent-Reach",

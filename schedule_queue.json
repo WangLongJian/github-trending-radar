@@ -1706,10 +1706,15 @@
         "heat_score": 150138730,
         "scheduled_time": "2026-12-12 13:00:00 PST",
         "iso_time": "2026-12-12T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Security testing just had its ChatGPT moment.\n\nTraditional pentesting is broken:\n❌ Pay security firms $25,000+ for a PDF\n❌ Wait 4 weeks for outdated surface scans\n❌ Zero continuous coverage when shipping daily\n\nEnter ARTEX. A completely autonomous, self-hosted AI penetration testing system that just crossed 38k stars.\n\nHere is how the architecture gives solo founders an enterprise red team:\n\n• Multi-Agent Engine: Planner maps attack surfaces while worker agents run real offensive tools\n• Receipts Included: Every single finding is linked to real asset responses & HTTP traffic evidence\n• Model-Agnostic: Plug in Claude 3.5 Sonnet, GPT-4o, or local Ollama\n• 100% Self-Hosted: Your vulnerability data never leaves your infrastructure\n\nExtreme leverage for builders shipping in public.\n\n🔗 https://github.com/BaaRai/ARTEX\n\n#DevSecOps #OpenSource #AI #CyberSecurity #BuildInPublic"
+        "content": "Security testing just had its ChatGPT moment.\n\nTraditional pentesting is broken:\n❌ Pay security firms $25,000+ for a PDF\n❌ Wait 4 weeks for outdated surface scans\n❌ Zero continuous coverage when shipping daily\n\nEnter ARTEX. A completely autonomous, self-hosted AI penetration testing system that just crossed 38k stars.\n\nHere is how the architecture gives solo founders an enterprise red team:\n\n• Multi-Agent Engine: Planner maps attack surfaces while worker agents run real offensive tools\n• Receipts Included: Every single finding is linked to real asset responses & HTTP traffic evidence\n• Model-Agnostic: Plug in Claude 3.5 Sonnet, GPT-4o, or local Ollama\n• 100% Self-Hosted: Your vulnerability data never leaves your infrastructure\n\nExtreme leverage for builders shipping in public.\n\n🔗 https://github.com/BaaRai/ARTEX\n\n#DevSecOps #OpenSource #AI #CyberSecurity #BuildInPublic",
+        "thread_ids": [
+          "2131856703318831388"
+        ],
+        "tweet_url": "https://x.com/i/status/2131856703318831388",
+        "posted_at": "2026-12-12T21:00:22.589724+00:00"
       },
       {
         "repo": "ethanplusai/sellbird",

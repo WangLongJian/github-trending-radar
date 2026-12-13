@@ -84,6 +84,7 @@ def draft_for_tweets(tweets: list, prefs: dict) -> list:
 - action："reply"（直接回复）、"grok"（回复里 @grok 追问真伪或背景，适合突发、有争议、数据可疑的事）、"quote"（引用转发并加观点，适合我们有完整观点想对自己粉丝说的）、"skip"
 - why：一句话，为什么值得参与 / 为什么跳过
 - options：action 不是 skip 时给 3 个不同角度的版本（例如：反直觉判断 / 补充信息 / 抛出争议问题）。grok 类型每条都要以 @grok 开头
+- urgency："high"（突发、正在快速发酵，晚发 1 小时价值明显下降）或 "normal"（晚几个小时也不影响）
 
 只输出 JSON 数组，不要别的文字。"""
     res = _call(prompt)
@@ -118,6 +119,7 @@ X 美国区热门话题：
     "quote"：引用上面列表里的某条大号帖子并加观点（必须给 quote_url，从列表里选）
 - quote_url：action=quote 时填
 - options：3 个不同角度的版本。grok 版本以 @grok 开头；每条不超过 {prefs.get('reply_max_chinese_chars', 120)} 个汉字；commentary 如果确实需要展开，可以写成 2-4 条的串推，用 "\\n---\\n" 分隔每条
+- urgency："high"（突发、正在快速发酵，晚发 1 小时价值明显下降）或 "normal"（晚几个小时也不影响）
 - image_query：用来在 X 上搜这件事现场图 / 截图的关键词（2-4 个词，用事件最常见的叫法，英文事件给英文词），我们会搬热门原帖里的图来配
 
 输出 ```json 包裹的 JSON 数组。"""

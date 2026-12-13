@@ -199,8 +199,10 @@ def run_poll(st, prefs):
         if not d.get("options") or not cap_ok(st, prefs, kind):
             continue
         new_card(st, prefs, kind=kind, score=d.get("score"), why=d.get("why", ""), options=d["options"][:3],
+                 urgency=d.get("urgency", "high"),
                  source={k: t[k] for k in ("id", "author", "followers", "age_min", "views",
-                                                                "likes", "replies", "text", "url")},
+                                                                "likes", "replies", "text", "url")}
+                 | {"created_at_ts": datetime.fromisoformat(t["created_at"]).timestamp()},
                  context=f"@{t['author']}：{t['text'][:600]}")
         sent += 1
     log(f"轮询：Gemini 评估 {len(drafts)} 条，发出卡片 {sent} 张")
@@ -260,7 +262,7 @@ def run_sweep(st, prefs):
         new_card(st, prefs, kind=kind, score="热点", event=it.get("event", ""), why=it.get("why_hot", ""),
                  facts=it.get("facts", []), options=it["options"][:3],
                  image_path=(it.get("_img") or (None, None))[0], image_from=(it.get("_img") or (None, None))[1],
-                 quote_url=it.get("quote_url"), context=it.get("event", ""))
+                 quote_url=it.get("quote_url"), context=it.get("event", ""), urgency=it.get("urgency", "normal"))
         sent += 1
     log(f"热点扫描：趋势 {len(trends)} 个，Gemini 给出 {len(items)} 个事件，发出卡片 {sent} 张")
 
@@ -307,7 +309,8 @@ def handle_message(st, prefs, msg: dict):
     if low in ("状态", "status", "/status"):
         c = counters(st)
         tg.send(f"今天：卡片 {c['cards']} 张，已发 {c['total']} 条（回复 {c['reply']} / @grok {c['grok']} / "
-                f"评论 {c['commentary']} / 引用 {c['quote']}）。{'⏸ 已暂停' if st['paused'] else '▶ 运行中'}")
+                f"评论 {c['commentary']} / 引用 {c['quote']}）。{'⏸ 已暂停' if st['paused'] else '▶ 运行中'}"
+                + "".join(f"\n🕒 #{i['card']} {hhmm(i['due'])}" for i in st.get("outbox", [])))
         return
     if low in ("暂停", "/pause"):
         st["paused"] = True
@@ -344,6 +347,7 @@ def handle_message(st, prefs, msg: dict):
             text = text.replace(flag, "").strip()
 
     if text in ("跳过", "不发", "skip", "x", "X"):
+        st["outbox"] = [i for i in st.get("outbox", []) if i["card"] != card["id"]]
         card["status"] = "skipped"
         tg.send(f"#{card['id']} 已跳过。", reply_to=msg["message_id"])
         record(f"- #{card['id']} 你的决定：跳过")
@@ -373,26 +377,120 @@ def handle_message(st, prefs, msg: dict):
 
     if card["kind"] == "grok" and "@grok" not in final.lower():
         final = "@grok " + final
-    if weighted_len(final) > 280:
-        tg.send(f"#{card['id']} 超过 280 字符，会自动拆成串推发出。", reply_to=msg["message_id"])
-    tg.send(f"#{card['id']} 发布中…", reply_to=msg["message_id"])
-    try:
-        urls = publish(card, final, use_image and bool(card.get("image_path")))
-    except Exception as e:  # noqa: BLE001
-        card["status"] = "failed"
-        card["error"] = str(e)[:300]
-        log(f"发布失败 #{card['id']}: {e}")
-        tg.send(f"❌ #{card['id']} 发布失败：{str(e)[:300]}\n可以再回复一次重试。", reply_to=msg["message_id"])
-        card["status"] = "pending"
+    item = {"card": card["id"], "text": final, "use_image": use_image and bool(card.get("image_path")),
+            "reply_msg": msg["message_id"], "how": how, "high": is_urgent(card, prefs),
+            "approved": time.time(), "fails": 0}
+    st["outbox"] = [i for i in st.get("outbox", []) if i["card"] != card["id"]]  # 重复回复 = 用新版本替换
+    st["outbox"].append(item)
+    card["status"] = "queued"
+    record(f"- #{card['id']} 你的决定：{how}{'（不要图）' if not use_image else ''}，"
+           f"{'时效高' if item['high'] else '时效普通'}")
+    changed = reschedule(st, prefs)
+    if item["due"] <= time.time() + 30:
+        process_outbox(st, prefs)  # 可以立刻发：发完直接回「已发」
+    else:
+        tg.send(f"🕒 #{card['id']} 定在 {hhmm(item['due'])} 发（{why_later(st, prefs, item)}）", reply_to=msg["message_id"])
+    notify_shifts(st, changed, exclude=card["id"])
+
+
+# ---------------- 发布队列 ----------------
+
+def is_urgent(card, prefs) -> bool:
+    """回复 / 引用大号新帖默认时效高（帖子过了热度窗口回复就没人看）；热点扫描的按 Gemini 判断。"""
+    return card.get("urgency", "high" if card.get("source") else "normal") == "high"
+
+
+def hhmm(ts: float) -> str:
+    d = datetime.fromtimestamp(ts, PT)
+    day = "" if d.date() == datetime.now(PT).date() else ("明天 " if (d.date() - datetime.now(PT).date()).days == 1 else d.strftime("%m-%d "))
+    return f"{day}{d.strftime('%H:%M')} PT"
+
+
+def into_window(ts: float, prefs) -> float:
+    h0, h1 = prefs["active_hours_pt"]
+    d = datetime.fromtimestamp(ts, PT)
+    if d.hour < h0:
+        d = d.replace(hour=h0, minute=0, second=0)
+    elif h1 < 24 and d.hour >= h1:
+        d = (d + timedelta(days=1)).replace(hour=h0, minute=0, second=0)
+    return d.timestamp()
+
+
+def reschedule(st, prefs) -> dict:
+    """时效高的排前面，其余按批准先后；相邻两条至少间隔 min_gap_minutes。返回 {卡片号: 旧时间} 中被顺延的。"""
+    gap = prefs.get("min_gap_minutes", 30) * 60
+    box = st.setdefault("outbox", [])
+    box.sort(key=lambda i: (not i["high"], i["approved"]))
+    t = max(time.time(), st.get("last_post_ts", 0) + gap)
+    changed = {}
+    for i in box:
+        due = into_window(max(t, i.get("retry_at", 0)), prefs)
+        if i.get("notified") and i.get("due"):
+            due = max(due, i["due"])  # 已经告诉过你的时间只会顺延，不会提前
+        if i.get("due") and i.get("notified") and due - i["due"] > 300:
+            changed[i["card"]] = i["due"]
+        i["due"] = due
+        t = due + gap
+    return changed
+
+
+def why_later(st, prefs, item) -> str:
+    gap = prefs.get("min_gap_minutes", 30)
+    ahead = [i for i in st["outbox"] if i["due"] < item["due"]]
+    item["notified"] = True
+    if ahead:
+        return f"前面还有 {len(ahead)} 条排队，每条间隔 {gap} 分钟" + ("；时效高，已插到队首" if item["high"] and not any(
+            not i["high"] for i in ahead) else "")
+    if not active_now(prefs):
+        return "现在不在活跃时段"
+    return f"距上一条不足 {gap} 分钟"
+
+
+def notify_shifts(st, changed: dict, exclude=None):
+    for i in st.get("outbox", []):
+        if i["card"] in changed and i["card"] != exclude:
+            tg.send(f"🕒 #{i['card']} 顺延到 {hhmm(i['due'])}（有时效更高的插队）", reply_to=i["reply_msg"])
+
+
+def process_outbox(st, prefs):
+    """到点的发一条（一次只发一条，保证间隔）。"""
+    box = st.get("outbox", [])
+    if not box or box[0]["due"] > time.time() + 1:
         return
-    card.update(status="posted", posted=urls, final_text=final,
+    item = box[0]
+    card = st["cards"][str(item["card"])]
+    src = card.get("source") or {}
+    if src.get("created_at_ts") and time.time() - src["created_at_ts"] > prefs.get("reply_expire_hours", 6) * 3600:
+        box.pop(0)
+        card["status"] = "pending"
+        tg.send(f"⌛ #{card['id']} 原帖已超过 {prefs.get('reply_expire_hours', 6)} 小时，回复意义不大，没有发。"
+                f"仍想发就再回复一次。", reply_to=item["reply_msg"])
+        reschedule(st, prefs)
+        return
+    try:
+        urls = publish(card, item["text"], item["use_image"])
+    except Exception as e:  # noqa: BLE001
+        item["fails"] += 1
+        log(f"发布失败 #{card['id']}（第 {item['fails']} 次）: {e}")
+        if item["fails"] >= 3:
+            box.pop(0)
+            card["status"] = "pending"
+            tg.send(f"❌ #{card['id']} 连续 3 次发布失败：{str(e)[:300]}\n可以再回复一次重试。", reply_to=item["reply_msg"])
+        else:
+            item["retry_at"] = time.time() + 600
+        reschedule(st, prefs)
+        return
+    box.pop(0)
+    st["last_post_ts"] = time.time()
+    card.update(status="posted", posted=urls, final_text=item["text"],
                 posted_at=datetime.now(timezone.utc).isoformat())
     c = counters(st)
     c[card["kind"]] = c.get(card["kind"], 0) + 1
     c["total"] += 1
-    tg.send(f"✅ #{card['id']} 已发：\n" + "\n".join(urls), reply_to=msg["message_id"])
-    record(f"- #{card['id']} 你的决定：{how}{'（不要图）' if not use_image else ''}\n- 发出：{' '.join(urls)}\n- 正文：{final}")
+    tg.send(f"✅ 已发" + ("（拆成串推）" if len(urls) > 1 else "") + "\n" + "\n".join(urls), reply_to=item["reply_msg"])
+    record(f"- #{card['id']} 发出：{' '.join(urls)}\n- 正文：{item['text']}")
     log(f"已发 #{card['id']} {urls[0]}")
+    notify_shifts(st, reschedule(st, prefs))
 
 
 # ---------------- 周报 ----------------
@@ -437,6 +535,9 @@ def main():
         return
     log("========== 热点系统启动 ==========")
     st = load_state()
+    if "last_post_ts" not in st:  # 用已发卡片里最新的时间初始化
+        ts = [datetime.fromisoformat(c["posted_at"]).timestamp() for c in st["cards"].values() if c.get("posted_at")]
+        st["last_post_ts"] = max(ts, default=0)
     last_alert = 0
     while True:
         prefs = load_prefs()
@@ -457,6 +558,11 @@ def main():
         if not tg.chat_id():
             continue  # 还没绑定私聊，先不推卡片
         now = time.time()
+        try:
+            process_outbox(st, prefs)
+            save_state(st)
+        except Exception:  # noqa: BLE001
+            log("发布队列出错:\n" + traceback.format_exc())
         try:
             if active_now(prefs) and not st["paused"]:
                 if now - st.get("last_poll", 0) >= prefs["poll_minutes"] * 60:

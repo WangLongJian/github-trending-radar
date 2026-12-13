@@ -29,5 +29,7 @@
   "突发事件真假难辨时，@grok 追问求证",
   "给出反直觉、有信息增量的判断"
  ],
- "reply_max_chinese_chars": 120
+ "reply_max_chinese_chars": 120,
+ "min_gap_minutes": 30,
+ "reply_expire_hours": 6
 }

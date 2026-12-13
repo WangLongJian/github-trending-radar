@@ -37,6 +37,8 @@ def run(cmd, timeout=600):
     env = dict(os.environ, PYTHONIOENCODING="utf-8", X_COOKIES_DIR=str(COOKIES_DIR))
     # 用系统自带的 Edge，不依赖 Playwright 另外下载的浏览器
     env.setdefault("X_BROWSER_CHANNEL", "msedge")
+    # 王坤PAS 从 2026-12-13 起改发热点内容（hotspot/daemon.py），不再发 GitHub 分享
+    env.setdefault("X_ACCOUNTS", "alpha")
     r = subprocess.run(cmd, cwd=DIR, capture_output=True, text=True, encoding="utf-8",
                        errors="replace", timeout=timeout, env=env, creationflags=NO_WINDOW)
     out = (r.stdout or "") + (r.stderr or "")

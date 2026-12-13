@@ -302,7 +302,9 @@ def run_scheduled_job(force_account: str = None):
     with open(QUEUE_FILE, "r", encoding="utf-8") as f:
         queue_data = json.load(f)
 
-    accounts = ["alpha", "wangkun"] if not force_account else [force_account]
+    # X_ACCOUNTS 控制哪些号发 GitHub 分享；王坤PAS 已改为热点系统（hotspot/），本机任务只给 alpha
+    default_accounts = [a for a in os.getenv("X_ACCOUNTS", "alpha,wangkun").split(",") if a]
+    accounts = default_accounts if not force_account else [force_account]
     failures = []
 
     for acc in accounts:

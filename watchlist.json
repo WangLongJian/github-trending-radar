@@ -1,0 +1,181 @@
+{
+ "_note": "王坤PAS 监控的大号。group 用于以后按话题筛选；新增账号直接加一行。",
+ "accounts": [
+  {
+   "handle": "dotey",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "op7418",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "oran_ge",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "Svwang1",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "tinyfool",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "ruanyf",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "vista8",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "lxfater",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "AlchainHust",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "Gorden_Sun",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "Livid",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "berryxia",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "shao__meng",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "9hills",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "wshuyi",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "WaytoAGI",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "hylarucoder",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "nash_su",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "CoderJeffLee",
+   "group": "ai_tech"
+  },
+  {
+   "handle": "cz_binance",
+   "group": "crypto_finance"
+  },
+  {
+   "handle": "justinsuntron",
+   "group": "crypto_finance"
+  },
+  {
+   "handle": "heyibinance",
+   "group": "crypto_finance"
+  },
+  {
+   "handle": "WuBlockchain",
+   "group": "crypto_finance"
+  },
+  {
+   "handle": "whyyoutouzhele",
+   "group": "news_politics"
+  },
+  {
+   "handle": "wangzhian8848",
+   "group": "news_politics"
+  },
+  {
+   "handle": "fangshimin",
+   "group": "news_politics"
+  },
+  {
+   "handle": "HuXijin_GT",
+   "group": "news_politics"
+  },
+  {
+   "handle": "bbcchinese",
+   "group": "news_politics"
+  },
+  {
+   "handle": "nytchinese",
+   "group": "news_politics"
+  },
+  {
+   "handle": "VOAChinese",
+   "group": "news_politics"
+  },
+  {
+   "handle": "RFA_Chinese",
+   "group": "news_politics"
+  },
+  {
+   "handle": "dw_chinese",
+   "group": "news_politics"
+  },
+  {
+   "handle": "sama",
+   "group": "en_popular"
+  },
+  {
+   "handle": "karpathy",
+   "group": "en_popular"
+  },
+  {
+   "handle": "OpenAI",
+   "group": "en_popular"
+  },
+  {
+   "handle": "AnthropicAI",
+   "group": "en_popular"
+  },
+  {
+   "handle": "SpaceXSI",
+   "group": "en_popular"
+  },
+  {
+   "handle": "VitalikButerin",
+   "group": "en_popular"
+  },
+  {
+   "handle": "naval",
+   "group": "en_popular"
+  },
+  {
+   "handle": "lexfridman",
+   "group": "en_popular"
+  },
+  {
+   "handle": "GoogleDeepMind",
+   "group": "en_popular"
+  },
+  {
+   "handle": "demishassabis",
+   "group": "en_popular"
+  },
+  {
+   "handle": "ylecun",
+   "group": "en_popular"
+  },
+  {
+   "handle": "elonmusk",
+   "group": "en_popular"
+  }
+ ]
+}

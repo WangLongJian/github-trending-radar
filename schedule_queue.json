@@ -1724,10 +1724,15 @@
         "heat_score": 29108403,
         "scheduled_time": "2026-12-12 17:00:00 PST",
         "iso_time": "2026-12-12T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Solo founders are quietly replacing $50,000/year SDR teams with open-source local agents.\n\nMeet Sellbird (formerly Harvey).\n\nInstead of paying insane SaaS subscriptions for Apollo + Lemlist + Hunter, this runs directly on your existing ChatGPT or Claude plan on your local machine.\n\nWhat it handles end-to-end:\n• Scrapes ICP companies & decision makers\n• Verifies live business emails\n• Crafts hyper-personalized cold emails (zero AI slop)\n• Sends & monitors replies with human-in-the-loop approval\n\nNo API credit gouging. Full privacy. You approve every email before it fires.\n\nThe 1-person software factory is finally here.\n\nCheck it out: https://github.com/ethanplusai/sellbird\n\n#buildinpublic #solopreneur #opensource #SDR #AItools"
+        "content": "Solo founders are quietly replacing $50,000/year SDR teams with open-source local agents.\n\nMeet Sellbird (formerly Harvey).\n\nInstead of paying insane SaaS subscriptions for Apollo + Lemlist + Hunter, this runs directly on your existing ChatGPT or Claude plan on your local machine.\n\nWhat it handles end-to-end:\n• Scrapes ICP companies & decision makers\n• Verifies live business emails\n• Crafts hyper-personalized cold emails (zero AI slop)\n• Sends & monitors replies with human-in-the-loop approval\n\nNo API credit gouging. Full privacy. You approve every email before it fires.\n\nThe 1-person software factory is finally here.\n\nCheck it out: https://github.com/ethanplusai/sellbird\n\n#buildinpublic #solopreneur #opensource #SDR #AItools",
+        "thread_ids": [
+          "2131917072024412437"
+        ],
+        "tweet_url": "https://x.com/i/status/2131917072024412437",
+        "posted_at": "2026-12-13T01:00:15.484093+00:00"
       },
       {
         "repo": "DeanChensj/jiangshan-map",
@@ -3311,7 +3316,7 @@
         "heat_score": 163809360,
         "scheduled_time": "2026-12-13 09:00:00 CST",
         "iso_time": "2026-12-13T09:00:00+08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -3321,7 +3326,16 @@
           "门槛低到极致。目前主推 Android 手机版，原生微调打磨，安装即可使用，完全不需要复杂的配置流程，直接解决设备碎片化痛点。",
           "直击刚需的产品永远有最大杠杆，做产品就该学习这种破局思路。快去 GitHub 收藏研究它的架构设计！\n\n#开源项目 #独立开发 #效率工具"
         ],
-        "content": "一天狂揽 1600+ Star！这才是击碎全网认知差的技术硬实力。\n\n普通人的傻做法：\n浏览器收藏夹塞满几十个容易失效的网址，看个内容在弹窗和钓鱼广告里疲于奔命，稍微换个设备就全部丢失。\n\n顶级的一人软件工厂打法：\n直接造一个本地跨平台超级客户端，跨站聚合检索、离线下载、阅读播放、订阅追更一气呵成，还把隐私完全锁在本地！\n\n它做对了什么：\n- 全聚合检索：把高度分散的长尾资源直接拉平成统一信息流\n- 离线无缝体验：自带播放与排版引擎，无广告纯净阅读\n- 零门槛开箱即用：Android 原生优化到位，免去折腾\n\n真正的搞钱与做产品思维，永远是直面人性最底层的强烈刚需，把体验做到极致。\n\n项目链接：https://github.com/twobirdsfly/Hentai-Park\n\n#独立开发 #开源项目 #开发杠杆 #效率工具"
+        "content": "一天狂揽 1600+ Star！这才是击碎全网认知差的技术硬实力。\n\n普通人的傻做法：\n浏览器收藏夹塞满几十个容易失效的网址，看个内容在弹窗和钓鱼广告里疲于奔命，稍微换个设备就全部丢失。\n\n顶级的一人软件工厂打法：\n直接造一个本地跨平台超级客户端，跨站聚合检索、离线下载、阅读播放、订阅追更一气呵成，还把隐私完全锁在本地！\n\n它做对了什么：\n- 全聚合检索：把高度分散的长尾资源直接拉平成统一信息流\n- 离线无缝体验：自带播放与排版引擎，无广告纯净阅读\n- 零门槛开箱即用：Android 原生优化到位，免去折腾\n\n真正的搞钱与做产品思维，永远是直面人性最底层的强烈刚需，把体验做到极致。\n\n项目链接：https://github.com/twobirdsfly/Hentai-Park\n\n#独立开发 #开源项目 #开发杠杆 #效率工具",
+        "thread_ids": [
+          "2131917120346968248",
+          "2131917176311591071",
+          "2131917225405947940",
+          "2131917274743546345",
+          "2131917325846937804"
+        ],
+        "tweet_url": "https://x.com/i/status/2131917120346968248",
+        "posted_at": "2026-12-13T01:01:15.709654+00:00"
       },
       {
         "repo": "BaaRai/ARTEX",

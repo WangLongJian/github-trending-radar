@@ -1742,10 +1742,15 @@
         "heat_score": 28807423,
         "scheduled_time": "2026-12-12 21:00:00 PST",
         "iso_time": "2026-12-12T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most devs spend 6 months shipping another GPT wrapper nobody asked for.\n\nThen a solo builder drops this masterpiece and breaks GitHub:\n\nJiangshan Map — an interactive, 60fps historical atlas scrubbable across 2,400+ years (403 BCE to present).\n\nBefore:\n❌ Static textbook maps\n❌ Zero context on historical city evolution\n❌ Clunky Wikipedia deep-dives\n\nNow:\n✅ Smooth dynastic timeline scrubbing across 18 dynasties\n✅ 198 high-precision territory snapshots\n✅ Ancient-to-modern place genealogy & poetry paths\n✅ Pure client-side performance, zero bloat\n\nThis is the antidote to AI slop: deep domain depth meets uncompromising frontend craft.\n\nCheck out the repo (7.4k+ stars, trending #1):\nhttps://github.com/DeanChensj/jiangshan-map\n\n#OpenSource #WebDev #BuildInPublic #DataViz"
+        "content": "Most devs spend 6 months shipping another GPT wrapper nobody asked for.\n\nThen a solo builder drops this masterpiece and breaks GitHub:\n\nJiangshan Map — an interactive, 60fps historical atlas scrubbable across 2,400+ years (403 BCE to present).\n\nBefore:\n❌ Static textbook maps\n❌ Zero context on historical city evolution\n❌ Clunky Wikipedia deep-dives\n\nNow:\n✅ Smooth dynastic timeline scrubbing across 18 dynasties\n✅ 198 high-precision territory snapshots\n✅ Ancient-to-modern place genealogy & poetry paths\n✅ Pure client-side performance, zero bloat\n\nThis is the antidote to AI slop: deep domain depth meets uncompromising frontend craft.\n\nCheck out the repo (7.4k+ stars, trending #1):\nhttps://github.com/DeanChensj/jiangshan-map\n\n#OpenSource #WebDev #BuildInPublic #DataViz",
+        "thread_ids": [
+          "2131977467791294626"
+        ],
+        "tweet_url": "https://x.com/i/status/2131977467791294626",
+        "posted_at": "2026-12-13T05:00:14.949103+00:00"
       },
       {
         "repo": "langbot-app/LangBot",
@@ -3345,7 +3350,7 @@
         "heat_score": 150138730,
         "scheduled_time": "2026-12-13 13:00:00 CST",
         "iso_time": "2026-12-13T13:00:00+08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
@@ -3355,7 +3360,16 @@
           "没有任何门槛限制。\n\n系统采用 Go 开发，支持 Docker 一键自托管，安全数据完全留存在自己手里。底座模型随心换，不管是 Claude、GPT-4o 还是本地跑的开源大模型，插上Key就能干活。",
           "用最极客的开源工具，把天价服务成本打到零，这就是技术带来的最大杠杆。\n\n赶紧 Star 收藏部署，别等系统被黑才后悔！\n\n#开源神器 #网络安全 #独立开发 #AI"
         ],
-        "content": "认知差瞬间被击碎！安全圈这次真被AI推平了。\n\n普通开发者的噩梦：\n应用上线战战兢兢，怕被薅接口、怕SQL注入、怕勒索病毒；想找专业渗透团队，报价随随便便好几万，还得等上一个月。\n\n顶级高手的降维打击：\n直接在服务器跑起开源的 ARTEX，相当于配了一个24小时不睡觉的AI顶级黑客军团！\n\n为什么它在 GitHub 爆火揽星 3.8 万？\n\n1️⃣ 真打实测：Planner自主规划攻击路径，Workers调度实战工具深入利用\n2️⃣ 拒绝AI幻觉：每个漏洞精准绑定HTTP流量抓包与现场证据，指哪打哪\n3️⃣ 绝对掌控：完全开源自托管（AGPL-3.0），敏感数据不漏给第三方\n4️⃣ 模型任意切：接入Claude、GPT或本地大模型，按需调遣\n\n用顶级的技术杠杆，解决原本最昂贵的问题。这就是属于一人公司的破局红利。\n\n开源地址：https://github.com/BaaRai/ARTEX\n\n#开源神器 #网络安全 #独立开发 #一人公司 #AI黑客"
+        "content": "认知差瞬间被击碎！安全圈这次真被AI推平了。\n\n普通开发者的噩梦：\n应用上线战战兢兢，怕被薅接口、怕SQL注入、怕勒索病毒；想找专业渗透团队，报价随随便便好几万，还得等上一个月。\n\n顶级高手的降维打击：\n直接在服务器跑起开源的 ARTEX，相当于配了一个24小时不睡觉的AI顶级黑客军团！\n\n为什么它在 GitHub 爆火揽星 3.8 万？\n\n1️⃣ 真打实测：Planner自主规划攻击路径，Workers调度实战工具深入利用\n2️⃣ 拒绝AI幻觉：每个漏洞精准绑定HTTP流量抓包与现场证据，指哪打哪\n3️⃣ 绝对掌控：完全开源自托管（AGPL-3.0），敏感数据不漏给第三方\n4️⃣ 模型任意切：接入Claude、GPT或本地大模型，按需调遣\n\n用顶级的技术杠杆，解决原本最昂贵的问题。这就是属于一人公司的破局红利。\n\n开源地址：https://github.com/BaaRai/ARTEX\n\n#开源神器 #网络安全 #独立开发 #一人公司 #AI黑客",
+        "thread_ids": [
+          "2131977517326344309",
+          "2131977572456292562",
+          "2131977622670430704",
+          "2131977675371901405",
+          "2131977728064881063"
+        ],
+        "tweet_url": "https://x.com/i/status/2131977517326344309",
+        "posted_at": "2026-12-13T05:01:16.850314+00:00"
       },
       {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",

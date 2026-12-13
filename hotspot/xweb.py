@@ -56,7 +56,7 @@ def parse_tweet(t: dict):
         if qp:
             quoted = {"author": qp["author"], "text": qp["text"][:500]}
     media = [m.get("media_url_https") for m in (lg.get("extended_entities") or lg.get("entities") or {}).get("media", [])
-             if m.get("media_url_https")]
+             if m.get("media_url_https") and m.get("type", "photo") == "photo"]
     views = (t.get("views") or {}).get("count")
     return {
         "id": t.get("rest_id") or lg.get("id_str"),
@@ -195,6 +195,20 @@ class XSession:
                     out.append(t)
         return out
 
+    def search(self, query: str) -> list:
+        """X 搜索「热门」结果。"""
+        from urllib.parse import quote as q
+        def act():
+            self._goto(f"https://x.com/search?q={q(query)}&src=typed_query")
+            self.page.mouse.wheel(0, 4000)
+            self.page.wait_for_timeout(2500)
+        payloads = self._capture({"SearchTimeline"}, act)
+        out = {}
+        for pl in payloads:
+            for t in tweets_from(pl):
+                out[t["id"]] = t
+        return list(out.values())
+
     def my_tweets(self, scrolls: int = 6) -> list:
         """自己的帖子和回复（周报用）。"""
         def act():
@@ -269,6 +283,16 @@ class XSession:
     def quote(self, text: str, tweet_url: str, image: str = None) -> str:
         """引用转发：正文末尾附上原帖链接，X 会把它渲染成引用卡片。"""
         return self.post(f"{text.rstrip()}\n{tweet_url}", image=image)
+
+
+def download_image(url: str, dest) -> str:
+    """下载推文里的原图（pbs.twimg.com 公开地址）。"""
+    import requests
+    r = requests.get(url + ("&" if "?" in url else "?") + "name=large", timeout=30)
+    r.raise_for_status()
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_bytes(r.content)
+    return str(dest)
 
 
 def now_utc():

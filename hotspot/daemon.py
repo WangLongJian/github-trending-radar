@@ -21,9 +21,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import cards, llm, tg
+from . import llm, tg
 from .config import ACCOUNT, DATA, HANDLE, LOGS, RECORDS, load_prefs, save_secret, secret
-from .xweb import XSession
+from .xweb import XSession, download_image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from tweet_text import split_to_fit, weighted_len  # noqa: E402
@@ -129,7 +129,10 @@ def send_card(st, card: dict):
     else:
         msg_ids.append(tg.send(text))
     if card.get("image_path"):
-        msg_ids.append(tg.send_photo(card["image_path"], caption=f"#{cid} 配图（回复「不要图」可去掉）",
+        f = card.get("image_from") or {}
+        msg_ids.append(tg.send_photo(card["image_path"],
+                                     caption=f"#{cid} 配图，取自 @{f.get('author')} 的帖子（{fmt_n(f.get('views', 0))}浏览）\n"
+                                             f"{f.get('url', '')}\n回复「不要图」可去掉",
                                      reply_to=msg_ids[0]))
     card["tg_msgs"] = msg_ids
     for m in msg_ids:
@@ -142,12 +145,6 @@ def new_card(st, prefs, **kw) -> dict:
     cid = st["next_card"]
     st["next_card"] += 1
     card = {"id": cid, "status": "pending", "created": datetime.now(timezone.utc).isoformat(), **kw}
-    img = card.get("image") or {}
-    if img.get("need") and img.get("title") and card["kind"] != "quote":
-        try:
-            card["image_path"] = cards.render(img, tag="热点速览")
-        except Exception as e:  # noqa: BLE001
-            log(f"配图生成失败: {e}")
     st["cards"][str(cid)] = card
     send_card(st, card)
     src = card.get("source") or {}
@@ -156,7 +153,7 @@ def new_card(st, prefs, **kw) -> dict:
            + (f"- 原帖：{src.get('url')}（@{src.get('author')}）\n" if src else "")
            + (f"- 事件：{card.get('event')}\n" if card.get("event") else "")
            + f"- 理由：{card.get('why', '')}\n- 草稿：\n{opts}"
-           + ("\n- 配图：" + card["image_path"] if card.get("image_path") else ""))
+           + ("\n- 配图：取自 " + card["image_from"]["url"] if card.get("image_from") else ""))
     return card
 
 
@@ -202,17 +199,53 @@ def run_poll(st, prefs):
         if not d.get("options") or not cap_ok(st, prefs, kind):
             continue
         new_card(st, prefs, kind=kind, score=d.get("score"), why=d.get("why", ""), options=d["options"][:3],
-                 image=d.get("image"), source={k: t[k] for k in ("id", "author", "followers", "age_min", "views",
+                 source={k: t[k] for k in ("id", "author", "followers", "age_min", "views",
                                                                 "likes", "replies", "text", "url")},
                  context=f"@{t['author']}：{t['text'][:600]}")
         sent += 1
     log(f"轮询：Gemini 评估 {len(drafts)} 条，发出卡片 {sent} 张")
 
 
+def find_image(x, query: str, event: str):
+    """在 X 上搜事件，取浏览最高的几条带照片的别人的帖子，让 Gemini 看图挑最贴合的一张；都不合适就不配图。"""
+    import requests
+    if not query:
+        return None, None
+    try:
+        res = [t for t in x.search(query) if t["media"] and t["author"].lower() != HANDLE.lower()]
+    except Exception as e:  # noqa: BLE001
+        log(f"搜图失败 {query}: {e}")
+        return None, None
+    cands = []
+    for t in sorted(res, key=lambda t: t["views"], reverse=True)[:6]:
+        try:
+            r = requests.get(t["media"][0] + "?name=small", timeout=20)
+            r.raise_for_status()
+            cands.append({**t, "image_bytes": r.content})
+        except Exception:  # noqa: BLE001
+            continue
+    if not cands:
+        return None, None
+    idx, why = llm.pick_image(event, cands)
+    log(f"挑图「{query}」：{len(cands)} 张候选，选 {idx}（{why}）")
+    if not 0 <= idx < len(cands):
+        return None, None
+    best = cands[idx]
+    try:
+        path = download_image(best["media"][0], DATA / "images" / f"img_{time.time_ns()}.jpg")
+    except Exception as e:  # noqa: BLE001
+        log(f"下载图片失败: {e}")
+        return None, None
+    return path, {k: best[k] for k in ("author", "url", "views")}
+
+
 def run_sweep(st, prefs):
     with XSession() as x:
         trends = x.trends()
-    items = llm.sweep_hotspots(trends, st.get("recent_hot", []), prefs, st["events_done"])
+        items = llm.sweep_hotspots(trends, st.get("recent_hot", []), prefs, st["events_done"])
+        for it in items:  # 引用转发自带原帖的图，原创帖才需要搬图
+            if it.get("action") in ("grok", "commentary"):
+                it["_img"] = find_image(x, it.get("image_query", ""), it.get("event", ""))
     sent = 0
     for it in items:
         kind = it.get("action")
@@ -225,7 +258,8 @@ def run_sweep(st, prefs):
         st["events_done"].append(it.get("event", "")[:40])
         st["events_done"] = st["events_done"][-60:]
         new_card(st, prefs, kind=kind, score="热点", event=it.get("event", ""), why=it.get("why_hot", ""),
-                 facts=it.get("facts", []), options=it["options"][:3], image=it.get("image"),
+                 facts=it.get("facts", []), options=it["options"][:3],
+                 image_path=(it.get("_img") or (None, None))[0], image_from=(it.get("_img") or (None, None))[1],
                  quote_url=it.get("quote_url"), context=it.get("event", ""))
         sent += 1
     log(f"热点扫描：趋势 {len(trends)} 个，Gemini 给出 {len(items)} 个事件，发出卡片 {sent} 张")

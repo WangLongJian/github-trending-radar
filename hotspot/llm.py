@@ -64,7 +64,7 @@ def _rules(prefs: dict) -> str:
 
 
 def draft_for_tweets(tweets: list, prefs: dict) -> list:
-    """一次评估多条候选帖，返回 [{id, score, action, why, options, image}]。"""
+    """一次评估多条候选帖，返回 [{id, score, action, why, options}]。"""
     items = []
     for t in tweets:
         q = f"\n  引用的帖子 @{t['quoted']['author']}：{t['quoted']['text'][:300]}" if t.get("quoted") else ""
@@ -84,7 +84,6 @@ def draft_for_tweets(tweets: list, prefs: dict) -> list:
 - action："reply"（直接回复）、"grok"（回复里 @grok 追问真伪或背景，适合突发、有争议、数据可疑的事）、"quote"（引用转发并加观点，适合我们有完整观点想对自己粉丝说的）、"skip"
 - why：一句话，为什么值得参与 / 为什么跳过
 - options：action 不是 skip 时给 3 个不同角度的版本（例如：反直觉判断 / 补充信息 / 抛出争议问题）。grok 类型每条都要以 @grok 开头
-- image：{{"need": true/false, "title": "...", "points": ["...", "..."], "source": "..."}}。只有配一张信息卡片（标题 + 2-3 条要点）能明显加分时才 need=true，大多数回复不需要
 
 只输出 JSON 数组，不要别的文字。"""
     res = _call(prompt)
@@ -109,7 +108,7 @@ X 美国区热门话题：
 
 最近已经处理过的事件（不要重复）：{done}
 
-找 3-4 个过去 12 小时内中文圈或全球最热、我们能说出东西的事件（AI/科技/财经/时事优先；纯体育、娱乐八卦跳过）。每个事件输出：
+找 3-4 个过去 12 小时内中文圈或全球最热、我们能说出东西的事件（必须是互不相同的事件，同一件事只出一条）（AI/科技/财经/时事优先；纯体育、娱乐八卦跳过）。每个事件输出：
 - event：事件一句话
 - why_hot：为什么现在热（热度证据）
 - facts：2-4 条经搜索核实的关键事实，每条附来源网址
@@ -119,7 +118,7 @@ X 美国区热门话题：
     "quote"：引用上面列表里的某条大号帖子并加观点（必须给 quote_url，从列表里选）
 - quote_url：action=quote 时填
 - options：3 个不同角度的版本。grok 版本以 @grok 开头；每条不超过 {prefs.get('reply_max_chinese_chars', 120)} 个汉字；commentary 如果确实需要展开，可以写成 2-4 条的串推，用 "\\n---\\n" 分隔每条
-- image：{{"need": true/false, "title": "...", "points": ["...", "..."], "source": "..."}}，评论和引用一般配一张信息卡片
+- image_query：用来在 X 上搜这件事现场图 / 截图的关键词（2-4 个词，用事件最常见的叫法，英文事件给英文词），我们会搬热门原帖里的图来配
 
 输出 ```json 包裹的 JSON 数组。"""
     res = _call(prompt, search=True, max_tokens=8000)
@@ -150,3 +149,30 @@ def weekly_summary(stats: str) -> str:
 输出 JSON：{{"summary": "..."}}"""
     res = _call(prompt, temperature=0.4)
     return (res or {}).get("summary", "") if isinstance(res, dict) else ""
+
+
+def pick_image(event: str, candidates: list):
+    """candidates: [{text, author, views, image_bytes}]。Gemini 看图挑最贴合事件的一张，返回下标；都不合适返回 -1。"""
+    import base64
+    key = secret("GEMINI_API_KEY")
+    parts = [{"text": f"""事件：{event}
+
+下面是 X 上搜到的几条帖子和它们的第一张图。我们要发一条关于这个事件的中文评论，想搬一张图配上。
+挑一张最能直接说明这个事件的图（现场照片、新闻截图、官方发布图、关键数据图）。表情包、无关广告、和事件对不上的图都不要。
+都不合适就返回 -1。输出 JSON：{{"pick": 下标, "why": "一句话"}}"""}]
+    for i, c in enumerate(candidates):
+        parts.append({"text": f"[{i}] @{c['author']}（{c['views']}浏览）：{c['text'][:200]}"})
+        parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(c["image_bytes"]).decode()}})
+    body = {"contents": [{"parts": parts}],
+            "generationConfig": {"temperature": 0.2, "maxOutputTokens": 2000, "response_mime_type": "application/json",
+                                 "thinkingConfig": {"thinkingLevel": "low"}}}
+    for _ in range(2):
+        try:
+            r = requests.post(URL.format(model=MODEL, key=key), json=body, timeout=120)
+            if r.status_code == 200:
+                text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+                res = json.loads(text, strict=False)
+                return int(res.get("pick", -1)), res.get("why", "")
+        except Exception:  # noqa: BLE001
+            pass
+    return -1, "挑图失败"

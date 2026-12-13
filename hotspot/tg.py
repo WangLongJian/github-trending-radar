@@ -11,7 +11,10 @@ API = "https://api.telegram.org/bot{token}/{method}"
 
 def _call(method: str, data=None, files=None, timeout=60):
     token = secret("TELEGRAM_BOT_TOKEN")
-    r = requests.post(API.format(token=token, method=method), data=data, files=files, timeout=timeout)
+    try:
+        r = requests.post(API.format(token=token, method=method), data=data, files=files, timeout=timeout)
+    except requests.RequestException as e:  # 原始异常里带完整 URL（含 token），不能写进日志
+        raise RuntimeError(f"Telegram {method} 网络错误: {type(e).__name__}") from None
     js = r.json()
     if not js.get("ok"):
         raise RuntimeError(f"Telegram {method} 失败: {js.get('description')}")

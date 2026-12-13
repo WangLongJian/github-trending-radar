@@ -1760,10 +1760,15 @@
         "heat_score": 214301399,
         "scheduled_time": "2026-12-13 09:00:00 PST",
         "iso_time": "2026-12-13T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Dragging clips on a timeline in 2026 is officially dead.\n\nHeyGen just open-sourced HyperFrames, and it completely rewrites how we build video content.\n\nThe premise is ridiculously simple: Write HTML, render MP4.\n\nBefore:\n❌ Spend 6 hours tweaking keyframes in Premiere\n❌ Hire editors for simple programmatic changes\n❌ Painful export cycles\n\nNow:\n✅ Hook Claude Code or Codex directly to your video workflow\n✅ Edit footage, remake hooks, and generate motion graphics via code\n✅ Free Studio app included\n✅ 100% automated video pipelines for solo founders\n\nThis isn't just an editor—it’s an infinite content factory in your terminal.\n\nGrab the repo before everyone else pivots:\n👉 https://github.com/heygen-com/hyperframes\n\n#AI #BuildInPublic #OpenSource #SoloFounder"
+        "content": "Dragging clips on a timeline in 2026 is officially dead.\n\nHeyGen just open-sourced HyperFrames, and it completely rewrites how we build video content.\n\nThe premise is ridiculously simple: Write HTML, render MP4.\n\nBefore:\n❌ Spend 6 hours tweaking keyframes in Premiere\n❌ Hire editors for simple programmatic changes\n❌ Painful export cycles\n\nNow:\n✅ Hook Claude Code or Codex directly to your video workflow\n✅ Edit footage, remake hooks, and generate motion graphics via code\n✅ Free Studio app included\n✅ 100% automated video pipelines for solo founders\n\nThis isn't just an editor—it’s an infinite content factory in your terminal.\n\nGrab the repo before everyone else pivots:\n👉 https://github.com/heygen-com/hyperframes\n\n#AI #BuildInPublic #OpenSource #SoloFounder",
+        "thread_ids": [
+          "2132158675435639135"
+        ],
+        "tweet_url": "https://x.com/i/status/2132158675435639135",
+        "posted_at": "2026-12-13T17:00:18.191395+00:00"
       },
       {
         "repo": "langbot-app/LangBot",

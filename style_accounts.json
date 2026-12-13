@@ -1,0 +1,11 @@
+{
+ "_说明": "王坤PAS 发帖时模仿的风格账号。加账号直接在 accounts 里加一行 handle（note 可选，写你想学他哪一点）；常驻程序每小时检查一次，新账号会自动抓帖学习，已有的每 7 天重新学一次。",
+ "accounts": [
+  {"handle": "oragnes", "note": ""},
+  {"handle": "Balder13946731", "note": ""},
+  {"handle": "bboczeng", "note": ""},
+  {"handle": "giantcutie666", "note": ""},
+  {"handle": "fxtrader", "note": ""},
+  {"handle": "lidangzzz", "note": ""}
+ ]
+}

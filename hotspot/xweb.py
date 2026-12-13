@@ -144,7 +144,7 @@ class XSession:
         def on_resp(r):
             if "/graphql/" in r.url and r.status == 200:
                 op = r.url.split("?")[0].rsplit("/", 1)[-1]
-                if op in ops:
+                if (ops(op) if callable(ops) else op in ops):
                     try:
                         got.append(r.json())
                     except Exception:
@@ -211,16 +211,21 @@ class XSession:
 
     def my_tweets(self, scrolls: int = 6) -> list:
         """自己的帖子和回复（周报用）。"""
+        return self.user_tweets(HANDLE, scrolls=scrolls, with_replies=True)
+
+    def user_tweets(self, handle: str, scrolls: int = 6, with_replies: bool = True) -> list:
+        """某个账号自己发的帖子（含回复，不含转推）。"""
         def act():
-            self._goto(f"https://x.com/{HANDLE}/with_replies")
+            self._goto(f"https://x.com/{handle}" + ("/with_replies" if with_replies else ""))
             for _ in range(scrolls):
                 self.page.mouse.wheel(0, 5000)
                 self.page.wait_for_timeout(2500)
-        payloads = self._capture({"UserTweetsAndReplies", "UserTweets"}, act)
+        # X 改过多次接口名（UserTweets / UserTweetsAndReplies / UserRepliesTimeline …），按名字模糊匹配，再按作者过滤
+        payloads = self._capture(lambda op: op.startswith("User") and ("Timeline" in op or "Tweets" in op), act)
         out = {}
         for pl in payloads:
             for t in tweets_from(pl):
-                if t["author"].lower() == HANDLE.lower():
+                if t["author"].lower() == handle.lower() and not t["is_retweet"]:
                     out[t["id"]] = t
         return list(out.values())
 

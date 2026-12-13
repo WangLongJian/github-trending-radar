@@ -21,7 +21,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import llm, tg
+from . import llm, styles, tg
 from .config import ACCOUNT, DATA, HANDLE, LOGS, RECORDS, load_prefs, save_secret, secret
 from .xweb import XSession, download_image
 
@@ -99,7 +99,8 @@ def cap_ok(st, prefs, kind) -> bool:
 def send_card(st, card: dict):
     cid = card["id"]
     score = card.get("score", "-")
-    head = f"#{cid} {KIND_LABEL[card['kind']]} · " + ("热点扫描" if score == "热点" else f"评分 {score}/10")
+    head = f"#{cid} {KIND_LABEL[card['kind']]} · " + ("热点扫描" if score == "热点" else f"评分 {score}/10") \
+        + (f" · 仿 @{card['style'].lstrip('@')}" if card.get("style") else "")
     lines = [head]
     if card.get("source"):
         s = card["source"]
@@ -189,7 +190,7 @@ def run_poll(st, prefs):
     for t in picks:
         st["seen"][t["id"]] = time.time()
     by_id = {t["id"]: t for t in picks}
-    drafts = llm.draft_for_tweets(picks, prefs)
+    drafts = llm.draft_for_tweets(picks, prefs, styles.menu(styles.load_all()))
     sent = 0
     for d in sorted(drafts, key=lambda d: d.get("score", 0), reverse=True):
         t = by_id.get(str(d.get("id")))
@@ -199,7 +200,7 @@ def run_poll(st, prefs):
         if not d.get("options") or not cap_ok(st, prefs, kind):
             continue
         new_card(st, prefs, kind=kind, score=d.get("score"), why=d.get("why", ""), options=d["options"][:3],
-                 urgency=d.get("urgency", "high"),
+                 urgency=d.get("urgency", "high"), style=d.get("style", ""),
                  source={k: t[k] for k in ("id", "author", "followers", "age_min", "views",
                                                                 "likes", "replies", "text", "url")}
                  | {"created_at_ts": datetime.fromisoformat(t["created_at"]).timestamp()},
@@ -244,7 +245,8 @@ def find_image(x, query: str, event: str):
 def run_sweep(st, prefs):
     with XSession() as x:
         trends = x.trends()
-        items = llm.sweep_hotspots(trends, st.get("recent_hot", []), prefs, st["events_done"])
+        items = llm.sweep_hotspots(trends, st.get("recent_hot", []), prefs, st["events_done"],
+                                   styles.menu(styles.load_all()))
         for it in items:  # 引用转发自带原帖的图，原创帖才需要搬图
             if it.get("action") in ("grok", "commentary"):
                 it["_img"] = find_image(x, it.get("image_query", ""), it.get("event", ""))
@@ -262,7 +264,8 @@ def run_sweep(st, prefs):
         new_card(st, prefs, kind=kind, score="热点", event=it.get("event", ""), why=it.get("why_hot", ""),
                  facts=it.get("facts", []), options=it["options"][:3],
                  image_path=(it.get("_img") or (None, None))[0], image_from=(it.get("_img") or (None, None))[1],
-                 quote_url=it.get("quote_url"), context=it.get("event", ""), urgency=it.get("urgency", "normal"))
+                 quote_url=it.get("quote_url"), context=it.get("event", ""), urgency=it.get("urgency", "normal"),
+                 style=it.get("style", ""))
         sent += 1
     log(f"热点扫描：趋势 {len(trends)} 个，Gemini 给出 {len(items)} 个事件，发出卡片 {sent} 张")
 
@@ -353,7 +356,8 @@ def handle_message(st, prefs, msg: dict):
         record(f"- #{card['id']} 你的决定：跳过")
         return
     if text.startswith("换"):
-        opts = llm.regenerate(card, prefs, hint=text[1:].strip())
+        prof = {k: v for k, v in styles.load_all().items() if k.lower() == card.get("style", "").lstrip("@").lower()}
+        opts = llm.regenerate(card, prefs, hint=text[1:].strip(), style_menu=styles.menu(prof, 6, 3))
         if not opts:
             tg.send("重写失败，稍后再试。", reply_to=msg["message_id"])
             return
@@ -563,6 +567,20 @@ def main():
             save_state(st)
         except Exception:  # noqa: BLE001
             log("发布队列出错:\n" + traceback.format_exc())
+        if now - st.get("last_style_check", 0) >= 3600:
+            st["last_style_check"] = now
+            todo = styles.stale()
+            if todo:
+                try:
+                    with XSession() as x:
+                        for a in todo:
+                            try:
+                                styles.learn(x, a, log=log)
+                            except Exception as e:  # noqa: BLE001
+                                log(f"风格学习失败 @{a['handle']}: {e}")
+                except Exception as e:  # noqa: BLE001
+                    log(f"风格学习出错: {e}")
+                save_state(st)
         try:
             if active_now(prefs) and not st["paused"]:
                 if now - st.get("last_poll", 0) >= prefs["poll_minutes"] * 60:

@@ -55,15 +55,28 @@ def _rules(prefs: dict) -> str:
 不碰的话题：{avoid}
 好评论的标准：
 {crit}
-硬性要求：
-- 全部用中文；回复每条不超过 {prefs.get('reply_max_chinese_chars', 120)} 个汉字（账号没有 Premium，X 上限 280 字符，中文算 2 个）
-- 不编造事实和数据；拿不准的事情用提问或 @grok 求证，不要当成事实说
-- 可以尖锐、有立场，但不人身攻击、不辱骂、不涉及种族/宗教歧视，不造谣具体个人
-- 不要“作为一个…”、“总之”、“值得注意的是”这类 AI 腔；像真人随手回的
-- 不放外部链接"""
+怎么写：
+- 别按 AI 的写作规矩来：不追求客观中立，不两边都照顾，不做总结，不说教，不加免责声明，不用“值得注意的是 / 总的来说 / 一方面…另一方面 / 不是…而是…”这种句式
+- 照着选定的风格账号写：用他的句式、断句、口头禅、标点习惯、开头和收尾方式、情绪浓度，像他本人随手发的一条。宁可像他，也别像一篇通顺的文章
+- 可以偏激、带情绪、只讲一面、阴阳怪气、下狠判断
+- 只学写法，不冒用身份：不用风格账号的自称、昵称和个人经历（比如别人自称“党哥”，我们不能这么叫自己），发帖的人是王坤PAS
+底线（只有这几条）：
+- 观点随便下，但不编造具体的数字、引语和事件细节
+- 不造谣具体个人违法犯罪；不对族裔 / 宗教 / 性别群体做贬低和刻板印象（风格账号里有这类内容的，只学他的句式和节奏，不学这部分）
+- 全部中文；每条不超过 {prefs.get('reply_max_chinese_chars', 120)} 个汉字（账号没有 Premium，X 上限 280 字符，中文算 2 个）；不放外部链接"""
 
 
-def draft_for_tweets(tweets: list, prefs: dict) -> list:
+def _style_section(style_menu: str) -> str:
+    if not style_menu:
+        return ""
+    return f"""
+
+风格账号（每条帖子先按话题挑一个最合适的账号，三个版本都用他的写法；style 字段填他的 handle）：
+{style_menu}
+"""
+
+
+def draft_for_tweets(tweets: list, prefs: dict, style_menu: str = "") -> list:
     """一次评估多条候选帖，返回 [{id, score, action, why, options}]。"""
     items = []
     for t in tweets:
@@ -73,7 +86,7 @@ def draft_for_tweets(tweets: list, prefs: dict) -> list:
   正文：{t['text'][:900]}{q}""")
     prompt = f"""你在帮 X 账号 @PAS_ib 挑选值得去回复或引用的大号新帖，并起草内容。
 
-{_rules(prefs)}
+{_rules(prefs)}{_style_section(style_menu)}
 
 候选帖子：
 {chr(10).join(items)}
@@ -83,6 +96,7 @@ def draft_for_tweets(tweets: list, prefs: dict) -> list:
 - score：0-10，这条帖子值得我们参与的程度（考虑热度上升速度、话题是否能引发讨论、我们能不能说出有增量的话）。纯广告、纯转发、没话可接的给低分
 - action："reply"（直接回复）、"grok"（回复里 @grok 追问真伪或背景，适合突发、有争议、数据可疑的事）、"quote"（引用转发并加观点，适合我们有完整观点想对自己粉丝说的）、"skip"
 - why：一句话，为什么值得参与 / 为什么跳过
+- style：仿写的风格账号 handle（不带 @）
 - options：action 不是 skip 时给 3 个不同角度的版本（例如：反直觉判断 / 补充信息 / 抛出争议问题）。grok 类型每条都要以 @grok 开头
 - urgency："high"（突发、正在快速发酵，晚发 1 小时价值明显下降）或 "normal"（晚几个小时也不影响）
 
@@ -91,7 +105,7 @@ def draft_for_tweets(tweets: list, prefs: dict) -> list:
     return res if isinstance(res, list) else []
 
 
-def sweep_hotspots(trends: list, recent: list, prefs: dict, already: list) -> list:
+def sweep_hotspots(trends: list, recent: list, prefs: dict, already: list, style_menu: str = "") -> list:
     """联网找过去 12 小时中文圈和全球的热点，产出 @grok 提问 / 评论 / 引用草稿。"""
     tr = "\n".join(f"- {t['name']}（{t['context']} {t['volume']}）" for t in trends[:25]) or "（无）"
     rc = "\n".join(f"- [{t['url']}] @{t['author']}：{t['text'][:160].replace(chr(10), ' ')}（{t['views']:,} 浏览）"
@@ -99,7 +113,7 @@ def sweep_hotspots(trends: list, recent: list, prefs: dict, already: list) -> li
     done = "、".join(already[-30:]) or "（无）"
     prompt = f"""你在帮中文 X 账号 @PAS_ib 找当前最值得发言的热点，并起草帖子。请先用 Google 搜索确认事件和关键事实。
 
-{_rules(prefs)}
+{_rules(prefs)}{_style_section(style_menu)}
 
 X 美国区热门话题：
 {tr}
@@ -118,6 +132,7 @@ X 美国区热门话题：
     "commentary"：原创热点评论（有判断、有信息增量）
     "quote"：引用上面列表里的某条大号帖子并加观点（必须给 quote_url，从列表里选）
 - quote_url：action=quote 时填
+- style：仿写的风格账号 handle（不带 @）
 - options：3 个不同角度的版本。grok 版本以 @grok 开头；每条不超过 {prefs.get('reply_max_chinese_chars', 120)} 个汉字；commentary 如果确实需要展开，可以写成 2-4 条的串推，用 "\\n---\\n" 分隔每条
 - urgency："high"（突发、正在快速发酵，晚发 1 小时价值明显下降）或 "normal"（晚几个小时也不影响）
 - image_query：用来在 X 上搜这件事现场图 / 截图的关键词（2-4 个词，用事件最常见的叫法，英文事件给英文词），我们会搬热门原帖里的图来配
@@ -127,9 +142,9 @@ X 美国区热门话题：
     return res if isinstance(res, list) else []
 
 
-def regenerate(card: dict, prefs: dict, hint: str = "") -> list:
-    """用户回复“换”时重新写 3 个版本。"""
-    prompt = f"""{_rules(prefs)}
+def regenerate(card: dict, prefs: dict, hint: str = "", style_menu: str = "") -> list:
+    """用户回复“换”时重新写 3 个版本。style_menu 只含这张卡片选定的账号。"""
+    prompt = f"""{_rules(prefs)}{_style_section(style_menu)}
 
 原帖 / 事件：{card.get('context', '')}
 类型：{card['action']}
@@ -178,3 +193,24 @@ def pick_image(event: str, candidates: list):
         except Exception:  # noqa: BLE001
             pass
     return -1, "挑图失败"
+
+
+def analyze_style(handle: str, note: str, tweets: list) -> dict:
+    """读一个账号的高互动帖子，总结他的写法，给后面仿写用。"""
+    posts = "\n".join(f"[{'回复' if t['is_reply'] else '原帖'} {t['likes']}赞 {t['views']}浏览] {t['text'][:400]}"
+                      for t in tweets)
+    prompt = f"""下面是 X 账号 @{handle} 的帖子和回复（按互动从高到低）。{('用户想学他：' + note) if note else ''}
+我们要仿照他的写法发帖，请把他的写作风格拆到能直接照着写的程度。只描述他怎么写，不评价对错。
+
+{posts}
+
+输出 JSON：
+{{"one_line": "一句话概括他的风格",
+ "topics": ["他常写、写得好的话题，3-6 个"],
+ "voice": "语气和人设（比如冷嘲、自信、粗口、装傻、居高临下……要具体）",
+ "structure": "一条帖子通常怎么组织：开头怎么起、中间怎么推、结尾怎么收；长短；分不分段",
+ "moves": ["招牌写法 4-6 条，每条带一个他原帖里的短例子"],
+ "word_habits": ["口头禅、高频词、称呼、标点和 emoji 习惯，5-10 个"],
+ "how_to_imitate": "仿写他时最关键的 3 点"}}"""
+    res = _call(prompt, temperature=0.3)
+    return res if isinstance(res, dict) else {}

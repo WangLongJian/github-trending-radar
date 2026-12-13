@@ -1778,10 +1778,15 @@
         "heat_score": 28220286,
         "scheduled_time": "2026-12-13 13:00:00 PST",
         "iso_time": "2026-12-13T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The solo-founder software factory just got a massive upgrade.\n\nBefore: You waste 3 weeks wrestling with fragmented bot APIs, authentication, and webhooks across Slack, Discord, and Telegram.\n\nAfter: You deploy autonomous AI agents everywhere in 5 minutes flat.\n\nMeet LangBot (20k+ stars) — the open-source production hub that turns any LLM into multi-platform IM agents:\n\n✅ Universal Chat Ops: Discord, Slack, Telegram, WeChat, Lark, QQ\n✅ Brains included: DeepSeek, Claude, GPT, Ollama, Dify, n8n\n✅ Knowledge base orchestration & plugin runtime built-in\n✅ 100% self-hostable with enterprise-grade stability\n\nStop coding the glue. Automate customer ops, community moderation, and team workflows on autopilot.\n\n🔗 https://github.com/langbot-app/LangBot\n\n#AI #OpenSource #Solopreneur #BuildInPublic #DevTools"
+        "content": "The solo-founder software factory just got a massive upgrade.\n\nBefore: You waste 3 weeks wrestling with fragmented bot APIs, authentication, and webhooks across Slack, Discord, and Telegram.\n\nAfter: You deploy autonomous AI agents everywhere in 5 minutes flat.\n\nMeet LangBot (20k+ stars) — the open-source production hub that turns any LLM into multi-platform IM agents:\n\n✅ Universal Chat Ops: Discord, Slack, Telegram, WeChat, Lark, QQ\n✅ Brains included: DeepSeek, Claude, GPT, Ollama, Dify, n8n\n✅ Knowledge base orchestration & plugin runtime built-in\n✅ 100% self-hostable with enterprise-grade stability\n\nStop coding the glue. Automate customer ops, community moderation, and team workflows on autopilot.\n\n🔗 https://github.com/langbot-app/LangBot\n\n#AI #OpenSource #Solopreneur #BuildInPublic #DevTools",
+        "thread_ids": [
+          "2132219060532469977"
+        ],
+        "tweet_url": "https://x.com/i/status/2132219060532469977",
+        "posted_at": "2026-12-13T21:00:15.088198+00:00"
       },
       {
         "repo": "karpathy/autoresearch",

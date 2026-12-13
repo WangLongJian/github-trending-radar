@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 517,
+    "backlog_count": 528,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1753,24 +1753,76 @@
         "posted_at": "2026-12-13T05:00:14.949103+00:00"
       },
       {
-        "repo": "langbot-app/LangBot",
-        "url": "https://github.com/langbot-app/LangBot",
-        "stars": 20286,
-        "stars_today": "282 stars today",
-        "heat_score": 28220286,
+        "repo": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "stars": 101399,
+        "stars_today": "2142 stars today",
+        "heat_score": 214301399,
         "scheduled_time": "2026-12-13 09:00:00 PST",
         "iso_time": "2026-12-13T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "Dragging clips on a timeline in 2026 is officially dead.\n\nHeyGen just open-sourced HyperFrames, and it completely rewrites how we build video content.\n\nThe premise is ridiculously simple: Write HTML, render MP4.\n\nBefore:\n❌ Spend 6 hours tweaking keyframes in Premiere\n❌ Hire editors for simple programmatic changes\n❌ Painful export cycles\n\nNow:\n✅ Hook Claude Code or Codex directly to your video workflow\n✅ Edit footage, remake hooks, and generate motion graphics via code\n✅ Free Studio app included\n✅ 100% automated video pipelines for solo founders\n\nThis isn't just an editor—it’s an infinite content factory in your terminal.\n\nGrab the repo before everyone else pivots:\n👉 https://github.com/heygen-com/hyperframes\n\n#AI #BuildInPublic #OpenSource #SoloFounder"
+      },
+      {
+        "repo": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "stars": 20286,
+        "stars_today": "282 stars today",
+        "heat_score": 28220286,
+        "scheduled_time": "2026-12-13 13:00:00 PST",
+        "iso_time": "2026-12-13T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "The solo-founder software factory just got a massive upgrade.\n\nBefore: You waste 3 weeks wrestling with fragmented bot APIs, authentication, and webhooks across Slack, Discord, and Telegram.\n\nAfter: You deploy autonomous AI agents everywhere in 5 minutes flat.\n\nMeet LangBot (20k+ stars) — the open-source production hub that turns any LLM into multi-platform IM agents:\n\n✅ Universal Chat Ops: Discord, Slack, Telegram, WeChat, Lark, QQ\n✅ Brains included: DeepSeek, Claude, GPT, Ollama, Dify, n8n\n✅ Knowledge base orchestration & plugin runtime built-in\n✅ 100% self-hostable with enterprise-grade stability\n\nStop coding the glue. Automate customer ops, community moderation, and team workflows on autopilot.\n\n🔗 https://github.com/langbot-app/LangBot\n\n#AI #OpenSource #Solopreneur #BuildInPublic #DevTools"
+      },
+      {
+        "repo": "karpathy/autoresearch",
+        "url": "https://github.com/karpathy/autoresearch",
+        "stars": 101462,
+        "stars_today": "277 stars today",
+        "heat_score": 27801462,
+        "scheduled_time": "2026-12-13 17:00:00 PST",
+        "iso_time": "2026-12-13T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop training models manually. Karpathy just automated the entire ML researcher stack.\n\nOld way: Read papers, tweak hyperparameters, babysit 12-hour training runs, pray for loss to drop.\n\nNew way (autoresearch):\n1. AI agent modifies the codebase autonomously\n2. Runs rapid 5-min training iterations on a single GPU\n3. Keeps wins, reverts failures, logs learnings\n4. You program in `program.md`, not Python\n\nYou go to sleep. A swarm of autonomous agents experiments overnight. You wake up to a measurably better model and an engineering changelog.\n\nThis isn't an assistant—it's an autonomous AI research lab running on your desk. Extreme leverage for solo builders has arrived.\n\n👉 https://github.com/karpathy/autoresearch\n\n#AI #MachineLearning #OpenSource #DevTools"
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "stars": 68873,
+        "stars_today": "271 stars today",
+        "heat_score": 27168873,
+        "scheduled_time": "2026-12-13 21:00:00 PST",
+        "iso_time": "2026-12-13T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "We need to talk about AI slop in tech diagrams.\n\nYou ask Cursor or Claude to map out your system architecture, and it vomits out a 2012-era, fuzzy, chaotic Mermaid chart your designer would instantly roast.\n\nThat stops today.\n\ncathrynlavery/diagram-design is blowing up for a reason (68k+ stars):\n\n• Zero Mermaid slop: Pure, editorial-grade aesthetics\n• 54 customizable diagram types ready out of the box\n• Single self-contained HTML + SVG output (easy to embed anywhere)\n• Native agent skill: Plug straight into Claude Code, Cursor, Copilot, Factory Droid\n• Matches your company brand tokens effortlessly\n\nBefore: 45 minutes wrestling Figma for an investor deck architecture slide.\nNow: One prompt in Cursor, clean SVG rendered instantly.\n\nSolopreneurs are building entire visual assets in seconds.\n\n🔗 https://github.com/cathrynlavery/diagram-design\n\n#DeveloperTools #CursorAI #BuildInPublic #AIWorkflows #TechDesign"
+      },
+      {
+        "repo": "martin-olivier/airgorah",
+        "url": "https://github.com/martin-olivier/airgorah",
+        "stars": 6043,
+        "stars_today": "270 stars today",
+        "heat_score": 27006043,
+        "scheduled_time": "2026-12-14 09:00:00 PST",
+        "iso_time": "2026-12-14T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop wasting hours debugging broken bash scripts just to audit your WiFi.\n\nHistorically, wireless security was locked behind ugly aircrack CLI syntax and ancient C repos that break every kernel update.\n\nAirgorah just changed the game.\n\nBuilt entirely in Rust + GTK4, it turns messy penetration testing into a gorgeous, ultra-fast cockpit:\n\n• Live nearby traffic capture & client discovery\n• Instant deauthentication attacks\n• Automated handshake & PMKID capture\n• Built-in password cracking pipeline\n• Zero bloat, pure Rust memory safety\n\nThis is what modern developer leverage looks like: replacing dozens of archaic utilities with a single, blazingly fast binary.\n\nCheck out the repo before your network gets audited for you:\nhttps://github.com/martin-olivier/airgorah\n\n#RustLang #CyberSecurity #OpenSource #DevTools"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 555,
+    "backlog_count": 567,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3401,13 +3453,32 @@
         "posted_at": "2026-12-13T09:01:10.237950+00:00"
       },
       {
+        "repo": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "stars": 101399,
+        "stars_today": "2142 stars today",
+        "heat_score": 214301399,
+        "scheduled_time": "2026-12-14 09:00:00 CST",
+        "iso_time": "2026-12-14T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "剪映和PR用户彻底被降维打击了。HeyGen刚刚开源了革命性工具 HyperFrames：写HTML就能直接渲染出高清MP4，代码即视频！开源地址：https://github.com/heygen-com/hyperframes 🧵",
+          "普通人还在熬夜拖时间轴、调关键帧，折腾3小时做1条视频。而顶级玩家直接连上 Claude Code，动动嘴让AI自动改脚本、调转场、批量生成几十条成片，生产力差距被拉大到100倍。",
+          "它把视频制作变成了写网页前端。你可以用组件化思维封装动画、字幕和转场模板，不仅支持代码控制，还自带极简免费的 Studio 界面，无论懂不懂编程都能直接用。",
+          "从个人IP到矩阵带货，视频终于能像部署网站一样自动化流水线作业。一人公司的时代，比拼的从来不是手速，而是你手里的自动化杠杆有多粗。赶紧去Star收藏研究！\n\n#AI应用 #一人公司 #搞钱 #独立开发"
+        ],
+        "content": "剪映和PR用户彻底被降维打击了。你还在熬夜逐帧剪片子，顶尖黑客已经在用代码批量收割流量。\n\nHeyGen刚刚开源了超级重磅神器：HyperFrames。\n\n核心逻辑极其暴力：Write HTML, render MP4。\n\n普通人的傻做法：\n❌ 找素材、切时间轴、调关键帧，折腾3小时做1条视频。\n\n顶级高手的十倍杠杆：\n✅ 直接把需求甩给 Claude Code 或 Codex\n✅ 用写网页代码的直觉写视频排版和动效\n✅ 终端一键并发渲染出成百上千条高清MP4\n✅ 附带免费 Studio 桌面端，无代码也能玩\n\n这不是工具升级，这是内容工业化对传统手艺人的彻底碾压！一人公司做矩阵号的核武器来了。\n\n开源地址：https://github.com/heygen-com/hyperframes\n\n#AI剪辑 #一人公司 #独立开发 #开源项目"
+      },
+      {
         "repo": "jackwener/OpenCLI",
         "url": "https://github.com/jackwener/OpenCLI",
         "stars": 32528,
         "stars_today": "576 stars today",
         "heat_score": 57632528,
-        "scheduled_time": "2026-12-13 21:00:00 CST",
-        "iso_time": "2026-12-13T21:00:00+08:00",
+        "scheduled_time": "2026-12-14 13:00:00 CST",
+        "iso_time": "2026-12-14T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3426,8 +3497,8 @@
         "stars": 17285,
         "stars_today": "531 stars today",
         "heat_score": 53117285,
-        "scheduled_time": "2026-12-14 09:00:00 CST",
-        "iso_time": "2026-12-14T09:00:00+08:00",
+        "scheduled_time": "2026-12-14 17:00:00 CST",
+        "iso_time": "2026-12-14T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3439,6 +3510,46 @@
           "一人公司的核心是极度压缩边际成本。别再给硬件巨头交税，用最高效的轮子抢占全球生态位！赶紧 Star 收藏起来开始出海：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #出海 #程序员"
         ],
         "content": "苹果构筑了十几年的硬件税，被开源狠人一锅端了！\n\n普通开发者的认知：做 iOS 必须买两万的 Mac，忍受 40GB 卡顿成狗的 Xcode，CI/CD 必须租死贵的 Mac mini。\n顶尖高手的杠杆：用 xtool，直接在 Linux、Windows 或几块钱的云服务器上编译、打包、签名原生 iOS 应用！\n\nxtool 凭什么击碎生态垄断？\n• 全平台跑通：SwiftPM 直出 iOS 原生包，彻底抛弃笨重 IDE\n• 自动化打满：命令行打通苹果开发者账号，无缝签名与真机安装\n• 极客生产力：2.0 甚至支持了代码热重载，VS Code 直接写爽\n\n一人公司的本质是用最小成本撬动最高溢价。没有 Mac 不再是借口，全球 App Store 的美元红利，用你手头的垃圾电脑就能直接收割！\n\n开源地址：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #iOS开发 #开源项目 #出海赚钱"
+      },
+      {
+        "repo": "usemoss/moss",
+        "url": "https://github.com/usemoss/moss",
+        "stars": 4443,
+        "stars_today": "516 stars today",
+        "heat_score": 51604443,
+        "scheduled_time": "2026-12-14 21:00:00 CST",
+        "iso_time": "2026-12-14T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "为什么别人的一人公司能跑出极速AI语音Agent，你的却卡成PPT？\n\nGitHub今天飙升500星的 Moss 彻底击穿延迟壁垒：把内置检索和超低延迟推理合二为一，专为实时与长程Agent而生！\n\n🔗 https://github.com/usemoss/moss 🧵",
+          "【痛点对比】\n普通做法：外挂向量库+多层中间件转发，一次对话卡顿2-3秒，语音交互像打电话欠费。\n高手打法：把检索直接焊死在推理层内部，砍掉所有多余网络跳数，实时响应直接起飞。",
+          "【核心优势】\n1. 极低首字延迟，说话不卡壳\n2. 原生内置记忆与检索，告别缝合怪架构\n3. 完美兼容 OpenAI 接口，换个 baseURL 就能无痛平替\n4. Python 与 TypeScript 双SDK官方支持。",
+          "【零门槛上手】\n不用重写已有业务逻辑，现有的 LangChain / LlamaIndex 或原生 OpenAI SDK 都能直接连。\n一个人就是一个软件工厂，省下的延迟和折腾成本，就是你跑赢竞品的绝对优势。",
+          "别在过时的AI架构里卷体力了，掌握顶级基础设施才是放大杠杆的核心。\n\n立刻去 GitHub 给它点个 Star，今晚就把你的 Agent 跑起来！\n\n#独立开发 #AI工具 #出海搞钱 #一人公司"
+        ],
+        "content": "为什么别人做出的AI语音助手如丝般顺滑，你的Agent却卡成PPT？\n\n大部分人的傻做法：拼命堆砌向量数据库、多轮中间件转发，结果单次交互延迟高达3秒，用户秒关。\n真正顶级的杠杆打法：直接用底层低延迟推理架构。\n\nMoss (GitHub 4400+星，今日飙升榜Top) 彻底击碎了AI智能体的延迟壁垒：\n\n🔥 极致低延迟推理：专为实时语音与高频长任务Agent设计\n🔥 原生内置检索：免去繁琐外挂RAG管道，把检索直接做进推理层\n🔥 零迁移成本：完全兼容 OpenAI 接口规范，改一行 Base URL 就能跑\n🔥 现代栈全覆盖：Python 和 TypeScript 原生支持\n\n别再把时间浪费在缝合轮子上。用一人公司的思维拿到顶级基础设施的红利，省下来的延迟就是你的商业护城河。\n\n项目地址：https://github.com/usemoss/moss\n\n#人工智能 #独立开发 #出海搞钱 #GitHub"
+      },
+      {
+        "repo": "monid-ai/monid",
+        "url": "https://github.com/monid-ai/monid",
+        "stars": 6818,
+        "stars_today": "437 stars today",
+        "heat_score": 43706818,
+        "scheduled_time": "2026-12-15 09:00:00 CST",
+        "iso_time": "2026-12-15T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "普通开发者还在给AI手工写几十个API适配，顶尖的一人公司已经用“统一底座”降维打击了。Monid 就是工具界的 OpenRouter，1个接口打通2000+工具。开源项目：https://github.com/monid-ai/monid 🧵",
+          "传统做法的痛：做个智能体，搜索要接一套SDK，抓取要接一套，换个绘图或视频模型又要重写接口和鉴权。几十个供应商密钥天天变，光维护工具链就能把一个独立开发累趴下。",
+          "Monid把底层抹平了：统一Base URL加一个Key，直接挂载72家服务商的2,000+工具。全网深度抓取、企业投研背调、社媒平台托管、音视频生成，全变成了标准化乐高积木。",
+          "使用门槛低到离谱：如果你用AI Agent，直接把官方 SKILL.md 文件拉进智能体的技能目录，Agent 瞬间掌握两千项顶级能力，不需要你写一行冗余胶水代码。",
+          "告别低效造轮子，把精力放在真正的业务闭环和商业变现上。赶紧Star收藏并集成进你的Agent架构里！\n\n#AIAgent #独立开发 #一人公司 #出海"
+        ],
+        "content": "这是我最近见过最能打碎AI开发者认知差的神器：Monid。\n\n普通人写AI Agent还在做“笨工”：对接搜索写一套代码、对接抓取写一套、接社媒发帖和音视频API又得搞几套鉴权，维护70多个Key，月月排查Bug，累死累活还没上线。\n\n而顶尖搞钱玩家早就在用聚合杠杆了——\n正如OpenRouter统一了所有大模型API，Monid（monid-ai/monid）直接把2000+ Agent工具整合进了一个接口！\n\n只需配置1个Base URL和1个Key：\n1️⃣ 全网网页抓取与搜索直通\n2️⃣ 投研级企业与人物背景数据富化\n3️⃣ 全自动社媒矩阵发布与监控\n4️⃣ 顶级视频、图像与语音生成\n\n甚至智能体只需要读取一个SKILL.md就能自动具备全部工具调度能力，一人就能撑起一整座软件外包工厂。\n\n完全开源的连接器框架，别再做无效重复劳动：\nhttps://github.com/monid-ai/monid\n\n#AIAgent #独立开发 #一人公司 #开源项目 #出海搞钱"
       }
     ]
   }

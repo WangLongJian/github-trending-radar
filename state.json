@@ -4409,8 +4409,113 @@
       "url": "https://github.com/shengshu-ai/Vidu-S3",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "Genymobile/scrcpy": {
+      "date": "2026-12-14",
+      "stars": 157583,
+      "url": "https://github.com/Genymobile/scrcpy",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "openai/openai-cookbook": {
+      "date": "2026-12-14",
+      "stars": 77984,
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "qbittorrent/qBittorrent": {
+      "date": "2026-12-14",
+      "stars": 42515,
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "baidu/Unlimited-OCR": {
+      "date": "2026-12-14",
+      "stars": 33596,
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "earthtojake/text-to-cad": {
+      "date": "2026-12-14",
+      "stars": 28746,
+      "url": "https://github.com/earthtojake/text-to-cad",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "k2-fsa/OmniVoice": {
+      "date": "2026-12-14",
+      "stars": 18395,
+      "url": "https://github.com/k2-fsa/OmniVoice",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "chthollyphile/folia-major": {
+      "date": "2026-12-14",
+      "stars": 14560,
+      "url": "https://github.com/chthollyphile/folia-major",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "horizon-rust/horizon": {
+      "date": "2026-12-14",
+      "stars": 12469,
+      "url": "https://github.com/horizon-rust/horizon",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "nexmoe/VidBee": {
+      "date": "2026-12-14",
+      "stars": 11328,
+      "url": "https://github.com/nexmoe/VidBee",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Jakeschincariol/youtube-agent-skill": {
+      "date": "2026-12-14",
+      "stars": 10031,
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "microsoft/TokenEconomizer": {
+      "date": "2026-12-14",
+      "stars": 9119,
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "arjun988/blender-skills": {
+      "date": "2026-12-14",
+      "stars": 7703,
+      "url": "https://github.com/arjun988/blender-skills",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "koush/scrypted": {
+      "date": "2026-12-14",
+      "stars": 6216,
+      "url": "https://github.com/koush/scrypted",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "franciscoBSalgueiro/en-croissant": {
+      "date": "2026-12-14",
+      "stars": 2128,
+      "url": "https://github.com/franciscoBSalgueiro/en-croissant",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "anomalyco/blood": {
+      "date": "2026-12-14",
+      "stars": 1749,
+      "url": "https://github.com/anomalyco/blood",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-13T14:13:47.359072"
+  "last_run": "2026-12-14T15:21:32.403278"
 }

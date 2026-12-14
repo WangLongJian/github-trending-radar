@@ -1850,10 +1850,15 @@
         "heat_score": 27006043,
         "scheduled_time": "2026-12-14 13:00:00 PST",
         "iso_time": "2026-12-14T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop wasting hours debugging broken bash scripts just to audit your WiFi.\n\nHistorically, wireless security was locked behind ugly aircrack CLI syntax and ancient C repos that break every kernel update.\n\nAirgorah just changed the game.\n\nBuilt entirely in Rust + GTK4, it turns messy penetration testing into a gorgeous, ultra-fast cockpit:\n\n• Live nearby traffic capture & client discovery\n• Instant deauthentication attacks\n• Automated handshake & PMKID capture\n• Built-in password cracking pipeline\n• Zero bloat, pure Rust memory safety\n\nThis is what modern developer leverage looks like: replacing dozens of archaic utilities with a single, blazingly fast binary.\n\nCheck out the repo before your network gets audited for you:\nhttps://github.com/martin-olivier/airgorah\n\n#RustLang #CyberSecurity #OpenSource #DevTools"
+        "content": "Stop wasting hours debugging broken bash scripts just to audit your WiFi.\n\nHistorically, wireless security was locked behind ugly aircrack CLI syntax and ancient C repos that break every kernel update.\n\nAirgorah just changed the game.\n\nBuilt entirely in Rust + GTK4, it turns messy penetration testing into a gorgeous, ultra-fast cockpit:\n\n• Live nearby traffic capture & client discovery\n• Instant deauthentication attacks\n• Automated handshake & PMKID capture\n• Built-in password cracking pipeline\n• Zero bloat, pure Rust memory safety\n\nThis is what modern developer leverage looks like: replacing dozens of archaic utilities with a single, blazingly fast binary.\n\nCheck out the repo before your network gets audited for you:\nhttps://github.com/martin-olivier/airgorah\n\n#RustLang #CyberSecurity #OpenSource #DevTools",
+        "thread_ids": [
+          "2132581460309946812"
+        ],
+        "tweet_url": "https://x.com/i/status/2132581460309946812",
+        "posted_at": "2026-12-14T21:00:17.973384+00:00"
       },
       {
         "repo": "Hao0321/Editkin",

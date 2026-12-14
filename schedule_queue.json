@@ -1814,10 +1814,15 @@
         "heat_score": 27168873,
         "scheduled_time": "2026-12-13 21:00:00 PST",
         "iso_time": "2026-12-13T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "We need to talk about AI slop in tech diagrams.\n\nYou ask Cursor or Claude to map out your system architecture, and it vomits out a 2012-era, fuzzy, chaotic Mermaid chart your designer would instantly roast.\n\nThat stops today.\n\ncathrynlavery/diagram-design is blowing up for a reason (68k+ stars):\n\n• Zero Mermaid slop: Pure, editorial-grade aesthetics\n• 54 customizable diagram types ready out of the box\n• Single self-contained HTML + SVG output (easy to embed anywhere)\n• Native agent skill: Plug straight into Claude Code, Cursor, Copilot, Factory Droid\n• Matches your company brand tokens effortlessly\n\nBefore: 45 minutes wrestling Figma for an investor deck architecture slide.\nNow: One prompt in Cursor, clean SVG rendered instantly.\n\nSolopreneurs are building entire visual assets in seconds.\n\n🔗 https://github.com/cathrynlavery/diagram-design\n\n#DeveloperTools #CursorAI #BuildInPublic #AIWorkflows #TechDesign"
+        "content": "We need to talk about AI slop in tech diagrams.\n\nYou ask Cursor or Claude to map out your system architecture, and it vomits out a 2012-era, fuzzy, chaotic Mermaid chart your designer would instantly roast.\n\nThat stops today.\n\ncathrynlavery/diagram-design is blowing up for a reason (68k+ stars):\n\n• Zero Mermaid slop: Pure, editorial-grade aesthetics\n• 54 customizable diagram types ready out of the box\n• Single self-contained HTML + SVG output (easy to embed anywhere)\n• Native agent skill: Plug straight into Claude Code, Cursor, Copilot, Factory Droid\n• Matches your company brand tokens effortlessly\n\nBefore: 45 minutes wrestling Figma for an investor deck architecture slide.\nNow: One prompt in Cursor, clean SVG rendered instantly.\n\nSolopreneurs are building entire visual assets in seconds.\n\n🔗 https://github.com/cathrynlavery/diagram-design\n\n#DeveloperTools #CursorAI #BuildInPublic #AIWorkflows #TechDesign",
+        "thread_ids": [
+          "2132339891279446034"
+        ],
+        "tweet_url": "https://x.com/i/status/2132339891279446034",
+        "posted_at": "2026-12-14T05:00:23.358878+00:00"
       },
       {
         "repo": "martin-olivier/airgorah",

@@ -13,6 +13,7 @@
 import json
 import math
 import msvcrt
+import random
 import re
 import sys
 import time
@@ -93,7 +94,42 @@ def cap_ok(st, prefs, kind) -> bool:
         return False
     hour_ago = time.time() - 3600
     st["tg_sent"] = [t for t in st["tg_sent"] if t > hour_ago]
-    return len(st["tg_sent"]) < prefs["max_tg_cards_per_hour"]
+    return len(st["tg_sent"]) + len(st.get("held", [])) < prefs["max_tg_cards_per_hour"]
+
+
+def is_reply_card(card) -> bool:
+    """回复别人帖子的卡片（含轮询里 @grok 回复原帖）：时效强，批准后直接发，不排队。"""
+    return card["kind"] in ("reply", "grok") and bool(card.get("source"))
+
+
+def deliver(st, prefs, card: dict):
+    """连续 max_unanswered_cards 张卡片没回复时，新卡片先压着，等你回复任意一张再发。"""
+    if st.get("unanswered", 0) >= prefs.get("max_unanswered_cards", 2):
+        card["status"] = "held"
+        card["held_at"] = time.time()
+        st.setdefault("held", []).append(card["id"])
+        log(f"#{card['id']} 先压着：已有 {st['unanswered']} 张卡片没回复")
+        return
+    send_card(st, card)
+
+
+def flush_held(st, prefs):
+    """回复类卡片压超过 reply_hold_expire_minutes 就作废；未回复数没满时按先后补发压着的卡片。"""
+    now = time.time()
+    keep = []
+    for cid in st.get("held", []):
+        card = st["cards"][str(cid)]
+        if is_reply_card(card) and now - card["held_at"] > prefs.get("reply_hold_expire_minutes", 30) * 60:
+            card["status"] = "expired"
+            record(f"- #{cid} 压了超过 {prefs.get('reply_hold_expire_minutes', 30)} 分钟没轮到发给你，作废")
+            log(f"#{cid} 回复类卡片压太久，作废")
+            continue
+        keep.append(cid)
+    st["held"] = keep
+    while st["held"] and st.get("unanswered", 0) < prefs.get("max_unanswered_cards", 2):
+        card = st["cards"][str(st["held"].pop(0))]
+        card["status"] = "pending"
+        send_card(st, card)
 
 
 def send_card(st, card: dict):
@@ -139,6 +175,7 @@ def send_card(st, card: dict):
     for m in msg_ids:
         st["msg_to_card"][str(m)] = cid
     st["tg_sent"].append(time.time())
+    st["unanswered"] = st.get("unanswered", 0) + 1
     counters(st)["cards"] += 1
 
 
@@ -147,7 +184,7 @@ def new_card(st, prefs, **kw) -> dict:
     st["next_card"] += 1
     card = {"id": cid, "status": "pending", "created": datetime.now(timezone.utc).isoformat(), **kw}
     st["cards"][str(cid)] = card
-    send_card(st, card)
+    deliver(st, prefs, card)
     src = card.get("source") or {}
     opts = "\n".join(f"  {i}. {o}" for i, o in enumerate(card["options"], 1))
     record(f"## #{cid} {KIND_LABEL[card['kind']]} · {datetime.now(PT).strftime('%H:%M')} PT · 评分 {card.get('score', '-')}\n"
@@ -313,7 +350,8 @@ def handle_message(st, prefs, msg: dict):
         c = counters(st)
         tg.send(f"今天：卡片 {c['cards']} 张，已发 {c['total']} 条（回复 {c['reply']} / @grok {c['grok']} / "
                 f"评论 {c['commentary']} / 引用 {c['quote']}）。{'⏸ 已暂停' if st['paused'] else '▶ 运行中'}"
-                + "".join(f"\n🕒 #{i['card']} {hhmm(i['due'])}" for i in st.get("outbox", [])))
+                + "".join(f"\n🕒 #{i['card']} {hhmm(i['due'])}" for i in st.get("outbox", []))
+                + (f"\n📥 还有 {len(st['held'])} 张卡片压着，等你回复之前的卡片后再发" if st.get("held") else ""))
         return
     if low in ("暂停", "/pause"):
         st["paused"] = True
@@ -339,8 +377,20 @@ def handle_message(st, prefs, msg: dict):
     if not card:
         tg.send("没认出是哪张卡片：请直接回复那张卡片，或用「#编号 内容」。", reply_to=msg["message_id"])
         return
-    if card["status"] in ("posted", "skipped"):
-        tg.send(f"#{card['id']} 已经{'发过' if card['status'] == 'posted' else '跳过'}了。", reply_to=msg["message_id"])
+    if card["status"] in ("held",):
+        tg.send(f"#{card['id']} 还没发给你，先回复已经收到的卡片。", reply_to=msg["message_id"])
+        return
+    st["unanswered"] = 0  # 你回了卡片，未回复计数清零，压着的卡片接着发
+    try:
+        act_on_card(st, prefs, msg, card, text)
+    finally:
+        flush_held(st, prefs)
+
+
+def act_on_card(st, prefs, msg: dict, card: dict, text: str):
+    if card["status"] in ("posted", "skipped", "expired"):
+        tg.send(f"#{card['id']} " + {"posted": "已经发过了。", "skipped": "已经跳过了。",
+                                      "expired": "已作废。"}[card["status"]], reply_to=msg["message_id"])
         return
 
     use_image = True
@@ -351,6 +401,7 @@ def handle_message(st, prefs, msg: dict):
 
     if text in ("跳过", "不发", "skip", "x", "X"):
         st["outbox"] = [i for i in st.get("outbox", []) if i["card"] != card["id"]]
+        st["direct"] = [i for i in st.get("direct", []) if i["card"] != card["id"]]
         card["status"] = "skipped"
         tg.send(f"#{card['id']} 已跳过。", reply_to=msg["message_id"])
         record(f"- #{card['id']} 你的决定：跳过")
@@ -382,13 +433,22 @@ def handle_message(st, prefs, msg: dict):
     if card["kind"] == "grok" and "@grok" not in final.lower():
         final = "@grok " + final
     item = {"card": card["id"], "text": final, "use_image": use_image and bool(card.get("image_path")),
-            "reply_msg": msg["message_id"], "how": how, "high": is_urgent(card, prefs),
-            "approved": time.time(), "fails": 0}
-    st["outbox"] = [i for i in st.get("outbox", []) if i["card"] != card["id"]]  # 重复回复 = 用新版本替换
-    st["outbox"].append(item)
+            "reply_msg": msg["message_id"], "how": how, "approved": time.time(), "fails": 0}
+    record(f"- #{card['id']} 你的决定：{how}{'（不要图）' if not use_image else ''}"
+           + ("，回复类直接发" if is_reply_card(card) else "，进发布队列"))
+    if is_reply_card(card):  # 回复时效强：不排队，马上发
+        st["direct"] = [i for i in st.get("direct", []) if i["card"] != card["id"]] + [item]
+        card["status"] = "queued"
+        process_direct(st, prefs)
+        return
+    box = st.setdefault("outbox", [])
+    old = next((i for i in box if i["card"] == card["id"]), None)
+    if old:  # 重复回复 = 换成新版本，排队位置和时间不变
+        old.update(text=item["text"], use_image=item["use_image"], reply_msg=item["reply_msg"], how=how)
+        tg.send(f"🕒 #{card['id']} 已换成新版本，仍在 {hhmm(old['due'])} 发", reply_to=msg["message_id"])
+        return
+    box.append(item)
     card["status"] = "queued"
-    record(f"- #{card['id']} 你的决定：{how}{'（不要图）' if not use_image else ''}，"
-           f"{'时效高' if item['high'] else '时效普通'}")
     changed = reschedule(st, prefs)
     if item["due"] <= time.time() + 30:
         process_outbox(st, prefs)  # 可以立刻发：发完直接回「已发」
@@ -398,11 +458,8 @@ def handle_message(st, prefs, msg: dict):
 
 
 # ---------------- 发布队列 ----------------
-
-def is_urgent(card, prefs) -> bool:
-    """回复 / 引用大号新帖默认时效高（帖子过了热度窗口回复就没人看）；热点扫描的按 Gemini 判断。"""
-    return card.get("urgency", "high" if card.get("source") else "normal") == "high"
-
+# 回复类（is_reply_card）批准后直接发，走 st["direct"]，失败隔几分钟重试；
+# 其他类型按批准先后排队（不插队），每条和上一条排队发出的帖子隔 10–40 分钟的随机间隔。
 
 def hhmm(ts: float) -> str:
     d = datetime.fromtimestamp(ts, PT)
@@ -421,71 +478,65 @@ def into_window(ts: float, prefs) -> float:
 
 
 def reschedule(st, prefs) -> dict:
-    """时效高的排前面，其余按批准先后；相邻两条至少间隔 min_gap_minutes。返回 {卡片号: 旧时间} 中被顺延的。"""
-    gap = prefs.get("min_gap_minutes", 30) * 60
+    """按批准先后排；每条的间隔在入队时随机定好（queue_gap_minutes 区间）。返回被顺延超过 5 分钟的 {卡片号: 旧时间}。"""
+    lo, hi = prefs.get("queue_gap_minutes", [10, 40])
     box = st.setdefault("outbox", [])
-    box.sort(key=lambda i: (not i["high"], i["approved"]))
-    t = max(time.time(), st.get("last_post_ts", 0) + gap)
+    box.sort(key=lambda i: i["approved"])
+    prev = st.get("last_queue_post_ts", 0)
+    now = time.time()
     changed = {}
     for i in box:
-        due = into_window(max(t, i.get("retry_at", 0)), prefs)
+        gap = i.setdefault("gap", random.uniform(lo, hi) * 60)
+        due = into_window(max(now, prev + gap, i.get("retry_at", 0)), prefs)
         if i.get("notified") and i.get("due"):
             due = max(due, i["due"])  # 已经告诉过你的时间只会顺延，不会提前
-        if i.get("due") and i.get("notified") and due - i["due"] > 300:
-            changed[i["card"]] = i["due"]
+            if due - i["due"] > 300:
+                changed[i["card"]] = i["due"]
         i["due"] = due
-        t = due + gap
+        prev = due
     return changed
 
 
 def why_later(st, prefs, item) -> str:
-    gap = prefs.get("min_gap_minutes", 30)
     ahead = [i for i in st["outbox"] if i["due"] < item["due"]]
     item["notified"] = True
     if ahead:
-        return f"前面还有 {len(ahead)} 条排队，每条间隔 {gap} 分钟" + ("；时效高，已插到队首" if item["high"] and not any(
-            not i["high"] for i in ahead) else "")
+        return f"前面还有 {len(ahead)} 条排队，和上一条隔 {round(item['gap'] / 60)} 分钟"
     if not active_now(prefs):
         return "现在不在活跃时段"
-    return f"距上一条不足 {gap} 分钟"
+    return f"和上一条排队帖子隔 {round(item['gap'] / 60)} 分钟"
 
 
 def notify_shifts(st, changed: dict, exclude=None):
     for i in st.get("outbox", []):
         if i["card"] in changed and i["card"] != exclude:
-            tg.send(f"🕒 #{i['card']} 顺延到 {hhmm(i['due'])}（有时效更高的插队）", reply_to=i["reply_msg"])
+            tg.send(f"🕒 #{i['card']} 顺延到 {hhmm(i['due'])}（前面一条没按时发出去）", reply_to=i["reply_msg"])
 
 
-def process_outbox(st, prefs):
-    """到点的发一条（一次只发一条，保证间隔）。"""
-    box = st.get("outbox", [])
-    if not box or box[0]["due"] > time.time() + 1:
-        return
-    item = box[0]
+def try_publish(st, prefs, item, queued: bool) -> str:
+    """发一条。返回 done / drop（不再发） / retry（稍后再试）。成功只回一条「已发」。"""
     card = st["cards"][str(item["card"])]
     src = card.get("source") or {}
     if src.get("created_at_ts") and time.time() - src["created_at_ts"] > prefs.get("reply_expire_hours", 6) * 3600:
-        box.pop(0)
         card["status"] = "pending"
-        tg.send(f"⌛ #{card['id']} 原帖已超过 {prefs.get('reply_expire_hours', 6)} 小时，回复意义不大，没有发。"
+        tg.send(f"⌛ #{card['id']} 原帖已超过 {prefs.get('reply_expire_hours', 6)} 小时，意义不大，没有发。"
                 f"仍想发就再回复一次。", reply_to=item["reply_msg"])
-        reschedule(st, prefs)
-        return
+        return "drop"
     try:
         urls = publish(card, item["text"], item["use_image"])
     except Exception as e:  # noqa: BLE001
         item["fails"] += 1
         log(f"发布失败 #{card['id']}（第 {item['fails']} 次）: {e}")
         if item["fails"] >= 3:
-            box.pop(0)
             card["status"] = "pending"
             tg.send(f"❌ #{card['id']} 连续 3 次发布失败：{str(e)[:300]}\n可以再回复一次重试。", reply_to=item["reply_msg"])
-        else:
-            item["retry_at"] = time.time() + 600
-        reschedule(st, prefs)
-        return
-    box.pop(0)
-    st["last_post_ts"] = time.time()
+            return "drop"
+        item["retry_at"] = time.time() + (600 if queued else 180)
+        return "retry"
+    now = time.time()
+    st["last_post_ts"] = now
+    if queued:
+        st["last_queue_post_ts"] = now
     card.update(status="posted", posted=urls, final_text=item["text"],
                 posted_at=datetime.now(timezone.utc).isoformat())
     c = counters(st)
@@ -494,6 +545,24 @@ def process_outbox(st, prefs):
     tg.send(f"✅ 已发" + ("（拆成串推）" if len(urls) > 1 else "") + "\n" + "\n".join(urls), reply_to=item["reply_msg"])
     record(f"- #{card['id']} 发出：{' '.join(urls)}\n- 正文：{item['text']}")
     log(f"已发 #{card['id']} {urls[0]}")
+    return "done"
+
+
+def process_direct(st, prefs):
+    """回复类：批准即发；失败的到 retry_at 再试。"""
+    for item in list(st.get("direct", [])):
+        if item.get("retry_at", 0) <= time.time() + 1:
+            if try_publish(st, prefs, item, queued=False) != "retry":
+                st["direct"] = [i for i in st["direct"] if i is not item]
+
+
+def process_outbox(st, prefs):
+    """排队的到点发一条（一次只发一条）。"""
+    box = st.get("outbox", [])
+    if not box or box[0]["due"] > time.time() + 1:
+        return
+    if try_publish(st, prefs, box[0], queued=True) != "retry":
+        box.pop(0)
     notify_shifts(st, reschedule(st, prefs))
 
 
@@ -542,6 +611,8 @@ def main():
     if "last_post_ts" not in st:  # 用已发卡片里最新的时间初始化
         ts = [datetime.fromisoformat(c["posted_at"]).timestamp() for c in st["cards"].values() if c.get("posted_at")]
         st["last_post_ts"] = max(ts, default=0)
+    st.setdefault("last_queue_post_ts", st["last_post_ts"])
+    st.setdefault("unanswered", 0)
     last_alert = 0
     while True:
         prefs = load_prefs()
@@ -563,7 +634,9 @@ def main():
             continue  # 还没绑定私聊，先不推卡片
         now = time.time()
         try:
+            process_direct(st, prefs)
             process_outbox(st, prefs)
+            flush_held(st, prefs)
             save_state(st)
         except Exception:  # noqa: BLE001
             log("发布队列出错:\n" + traceback.format_exc())

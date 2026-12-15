@@ -1868,10 +1868,15 @@
         "heat_score": 26901264,
         "scheduled_time": "2026-12-14 17:00:00 PST",
         "iso_time": "2026-12-14T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most AI video tools output uneditable slop.\n\nEditkin just cracked the holy grail of programmatic video editing:\n\nIt’s a local-first video editor with a fully editable timeline + structured MCP tools. You feed raw footage to Claude Code or Codex, the agent reads the source material, creates an EditGraph, and executes the cuts natively.\n\nBefore:\n• 4 hours scrubbing timelines\n• Manually cutting silence and pauses\n• Sticking with rigid AI generators\n\nAfter:\n✅ AI agent inspects raw assets via MCP\n✅ Generates precision timeline cuts\n✅ Fully editable final project file\n✅ Runs 100% locally on your machine\n\nSolo-creator leverage just hit 100x. Don't build teams, build agent pipelines.\n\n🔗 https://github.com/Hao0321/Editkin\n\n#BuildInPublic #AIvideo #IndieHacker #OpenSource"
+        "content": "Most AI video tools output uneditable slop.\n\nEditkin just cracked the holy grail of programmatic video editing:\n\nIt’s a local-first video editor with a fully editable timeline + structured MCP tools. You feed raw footage to Claude Code or Codex, the agent reads the source material, creates an EditGraph, and executes the cuts natively.\n\nBefore:\n• 4 hours scrubbing timelines\n• Manually cutting silence and pauses\n• Sticking with rigid AI generators\n\nAfter:\n✅ AI agent inspects raw assets via MCP\n✅ Generates precision timeline cuts\n✅ Fully editable final project file\n✅ Runs 100% locally on your machine\n\nSolo-creator leverage just hit 100x. Don't build teams, build agent pipelines.\n\n🔗 https://github.com/Hao0321/Editkin\n\n#BuildInPublic #AIvideo #IndieHacker #OpenSource",
+        "thread_ids": [
+          "2132641856697905471"
+        ],
+        "tweet_url": "https://x.com/i/status/2132641856697905471",
+        "posted_at": "2026-12-15T01:00:17.581796+00:00"
       },
       {
         "repo": "jquery/jquery",

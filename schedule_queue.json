@@ -1904,10 +1904,15 @@
         "heat_score": 25892341,
         "scheduled_time": "2026-12-15 09:00:00 PST",
         "iso_time": "2026-12-15T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "If you're still using pip in 2025, you are literally burning dev hours for zero reason.\n\nPython packaging was a fractured nightmare of virtualenv, pyenv, poetry, and pip-tools...\n\nUntil @astral-sh dropped `uv`.\n\nNow 92k+ stars and moving at terminal velocity:\n\n🔥 10-100x faster than pip (installs massive ML deps in seconds)\n🔥 Single binary written in Rust — zero runtime overhead\n🔥 Replaces pip, pipx, poetry, pyenv, twine, and venv all at once\n🔥 Universal lockfile for bulletproof reproducible builds\n🔥 Run standalone scripts with zero setup\n\nSpeed isn't just a metric; it's leverage. When builds run 50x faster, your iteration loops go parabolic.\n\nSolo founders and lean teams: delete your fragmented tooling and install this today.\n\n🔗 https://github.com/astral-sh/uv\n\n#Python #RustLang #DevOps #Solopreneur #BuildInPublic"
+        "content": "If you're still using pip in 2025, you are literally burning dev hours for zero reason.\n\nPython packaging was a fractured nightmare of virtualenv, pyenv, poetry, and pip-tools...\n\nUntil @astral-sh dropped `uv`.\n\nNow 92k+ stars and moving at terminal velocity:\n\n🔥 10-100x faster than pip (installs massive ML deps in seconds)\n🔥 Single binary written in Rust — zero runtime overhead\n🔥 Replaces pip, pipx, poetry, pyenv, twine, and venv all at once\n🔥 Universal lockfile for bulletproof reproducible builds\n🔥 Run standalone scripts with zero setup\n\nSpeed isn't just a metric; it's leverage. When builds run 50x faster, your iteration loops go parabolic.\n\nSolo founders and lean teams: delete your fragmented tooling and install this today.\n\n🔗 https://github.com/astral-sh/uv\n\n#Python #RustLang #DevOps #Solopreneur #BuildInPublic",
+        "thread_ids": [
+          "2132883459916042366"
+        ],
+        "tweet_url": "https://x.com/i/status/2132883459916042366",
+        "posted_at": "2026-12-15T17:00:20.360967+00:00"
       }
     ]
   },

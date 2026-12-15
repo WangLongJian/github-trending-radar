@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 539,
+    "backlog_count": 549,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -1913,13 +1913,78 @@
         ],
         "tweet_url": "https://x.com/i/status/2132883459916042366",
         "posted_at": "2026-12-15T17:00:20.360967+00:00"
+      },
+      {
+        "repo": "danieldaeschle/rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "stars": 1720,
+        "stars_today": "616 stars today",
+        "heat_score": 61601720,
+        "scheduled_time": "2026-12-15 13:00:00 PST",
+        "iso_time": "2026-12-15T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Electron apps are a tax on high-performance builders.\n\nMicrosoft Teams consumes 2-4GB of RAM just to freeze when your manager pings you. It's bloated, sluggish, and robs your focus.\n\nSomeone just built the antidote: Rusty Teams.\n\nWritten completely in Rust using Zed's GPUI framework:\n\n• Blazing Fast: Loads from local cache, then syncs via real-time sockets\n• Native GPU Rendering: Silky 120 FPS UI, near-zero idle RAM\n• Enterprise Ready: Works directly inside corporate tenants with your work login\n• Private: Never touches your credentials (uses standard web auth)\n• Cross-platform: macOS, Linux, and Windows\n\nThis is the future of native desktop software. Kill the slop, reclaim your machine.\n\nLink: https://github.com/danieldaeschle/rusty-teams\n\n#RustLang #SoftwareEngineering #DeveloperTools #BuildInPublic"
+      },
+      {
+        "repo": "MemPalace/mempalace",
+        "url": "https://github.com/MemPalace/mempalace",
+        "stars": 60167,
+        "stars_today": "258 stars today",
+        "heat_score": 25860167,
+        "scheduled_time": "2026-12-15 17:00:00 PST",
+        "iso_time": "2026-12-15T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most AI wrappers waste millions on hallucinated summaries that lose critical context.\n\nMemPalace completely flips the script with verbatim, local-first memory — and it just crossed 60k stars:\n\nBEFORE:\n- Claude Code sessions expire after 30 days\n- Lossy summaries butcher your original prompts & logic\n- Bloated API bills just to retain context\n\nAFTER:\n- Verbatim storage: exact code & dialogue intact\n- 96.6% R@5 raw retrieval on LongMemEval\n- Zero external API costs (runs entirely local)\n- Spatial indexing (wings, rooms, drawers) for instant semantic search\n\nIf you're building solo or running high-context agent workflows, this is infinite leverage.\n\nRepo: https://github.com/MemPalace/mempalace\n\n#AI #OpenSource #DevTools #Claude #BuildInPublic"
+      },
+      {
+        "repo": "tailscale/tailcat",
+        "url": "https://github.com/tailscale/tailcat",
+        "stars": 9581,
+        "stars_today": "256 stars today",
+        "heat_score": 25609581,
+        "scheduled_time": "2026-12-15 21:00:00 PST",
+        "iso_time": "2026-12-15T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Silicon Valley secret: The best infrastructure is the one you don't have to manage.\n\nTailscale just dropped Tailcat — and it completely redefines peer-to-peer networking.\n\nBefore: Messing with public IPs, opening router ports, setting up centralized SaaS controllers, paying monthly seat costs.\n\nAfter: Run one lightweight Go command. Generate a short address. Instantly get a direct, point-to-point WireGuard tunnel punched straight through NAT firewalls.\n\nWhy this is pure builder leverage:\n⚡ Zero control plane needed (no login, no SaaS lock-in)\n⚡ Powered by WireGuard + magicsock NAT-busting tech\n⚡ CLI tool + embeddable Go library for microservices\n⚡ Seamless fallback to DERP relays when firewalls get strict\n\nThis is how solo founders move at 100x speed without enterprise overhead.\n\nhttps://github.com/tailscale/tailcat #DevOps #Golang #BuildInPublic #OpenSource"
+      },
+      {
+        "repo": "anomalyco/opencode",
+        "url": "https://github.com/anomalyco/opencode",
+        "stars": 228120,
+        "stars_today": "249 stars today",
+        "heat_score": 25128120,
+        "scheduled_time": "2026-12-16 09:00:00 PST",
+        "iso_time": "2026-12-16T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most devs are stuck paying $20/mo subscriptions for closed-source AI wrappers that hallucinate in a web UI.\n\nReal builders are ditching the hype and automating their entire stack directly in the terminal.\n\nMeet OpenCode: The open-source AI coding agent built for absolute developer leverage.\n\nWhy this is a game changer:\n\n• Operates directly inside your local repository\n• Plans, writes, tests, and refactors autonomously\n• 100% open source—plug in your own LLM keys\n• Works with any stack, from legacy code to modern microservices\n\nSolo founders are shipping full products in days instead of months. You don't need a 5-person dev team anymore—you just need the right autonomous agent running in your CLI.\n\nStop writing boilerplate by hand. Grab the repo and start building.\n\n🔗 https://github.com/anomalyco/opencode\n\n#DevTools #OpenSource #AI #BuildInPublic #Solopreneur"
+      },
+      {
+        "repo": "react/react",
+        "url": "https://github.com/react/react",
+        "stars": 252308,
+        "stars_today": "248 stars today",
+        "heat_score": 25052308,
+        "scheduled_time": "2026-12-16 13:00:00 PST",
+        "iso_time": "2026-12-16T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most founders waste 80% of their engineering cycles fighting DOM spaghetti.\n\nThe top 1% leverage React to turn a single developer into a full-scale product studio.\n\nBefore: Messy DOM queries, fragile listeners, breaking layouts on every state flip.\nAfter: Predictable component hierarchy, razor-sharp state sync, instant feature drops.\n\nWhy it dominates modern tech:\n\n✅ Declarative UI — state drives views without side-effect nightmares\n✅ Component-First — isolate logic, lego-block your entire product\n✅ Massive Ecosystem — unlimited battle-tested open-source modules\n✅ Universal Target — deploy from web straight to native mobile\n\nScale your leverage. Ship faster than bloated teams.\n\n👉 https://github.com/react/react\n\n#DeveloperLeverage #BuildInPublic #SoftwareEngineering #TechStack"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 582,
+    "backlog_count": 597,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3555,8 +3620,8 @@
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-15 09:00:00 CST",
-        "iso_time": "2026-12-15T09:00:00+08:00",
+        "scheduled_time": "2026-12-16 09:00:00 CST",
+        "iso_time": "2026-12-16T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3569,13 +3634,33 @@
         "content": "剪映和PR用户彻底被降维打击了。你还在熬夜逐帧剪片子，顶尖黑客已经在用代码批量收割流量。\n\nHeyGen刚刚开源了超级重磅神器：HyperFrames。\n\n核心逻辑极其暴力：Write HTML, render MP4。\n\n普通人的傻做法：\n❌ 找素材、切时间轴、调关键帧，折腾3小时做1条视频。\n\n顶级高手的十倍杠杆：\n✅ 直接把需求甩给 Claude Code 或 Codex\n✅ 用写网页代码的直觉写视频排版和动效\n✅ 终端一键并发渲染出成百上千条高清MP4\n✅ 附带免费 Studio 桌面端，无代码也能玩\n\n这不是工具升级，这是内容工业化对传统手艺人的彻底碾压！一人公司做矩阵号的核武器来了。\n\n开源地址：https://github.com/heygen-com/hyperframes\n\n#AI剪辑 #一人公司 #独立开发 #开源项目"
       },
       {
+        "repo": "danieldaeschle/rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "stars": 1720,
+        "stars_today": "616 stars today",
+        "heat_score": 61601720,
+        "scheduled_time": "2026-12-16 13:00:00 CST",
+        "iso_time": "2026-12-16T13:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "微软Teams开机占4G内存、打字卡成PPT的罪，今天终于被救赎了。极客用Rust爆改的原生客户端Rusty Teams彻底火了，秒开极速体验：https://github.com/danieldaeschle/rusty-teams 🧵",
+          "普通人忍受每天被Electron臃肿框架折磨，开个会风扇狂转电脑发烫；而高手直接用Rust加GPUI重构UI，渲染速度拉到120帧，把资源开销降到冰点。",
+          "最爽的是零上手门槛。它直接对接官方Web接口，不用额外注册，用你的公司账号直接登录。本地先读缓存秒开，再通过Socket实时同步，丝滑无感。",
+          "完全不碰你的账号密码，安全合规。Windows、Mac、Linux全平台覆盖，下载解压就能直接跑，瞬间拯救老电脑。",
+          "告别卡顿就是给自己抢时间。建议每个受够了原版Teams的打工人和开发者立刻替换体验。#程序员 #独立开发 #效率工具 #Rust"
+        ],
+        "content": "每一个用企业微信和Microsoft Teams的打工人，每天都在为微软的Electron技术债买单。\n\n开个会占4G内存，发条消息转圈3秒，风扇狂转电脑烫得像铁板烧——普通人只能默默忍受，而顶级极客直接用Rust把它爆改成原生客户端：Rusty Teams！\n\n这是近期最让我兴奋的效率破局项目：\n\n1️⃣ 极致轻量：用Rust + GPUI（Zed同款渲染引擎）打造，告别几百兆Chromium内核打包。\n2️⃣ 毫秒级唤醒：本地缓存极速启动，后台通过实时Socket同步，丝滑得不像在开会。\n3️⃣ 零配置门槛：直接拿公司企业账号登录，底层复用原生Web接口，不存任何个人密码。\n4️⃣ 全平台打通：Mac、Windows、Linux全部支持，双击即用。\n\n真正的高手，从不把时间浪费在等待卡顿上。解放你那台昂贵电脑的最后一步，就是换掉臃肿的垃圾客户端。\n\n项目直达：https://github.com/danieldaeschle/rusty-teams\n\n#程序员 #独立开发 #效率工具 #Rust #GitHub"
+      },
+      {
         "repo": "jackwener/OpenCLI",
         "url": "https://github.com/jackwener/OpenCLI",
         "stars": 32528,
         "stars_today": "576 stars today",
         "heat_score": 57632528,
-        "scheduled_time": "2026-12-15 13:00:00 CST",
-        "iso_time": "2026-12-15T13:00:00+08:00",
+        "scheduled_time": "2026-12-16 17:00:00 CST",
+        "iso_time": "2026-12-16T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3594,8 +3679,8 @@
         "stars": 17285,
         "stars_today": "531 stars today",
         "heat_score": 53117285,
-        "scheduled_time": "2026-12-15 17:00:00 CST",
-        "iso_time": "2026-12-15T17:00:00+08:00",
+        "scheduled_time": "2026-12-16 21:00:00 CST",
+        "iso_time": "2026-12-16T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3614,8 +3699,8 @@
         "stars": 4443,
         "stars_today": "516 stars today",
         "heat_score": 51604443,
-        "scheduled_time": "2026-12-15 21:00:00 CST",
-        "iso_time": "2026-12-15T21:00:00+08:00",
+        "scheduled_time": "2026-12-17 09:00:00 CST",
+        "iso_time": "2026-12-17T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3627,26 +3712,6 @@
           "别在过时的AI架构里卷体力了，掌握顶级基础设施才是放大杠杆的核心。\n\n立刻去 GitHub 给它点个 Star，今晚就把你的 Agent 跑起来！\n\n#独立开发 #AI工具 #出海搞钱 #一人公司"
         ],
         "content": "为什么别人做出的AI语音助手如丝般顺滑，你的Agent却卡成PPT？\n\n大部分人的傻做法：拼命堆砌向量数据库、多轮中间件转发，结果单次交互延迟高达3秒，用户秒关。\n真正顶级的杠杆打法：直接用底层低延迟推理架构。\n\nMoss (GitHub 4400+星，今日飙升榜Top) 彻底击碎了AI智能体的延迟壁垒：\n\n🔥 极致低延迟推理：专为实时语音与高频长任务Agent设计\n🔥 原生内置检索：免去繁琐外挂RAG管道，把检索直接做进推理层\n🔥 零迁移成本：完全兼容 OpenAI 接口规范，改一行 Base URL 就能跑\n🔥 现代栈全覆盖：Python 和 TypeScript 原生支持\n\n别再把时间浪费在缝合轮子上。用一人公司的思维拿到顶级基础设施的红利，省下来的延迟就是你的商业护城河。\n\n项目地址：https://github.com/usemoss/moss\n\n#人工智能 #独立开发 #出海搞钱 #GitHub"
-      },
-      {
-        "repo": "monid-ai/monid",
-        "url": "https://github.com/monid-ai/monid",
-        "stars": 6818,
-        "stars_today": "437 stars today",
-        "heat_score": 43706818,
-        "scheduled_time": "2026-12-16 09:00:00 CST",
-        "iso_time": "2026-12-16T09:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "普通开发者还在给AI手工写几十个API适配，顶尖的一人公司已经用“统一底座”降维打击了。Monid 就是工具界的 OpenRouter，1个接口打通2000+工具。开源项目：https://github.com/monid-ai/monid 🧵",
-          "传统做法的痛：做个智能体，搜索要接一套SDK，抓取要接一套，换个绘图或视频模型又要重写接口和鉴权。几十个供应商密钥天天变，光维护工具链就能把一个独立开发累趴下。",
-          "Monid把底层抹平了：统一Base URL加一个Key，直接挂载72家服务商的2,000+工具。全网深度抓取、企业投研背调、社媒平台托管、音视频生成，全变成了标准化乐高积木。",
-          "使用门槛低到离谱：如果你用AI Agent，直接把官方 SKILL.md 文件拉进智能体的技能目录，Agent 瞬间掌握两千项顶级能力，不需要你写一行冗余胶水代码。",
-          "告别低效造轮子，把精力放在真正的业务闭环和商业变现上。赶紧Star收藏并集成进你的Agent架构里！\n\n#AIAgent #独立开发 #一人公司 #出海"
-        ],
-        "content": "这是我最近见过最能打碎AI开发者认知差的神器：Monid。\n\n普通人写AI Agent还在做“笨工”：对接搜索写一套代码、对接抓取写一套、接社媒发帖和音视频API又得搞几套鉴权，维护70多个Key，月月排查Bug，累死累活还没上线。\n\n而顶尖搞钱玩家早就在用聚合杠杆了——\n正如OpenRouter统一了所有大模型API，Monid（monid-ai/monid）直接把2000+ Agent工具整合进了一个接口！\n\n只需配置1个Base URL和1个Key：\n1️⃣ 全网网页抓取与搜索直通\n2️⃣ 投研级企业与人物背景数据富化\n3️⃣ 全自动社媒矩阵发布与监控\n4️⃣ 顶级视频、图像与语音生成\n\n甚至智能体只需要读取一个SKILL.md就能自动具备全部工具调度能力，一人就能撑起一整座软件外包工厂。\n\n完全开源的连接器框架，别再做无效重复劳动：\nhttps://github.com/monid-ai/monid\n\n#AIAgent #独立开发 #一人公司 #开源项目 #出海搞钱"
       }
     ]
   }

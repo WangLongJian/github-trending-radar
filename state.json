@@ -4514,8 +4514,113 @@
       "url": "https://github.com/anomalyco/blood",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "pmndrs/react-three-fiber": {
+      "date": "2026-12-15",
+      "stars": 34414,
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "oraios/serena": {
+      "date": "2026-12-15",
+      "stars": 32271,
+      "url": "https://github.com/oraios/serena",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "google/brotli": {
+      "date": "2026-12-15",
+      "stars": 15240,
+      "url": "https://github.com/google/brotli",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "konvajs/konva": {
+      "date": "2026-12-15",
+      "stars": 15238,
+      "url": "https://github.com/konvajs/konva",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "openai/plugins": {
+      "date": "2026-12-15",
+      "stars": 9084,
+      "url": "https://github.com/openai/plugins",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "ocsjs/ocsjs": {
+      "date": "2026-12-15",
+      "stars": 6074,
+      "url": "https://github.com/ocsjs/ocsjs",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "walidboulanouar/freefall": {
+      "date": "2026-12-15",
+      "stars": 5300,
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "petergpt/cpp-3d-styles": {
+      "date": "2026-12-15",
+      "stars": 1935,
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "danieldaeschle/rusty-teams": {
+      "date": "2026-12-15",
+      "stars": 1720,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "facebookresearch/universal-brain": {
+      "date": "2026-12-15",
+      "stars": 1670,
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "warpdotdev/open-factory-spec": {
+      "date": "2026-12-15",
+      "stars": 1395,
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "maobao-ai/banana3-25d-parallax": {
+      "date": "2026-12-15",
+      "stars": 1281,
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "51bodila/awesome-chatgpt-trading": {
+      "date": "2026-12-15",
+      "stars": 1112,
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "huami1314/Facet": {
+      "date": "2026-12-15",
+      "stars": 984,
+      "url": "https://github.com/huami1314/Facet",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "ShintoKosei/Opusetta": {
+      "date": "2026-12-15",
+      "stars": 981,
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-14T15:21:32.403278"
+  "last_run": "2026-12-15T20:04:35.260117"
 }

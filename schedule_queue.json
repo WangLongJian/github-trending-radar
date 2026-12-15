@@ -1886,10 +1886,15 @@
         "heat_score": 26660077,
         "scheduled_time": "2026-12-14 21:00:00 PST",
         "iso_time": "2026-12-14T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop building bloated 400MB node_modules for landing pages that need simple interactivity.\n\njQuery 4.0.0 just officially launched, and it completely flips the modern web dev script.\n\nWhile frontend devs were busy arguing about Next.js hydration bugs and server components:\n❌ 10 layers of abstraction\n❌ Minutes of bundle compilation\n❌ Thousands of fragile npm dependencies\n\njQuery quietly cut out obsolete IE legacy, modernized its core, and delivered pure, lightning-fast DOM leverage:\n⚡ Zero-build tooling required\n⚡ Native ES modules support\n⚡ Smaller footprint, maximum performance\n⚡ Unmatched stability powering 70%+ of the live web\n\nSolopreneurs ship while framework purists configure webpack. Keep your stack lean and ship faster.\n\nhttps://github.com/jquery/jquery\n\n#JavaScript #WebDev #BuildInPublic #OpenSource"
+        "content": "Stop building bloated 400MB node_modules for landing pages that need simple interactivity.\n\njQuery 4.0.0 just officially launched, and it completely flips the modern web dev script.\n\nWhile frontend devs were busy arguing about Next.js hydration bugs and server components:\n❌ 10 layers of abstraction\n❌ Minutes of bundle compilation\n❌ Thousands of fragile npm dependencies\n\njQuery quietly cut out obsolete IE legacy, modernized its core, and delivered pure, lightning-fast DOM leverage:\n⚡ Zero-build tooling required\n⚡ Native ES modules support\n⚡ Smaller footprint, maximum performance\n⚡ Unmatched stability powering 70%+ of the live web\n\nSolopreneurs ship while framework purists configure webpack. Keep your stack lean and ship faster.\n\nhttps://github.com/jquery/jquery\n\n#JavaScript #WebDev #BuildInPublic #OpenSource",
+        "thread_ids": [
+          "2132702244126765545"
+        ],
+        "tweet_url": "https://x.com/i/status/2132702244126765545",
+        "posted_at": "2026-12-15T05:00:15.063238+00:00"
       },
       {
         "repo": "astral-sh/uv",

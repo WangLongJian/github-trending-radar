@@ -1958,10 +1958,15 @@
         "heat_score": 25609581,
         "scheduled_time": "2026-12-15 21:00:00 PST",
         "iso_time": "2026-12-15T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Silicon Valley secret: The best infrastructure is the one you don't have to manage.\n\nTailscale just dropped Tailcat — and it completely redefines peer-to-peer networking.\n\nBefore: Messing with public IPs, opening router ports, setting up centralized SaaS controllers, paying monthly seat costs.\n\nAfter: Run one lightweight Go command. Generate a short address. Instantly get a direct, point-to-point WireGuard tunnel punched straight through NAT firewalls.\n\nWhy this is pure builder leverage:\n⚡ Zero control plane needed (no login, no SaaS lock-in)\n⚡ Powered by WireGuard + magicsock NAT-busting tech\n⚡ CLI tool + embeddable Go library for microservices\n⚡ Seamless fallback to DERP relays when firewalls get strict\n\nThis is how solo founders move at 100x speed without enterprise overhead.\n\nhttps://github.com/tailscale/tailcat #DevOps #Golang #BuildInPublic #OpenSource"
+        "content": "Silicon Valley secret: The best infrastructure is the one you don't have to manage.\n\nTailscale just dropped Tailcat — and it completely redefines peer-to-peer networking.\n\nBefore: Messing with public IPs, opening router ports, setting up centralized SaaS controllers, paying monthly seat costs.\n\nAfter: Run one lightweight Go command. Generate a short address. Instantly get a direct, point-to-point WireGuard tunnel punched straight through NAT firewalls.\n\nWhy this is pure builder leverage:\n⚡ Zero control plane needed (no login, no SaaS lock-in)\n⚡ Powered by WireGuard + magicsock NAT-busting tech\n⚡ CLI tool + embeddable Go library for microservices\n⚡ Seamless fallback to DERP relays when firewalls get strict\n\nThis is how solo founders move at 100x speed without enterprise overhead.\n\nhttps://github.com/tailscale/tailcat #DevOps #Golang #BuildInPublic #OpenSource",
+        "thread_ids": [
+          "2133064635259715831"
+        ],
+        "tweet_url": "https://x.com/i/status/2133064635259715831",
+        "posted_at": "2026-12-16T05:00:16.199201+00:00"
       },
       {
         "repo": "anomalyco/opencode",

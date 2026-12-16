@@ -1940,10 +1940,15 @@
         "heat_score": 25860167,
         "scheduled_time": "2026-12-15 17:00:00 PST",
         "iso_time": "2026-12-15T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most AI wrappers waste millions on hallucinated summaries that lose critical context.\n\nMemPalace completely flips the script with verbatim, local-first memory — and it just crossed 60k stars:\n\nBEFORE:\n- Claude Code sessions expire after 30 days\n- Lossy summaries butcher your original prompts & logic\n- Bloated API bills just to retain context\n\nAFTER:\n- Verbatim storage: exact code & dialogue intact\n- 96.6% R@5 raw retrieval on LongMemEval\n- Zero external API costs (runs entirely local)\n- Spatial indexing (wings, rooms, drawers) for instant semantic search\n\nIf you're building solo or running high-context agent workflows, this is infinite leverage.\n\nRepo: https://github.com/MemPalace/mempalace\n\n#AI #OpenSource #DevTools #Claude #BuildInPublic"
+        "content": "Most AI wrappers waste millions on hallucinated summaries that lose critical context.\n\nMemPalace completely flips the script with verbatim, local-first memory — and it just crossed 60k stars:\n\nBEFORE:\n- Claude Code sessions expire after 30 days\n- Lossy summaries butcher your original prompts & logic\n- Bloated API bills just to retain context\n\nAFTER:\n- Verbatim storage: exact code & dialogue intact\n- 96.6% R@5 raw retrieval on LongMemEval\n- Zero external API costs (runs entirely local)\n- Spatial indexing (wings, rooms, drawers) for instant semantic search\n\nIf you're building solo or running high-context agent workflows, this is infinite leverage.\n\nRepo: https://github.com/MemPalace/mempalace\n\n#AI #OpenSource #DevTools #Claude #BuildInPublic",
+        "thread_ids": [
+          "2133004264779997451"
+        ],
+        "tweet_url": "https://x.com/i/status/2133004264779997451",
+        "posted_at": "2026-12-16T01:00:22.611890+00:00"
       },
       {
         "repo": "tailscale/tailcat",

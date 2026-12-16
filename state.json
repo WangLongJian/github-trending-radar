@@ -4619,8 +4619,113 @@
       "url": "https://github.com/ShintoKosei/Opusetta",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "ant-design/ant-design": {
+      "date": "2026-12-16",
+      "stars": 100608,
+      "url": "https://github.com/ant-design/ant-design",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "date": "2026-12-16",
+      "stars": 70687,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "commaai/openpilot": {
+      "date": "2026-12-16",
+      "stars": 64721,
+      "url": "https://github.com/commaai/openpilot",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "nuxt/nuxt": {
+      "date": "2026-12-16",
+      "stars": 61136,
+      "url": "https://github.com/nuxt/nuxt",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Zie619/n8n-workflows": {
+      "date": "2026-12-16",
+      "stars": 57550,
+      "url": "https://github.com/Zie619/n8n-workflows",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "ionic-team/ionic-framework": {
+      "date": "2026-12-16",
+      "stars": 52814,
+      "url": "https://github.com/ionic-team/ionic-framework",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "gofiber/fiber": {
+      "date": "2026-12-16",
+      "stars": 40469,
+      "url": "https://github.com/gofiber/fiber",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "aquasecurity/trivy": {
+      "date": "2026-12-16",
+      "stars": 40304,
+      "url": "https://github.com/aquasecurity/trivy",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "anthropics/knowledge-work-plugins": {
+      "date": "2026-12-16",
+      "stars": 38264,
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "jitsi/jitsi-meet": {
+      "date": "2026-12-16",
+      "stars": 30435,
+      "url": "https://github.com/jitsi/jitsi-meet",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "promptfoo/promptfoo": {
+      "date": "2026-12-16",
+      "stars": 28493,
+      "url": "https://github.com/promptfoo/promptfoo",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "elastic/kibana": {
+      "date": "2026-12-16",
+      "stars": 21428,
+      "url": "https://github.com/elastic/kibana",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "wagtail/wagtail": {
+      "date": "2026-12-16",
+      "stars": 20754,
+      "url": "https://github.com/wagtail/wagtail",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "beenuar/AiSOC": {
+      "date": "2026-12-16",
+      "stars": 9026,
+      "url": "https://github.com/beenuar/AiSOC",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "sqfcyily/deva": {
+      "date": "2026-12-16",
+      "stars": 2318,
+      "url": "https://github.com/sqfcyily/deva",
+      "source": "Trending (TypeScript)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-15T20:04:35.260117"
+  "last_run": "2026-12-16T12:08:12.795051"
 }

@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 561,
+    "backlog_count": 572,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2041,24 +2041,76 @@
         "posted_at": "2026-12-17T05:00:18.120048+00:00"
       },
       {
-        "repo": "Vincentwei1021/video-shotcraft",
-        "url": "https://github.com/Vincentwei1021/video-shotcraft",
-        "stars": 21485,
-        "stars_today": "237 stars today",
-        "heat_score": 23721485,
+        "repo": "Zaneris/passenger",
+        "url": "https://github.com/Zaneris/passenger",
+        "stars": 1974,
+        "stars_today": "523 stars today",
+        "heat_score": 52301974,
         "scheduled_time": "2026-12-17 09:00:00 PST",
         "iso_time": "2026-12-17T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "Visual Studio feels like 2012. Rider costs an enterprise sub. \n\nMeet Passenger: the open-source C# & .NET IDE built from scratch to give solo builders god-mode leverage 🚀\n\nStop letting heavy IDEs slow your ship velocity. Passenger packs everything modern dev workflows demand:\n\n⚡️ Roslyn editor with zero-latency typing\n⚡️ Step-back time-travel debugger (see state before crashes)\n⚡️ Built-in live Hot Reload + CPU/memory profilers\n⚡️ Full MCP Server integration so Claude/Cursor agents can drive your IDE natively\n⚡️ 100% cross-platform via Avalonia (Windows, macOS, Linux)\n\nBuilt on .NET 11 and completely open-source under MIT.\n\nThis is how solo founders ship like 20-person engineering teams.\n\nGitHub: https://github.com/Zaneris/passenger\n\n#dotnet #csharp #developer #coding #opensource #ai"
+      },
+      {
+        "repo": "Vincentwei1021/video-shotcraft",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft",
+        "stars": 21485,
+        "stars_today": "237 stars today",
+        "heat_score": 23721485,
+        "scheduled_time": "2026-12-17 13:00:00 PST",
+        "iso_time": "2026-12-17T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "The solo-founder tech stack just hit a whole new level of leverage.\n\nBEFORE:\n- Pay an agency $5,000 & wait 2 weeks for a 30s product demo.\n- Or generate random AI slop that flickers and looks amateur.\n\nNOW:\nMeet video-shotcraft (21k+ ⭐) — an open-source AI video skill built specifically for Claude Code & Codex.\n\nPrompt your agent to generate pixel-perfect, cinematic, fully editable React code (Remotion) instead of uncontrollable video frames:\n\n✨ 124 shot recipe cards for dynamic product reveals\n⚡ 150 live motion previews & presets\n🎵 Native beat synchronization & sound design\n🛠️ Motion Workbench + CapCut/JianYing direct export\n\nOne developer is now an entire motion graphics studio.\n\nCheck out the repo here:\nhttps://github.com/Vincentwei1021/video-shotcraft\n\n#AI #BuildInPublic #OpenSource #Claude #Remotion"
+      },
+      {
+        "repo": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "stars": 9084,
+        "stars_today": "232 stars today",
+        "heat_score": 23209084,
+        "scheduled_time": "2026-12-17 17:00:00 PST",
+        "iso_time": "2026-12-17T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop building AI wrapper toys. OpenAI just dropped the actual blueprint for solo-founder software factories.\n\nTheir official plugins repo leaked the cheat code for ultimate developer leverage:\n\nBEFORE:\n- 2 weeks struggling with SwiftUI setup\n- Manual Figma to code translation\n- Endless debugging of Expo & build loops\n\nAFTER (Codex Plugins):\n✅ Figma plugin: Code-to-Canvas & design system sync\n✅ iOS/macOS plugins: Native SwiftUI, refactors & packaging\n✅ Web apps: Deployment, payments & database scaffolding\n✅ MCP & Agent skills built-in out of the box\n\nOne builder with Codex can now ship at the velocity of a 10-person venture-backed engineering team. The leverage is frankly unfair.\n\nDig into the manifests here:\n👉 https://github.com/openai/plugins\n\n#AI #BuildInPublic #OpenAI #Solopreneur #DevTools"
+      },
+      {
+        "repo": "k2-fsa/OmniVoice",
+        "url": "https://github.com/k2-fsa/OmniVoice",
+        "stars": 18395,
+        "stars_today": "229 stars today",
+        "heat_score": 22918395,
+        "scheduled_time": "2026-12-17 21:00:00 PST",
+        "iso_time": "2026-12-17T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "ElevenLabs just got massive open-source competition, and almost nobody is paying attention.\n\nOmniVoice just dropped, and it supports voice cloning across 600+ languages with zero-shot fidelity.\n\nBefore:\n❌ Paying thousands in SaaS bills for multilingual localization\n❌ Robotic-sounding low-resource dialects\n❌ Painful fine-tuning pipelines\n\nNow:\n✅ 600+ languages out of the box\n✅ Diffusion LM-style architecture for ultra-realistic emotion\n✅ Zero-shot voice cloning with instant inference\n✅ Voice design: create net-new custom personas from scratch\n\nOne solo dev can now build a truly global podcast, news channel, or automated app localized across the entire planet in an afternoon. Pure asymmetric leverage.\n\nRun the Colab right now:\n🔗 https://github.com/k2-fsa/OmniVoice\n\n#AI #OpenSource #BuildInPublic #TechTrends"
+      },
+      {
+        "repo": "JuliusBrussee/caveman",
+        "url": "https://github.com/JuliusBrussee/caveman",
+        "stars": 120192,
+        "stars_today": "227 stars today",
+        "heat_score": 22820192,
+        "scheduled_time": "2026-12-18 09:00:00 PST",
+        "iso_time": "2026-12-18T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop paying the \"politeness tax\" on your coding agent API bills. 💸\n\nYour AI doesn't need to write flowery prose when fixing a bug. It burns your runway for zero added value.\n\nEnter Caveman: a proxy & skill that cuts agent tokens by 65% by forcing it to speak like a caveman.\n\nBefore vs After:\n❌ Before: \"Certainly! I'd be delighted to help you refactor this function to improve performance...\"\n✅ After: \"Fix bug. Cache query. Run test pass.\"\n\nThe results speak for themselves:\n⚡ 65% token cost reduction\n⚡ 21% cheaper per solved task than Codex\n⚡ Code output stays 100% exact\n⚡ Zero brain degradation\n⚡ Plug-and-play with your existing keys\n\nSolo-founders: this is how you turn a $1,000/mo agent burn into $350 without losing an ounce of speed.\n\n🔗 https://github.com/JuliusBrussee/caveman\n\n#AI #CodingAgents #DevTools #BuildInPublic #OpenSource"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 612,
+    "backlog_count": 627,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3694,8 +3746,8 @@
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-16 21:00:00 CST",
-        "iso_time": "2026-12-16T21:00:00+08:00",
+        "scheduled_time": "2026-12-17 17:00:00 CST",
+        "iso_time": "2026-12-17T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3713,8 +3765,8 @@
         "stars": 1720,
         "stars_today": "616 stars today",
         "heat_score": 61601720,
-        "scheduled_time": "2026-12-17 09:00:00 CST",
-        "iso_time": "2026-12-17T09:00:00+08:00",
+        "scheduled_time": "2026-12-17 21:00:00 CST",
+        "iso_time": "2026-12-17T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3733,8 +3785,8 @@
         "stars": 32528,
         "stars_today": "576 stars today",
         "heat_score": 57632528,
-        "scheduled_time": "2026-12-17 13:00:00 CST",
-        "iso_time": "2026-12-17T13:00:00+08:00",
+        "scheduled_time": "2026-12-18 09:00:00 CST",
+        "iso_time": "2026-12-18T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3753,8 +3805,8 @@
         "stars": 17285,
         "stars_today": "531 stars today",
         "heat_score": 53117285,
-        "scheduled_time": "2026-12-17 17:00:00 CST",
-        "iso_time": "2026-12-17T17:00:00+08:00",
+        "scheduled_time": "2026-12-18 13:00:00 CST",
+        "iso_time": "2026-12-18T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3768,24 +3820,24 @@
         "content": "苹果构筑了十几年的硬件税，被开源狠人一锅端了！\n\n普通开发者的认知：做 iOS 必须买两万的 Mac，忍受 40GB 卡顿成狗的 Xcode，CI/CD 必须租死贵的 Mac mini。\n顶尖高手的杠杆：用 xtool，直接在 Linux、Windows 或几块钱的云服务器上编译、打包、签名原生 iOS 应用！\n\nxtool 凭什么击碎生态垄断？\n• 全平台跑通：SwiftPM 直出 iOS 原生包，彻底抛弃笨重 IDE\n• 自动化打满：命令行打通苹果开发者账号，无缝签名与真机安装\n• 极客生产力：2.0 甚至支持了代码热重载，VS Code 直接写爽\n\n一人公司的本质是用最小成本撬动最高溢价。没有 Mac 不再是借口，全球 App Store 的美元红利，用你手头的垃圾电脑就能直接收割！\n\n开源地址：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #iOS开发 #开源项目 #出海赚钱"
       },
       {
-        "repo": "usemoss/moss",
-        "url": "https://github.com/usemoss/moss",
-        "stars": 4443,
-        "stars_today": "516 stars today",
-        "heat_score": 51604443,
-        "scheduled_time": "2026-12-17 21:00:00 CST",
-        "iso_time": "2026-12-17T21:00:00+08:00",
+        "repo": "Zaneris/passenger",
+        "url": "https://github.com/Zaneris/passenger",
+        "stars": 1974,
+        "stars_today": "523 stars today",
+        "heat_score": 52301974,
+        "scheduled_time": "2026-12-18 17:00:00 CST",
+        "iso_time": "2026-12-18T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
         "thread": [
-          "为什么别人的一人公司能跑出极速AI语音Agent，你的却卡成PPT？\n\nGitHub今天飙升500星的 Moss 彻底击穿延迟壁垒：把内置检索和超低延迟推理合二为一，专为实时与长程Agent而生！\n\n🔗 https://github.com/usemoss/moss 🧵",
-          "【痛点对比】\n普通做法：外挂向量库+多层中间件转发，一次对话卡顿2-3秒，语音交互像打电话欠费。\n高手打法：把检索直接焊死在推理层内部，砍掉所有多余网络跳数，实时响应直接起飞。",
-          "【核心优势】\n1. 极低首字延迟，说话不卡壳\n2. 原生内置记忆与检索，告别缝合怪架构\n3. 完美兼容 OpenAI 接口，换个 baseURL 就能无痛平替\n4. Python 与 TypeScript 双SDK官方支持。",
-          "【零门槛上手】\n不用重写已有业务逻辑，现有的 LangChain / LlamaIndex 或原生 OpenAI SDK 都能直接连。\n一个人就是一个软件工厂，省下的延迟和折腾成本，就是你跑赢竞品的绝对优势。",
-          "别在过时的AI架构里卷体力了，掌握顶级基础设施才是放大杠杆的核心。\n\n立刻去 GitHub 给它点个 Star，今晚就把你的 Agent 跑起来！\n\n#独立开发 #AI工具 #出海搞钱 #一人公司"
+          "普通人还在给笨重商业IDE交昂贵订阅费，顶级开发者已经用新武器降维打击了。全新开源 C#/.NET IDE「Passenger」杀疯了，自带AI Agent支持与时间倒流调试！\n\n项目地址：https://github.com/Zaneris/passenger 🧵",
+          "痛点太真实了：代码一崩查调用栈全靠猜？Passenger 自带「时光倒流调试」，能从崩溃点一步步往前倒退，直接看清每行代码执行时的真实变量值，查Bug效率暴涨10倍！",
+          "改一行代码重启5分钟？它直接集成热重载（Hot Reload）与内存/CPU分析器。一边跑服务一边改逻辑，XAML界面随着敲击即时渲染，把反馈循环压缩到极致。",
+          "最硬核的是原生内置了 MCP Server！这意味着你的 Claude、Cursor 或自主 Coding Agent 能直接像真人工程师一样，接管你的 IDE 查库、调优、修代码，彻底实现一人公司化。",
+          "完全免费开源（MIT协议），基于Avalonia打造，无论Windows、macOS还是Linux全都秒开流畅，零硬件门槛。\n\n赶紧 Star 备用，抢占效率认知差！\n\n#独立开发 #程序员 #开源项目 #dotnet"
         ],
-        "content": "为什么别人做出的AI语音助手如丝般顺滑，你的Agent却卡成PPT？\n\n大部分人的傻做法：拼命堆砌向量数据库、多轮中间件转发，结果单次交互延迟高达3秒，用户秒关。\n真正顶级的杠杆打法：直接用底层低延迟推理架构。\n\nMoss (GitHub 4400+星，今日飙升榜Top) 彻底击碎了AI智能体的延迟壁垒：\n\n🔥 极致低延迟推理：专为实时语音与高频长任务Agent设计\n🔥 原生内置检索：免去繁琐外挂RAG管道，把检索直接做进推理层\n🔥 零迁移成本：完全兼容 OpenAI 接口规范，改一行 Base URL 就能跑\n🔥 现代栈全覆盖：Python 和 TypeScript 原生支持\n\n别再把时间浪费在缝合轮子上。用一人公司的思维拿到顶级基础设施的红利，省下来的延迟就是你的商业护城河。\n\n项目地址：https://github.com/usemoss/moss\n\n#人工智能 #独立开发 #出海搞钱 #GitHub"
+        "content": "认知差就是生产力！当普通开发者还在抱怨Visual Studio卡成幻灯片、每年给JetBrains交上千授权费时，顶级的独立开发者已经换上全新武器了 ⚡️\n\n刚刚爆火的开源 .NET IDE —— Passenger，彻底击碎了传统IDE的垄断壁垒！\n\n为什么说它是一人公司的十倍杠杆？\n\n💥 核心痛点全击破：\n• 报错不用猜：自带「时光倒流」调试，能直接回退到抛异常的瞬间看内存值\n• 修改零等待：原生Hot Reload，边跑代码边改逻辑，无需反复重启编译\n• AI直接上手：原生内置 MCP Server！让你的 Cursor / Claude 智能体像真人一样帮你调代码、查数据库、跑性能分析\n• 极速且跨平台：基于 Avalonia 打造，在 macOS / Linux / Win 上轻如飞燕，告别卡顿！\n\n完全基于 MIT 协议免费开源，甚至预备好了 .NET 11 支持。门槛直接打到地平线，不管你是想降本增效的独立黑客，还是想用AI放大效率的超级个体，这都是今年必须星标的神器！\n\n开源地址：https://github.com/Zaneris/passenger\n\n#独立开发 #AI编程 #开源项目 #dotnet #程序员搞钱"
       }
     ]
   }

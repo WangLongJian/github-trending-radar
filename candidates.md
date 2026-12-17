@@ -8,6 +8,815 @@
 
 ---
 
+## 1. [saadkamal/opensky](https://github.com/saadkamal/opensky)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **3,567** (~3567 (7天内新建))
+- **官方介绍**: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+OpenAI just teased desktop agents, and the open-source community answered in 7 days flat.
+
+Meet Opensky: the ultimate open-source alternative to OpenAI Skydive that turns your computer into an autonomous software factory.
+
+Before: 47 open tabs, wrist pain from copy-pasting, manually wrangling windows and UI forms.
+After: You lean back, talk into your mic, and your OS literally drives itself in real time.
+
+What makes this an insane leverage weapon:
+• Full cross-platform: macOS, Windows & Linux native
+• Vision + Action: Reads screen, clicks buttons, types, scrolls across apps
+• Multi-Model Brain: Hook up ChatGPT, Gemini Live streaming, or run 100% locally with Ollama + Whisper (zero API bills, zero leaks)
+• Speaks 74 languages
+
+The solopreneur dream is having 10 silent interns running on your local machine.
+
+Check the repo before it hits 10k stars: https://github.com/saadkamal/opensky
+
+#AI #OpenSource #Productivity #Developer #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=OpenAI%20Skydive%20leaked%2C%20but%20open%20source%20already%20beat%20them%20to%20it.%20%F0%9F%A4%AF%0A%0AMeet%20Opensky%3A%20fully%20control%20your%20desktop%20via%20voice/text.%0A%0A%E2%9A%A1%EF%B8%8F%20Multi-OS%20%28Mac/Win/Linux%29%0A%E2%9A%A1%EF%B8%8F%20Auto%20clicks%2C%20types%20%26%20scrolls%0A%E2%9A%A1%EF%B8%8F%20Runs%20100%25%20offline%20via%20Ollama%0A%0APure%20developer%20leverage%3A%20https%3A//github.com/saadkamal/opensky)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你还在手动点鼠标切窗口？硅谷已经在用语音接管整台电脑了！
+
+OpenAI Skydive 刚爆火，开源圈7天就干出了最强神级平替——Opensky。
+
+普通人还在每天花3小时重复：开软件、复制粘贴、比对数据、填表格；
+顶级认知的人，直接动动嘴皮子，AI就像隐形打工人一样替你操作桌面：
+
+👉 彻底解放双手：你说“对比两款相机测评”，它自己开网页、翻评论、圈出关键差异。
+👉 全平台兼容：Mac、Windows、Linux 通吃，不挑设备。
+👉 零隐私顾虑：不想花API钱？直接接入 Ollama + Whisper，全离线在本地跑，连网都不用断！
+👉 74种语言丝滑识别，完全无学习门槛。
+
+未来的“一人公司”，核心竞争力就是你调动了多少个全自动AI代理。不要用肉身去拼体力劳动，把琐事甩给系统，自己只专注做决策搞钱。
+
+开源地址速存：https://github.com/saadkamal/opensky
+
+#人工智能 #开源项目 #效率工具 #一人公司 #搞钱思维
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=OpenAI%E7%9A%84%E6%A1%8C%E9%9D%A2AI%E8%BF%98%E6%B2%A1%E6%8D%82%E7%83%AD%EF%BC%8C%E5%BC%80%E6%BA%90%E5%B9%B3%E6%9B%BF%E7%9B%B4%E6%8E%A5%E6%9D%80%E7%96%AF%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%0AOpensky%EF%BC%9A%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%AE%A9%E7%94%B5%E8%84%91%E8%87%AA%E5%B7%B1%E7%82%B9%E9%BC%A0%E6%A0%87%E6%89%93%E5%AD%97%0A%E2%9C%85%20%E8%B7%A8%E5%B9%B3%E5%8F%B0Win/Mac/Linux%0A%E2%9C%85%20%E5%AE%9E%E6%97%B6%E7%9C%8B%E5%B1%8F%2B%E8%AF%AD%E9%9F%B3%E6%93%8D%E6%8E%A7%0A%E2%9C%85%20%E6%94%AF%E6%8C%81Ollama%E6%9C%AC%E5%9C%B00%E6%88%90%E6%9C%AC%E8%B7%91%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%A4%96%E6%8C%82%EF%BC%9Ahttps%3A//github.com/saadkamal/opensky)**
+
+---
+
+## 2. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `C#` | ⭐ **1,974** (523 stars today)
+- **官方介绍**: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Visual Studio feels like a dinosaur and Rider costs a recurring subscription.
+
+Then Passenger silently dropped—and it's pure builder leverage.
+
+A blazing fast, open-source C#/.NET IDE built natively on Avalonia for Mac, Linux, and Windows. 
+
+Old way: Pay enterprise licenses, wait 45 seconds for builds, manually copy-paste errors into Claude.
+
+New way (Passenger):
+• Time-travel debugging: Step BACK from crashes to see what caused them
+• Native Hot Reload & CPU/Memory profiler
+• Live XAML tooling for Avalonia & WPF
+• Built-in MCP Server: Your coding agent operates the IDE directly
+
+No bloat. MIT licensed. Built for the modern solo software factory.
+
+🔗 https://github.com/Zaneris/passenger
+
+#dotnet #csharp #developer #opensource #buildinpublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Visual%20Studio%20is%20bloated.%20JetBrains%20is%20costly.%0A%0AMeet%20Passenger%3A%20100%25%20free%2C%20open-source%20C%23/.NET%20IDE%20built%20with%20Avalonia.%0A%0A%E2%9A%A1%20Time-travel%20debugger%0A%E2%9A%A1%20Native%20Hot%20Reload%0A%E2%9A%A1%20Built-in%20MCP%20server%20for%20AI%20coding%20agents%0A%0APure%20builder%20leverage%3A%20https%3A//github.com/Zaneris/passenger)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+还在捏着鼻子忍受几十G的Visual Studio，或者每年花大几千给JetBrains续费？
+
+顶级开发者的核心资产是速度，而不是为臃肿的工具买单。刚刚在GitHub爆火的开源.NET IDE「Passenger」彻底颠覆了规则：
+
+❌ 普通人：开个项目等半天，报错全靠人工肉眼猜，改行代码反复重启
+⭕ 顶级杠杆：用 Passenger 毫秒级启动，直接“倒带调试”追溯奔溃源头
+
+它真正的杀手锏：
+1. 时间旅行调试：从任何崩溃点倒退排查每行变量，瞬间锁死Bug
+2. 极致轻量：基于 Avalonia 打造，跨平台原生流畅度拉满
+3. 降维打击：原生内置 MCP Server，直接把 IDE 权限交给你的 AI 编程助手
+
+完全免费，MIT开源协议。打破昂贵IDE垄断，一人软件工厂必备武器。
+
+🔗 https://github.com/Zaneris/passenger
+
+#独立开发 #开源工具 #程序员 #dotnet
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E7%AC%A8%E9%87%8D%E7%9A%84VS%E5%92%8C%E6%94%B6%E8%B4%B9%E7%9A%84Rider%E4%BA%A4%E6%99%BA%E5%95%86%E7%A8%8E%E4%BA%86%EF%BC%81%0A%0A%E5%85%A8%E6%96%B0%E5%BC%80%E6%BA%90C%23/.NET%E7%A5%9E%E5%99%A8%20Passenger%20%E6%9D%80%E7%96%AF%E4%BA%86%EF%BC%9A%0A%E2%9C%85%20%E5%85%8D%E8%B4%B9%E5%BC%80%E6%BA%90%E8%B7%A8%E5%B9%B3%E5%8F%B0%20%28Win/Mac/Linux%29%0A%E2%9C%85%20%E6%97%B6%E9%97%B4%E5%80%92%E6%B5%81%E8%B0%83%E8%AF%95%2B%E5%86%85%E5%AD%98%E5%88%86%E6%9E%90%0A%E2%9C%85%20%E5%86%85%E7%BD%AEMCP%E7%9B%B4%E6%8E%A5%E8%BF%9EAI%20Coding%20Agent%0A%0A%E5%BD%BB%E5%BA%95%E9%87%8A%E6%94%BE%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%94%9F%E4%BA%A7%E5%8A%9B%EF%BC%9Ahttps%3A//github.com/Zaneris/passenger)**
+
+---
+
+## 3. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Rust` | ⭐ **1,504** (~1504 (7天内新建))
+- **官方介绍**: Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+OpenAI just spent millions developing computer-use agents.
+
+An indie hacker rewrote the entire concept in a 16.3MB Rust binary—and it’s completely open source.
+
+Meet DeskDive.
+
+Before:
+❌ Heavy 2GB Electron apps that crawl
+❌ Locked to proprietary $20/mo APIs
+❌ Laggy 800ms screenshots wrecking agent loops
+
+Now with DeskDive:
+✅ Pure Rust native binary (16MB total footprint)
+✅ <6ms screen capture speed for instant visual loops
+✅ Connects to DeepSeek, Gemini Live, local Ollama, or any LLM
+✅ Native stdio MCP server: plug directly into Claude Code / Cursor / Windsurf
+✅ Runs seamlessly across Linux, Windows & macOS
+
+This is the ultimate autonomous agent bridge. Total local privacy, zero lock-in, infinite leverage.
+
+Star the repo before your timeline gets flooded 👇
+https://github.com/lymvista/DeskDive
+
+#RustLang #AIagents #OpenSource #DeepSeek #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=OpenAI%20Skydive%20just%20got%20open-sourced%20in%2016MB%20of%20pure%20Rust.%0A%0AMeet%20DeskDive%3A%0A%E2%9A%A1%20%3C6ms%20screen%20capture%0A%E2%9A%A1%20Plugs%20into%20DeepSeek%2C%20Gemini%2C%20Ollama%0A%E2%9A%A1%20Native%20stdio%20MCP%20for%20AI%20agents%0A%0A1%2C500%2B%20stars%20in%207%20days.%20Autonomous%20desktop%20control%20is%20here%3A%0Ahttps%3A//github.com/lymvista/DeskDive)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你还在手动点点点重复机械劳动？认知差就在这里：OpenAI刚炒热的桌面接管技术，已经被人用16.3MB的Rust代码彻底打下来了！
+
+上线7天狂揽1500+ Star的开源神作——DeskDive。
+
+普通人的傻做法：
+开着几个G内存的笨重工具，绑死高昂的闭源大模型，截一次屏卡1秒，自动化脚本动不动崩溃。
+
+顶级高手的十倍杠杆：
+一个16MB的极简Rust原生程序，毫秒级响应，直接把整个桌面变成AI的双手！
+
+为什么它会引爆技术圈？
+✅ 极致性能：小于6毫秒极速屏幕捕获，丝滑闭环
+✅ 完全自由：平替OpenAI，无缝直连DeepSeek、本地Ollama或Gemini
+✅ 原生MCP支持：直接接入Cursor、Claude Code，让写代码的Agent替你操控整台电脑
+✅ 跨平台全支持：Windows、macOS、Linux通吃，开箱即用
+
+一人公司搞钱的精髓是“极端杠杆”。别再给闭源巨头交高昂过路费了，把你的桌面自动化直接交给自己掌控。
+
+项目地址直接自取：
+https://github.com/lymvista/DeskDive
+
+#独立开发 #AI工具 #出海搞钱 #DeepSeek #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=OpenAI%E5%88%9A%E5%88%9A%E7%88%86%E7%81%AB%E7%9A%84%E6%A1%8C%E9%9D%A2AI%E4%BB%A3%E7%90%86%EF%BC%8C%E8%A2%AB%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E8%80%85%E7%94%A816MB%E7%BA%AFRust%E7%A7%92%E6%9D%80%E7%BA%A7%E5%BC%80%E6%BA%90%E4%BA%86%EF%BC%81%0A%0ADeskDive%E5%BD%BB%E5%BA%95%E6%89%93%E7%A9%BF%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%9A%0A%E2%9A%A1%20%3C6ms%E8%B6%85%E4%BD%8E%E5%BB%B6%E8%BF%9F%E6%88%AA%E5%B1%8F%0A%E2%9A%A1%20%E9%9B%B6%E6%88%90%E6%9C%AC%E6%8E%A5%E5%85%A5DeepSeek/Ollama/Gemini%0A%E2%9A%A1%20%E5%8E%9F%E7%94%9Fstdio%20MCP%E8%B5%8B%E8%83%BDAI%E7%BC%96%E7%A0%81%E5%8A%A9%E6%89%8B%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E9%A1%B6%E7%BA%A7%E8%87%AA%E5%8A%A8%E5%8C%96%E6%AD%A6%E5%99%A8%F0%9F%91%87%0Ahttps%3A//github.com/lymvista/DeskDive)**
+
+---
+
+## 4. [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **1,040** (~1040 (7天内新建))
+- **官方介绍**: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The gap between "AI video hobbyists" and "solo media studios" just evaporated.
+
+Most devs still prompt Midjourney or Runway shot-by-shot like it's 2023.
+
+This open-source repo turns LLMs (Claude Code, GPT, Gemini) into an end-to-end programmatic video director:
+
+• Feed it any MP4 ➔ Auto cut detection, storyboard & shot-by-shot prompt extraction
+• Generates frame-accurate Remotion / Canvas code to replicate motions
+• Built-in catalog of 662 curated open-source AI video skills
+• Zero-dependency local scripts for metadata & loudness analysis
+• Character & scene locking across multi-shot sequences
+
+Insane leverage for technical founders running high-output media engines without a production team.
+
+Check the repo: https://github.com/zhenbai123/GPT-code-video-skills
+
+#AI #BuildInPublic #OpenSource #Claude #GenerativeAI
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20manually%20prompting%20AI%20video%20models.%0A%0AThis%20new%20repo%20turns%20Claude/GPT%20into%20an%20automated%20video%20director%3A%0A%0A%E2%9A%A1%EF%B8%8F%20Reverse-engineers%20any%20MP4%20into%20exact%20prompts%0A%E2%9A%A1%EF%B8%8F%20662%20open-source%20video%20skills%0A%E2%9A%A1%EF%B8%8F%20Auto-generates%20code%20for%20Remotion/Canvas%0A%0A%F0%9F%94%97%20https%3A//github.com/zhenbai123/GPT-code-video-skills)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多做AI视频的还在一帧一帧截图、盲猜提示词，人家一人团队早开始“工业化逆向工程”了。
+
+刚发现一个爆火的开源狠货：GPT代码生成视频技能包。
+直接把 Claude、GPT、千问等大模型改装成“纯代码动画导演”：
+
+1. 爆款视频一键逆向：丢给它任意一段MP4，本地脚本自动抽帧切镜，直接倒推出精准的文生图/图生视频Prompt以及分镜表。
+2. 纯代码复刻：精准到原片@帧号的缓动与节奏，让AI直接写Canvas或Remotion代码高保真还原！
+3. 武器库拉满：打包了662个开源AI视频技能，不用再到处求教程。
+
+零依赖脚本，配合Cursor或Claude即装即用。做内容搞流量，拼的从来不是蛮力，而是认知杠杆。
+
+项目地址：https://github.com/zhenbai123/GPT-code-video-skills
+
+#AI视频 #开源项目 #一人公司 #副业搞钱 #AI工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%87%AA%E5%B7%B1%E7%9E%8E%E7%8C%9C%E7%88%86%E6%AC%BE%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%86%EF%BC%81%0A%0AGitHub%E7%AA%81%E7%8E%B0%E7%A5%9E%E7%BA%A7%E5%BC%80%E6%BA%90%E5%BA%93%EF%BC%9A%E8%BE%93%E5%85%A5%E4%BB%BB%E6%84%8F%E7%88%86%E6%AC%BEMP4%EF%BC%8CAI%E7%9B%B4%E6%8E%A5%E9%80%86%E5%90%91%E6%8B%86%E8%A7%A3%E5%87%BA%E4%B8%89%E8%81%94%E5%B8%A7%E5%88%86%E9%95%9C%2B%E9%80%90%E5%AD%97%E6%8F%90%E7%A4%BA%E8%AF%8D%2B%E4%BB%A3%E7%A0%81%E9%87%8D%E7%BB%98%E5%8A%A8%E7%94%BB%EF%BC%81%0A%0A%E2%9C%85%20%E9%80%86%E5%90%91%E6%8B%86%E8%A7%A3%E7%88%86%E6%AC%BEPrompt%0A%E2%9C%85%20%E7%BA%AF%E4%BB%A3%E7%A0%81Remotion%E5%A4%8D%E5%88%BB%0A%E2%9C%85%20%E6%95%B4%E5%90%88662%E4%B8%AA%E8%A7%86%E9%A2%91Agent%E6%8A%80%E8%83%BD%0A%0A%F0%9F%94%97%20https%3A//github.com/zhenbai123/GPT-code-video-skills)**
+
+---
+
+## 5. [azakhary/humanoit](https://github.com/azakhary/humanoit)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `JavaScript` | ⭐ **996** (~996 (7天内新建))
+- **官方介绍**: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The entire $10,000 3D character pipeline just got collapsed into a single browser tab.
+
+Historically, creating AAA 3D avatars required a painful multi-app nightmare:
+- MetaHuman for faces
+- Ornatrix for hair grooming
+- Marvelous Designer for cloth physics
+- Constant FBX/OBJ export-import hell
+
+Meet Humanoit. It's an open-source 3D character studio running completely on Three.js.
+
+Why solopreneurs & indie devs should care:
+✅ Sculpt facial expressions & body meshes natively
+✅ Comb, cut, and groom strand-level hair
+✅ Draw 2D patterns, sew panels & run real-time fabric draping
+✅ MIT-licensed: export straight to GLB/OBJ for games or WebGL
+
+Zero subscription fees. Zero app juggling. Extreme builder leverage.
+
+Repo: https://github.com/azakhary/humanoit
+
+#OpenSource #Threejs #IndieDev #GameDev #AI3D
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=MetaHuman%20%2B%20Marvelous%20Designer%20are%20being%20disrupted%20in%20your%20browser.%0A%0AHumanoit%20is%20insane%20%28100%25%20open-source%29%3A%0A%E2%9A%A1%EF%B8%8F%20Face%20%26%20body%20sculpting%0A%E2%9A%A1%EF%B8%8F%20Strand-level%20hair%20grooming%0A%E2%9A%A1%EF%B8%8F%202D%20pattern%20cloth%20simulation%0A%E2%9A%A1%EF%B8%8F%20Export%20to%20GLB/OBJ%0A%0APure%20leverage%3A%20https%3A//github.com/azakhary/humanoit)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+做3D数字人还在被动辄几万块的工业级软件收割？你的认知差被彻底击碎了！
+
+过去独立开发者做个带衣服和毛发的3D角色有多绝望？
+先开MetaHuman捏脸，再倒进Ornatrix做毛发，接着切到Marvelous Designer画版片缝衣服……文件导来导去，内存动辄爆炸，学费交了几万块，产出还是慢得像乌龟。
+
+刚开源的 Humanoit 直接掀桌子了：把这一整套工业管线直接塞进了浏览器单标签页！
+
+它凭什么能当超级个体的核武器？
+1. 极简捏脸：毫秒级调整面部表情与骨骼比例，无需臃肿引擎
+2. 发丝级理发：像梳头发一样实时梳理、修剪发丝几何体
+3. 物理布料：像真实裁缝一样绘制2D裁片，自动缝合并模拟垂坠物理
+4. 资产自由：MIT开源协议，一键导出标准GLB/OBJ，无缝丢进游戏或Web端
+
+Node.js环境就能跑，没有昂贵订阅费。一人做游戏、数字人IP的生产力直接被放大10倍！
+
+源码：https://github.com/azakhary/humanoit
+
+#独立开发 #数字人 #开源项目 #副业搞钱 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=3D%E5%BB%BA%E6%A8%A1%E8%BD%AF%E4%BB%B6%E5%8A%A8%E8%BE%84%E5%87%A0%E4%B8%87%E5%9D%97%E7%9A%84%E5%A3%81%E5%9E%92%E8%A2%AB%E5%BD%BB%E5%BA%95%E5%B9%B2%E7%A2%8E%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Humanoit%20%E7%9B%B4%E6%8E%A5%E5%9C%A8%E6%B5%8F%E8%A7%88%E5%99%A8%E8%B7%91%E9%80%9A%E5%85%A8%E5%A5%97%E8%A7%92%E8%89%B2%E7%AE%A1%E7%BA%BF%EF%BC%9A%0A%E2%9C%85%20%E6%8D%8F%E8%84%B8%E5%A1%91%E5%BD%A2%20%28%E5%AA%B2%E7%BE%8EMetaHuman%29%0A%E2%9C%85%20%E5%8F%91%E4%B8%9D%E7%BA%A7%E6%A2%B3%E7%90%86%E4%BF%AE%E5%89%AA%0A%E2%9C%85%202D%E5%B8%83%E6%96%99%E6%89%93%E7%89%88%E7%BC%9D%E5%90%88%E8%A7%A3%E7%AE%97%0A%E2%9C%85%20%E7%9B%B4%E6%8E%A5%E5%AF%BC%E5%87%BAGLB/OBJ%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E9%92%B1%E6%96%B0%E6%9D%A0%E6%9D%86%EF%BC%9Ahttps%3A//github.com/azakhary/humanoit)**
+
+---
+
+## 6. [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **980** (~980 (7天内新建))
+- **官方介绍**: Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The era of hiring a $10k pixel art studio for an indie prototype is officially DEAD.
+
+Most AI generators spit out blurry, useless "pixel slop" with broken palettes and ruined walk cycles. Totally unplayable in a real game engine.
+
+Meet nb3-pixel-character-craft:
+An open-source pipeline that stamps style onto clean-room CC0 2-bone IK mannequins and outputs game-ready sprite sheets.
+
+What it solves for solo devs:
+- 3 Camera modes: Isometric 8-Dir, Top-Down 4-Dir & MapleStory-style Side Chibi
+- Perfect 1px symmetric bounce kinematics (no deformed limbs)
+- 1 single AI generation auto-mirrors into complete Left/Right cycles
+- Native lossless grid extractor for Godot 4, Unity & Phaser 3
+
+Extreme leverage for 1-person software factories. Star this before your rivals do:
+🔗 https://github.com/cayden970207/nb3-pixel-character-craft
+
+#IndieGameDev #GameDev #GenerativeAI #GodotEngine #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Solo%20indie%20devs%20just%20got%20god-tier%20leverage%20%E2%9A%A1%EF%B8%8F%0A%0ATurn%201%20prompt%20into%20ready-to-ship%202D%20pixel%20sprite%20sheets%3A%0A-%208-dir%20Iso%20%2B%204-dir%20TopDown%20%2B%20Chibi%0A-%20CC0%202-bone%20IK%20mannequins%0A-%20Auto-mirror%20Godot/Unity%20sheets%0A%0AZero%20AI%20slop.%20100%25%20playable.%0A%F0%9F%94%97%20https%3A//github.com/cayden970207/nb3-pixel-character-craft)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+击碎独立游戏圈最大的一堵墙：像素序列帧终于不用按帧手搓了！
+
+普通人做独立游戏：
+花几万块外包像素画师，改个动作改到心力交瘁；或者用普通AI生出一堆糊成马赛克的“像素废图”，骨骼错位根本塞不进引擎。
+
+顶级的十倍杠杆玩家已经在用 nb3-pixel-character-craft：
+直接用开源工作流将风格精准附着在 CC0 双骨骼 IK 人偶上，单次生成即刻自动化镜像装配，生成游戏直用的工业级 Sprite Sheet！
+
+为什么它能颠覆一人游戏团队？
+1️⃣ 视角全覆盖：新增《冒险岛》同款2D横版Q版，兼具8向等轴测与4向俯视角
+2️⃣ 拒绝AI畸变：头身解耦+标准1px对称跳动步态，手部外露绝不被长发遮挡
+3️⃣ 原生直出：无损网格裁切，直接输出 Godot 4、Unity、Phaser 3 可读资产
+
+认知差就是生产力。以前需要一个像素美术组，现在一台电脑、一个开源技能，你一个人就是一个游戏工作室。
+
+传送门：https://github.com/cayden970207/nb3-pixel-character-craft
+
+#独立游戏 #独立开发 #一人公司 #游戏开发 #AI工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%81%9A%E7%8B%AC%E7%AB%8B%E6%B8%B8%E6%88%8F%E6%9C%80%E7%83%A7%E9%92%B1%E7%9A%84%E5%83%8F%E7%B4%A0%E5%8A%A8%E7%94%BB%EF%BC%8C%E8%A2%AB%E5%BC%80%E6%BA%90%E7%8B%A0%E7%8B%A0%E5%87%BB%E7%A9%BF%E4%BA%86%EF%BC%81%0A%0A%E4%BB%A5%E5%BE%80%E7%94%BB%E5%A5%97%E8%A1%8C%E8%B5%B0%E5%9B%BE%E8%A6%81%E7%A3%A8%E4%B8%A4%E5%91%A8%EF%BC%8C%E7%8E%B0%E5%9C%A8%E5%8D%95%E6%AC%A1%E7%94%9F%E5%9B%BE%E7%9B%B4%E6%8E%A5%E5%87%BA%E5%B7%A5%E4%B8%9A%E7%BA%A7%E7%B2%BE%E7%81%B5%E5%9B%BE%EF%BC%9A%0A%E2%9C%85%20%E5%86%92%E9%99%A9%E5%B2%9B%E9%A3%8E/4%E5%90%91%E4%BF%AF%E8%A7%86/8%E5%90%91%E7%AD%89%E8%BD%B4%0A%E2%9C%85%20%E7%BA%AF%E6%AD%A31px%E6%AD%A5%E6%80%81%E6%97%A0%E5%BA%9F%E5%B8%A7%0A%E2%9C%85%20%E5%AF%BC%E5%87%BA%E5%8D%B3%E6%8F%92Godot/Unity%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%9D%A0%E6%9D%86%E6%8B%89%E6%BB%A1%F0%9F%91%87%0Ahttps%3A//github.com/cayden970207/nb3-pixel-character-craft)**
+
+---
+
+## 7. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **866** (~866 (7天内新建))
+- **官方介绍**: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Solo founders are sleeping on this massive leverage cheat code.
+
+Why burn $500/mo on frontier model API tokens just to let subagents do mundane research and code validation?
+
+GeminiDock just dropped and it's brilliant: it turns the macOS native Gemini app into a completely silent, zero-popup background subagent via standard MCP & CLI.
+
+Before vs After:
+❌ Before: Clunky web scrapers, annoying popups stealing focus, or bleeding API credits.
+✅ After: Native Swift UI automation running entirely in the background while you code.
+
+What makes it elite:
+• Zero popups, zero reverse proxy
+• Standard MCP server ready for Cursor, Claude Code & Codex
+• Concurrent non-blocking stdio architecture
+• Optional Google Colab GPU offload
+
+Your IDE now commands Gemini without paying an extra dime.
+
+🔗 https://github.com/hejingzhouai/geminidock
+
+#AI #Coding #DeveloperTools #BuildInPublic #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20insane%20API%20bills%20for%20sub-agents.%20%F0%9F%A4%AF%0A%0AGeminiDock%20turns%20macOS%20native%20Gemini.app%20into%20a%20silent%2C%20zero-popup%20background%20subagent%20via%20MCP%20%26%20CLI.%0A%0A%E2%9A%A1%EF%B8%8F%20Native%20Swift%20AXUIElement%0A%E2%9A%A1%EF%B8%8F%20Plugs%20into%20Cursor/Claude%20Code%0A%E2%9A%A1%EF%B8%8F%20Free%20compute%0A%0A%F0%9F%94%97%20https%3A//github.com/hejingzhouai/geminidock)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差往往就是每个月几千块的真金白银。
+
+普通人玩一人公司：为了让子代理跑代码自检、搜索文献，疯狂充值商业API，账单哗哗流血，心疼得要死。
+顶级黑客的玩法：直接把 macOS 本机的原生 Gemini.app 榨干到极致！
+
+开源黑马 GeminiDock 刚上线就暴涨800+星。它用原生 Swift 底层技术，把官方 Gemini 应用彻底伪装成一个“纯后台、零弹窗”的标准 MCP 服务！
+
+这意味着什么？
+✅ 零弹窗抢占焦点：它在背后默默干活，你敲代码完全不被打扰
+✅ 零反代安全稳定：基于原生 AXUIElement，不走危险第三方中转
+✅ 完美接入生态：Cursor、Claude Code、Codex 直接以子代理身份随意调用
+✅ 零成本算力放大：直接白嫖桌面端现成权限，甚至还能挂载 Colab GPU！
+
+工具把成本压到极致，剩下的就是纯利润。Mac 用户直接去拉镜像上手体验。
+
+项目：https://github.com/hejingzhouai/geminidock
+
+#独立开发 #一人公司 #AI编程 #Cursor #MCP
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BE%88%E5%A4%9A%E4%BA%BA%E8%BF%98%E5%9C%A8%E7%BB%99AI%E5%AD%90%E4%BB%A3%E7%90%86%E7%96%AF%E7%8B%82%E5%85%85API%EF%BC%8C%E9%AB%98%E6%89%8B%E5%B7%B2%E7%BB%8F%E7%99%BD%E5%AB%96%E5%8E%9F%E7%94%9F%E7%AE%97%E5%8A%9B%E4%BA%86%EF%BC%81%0A%0AGeminiDock%E6%8A%8AmacOS%E7%89%88Gemini%E7%88%86%E6%94%B9%E6%88%90%E7%BA%AF%E5%90%8E%E5%8F%B0%E3%80%81%E9%9B%B6%E5%BC%B9%E7%AA%97MCP%E5%AD%90%E4%BB%A3%E7%90%86%EF%BC%9A%0A%E2%9C%85%200%E5%BC%B9%E7%AA%97%E9%9D%99%E9%BB%98%E8%BF%90%E8%A1%8C%0A%E2%9C%85%200%E5%8F%8D%E4%BB%A3%E7%9B%B4%E8%BF%9ECursor/Claude%20Code%0A%E2%9C%85%20%E6%9E%81%E5%BA%A6%E7%9C%81%E9%92%B1%0A%0A%E4%BC%A0%E9%80%81%E9%97%A8%EF%BC%9Ahttps%3A//github.com/hejingzhouai/geminidock)**
+
+---
+
+## 8. [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `JavaScript` | ⭐ **840** (~840 (7天内新建))
+- **官方介绍**: Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop settling for flat skyboxes in 2025. WebGL 2 just unlocked movie-grade volumetric realism.
+
+Cloud Lab dropped out of nowhere and hit 800+ stars in a few days. It renders dynamic volumetric clouds directly in your browser with ZERO dependencies.
+
+Before:
+❌ Static skybox textures that feel dead
+❌ Heavy 3D engines bloated with 500MB node_modules
+❌ Complex shaders taking weeks to configure
+
+Now:
+✅ Seeded formations (cumulus, stratus, etc.)
+✅ Real-time wind, swirl, and sunlight rims
+✅ Drop-in <script type="module"> static engine
+✅ Insane 60FPS browser performance
+
+This is what pure developer leverage looks like. Web graphics are entering a new era.
+
+🔗 https://github.com/lovisdotio/cloud-lab
+
+#WebGL #CreativeCoding #JavaScript #IndieHacker #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=WebGL%202%20just%20hit%20AAA%20movie%20grade%20in%20your%20browser%20%F0%9F%A4%AF%0A%0ACloud%20Lab%20renders%20real-time%20volumetric%20clouds%20with%20zero%20build%20step%3A%0A%E2%9A%A1%208%20cloud%20families%20%C3%97%207%20light%20rigs%0A%E2%9A%A1%20Dynamic%20wind%20%26%20shear%20airflow%0A%E2%9A%A1%20Pure%20vanilla%20JS/GLSL%0A%0A%F0%9F%94%97%20https%3A//github.com/lovisdotio/cloud-lab)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多做独立开发和独立站的朋友，产品质感一直停留在廉价模版层级，最核心的认知差就是：你还在用静态图片和假贴图，顶尖高手早已在浏览器里跑电影级体积云渲染！
+
+刚开源 7 天爆砍 800+ 星的 Cloud Lab，直接把游戏大作级的实时体积云搬进了 WebGL 2：
+
+❌ 普通做法：到处淘高分辨率天空贴图，死板卡顿还占带宽
+🔥 顶级杠杆：一行 vanilla JS 引入，实时计算阳光穿透与动态气流！
+
+来看看它的变态能力：
+✔ 8 大经典云彩形态 × 7 套全局动态光照
+✔ 真实流体力学：风切变、上升气流实时驱动
+✔ 没有任何 npm 构建依赖，拷走几个静态文件就能跑
+✔ 丝滑 60 帧，直接让你的产品页面视觉维度降维打击
+
+高手拼的不是加班时长，而是谁能把最前沿的基础设施变成自己的武器库。
+
+🔗 https://github.com/lovisdotio/cloud-lab
+
+#独立开发 #WebGL #前端开发 #开源项目 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%87%BB%E7%A2%8E%E5%89%8D%E7%AB%AF%E8%A7%86%E8%A7%89%E5%A3%81%E5%9E%92%EF%BC%81%E6%99%AE%E9%80%9A%E4%BA%BA%E5%9C%A8%E6%89%BE%E5%81%87%E8%B4%B4%E5%9B%BE%EF%BC%8C%E9%AB%98%E6%89%8B%E7%9B%B4%E6%8E%A5%E5%9C%A8%E6%B5%8F%E8%A7%88%E5%99%A8%E8%B7%91%E7%94%B5%E5%BD%B1%E7%BA%A7%E4%BD%93%E7%A7%AF%E4%BA%91%EF%BC%9A%0A%0A%E2%9C%85%20%E7%BA%AF%E5%8E%9F%E7%94%9F%20WebGL%202%EF%BC%8C%E9%9B%B6%E6%9E%84%E5%BB%BA%E9%9B%B6%E4%BE%9D%E8%B5%96%0A%E2%9C%85%208%E7%A7%8D%E4%BA%91%E7%B3%BB%C3%977%E5%A5%97%E5%85%89%E7%85%A7%EF%BC%8C%E9%9A%8F%E9%A3%8E%E5%AE%9E%E6%97%B6%E6%B5%81%E5%8A%A8%0A%E2%9C%85%20%E5%87%A0%E8%A1%8C%E4%BB%A3%E7%A0%81%E5%8D%B3%E5%88%BB%E9%9B%86%E6%88%90%203D%20%E6%A2%A6%E5%B9%BB%E8%83%8C%E6%99%AF%0A%0A%F0%9F%94%97%20https%3A//github.com/lovisdotio/cloud-lab)**
+
+---
+
+## 9. [11charts/11charts-app](https://github.com/11charts/11charts-app)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `Unknown` | ⭐ **834** (~834 (7天内新建))
+- **官方介绍**: Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Crypto order flow terminals charge $100-$300/mo just to show you market depth.
+
+A group of software engineers got sick of bleeding SaaS subscriptions, built their own institutional-grade terminal, and just released it for ZERO dollars.
+
+Meet 11Charts:
+
+BEFORE:
+- Paying monthly rent to see whale footprints
+- Laggy web UIs crashing during volatility
+- Losing local trade data on page refresh
+
+AFTER:
+- Footprints & Delta Clusters in real-time
+- CVD, TPO, and responsive DOM ladder
+- Local tape recording (replay any wild session later)
+- Native desktop app (Win64 / macOS Apple Silicon)
+
+Zero paywalls. Pure builder leverage destroying overpriced trading software.
+
+Check the repo: https://github.com/11charts/11charts-app
+
+#Crypto #Trading #OrderFlow #OpenSource #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20%24100%2B/mo%20for%20crypto%20order%20flow%20terminals.%0A%0AA%20team%20of%20dev%20chads%20got%20fed%20up%20with%20SaaS%20pricing%20and%20open-sourced%20their%20own%3A%0A%0A%E2%9A%A1%20Footprints%20%26%20Delta%20clusters%0A%E2%9A%A1%20CVD%20%26%20TPO%0A%E2%9A%A1%20DOM%20ladder%20%26%20Tick%20replay%0A%0A100%25%20free%20on%20Win/Mac%3A%0Ahttps%3A//github.com/11charts/11charts-app)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+做交易最残忍的认知差：散户还在看迟钝的均线，巨鲸早已用订单流底牌在绞杀对手。
+
+市面上专业级 Footprint、CVD、TPO 终端，每月动辄收你几百美金的订阅费。
+几个看不惯暴利 SaaS 的工程师出手了，直接开源免费送给所有人：11Charts！
+
+【普通散户 vs 顶级武器】
+- 普通人：盯着普通K线盲猜主力意图，追高杀跌
+- 顶级交易者：看清微观买卖失衡，紧跟大单清算节点
+
+【核心神级功能】
+✅ 实时足迹图 (Footprints) 与 Delta 簇
+✅ CVD 累计成交量差 & TPO 市场轮廓
+✅ 深度 DOM 阶梯 & 大额爆仓捕捉
+✅ 本地磁带式记录，盘后随时 1:1 毫秒级复盘
+
+【极低使用门槛】
+Windows / Mac(M系列芯片) 原生桌面客户端，内置运行环境，解压即用，无需复杂配置。
+
+打破工具垄断，这就是程序员给交易圈的一记响亮耳光。
+项目地址：https://github.com/11charts/11charts-app
+
+#交易日常 #加密货币 #开源工具 #订单流 #副业搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A4%A9%E4%BB%B7%E8%AE%A2%E5%8D%95%E6%B5%81%E8%BD%AF%E4%BB%B6%E9%80%81%E4%BA%BA%E5%A4%B4%E4%BA%86%EF%BC%81%E5%87%A0%E4%B8%AA%E7%A1%AC%E6%A0%B8%E7%A8%8B%E5%BA%8F%E5%91%98%E5%8F%97%E5%A4%9F%E4%BA%86%E9%AB%98%E6%98%82%E8%AE%A2%E9%98%85%E8%B4%B9%EF%BC%8C%E7%9B%B4%E6%8E%A5%E6%89%8B%E6%90%93%E4%BA%86%E4%B8%80%E6%AC%BE%E5%AE%8C%E5%85%A8%E5%85%8D%E8%B4%B9%E7%9A%84%E4%B8%93%E4%B8%9A%E7%BA%A7%E7%BB%88%E7%AB%AF%EF%BC%9A%0A%0A%E2%9C%85%20%E8%B6%B3%E8%BF%B9%E5%9B%BE%20%26%20Delta%E7%B0%87%0A%E2%9C%85%20CVD%20%26%20TPO%20%E5%B8%82%E5%9C%BA%E8%BD%AE%E5%BB%93%0A%E2%9C%85%20DOM%E7%9B%98%E5%8F%A3%20%26%20%E6%9C%AC%E5%9C%B0Tick%E5%A4%8D%E7%9B%98%0A%0A%E6%9E%81%E9%80%9F%E5%BC%80%E5%86%B2%EF%BC%9Ahttps%3A//github.com/11charts/11charts-app)**
+
+---
+
+## 10. [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **780** (~780 (7天内新建))
+- **官方介绍**: Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Security research just hit its ChatGPT moment.
+
+While traditional whitehats spend 40 hours manually decompiling closed-source software, Plumb lets a swarm of autonomous agents do it end-to-end.
+
+It doesn't just hallucinate code snippets like basic AI slop. It spins up real deployments, hunts vulnerabilities, and verifies live RCE on running environments.
+
+What Plumb brings to the table:
+✅ Autonomous multi-agent vulnerability discovery
+✅ Target: closed-source, self-hosted software
+✅ Real-time exploit generation & live RCE proof
+✅ Complete reasoning traces open-sourced on Hugging Face
+✅ 15 confirmed CVEs + 120 pending
+
+One solo security researcher can now out-produce a 10-person Red Team.
+
+Grab the repo before it blows up completely:
+🔗 https://github.com/Exploit-Garbage/Plumb
+
+#CyberSecurity #AI #OpenSource #DevTools #Infosec
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Autonomous%200-day%20hunting%20is%20here.%0A%0APlumb%20deploys%20closed-source%20software%2C%20hunts%20zero-days%2C%20%26%20verifies%20live%20RCE%20with%20full%20reasoning%20traces.%0A%0A%F0%9F%94%A5%2015%20CVEs%20confirmed%0A%E2%9A%A1%20Multi-agent%20architecture%0A%F0%9F%93%8A%20180%20advisories%0A%0APure%20developer%20leverage%3A%0Ahttps%3A//github.com/Exploit-Garbage/Plumb)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差瞬间被击碎：当普通白帽子还在熬夜手动逆向打靶时，顶级玩家已经开始用AI Agent批量挖0-day了！
+
+刚开源7天就狂揽近800星的神仙项目 Plumb，直接把网络安全拉进了自动化工业时代。
+
+普通人做法：
+❌ 花两周逆向闭源系统
+❌ 靠人肉尝试各种注入点
+❌ 盲目写PoC，99%都是无用功
+
+Plumb的降维打击：
+✅ 全自主多智能体协同
+✅ 专攻闭源、私有化部署系统
+✅ 真实环境部署 + 自动Live RCE实机验证
+✅ 完整推理链条已开源到Hugging Face
+✅ 已经拿到15个正式CVE，120+等待确认中
+
+这根本不是写代码的AI玩具，这是能直接产出核心安全资产的一人武器库。只要你懂一点Python，就能用这套框架去跑漏洞赏金，效率直接拉满十倍。
+
+项目地址：
+https://github.com/Exploit-Garbage/Plumb
+
+#人工智能 #网络安全 #开源项目 #独立开发 #生产力工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%87%BB%E7%A2%8E%E5%AE%89%E5%85%A8%E5%9C%88%E8%AE%A4%E7%9F%A5%E5%B7%AE%EF%BC%81%E4%B8%80%E4%BA%BA%E6%8C%96%E5%87%BA15%E4%B8%AACVE%EF%BC%9F%0A%0A%E5%BC%80%E6%BA%90%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%930-day%E6%8C%96%E6%8E%98%E7%B3%BB%E7%BB%9FPlumb%E6%A8%AA%E7%A9%BA%E5%87%BA%E4%B8%96%EF%BC%9A%0A%E2%9A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E5%AE%9E%E6%9C%BA%E9%83%A8%E7%BD%B2%0A%E2%9A%A1%E9%97%AD%E6%BA%90%E8%BD%AF%E4%BB%B6%E6%BC%8F%E6%B4%9E%E5%85%A8%E8%87%AA%E5%8A%A8%E9%97%AD%E7%8E%AF%0A%E2%9A%A1%E5%AE%9E%E9%94%A4%E9%AA%8C%E8%AF%81RCE%EF%BC%8C%E6%8B%92%E7%BB%9DAI%E5%B9%BB%E8%A7%89%0A%0A%E5%8D%81%E5%80%8D%E6%8A%80%E6%9C%AF%E6%9D%A0%E6%9D%86%E5%B7%B2%E7%BB%8F%E6%9D%A5%E4%BA%86%EF%BC%9A%0Ahttps%3A//github.com/Exploit-Garbage/Plumb)**
+
+---
+
+## 11. [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `HTML` | ⭐ **750** (~750 (7天内新建))
+- **官方介绍**: AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison 
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI solopreneurs are burning 60% of their MRR straight into OpenAI & Anthropic's pockets.
+
+Smart builders don't buy direct. They use API relays.
+
+Someone just open-sourced the holy grail of LLM cost optimization: AI API Gateway Rankings.
+
+They benchmarked 84 global gateways across 6 tiers so you never overpay again:
+
+• True price/1M tokens breakdown
+• OpenAI & Claude wholesale discounts
+• Codex & Claude Code relay support
+• Latency, proxy safety & reliability verified
+
+Before: Paying $20/M tokens like a casual
+After: Slashing inference bills by 70% with identical outputs
+
+Extreme leverage isn't just shipping fast—it's running a zero-fat infra stack.
+
+Check the tiers: https://github.com/lmdk321321/AI-API-Gateway-Rankings
+
+#BuildInPublic #AI #IndieHacker #OpenAI
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20overpaying%20OpenAI%20%26%20Claude%20direct%20rates.%20%F0%9F%92%B8%0A%0ASomeone%20benchmarked%2084%20AI%20API%20gateways%20worldwide%20across%206%20price%20tiers%3A%0A%0A%E2%9A%A1%2050-80%25%20cheaper%20tokens%0A%E2%9A%A1%20Tested%20latency%20%26%20uptime%0A%E2%9A%A1%20Multi-model%20routing%0A%0AGoldmine%20for%20builders%3A%0Ahttps%3A//github.com/lmdk321321/AI-API-Gateway-Rankings)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你跟月入数万的独立开发者，最大差距不是技术，而是信息差。
+
+普通人老老实实绑外币卡，原价顶格给 OpenAI 和 Anthropic 进贡；聪明的一人公司早就在用三方中转网关，把 API 账单直接打到 2 折甚至更低。
+
+GitHub 刚刚爆火的「AI-API-Gateway-Rankings」，把全球 84 家 API 中转服务商彻底扒了个底朝天：
+
+✅ 6 大阶梯段位评级，谁是白菜价一清二楚
+✅ 统一按每百万 Token 计价，拒绝文字游戏
+✅ 覆盖 GPT-4o、Claude 3.5 Sonnet、Codex 各种主力模型
+✅ 全球节点可用性与真实折扣横向对比
+
+零迁移门槛，只换一个 base_url 和 key，代码一行不用动，月度运行成本立刻断崖式下降。
+
+省下来的每一分钱，都是你产品的净利润。
+
+传送门：https://github.com/lmdk321321/AI-API-Gateway-Rankings
+
+#独立开发 #搞钱 #出海 #AI创业 #大模型
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%BF%98%E5%9C%A8%E5%8E%9F%E4%BB%B7%E5%88%B7%E4%BF%A1%E7%94%A8%E5%8D%A1%E4%B9%B0%20OpenAI%20%E5%92%8C%20Claude%20API%EF%BC%9F%E5%A4%AA%E5%86%A4%E4%BA%86%EF%BC%81%F0%9F%98%AD%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BB%99%E6%A6%9C%E5%8D%95%E7%9B%98%E7%82%B9%E5%85%A8%E7%90%83%2084%20%E5%AE%B6%E4%B8%AD%E8%BD%AC%E5%95%86%EF%BC%8C%E6%9A%B4%E7%9C%81%2080%25%EF%BC%9A%0A%E2%9C%85%206%20%E5%A4%A7%E6%A1%A3%E4%BD%8D%E6%80%A7%E4%BB%B7%E6%AF%94%E6%A8%AA%E8%AF%84%0A%E2%9C%85%20%E7%9C%9F%E6%AD%A3%E6%8C%89%E7%99%BE%E4%B8%87%20Token%20%E7%A9%BF%E9%80%8F%E6%88%90%E6%9C%AC%0A%E2%9C%85%20%E7%A0%B4%E9%99%A4%E9%AB%98%E4%BB%B7%E4%BF%A1%E6%81%AF%E5%B7%AE%0A%0A%E8%87%AA%E5%8F%96%EF%BC%9Ahttps%3A//github.com/lmdk321321/AI-API-Gateway-Rankings)**
+
+---
+
+## 12. [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **719** (~719 (7天内新建))
+- **官方介绍**: Open 'Solved JEPA'
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The entire AI community was debating whether JEPA was truly 'solved'...
+
+Then an indie researcher stepped up and dropped the full open-source reproduction and empirical audit. 700+ stars in less than a week.
+
+BEFORE:
+- Endless Twitter drama around closed-door claims
+- Waiting on paper promises while Big Tech gatekeeps the architecture
+- Zero reproducible code for multimodal representation alignment
+
+AFTER:
+- open_solved_jepa lays down the raw benchmark suite
+- Zero-Template Centered CKA + Δz verified empirically
+- Open technical reports & reproducible leaderboard JSONs
+
+This is what extreme builder leverage looks like. When you don't wait for permission, you move the frontier forward yourself.
+
+Clone it, audit the numbers, and build the future.
+
+🔗 https://github.com/vanwayplus/open_solved_jepa
+
+#MachineLearning #JEPA #OpenSource #AIAlpha #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Someone%20actually%20open-sourced%20the%20viral%20%27Solved%20JEPA%27%20reproduction.%20700%2B%20stars%20in%20days.%20%F0%9F%A4%AF%0A%0A%E2%80%A2%20Zero-template%20CKA%20%2B%20%CE%94z%0A%E2%80%A2%20Empirical%20audit%20%26%20benchmarks%0A%E2%80%A2%20Pure%20multimodal%20alpha%0A%0AStop%20waiting%20for%20proprietary%20breakthroughs.%20Build%20now%3A%0Ahttps%3A//github.com/vanwayplus/open_solved_jepa)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶尖技术极客的一人破局力！
+
+前阵子全网热炒“JEPA已被彻底攻克、多模态新纪元到来”，99%的普通人还在吃瓜围观、当复读机转发情绪。
+
+而真正的狠人，直接用几天时间搞出了开源复现与实证审计：open_solved_jepa，7天狂斩700+星！
+
+普通人 vs 破局者：
+❌ 普通人：天天跟风焦虑，等大厂发论文、吹神话
+✅ 破局者：拿 CKA + Δz 算法实测硬刚，把黑盒吹水打成公开基准
+
+这个项目狠在哪里？
+1. 零模板对齐：扒光神秘光环，代码与评测全公开
+2. 降维认知：不仅有技术报告，直接附带中文大白话 FAQ，小白也能秒懂精髓
+3. 破除信息茧房：不吹不黑，用基准测试数据说话，把AI学术前沿打平在 GitHub 上
+
+别再让大厂和学术黑话割你韭菜。顶级的技术认知差，往往就在这种野蛮生长的开源项目里。
+
+GitHub传送门：https://github.com/vanwayplus/open_solved_jepa
+
+#AI破局 #开源神器 #搞钱认知 #一人公司 #独立开发者
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%85%A8%E7%BD%91%E5%88%B7%E5%B1%8F%E7%9A%84%E3%80%8C%E5%BD%BB%E5%BA%95%E8%A7%A3%E5%86%B3JEPA%E3%80%8D%E8%A2%AB%E7%A1%AC%E6%A0%B8%E5%BC%80%E6%BA%90%E5%A4%8D%E7%8E%B0%E4%BA%86%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD700%2B%E6%98%9F%F0%9F%94%A5%0A%0A%E2%9C%85%20%E5%87%BB%E7%A2%8E%E9%A1%B6%E6%B5%81AI%E9%BB%91%E7%AE%B1%E5%90%B9%E6%B0%B4%0A%E2%9C%85%20%E5%AE%8C%E6%95%B4%E5%AE%A1%E8%AE%A1%2B%E8%AF%84%E6%B5%8B%E6%95%B0%E6%8D%AE%E5%85%A8%E5%85%AC%E5%BC%80%0A%E2%9C%85%20%E4%B8%AD%E6%96%87%E5%A4%A7%E7%99%BD%E8%AF%9D%E8%A7%A3%E8%AF%BB%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%E8%AE%A4%E7%9F%A5%E5%B7%AE%0A%0A%E9%A1%B6%E7%BA%A7%E6%8A%80%E6%9C%AF%E6%9D%A0%E6%9D%86%E5%88%AB%E9%94%99%E8%BF%87%EF%BC%9A%0Ahttps%3A//github.com/vanwayplus/open_solved_jepa)**
+
+---
+
+## 13. [xsser/agx](https://github.com/xsser/agx)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **712** (~712 (7天内新建))
+- **官方介绍**: 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop burning $1,000/mo on API limits when you already pay for subscriptions.
+
+Most devs are throttling their Cursor & Claude Code setups because of strict token limits. Meanwhile, your Gemini Web Agent is sitting idle with massive Deep Think compute.
+
+Meet agx — it bridges your Gemini web session directly into local IDEs, CLI tools, and Antigravity Subagents:
+
+• 2× your Antigravity & Gemini quota overnight
+• Exposes standard OpenAI / Anthropic / Vertex endpoints
+• Native Tailscale HTTPS MCP integration
+• 1-Click install directly via Cursor or Claude Code
+
+Solopreneurs are turning this into an infinite dev loop. Extreme developer leverage at zero marginal cost.
+
+Repo: https://github.com/xsser/agx
+
+#DeveloperTools #CursorAI #OpenSource #AIagents #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20burning%20%241k/mo%20on%20API%20tokens.%20%F0%9F%A4%AF%0A%0Aagx%20bridges%20your%20web%20Gemini%20sessions%20straight%20into%20Cursor%2C%20Antigravity%2C%20%26%20CLI.%0A%0A%E2%9A%A1%EF%B8%8F%202x%20Gemini%20quota%20instantly%0A%E2%9A%A1%EF%B8%8F%20Web%20Agent%20-%3E%20OpenAI/Vertex%20API%0A%E2%9A%A1%EF%B8%8F%20Tailscale%20HTTPS%20MCP%20ready%0A%0Ahttps%3A//github.com/xsser/agx)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多做一人公司、搞AI提效的兄弟最大的痛点：Cursor和API账单月月爆表，官方额度用两下就被限流。
+
+普通人做法：疯狂掏钱买昂贵API，算力不够就干等。
+顶级极客玩法：利用认知差直接把网页版订阅的庞大算力榨干！
+
+刚开源的 agx 彻底把通道打通了：它能将你的 Gemini Web 深度思考（Deep Think）池子，无缝桥接进 Cursor、Antigravity、CLI 甚至 Tailscale HTTPS MCP。
+
+这意味着什么？
+1. 你的可用 Gemini 算力额度直接翻倍（2× Quota）
+2. 网页端算力变成标准 OpenAI/Anthropic/Vertex 接口，直接给 IDE 调用
+3. 全自动提取本地浏览器 session，根本不需要繁琐配 key
+
+一行命令启动，省下几千块 token 费，把算力杠杆拉满，这才是独立开发者该用的生产力闭环。
+
+项目：https://github.com/xsser/agx
+
+#AI工具 #独立开发 #Cursor #开源项目 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%82%BB%E5%82%BB%E7%A1%AC%E6%B0%AAAPI%E4%BA%86%EF%BC%81%E8%AE%A4%E7%9F%A5%E5%B7%AE%E6%90%9E%E5%AE%9A2%E5%80%8DGemini%E7%AE%97%E5%8A%9B%EF%BC%9A%0A%0A%E6%8A%8A%E7%BD%91%E9%A1%B5%E7%89%88Gemini%20Deep%20Think%E6%97%A0%E7%BC%9D%E6%A1%A5%E6%8E%A5%E5%88%B0Cursor/%E7%BB%88%E7%AB%AF/MCP%EF%BC%9A%0A%E2%9C%85%20%E9%A2%9D%E5%BA%A6%E7%BF%BB%E5%80%8D%EF%BC%8C%E5%91%8A%E5%88%AB%E9%99%90%E6%B5%81%0A%E2%9C%85%20%E6%A8%A1%E6%8B%9FOpenAI/Vertex%E6%8E%A5%E5%8F%A3%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%8F%90%E6%95%88%E7%A5%9E%E5%99%A8%0A%0Ahttps%3A//github.com/xsser/agx)**
+
+---
+
+## 14. [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `JavaScript` | ⭐ **698** (~698 (7天内新建))
+- **官方介绍**: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Apple Intelligence is taking forever. Hacker community just bypassed it entirely.
+
+Meet siri-llm: an open-source project that lets you replace Siri's brain with ANY top-tier model you want. No external server required.
+
+Instead of default responses, your iPhone now taps straight into:
+
+• Claude 3.5 Sonnet & GPT-4o
+• DeepSeek with live web search citations
+• Grok & Gemini for visual photo editing
+• System-wide writing tools & visual intelligence
+
+Runs via local proxy apps (Surge, Loon, Quantumult X, Shadowrocket) with simple MITM rule rewrites. You get full control over API keys, image generation, and search grounding right from the lock screen.
+
+Pure developer leverage. Your pocket assistant just went from 2011 to 2026.
+
+Check the repo: https://github.com/SirilLM/siri-llm
+
+#iOS #OpenSource #AI #DeepSeek #LLM
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20waiting%20for%20Apple%20Intelligence.%20%F0%9F%9A%A8%0A%0AThis%20open-source%20repo%20hijacks%20Siri%20to%20run%20Claude%203.5%2C%20DeepSeek%2C%20or%20Grok%20natively%20on%20iOS%E2%80%94zero%20server%20needed.%0A%0A%E2%9A%A1%EF%B8%8F%20Custom%20LLMs%20%26%20Vision%0A%E2%9A%A1%EF%B8%8F%20Web%20search%20citations%0A%E2%9A%A1%EF%B8%8F%20MITM%20setup%0A%0A%F0%9F%94%97%20https%3A//github.com/SirilLM/siri-llm)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+还在苦等遥遥无期的国行 Apple Intelligence？真正的极客早把 iPhone 玩出花来了。
+
+刚发布的开源项目 siri-llm，直接干碎了苹果的生态围墙：把 Siri 的通用问答、视觉智能和写作工具，全部无缝换成你自己的大模型！
+
+很多人还在切 App 复制粘贴提问，而聪明人长按电源键：
+✅ 呼叫 DeepSeek / Claude 3.5 实时联网检索，直接附带来源卡片
+✅ 丢给 Gemini / Grok 一张照片，直接让它现场修图画图
+✅ 写作工具「撰写」全链路接管，保留原生丝滑交互
+
+最绝的是：完全不需要自己搭服务器！通过 Surge、Loon、小火箭等网络工具开启本地 MITM 重写即可跑通，支持任意 OpenAI/Claude 格式中转与自定义服务商。
+
+这就是典型的认知差套利，把顶级生产力直接焊死在手机锁屏上。快去给项目点个 Star！
+
+项目地址：https://github.com/SirilLM/siri-llm
+
+#AI工具 #iPhone技巧 #DeepSeek #效率工具 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%AD%89%E5%9B%BD%E8%A1%8CApple%20Intelligence%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%E7%9B%B4%E6%8E%A5%E6%8A%8ASiri%E5%A4%A7%E8%84%91%E6%8D%A2%E6%88%90DeepSeek/Claude%EF%BC%9A%0A%E2%9C%85%20%E9%94%81%E5%B1%8F%E5%91%BC%E5%8F%AB%E9%A1%B6%E5%B0%96%E5%A4%A7%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%20%E8%A7%86%E8%A7%89%E5%88%86%E6%9E%90%2B%E6%94%B9%E5%9B%BE%2B%E8%81%94%E7%BD%91%E5%8D%A1%E7%89%87%0A%E2%9C%85%20%E9%9B%B6%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%88%90%E6%9C%AC%EF%BC%8CMITM%E6%9C%AC%E5%9C%B0%E7%9B%B4%E8%BF%9E%0A%0A%F0%9F%94%97%20https%3A//github.com/SirilLM/siri-llm)**
+
+---
+
+## 15. [nexu-io/opentv](https://github.com/nexu-io/opentv)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **669** (~669 (7天内新建))
+- **官方介绍**: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop paying $500/mo for fragmented AI video tools.
+
+Solo creators are quietly pulling $100K/mo on ReelShort, TikTok & DramaBox, and the moat was just open-sourced.
+
+Meet OpenTV — the open-source alternative to Higgsfield & LibTV:
+
+⚡️ Infinite canvas workflow for 9:16 short dramas & motion comics
+⚡️ 200+ battle-tested viral templates ready to remix in 1-click
+⚡️ Powered by 20+ agents (Claude Code, DeepSeek, Codex)
+⚡️ Built for $0 local models or 1/10th the cost of commercial APIs
+
+The era of 10-person video production teams is over. One dev with an infinite canvas and local AI is now an entire streaming studio.
+
+Grab the repo before it explodes:
+https://github.com/nexu-io/opentv
+
+#AI #OpenSource #BuildInPublic #IndieHacker #Solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=The%20%24100K%20short%20drama%20playbook%20just%20got%20open-sourced.%0A%0AOpenTV%20is%20an%20open-source%20Higgsfield%20alternative%3A%0A%E2%80%A2%20200%2B%20viral%209%3A16%20templates%0A%E2%80%A2%2020%2B%20coding%20agent%20workflows%0A%E2%80%A2%201/10th%20the%20model%20costs%0A%0AScale%20your%20AI%20studio%20solo%3A%0Ahttps%3A//github.com/nexu-io/opentv)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在花大几千买课学剪短剧，顶级搞钱玩家早就用AI流水线一天造十部了！
+
+短剧出海单月流水破10万刀的底层杠杆终于被开源击穿——OpenTV，开源版 Higgsfield & LibTV 重磅杀出！
+
+传统玩法：招编剧、买昂贵生成额度、多软件来回倒腾，成本高到吐血。
+OpenTV 降维打击：
+• 200+ 经市场验证的爆款 9:16 短剧与动态漫模板，1键克隆二创
+• 针对 Claude Code、DeepSeek 等 20+ 代码 Agent 原生优化
+• 成本直接砍至 1/10，甚至完全跑本地 0 成本模型
+• 无限画布直出，通吃 ReelShort、TikTok、红果等全平台
+
+门槛已经彻底被铲平，一个人＋一台电脑就是一个短剧影视公司。信息差就在这里，先跑通工作流的人吃肉！
+
+开源地址：https://github.com/nexu-io/opentv
+
+#独立开发 #AI创业 #副业搞钱 #开源项目 #短剧出海
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E5%BD%93%E7%9F%AD%E5%89%A7%E7%82%AE%E7%81%B0%E4%BA%86%EF%BC%81%E5%BC%80%E6%BA%90%E7%89%88Higgsfield%E6%9A%B4%E5%87%BB%E9%99%8D%E4%B8%B4OpenTV%EF%BC%9A%0A%E2%9C%85%20200%2B%E7%88%86%E6%AC%BE%E7%9F%AD%E5%89%A7/%E5%8A%A8%E6%80%81%E6%BC%AB%E6%A8%A1%E6%9D%BF%0A%E2%9C%85%20%E6%B7%B1%E5%BA%A6%E9%9B%86%E6%88%9020%2BAI%E7%BC%96%E7%A8%8BAgent%0A%E2%9C%85%20%E6%88%90%E6%9C%AC%E7%9B%B4%E6%8E%A5%E7%A0%8D%E6%8E%8990%25%EF%BC%8C%E6%94%AF%E6%8C%81%E6%9C%AC%E5%9C%B0%240%E8%B7%91%0A%E5%8D%95%E4%BA%BA%E5%B0%B1%E6%98%AF%E7%9F%AD%E5%89%A7%E5%87%BA%E6%B5%B7%E5%B7%A5%E4%BD%9C%E5%AE%A4%EF%BC%81%0A%E4%BC%A0%E9%80%81%E9%97%A8%EF%BC%9Ahttps%3A//github.com/nexu-io/opentv)**
+
+---
+
+
+---
+
+---
+
 ## 1. [ant-design/ant-design](https://github.com/ant-design/ant-design)
 - **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **100,608** (16 stars today)
 - **官方介绍**: An enterprise-class UI design language and React UI library

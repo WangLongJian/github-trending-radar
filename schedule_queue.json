@@ -2030,10 +2030,15 @@
         "heat_score": 24437854,
         "scheduled_time": "2026-12-16 21:00:00 PST",
         "iso_time": "2026-12-16T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop copy-pasting the same custom system prompts across 10 different AI tools.\n\nVercel Labs just solved AI agent fragmentation with `skills`.\n\nThink of it as npm, but for AI agent superpowers.\n\nBefore:\n❌ Manually tweaking .cursorrules for every repo\n❌ Claude Code hallucinating your internal conventions\n❌ Wasting hours on prompt slop instead of shipping\n\nNow:\nOne command installs reusable, battle-tested agent instructions directly into your workspace.\n\nWhy this is pure developer leverage:\n✅ Works across Cursor, Claude Code, OpenCode, Codex + 75 others\n✅ Installs in seconds: `npx skills add vercel-labs/agent-skills`\n✅ Community-driven registry at skills.sh\n\nThe solopreneur software factory just got a massive 10x upgrade. Go build.\n\n🔗 https://github.com/vercel-labs/skills\n\n#AI #DevTools #Cursor #Vercel #Solopreneur"
+        "content": "Stop copy-pasting the same custom system prompts across 10 different AI tools.\n\nVercel Labs just solved AI agent fragmentation with `skills`.\n\nThink of it as npm, but for AI agent superpowers.\n\nBefore:\n❌ Manually tweaking .cursorrules for every repo\n❌ Claude Code hallucinating your internal conventions\n❌ Wasting hours on prompt slop instead of shipping\n\nNow:\nOne command installs reusable, battle-tested agent instructions directly into your workspace.\n\nWhy this is pure developer leverage:\n✅ Works across Cursor, Claude Code, OpenCode, Codex + 75 others\n✅ Installs in seconds: `npx skills add vercel-labs/agent-skills`\n✅ Community-driven registry at skills.sh\n\nThe solopreneur software factory just got a massive 10x upgrade. Go build.\n\n🔗 https://github.com/vercel-labs/skills\n\n#AI #DevTools #Cursor #Vercel #Solopreneur",
+        "thread_ids": [
+          "2133427031845240981"
+        ],
+        "tweet_url": "https://x.com/i/status/2133427031845240981",
+        "posted_at": "2026-12-17T05:00:18.120048+00:00"
       },
       {
         "repo": "Vincentwei1021/video-shotcraft",

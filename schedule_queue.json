@@ -2066,10 +2066,15 @@
         "heat_score": 23721485,
         "scheduled_time": "2026-12-17 13:00:00 PST",
         "iso_time": "2026-12-17T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The solo-founder tech stack just hit a whole new level of leverage.\n\nBEFORE:\n- Pay an agency $5,000 & wait 2 weeks for a 30s product demo.\n- Or generate random AI slop that flickers and looks amateur.\n\nNOW:\nMeet video-shotcraft (21k+ ⭐) — an open-source AI video skill built specifically for Claude Code & Codex.\n\nPrompt your agent to generate pixel-perfect, cinematic, fully editable React code (Remotion) instead of uncontrollable video frames:\n\n✨ 124 shot recipe cards for dynamic product reveals\n⚡ 150 live motion previews & presets\n🎵 Native beat synchronization & sound design\n🛠️ Motion Workbench + CapCut/JianYing direct export\n\nOne developer is now an entire motion graphics studio.\n\nCheck out the repo here:\nhttps://github.com/Vincentwei1021/video-shotcraft\n\n#AI #BuildInPublic #OpenSource #Claude #Remotion"
+        "content": "The solo-founder tech stack just hit a whole new level of leverage.\n\nBEFORE:\n- Pay an agency $5,000 & wait 2 weeks for a 30s product demo.\n- Or generate random AI slop that flickers and looks amateur.\n\nNOW:\nMeet video-shotcraft (21k+ ⭐) — an open-source AI video skill built specifically for Claude Code & Codex.\n\nPrompt your agent to generate pixel-perfect, cinematic, fully editable React code (Remotion) instead of uncontrollable video frames:\n\n✨ 124 shot recipe cards for dynamic product reveals\n⚡ 150 live motion previews & presets\n🎵 Native beat synchronization & sound design\n🛠️ Motion Workbench + CapCut/JianYing direct export\n\nOne developer is now an entire motion graphics studio.\n\nCheck out the repo here:\nhttps://github.com/Vincentwei1021/video-shotcraft\n\n#AI #BuildInPublic #OpenSource #Claude #Remotion",
+        "thread_ids": [
+          "2133668640784634100"
+        ],
+        "tweet_url": "https://x.com/i/status/2133668640784634100",
+        "posted_at": "2026-12-17T21:00:22.507710+00:00"
       },
       {
         "repo": "openai/plugins",

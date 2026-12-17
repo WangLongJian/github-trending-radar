@@ -2012,10 +2012,15 @@
         "heat_score": 25052308,
         "scheduled_time": "2026-12-16 17:00:00 PST",
         "iso_time": "2026-12-16T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most founders waste 80% of their engineering cycles fighting DOM spaghetti.\n\nThe top 1% leverage React to turn a single developer into a full-scale product studio.\n\nBefore: Messy DOM queries, fragile listeners, breaking layouts on every state flip.\nAfter: Predictable component hierarchy, razor-sharp state sync, instant feature drops.\n\nWhy it dominates modern tech:\n\n✅ Declarative UI — state drives views without side-effect nightmares\n✅ Component-First — isolate logic, lego-block your entire product\n✅ Massive Ecosystem — unlimited battle-tested open-source modules\n✅ Universal Target — deploy from web straight to native mobile\n\nScale your leverage. Ship faster than bloated teams.\n\n👉 https://github.com/react/react\n\n#DeveloperLeverage #BuildInPublic #SoftwareEngineering #TechStack"
+        "content": "Most founders waste 80% of their engineering cycles fighting DOM spaghetti.\n\nThe top 1% leverage React to turn a single developer into a full-scale product studio.\n\nBefore: Messy DOM queries, fragile listeners, breaking layouts on every state flip.\nAfter: Predictable component hierarchy, razor-sharp state sync, instant feature drops.\n\nWhy it dominates modern tech:\n\n✅ Declarative UI — state drives views without side-effect nightmares\n✅ Component-First — isolate logic, lego-block your entire product\n✅ Massive Ecosystem — unlimited battle-tested open-source modules\n✅ Universal Target — deploy from web straight to native mobile\n\nScale your leverage. Ship faster than bloated teams.\n\n👉 https://github.com/react/react\n\n#DeveloperLeverage #BuildInPublic #SoftwareEngineering #TechStack",
+        "thread_ids": [
+          "2133366660249907583"
+        ],
+        "tweet_url": "https://x.com/i/status/2133366660249907583",
+        "posted_at": "2026-12-17T01:00:24.562461+00:00"
       },
       {
         "repo": "vercel-labs/skills",

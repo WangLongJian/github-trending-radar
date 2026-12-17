@@ -2048,10 +2048,15 @@
         "heat_score": 52301974,
         "scheduled_time": "2026-12-17 09:00:00 PST",
         "iso_time": "2026-12-17T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Visual Studio feels like 2012. Rider costs an enterprise sub. \n\nMeet Passenger: the open-source C# & .NET IDE built from scratch to give solo builders god-mode leverage 🚀\n\nStop letting heavy IDEs slow your ship velocity. Passenger packs everything modern dev workflows demand:\n\n⚡️ Roslyn editor with zero-latency typing\n⚡️ Step-back time-travel debugger (see state before crashes)\n⚡️ Built-in live Hot Reload + CPU/memory profilers\n⚡️ Full MCP Server integration so Claude/Cursor agents can drive your IDE natively\n⚡️ 100% cross-platform via Avalonia (Windows, macOS, Linux)\n\nBuilt on .NET 11 and completely open-source under MIT.\n\nThis is how solo founders ship like 20-person engineering teams.\n\nGitHub: https://github.com/Zaneris/passenger\n\n#dotnet #csharp #developer #coding #opensource #ai"
+        "content": "Visual Studio feels like 2012. Rider costs an enterprise sub. \n\nMeet Passenger: the open-source C# & .NET IDE built from scratch to give solo builders god-mode leverage 🚀\n\nStop letting heavy IDEs slow your ship velocity. Passenger packs everything modern dev workflows demand:\n\n⚡️ Roslyn editor with zero-latency typing\n⚡️ Step-back time-travel debugger (see state before crashes)\n⚡️ Built-in live Hot Reload + CPU/memory profilers\n⚡️ Full MCP Server integration so Claude/Cursor agents can drive your IDE natively\n⚡️ 100% cross-platform via Avalonia (Windows, macOS, Linux)\n\nBuilt on .NET 11 and completely open-source under MIT.\n\nThis is how solo founders ship like 20-person engineering teams.\n\nGitHub: https://github.com/Zaneris/passenger\n\n#dotnet #csharp #developer #coding #opensource #ai",
+        "thread_ids": [
+          "2133608241481625850"
+        ],
+        "tweet_url": "https://x.com/i/status/2133608241481625850",
+        "posted_at": "2026-12-17T17:00:21.597067+00:00"
       },
       {
         "repo": "Vincentwei1021/video-shotcraft",

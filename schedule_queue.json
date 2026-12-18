@@ -2120,10 +2120,15 @@
         "heat_score": 81203110,
         "scheduled_time": "2026-12-18 09:00:00 PST",
         "iso_time": "2026-12-18T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop paying agencies $5,000 and waiting 3 weeks for product launch videos.\n\nThe solo-founder software factory just got its creative director.\n\nMeet Cinetic: a motion design skill built specifically for coding agents (Claude, Cursor, Codex).\n\nBefore:\n• Struggle in After Effects for 20 hours\n• Hire overpriced freelancers for a 30s cut\n• Settle for generic AI video slop\n\nWith Cinetic:\n1. Prompt your agent with a feature brief\n2. It scripts, animates artwork & syncs cuts to music\n3. You get the 1080p60 film + full source code to tweak\n\nExtreme leverage isn't about working harder—it's replacing entire creative teams with one terminal command.\n\nTry it: npx skills add Leonxlnx/cinetic\nRepo: https://github.com/Leonxlnx/cinetic\n\n#buildinpublic #solopreneur #AItools #developers"
+        "content": "Stop paying agencies $5,000 and waiting 3 weeks for product launch videos.\n\nThe solo-founder software factory just got its creative director.\n\nMeet Cinetic: a motion design skill built specifically for coding agents (Claude, Cursor, Codex).\n\nBefore:\n• Struggle in After Effects for 20 hours\n• Hire overpriced freelancers for a 30s cut\n• Settle for generic AI video slop\n\nWith Cinetic:\n1. Prompt your agent with a feature brief\n2. It scripts, animates artwork & syncs cuts to music\n3. You get the 1080p60 film + full source code to tweak\n\nExtreme leverage isn't about working harder—it's replacing entire creative teams with one terminal command.\n\nTry it: npx skills add Leonxlnx/cinetic\nRepo: https://github.com/Leonxlnx/cinetic\n\n#buildinpublic #solopreneur #AItools #developers",
+        "thread_ids": [
+          "2133970630047674620"
+        ],
+        "tweet_url": "https://x.com/i/status/2133970630047674620",
+        "posted_at": "2026-12-18T17:00:21.701733+00:00"
       },
       {
         "repo": "clash-verge-rev/clash-verge-rev",

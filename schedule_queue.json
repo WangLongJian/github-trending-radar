@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 572,
+    "backlog_count": 583,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2113,13 +2113,65 @@
         "posted_at": "2026-12-18T05:00:21.381191+00:00"
       },
       {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "stars": 3110,
+        "stars_today": "812 stars today",
+        "heat_score": 81203110,
+        "scheduled_time": "2026-12-18 09:00:00 PST",
+        "iso_time": "2026-12-18T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop paying agencies $5,000 and waiting 3 weeks for product launch videos.\n\nThe solo-founder software factory just got its creative director.\n\nMeet Cinetic: a motion design skill built specifically for coding agents (Claude, Cursor, Codex).\n\nBefore:\n• Struggle in After Effects for 20 hours\n• Hire overpriced freelancers for a 30s cut\n• Settle for generic AI video slop\n\nWith Cinetic:\n1. Prompt your agent with a feature brief\n2. It scripts, animates artwork & syncs cuts to music\n3. You get the 1080p60 film + full source code to tweak\n\nExtreme leverage isn't about working harder—it's replacing entire creative teams with one terminal command.\n\nTry it: npx skills add Leonxlnx/cinetic\nRepo: https://github.com/Leonxlnx/cinetic\n\n#buildinpublic #solopreneur #AItools #developers"
+      },
+      {
+        "repo": "clash-verge-rev/clash-verge-rev",
+        "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+        "stars": 165543,
+        "stars_today": "322 stars today",
+        "heat_score": 32365543,
+        "scheduled_time": "2026-12-18 13:00:00 PST",
+        "iso_time": "2026-12-18T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most devs are still running sluggish, 500MB Electron network clients that cripple background performance.\n\nMeanwhile, the elite 1% leverage modern Rust architectures.\n\nClash Verge Rev just crossed 165,000+ GitHub stars (and +300 stars today alone). It’s the definitive modern GUI client rebuilt with Tauri for extreme efficiency.\n\nBefore vs After:\n❌ Before: 600MB+ RAM usage, slow UI lag, messy config switching\n✅ After: Instant launch, microscopic memory footprint, sleek native UI\n\nWhy solopreneurs & builders love it:\n- Ultra-lightweight Tauri + Rust engine\n- Native builds for Mac (M-series/Intel), Windows & Linux\n- Custom routing, script extensions & automated proxy switching\n- Fully open-source community revival\n\nExtreme leverage is about killing system drag so you can ship 10x faster.\n\nCheck the repo: https://github.com/clash-verge-rev/clash-verge-rev\n\n#DeveloperTools #RustLang #Tauri #OpenSource #DevOps"
+      },
+      {
+        "repo": "yikart/AiToEarn",
+        "url": "https://github.com/yikart/AiToEarn",
+        "stars": 30056,
+        "stars_today": "321 stars today",
+        "heat_score": 32130056,
+        "scheduled_time": "2026-12-18 17:00:00 PST",
+        "iso_time": "2026-12-18T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The #1 difference between builders who make $0 and those scaling to $50k/mo MRR?\n\nDistribution leverage.\n\nMost founders spend 80% of their energy manually cross-posting, editing clips, and burning out across 5 platforms. That era is dead.\n\nAiToEarn just crossed 30,000+ GitHub stars, and it's basically an automated growth marketing department running on Node.js:\n\n🔥 Autonomous multi-platform AI agent\n🔥 Cross-publishes to TikTok, RedBook, Kuaishou & more\n🔥 Native prompt engineering for virality\n🔥 Self-hostable, zero platform lock-in (MIT license)\n\nStop acting like a manual content hamster. Build the engine once, turn on the agent, and let code print attention.\n\nStar it before your competitors automate your niche:\nhttps://github.com/yikart/AiToEarn\n\n#AI #Solopreneur #BuildInPublic #OpenSource"
+      },
+      {
+        "repo": "truefoundry/trueforge",
+        "url": "https://github.com/truefoundry/trueforge",
+        "stars": 7243,
+        "stars_today": "279 stars today",
+        "heat_score": 27907243,
+        "scheduled_time": "2026-12-18 21:00:00 PST",
+        "iso_time": "2026-12-18T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop building AI slop wrappers. An API call to Claude or GPT is NOT an agent.\n\nThe real secret behind 10x solo founders? The runtime layer.\n\nMeet TrueForge: The open-source agent harness that turns bare LLMs into reliable, production-ready autonomous workers.\n\nBefore TrueForge:\n❌ Messy prompt loops breaking on edge cases\n❌ Zero sandboxing or state management\n❌ Fragile scripts disguised as \"agents\"\n\nWith TrueForge:\n✅ Robust runtime execution environment\n✅ Native tool-calling & state harness\n✅ Production-ready out of the box\n✅ True solopreneur leverage\n\n7,200+ stars and skyrocketing. If you're building autonomous software factories in 2025, star this immediately.\n\n🔗 https://github.com/truefoundry/trueforge\n\n#AI #DevTools #OpenSource #SoftwareEngineering #Solopreneur"
+      },
+      {
         "repo": "JuliusBrussee/caveman",
         "url": "https://github.com/JuliusBrussee/caveman",
         "stars": 120192,
         "stars_today": "227 stars today",
         "heat_score": 22820192,
-        "scheduled_time": "2026-12-18 09:00:00 PST",
-        "iso_time": "2026-12-18T09:00:00-08:00",
+        "scheduled_time": "2026-12-19 09:00:00 PST",
+        "iso_time": "2026-12-19T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
@@ -2130,7 +2182,7 @@
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 627,
+    "backlog_count": 642,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3766,8 +3818,8 @@
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-17 17:00:00 CST",
-        "iso_time": "2026-12-17T17:00:00+08:00",
+        "scheduled_time": "2026-12-18 17:00:00 CST",
+        "iso_time": "2026-12-18T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3780,13 +3832,33 @@
         "content": "剪映和PR用户彻底被降维打击了。你还在熬夜逐帧剪片子，顶尖黑客已经在用代码批量收割流量。\n\nHeyGen刚刚开源了超级重磅神器：HyperFrames。\n\n核心逻辑极其暴力：Write HTML, render MP4。\n\n普通人的傻做法：\n❌ 找素材、切时间轴、调关键帧，折腾3小时做1条视频。\n\n顶级高手的十倍杠杆：\n✅ 直接把需求甩给 Claude Code 或 Codex\n✅ 用写网页代码的直觉写视频排版和动效\n✅ 终端一键并发渲染出成百上千条高清MP4\n✅ 附带免费 Studio 桌面端，无代码也能玩\n\n这不是工具升级，这是内容工业化对传统手艺人的彻底碾压！一人公司做矩阵号的核武器来了。\n\n开源地址：https://github.com/heygen-com/hyperframes\n\n#AI剪辑 #一人公司 #独立开发 #开源项目"
       },
       {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "stars": 3110,
+        "stars_today": "812 stars today",
+        "heat_score": 81203110,
+        "scheduled_time": "2026-12-18 21:00:00 CST",
+        "iso_time": "2026-12-18T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "别再花几千上万找外包做产品发布视频了！GitHub 狂揽数千星的 Cinetic，直接把顶级动效设计打包给 AI 编程 Agent，一句话生成苹果风电影级产品片。\n\n开源传送门：https://github.com/Leonxlnx/cinetic 🧵",
+          "痛点太真实了：普通开发者花 20 个小时在 AE 里对关键帧，折腾出一堆塑料感画面；或者花重金找外包，改个按钮位置都要扯皮三天。一人公司根本耗不起这种隐形成本。",
+          "Cinetic 的解法极其降维打击：丢给 Cursor 或 Claude 一个功能文档，Agent 自动编写脚本分镜、驱动代码渲染矢量动效、精准踩点配乐。生成的不仅是视频，更是可二次修改的源码！",
+          "上手零门槛，一行终端命令即可安装：\nnpx skills add Leonxlnx/cinetic\n不需要学复杂动效软件，只要你的 Agent 会写代码，它就是你的专属首席视觉总监。",
+          "技术破局的本质就是用极致杠杆干掉冗余环节。一人公司的超级个体时代，视觉设计的技术壁垒已经被彻底踏平。速去 Star 收藏防走丢！\n\n#独立开发 #一人公司 #AI编程 #出海"
+        ],
+        "content": "还在花几千上万找外包做产品发布视频？普通人还在 AE 里对关键帧掉头发，顶级的一人公司已经在用代码批量生产好莱坞质感的动效大片了。\n\n今天 GitHub 爆火的开源神器 Cinetic，彻底击碎了 motion design 的技能壁垒。\n\n它不是那种一眼假的 AI 抽卡视频，而是为 Cursor、Claude 这类 Coding Agent 打造的动效工作流引擎：\n\n• 输入一句话需求，Agent 自动写分镜剧本\n• 矢量图形代码级精细驱动，完美踩点音乐节拍\n• 最绝的是：不仅给你 1080p60 渲染成片，还给你完整源码！随时改参数微调\n\n安装极其丝滑：终端跑一行 npx skills add Leonxlnx/cinetic 就能挂载到你的 Agent 上。\n\n技术破局的本质就是用极端杠杆消灭中间商。一人公司时代的视觉外包，正式被代码终结了。\n\n开源地址：https://github.com/Leonxlnx/cinetic\n\n#一人公司 #独立开发 #AI工具 #GitHub"
+      },
+      {
         "repo": "danieldaeschle/rusty-teams",
         "url": "https://github.com/danieldaeschle/rusty-teams",
         "stars": 1720,
         "stars_today": "616 stars today",
         "heat_score": 61601720,
-        "scheduled_time": "2026-12-17 21:00:00 CST",
-        "iso_time": "2026-12-17T21:00:00+08:00",
+        "scheduled_time": "2026-12-19 09:00:00 CST",
+        "iso_time": "2026-12-19T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3805,8 +3877,8 @@
         "stars": 32528,
         "stars_today": "576 stars today",
         "heat_score": 57632528,
-        "scheduled_time": "2026-12-18 09:00:00 CST",
-        "iso_time": "2026-12-18T09:00:00+08:00",
+        "scheduled_time": "2026-12-19 13:00:00 CST",
+        "iso_time": "2026-12-19T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3825,8 +3897,8 @@
         "stars": 17285,
         "stars_today": "531 stars today",
         "heat_score": 53117285,
-        "scheduled_time": "2026-12-18 13:00:00 CST",
-        "iso_time": "2026-12-18T13:00:00+08:00",
+        "scheduled_time": "2026-12-19 17:00:00 CST",
+        "iso_time": "2026-12-19T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3838,26 +3910,6 @@
           "一人公司的核心是极度压缩边际成本。别再给硬件巨头交税，用最高效的轮子抢占全球生态位！赶紧 Star 收藏起来开始出海：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #出海 #程序员"
         ],
         "content": "苹果构筑了十几年的硬件税，被开源狠人一锅端了！\n\n普通开发者的认知：做 iOS 必须买两万的 Mac，忍受 40GB 卡顿成狗的 Xcode，CI/CD 必须租死贵的 Mac mini。\n顶尖高手的杠杆：用 xtool，直接在 Linux、Windows 或几块钱的云服务器上编译、打包、签名原生 iOS 应用！\n\nxtool 凭什么击碎生态垄断？\n• 全平台跑通：SwiftPM 直出 iOS 原生包，彻底抛弃笨重 IDE\n• 自动化打满：命令行打通苹果开发者账号，无缝签名与真机安装\n• 极客生产力：2.0 甚至支持了代码热重载，VS Code 直接写爽\n\n一人公司的本质是用最小成本撬动最高溢价。没有 Mac 不再是借口，全球 App Store 的美元红利，用你手头的垃圾电脑就能直接收割！\n\n开源地址：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #iOS开发 #开源项目 #出海赚钱"
-      },
-      {
-        "repo": "Zaneris/passenger",
-        "url": "https://github.com/Zaneris/passenger",
-        "stars": 1974,
-        "stars_today": "523 stars today",
-        "heat_score": 52301974,
-        "scheduled_time": "2026-12-18 17:00:00 CST",
-        "iso_time": "2026-12-18T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "普通人还在给笨重商业IDE交昂贵订阅费，顶级开发者已经用新武器降维打击了。全新开源 C#/.NET IDE「Passenger」杀疯了，自带AI Agent支持与时间倒流调试！\n\n项目地址：https://github.com/Zaneris/passenger 🧵",
-          "痛点太真实了：代码一崩查调用栈全靠猜？Passenger 自带「时光倒流调试」，能从崩溃点一步步往前倒退，直接看清每行代码执行时的真实变量值，查Bug效率暴涨10倍！",
-          "改一行代码重启5分钟？它直接集成热重载（Hot Reload）与内存/CPU分析器。一边跑服务一边改逻辑，XAML界面随着敲击即时渲染，把反馈循环压缩到极致。",
-          "最硬核的是原生内置了 MCP Server！这意味着你的 Claude、Cursor 或自主 Coding Agent 能直接像真人工程师一样，接管你的 IDE 查库、调优、修代码，彻底实现一人公司化。",
-          "完全免费开源（MIT协议），基于Avalonia打造，无论Windows、macOS还是Linux全都秒开流畅，零硬件门槛。\n\n赶紧 Star 备用，抢占效率认知差！\n\n#独立开发 #程序员 #开源项目 #dotnet"
-        ],
-        "content": "认知差就是生产力！当普通开发者还在抱怨Visual Studio卡成幻灯片、每年给JetBrains交上千授权费时，顶级的独立开发者已经换上全新武器了 ⚡️\n\n刚刚爆火的开源 .NET IDE —— Passenger，彻底击碎了传统IDE的垄断壁垒！\n\n为什么说它是一人公司的十倍杠杆？\n\n💥 核心痛点全击破：\n• 报错不用猜：自带「时光倒流」调试，能直接回退到抛异常的瞬间看内存值\n• 修改零等待：原生Hot Reload，边跑代码边改逻辑，无需反复重启编译\n• AI直接上手：原生内置 MCP Server！让你的 Cursor / Claude 智能体像真人一样帮你调代码、查数据库、跑性能分析\n• 极速且跨平台：基于 Avalonia 打造，在 macOS / Linux / Win 上轻如飞燕，告别卡顿！\n\n完全基于 MIT 协议免费开源，甚至预备好了 .NET 11 支持。门槛直接打到地平线，不管你是想降本增效的独立黑客，还是想用AI放大效率的超级个体，这都是今年必须星标的神器！\n\n开源地址：https://github.com/Zaneris/passenger\n\n#独立开发 #AI编程 #开源项目 #dotnet #程序员搞钱"
       }
     ]
   }

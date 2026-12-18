@@ -2138,10 +2138,15 @@
         "heat_score": 32365543,
         "scheduled_time": "2026-12-18 13:00:00 PST",
         "iso_time": "2026-12-18T13:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most devs are still running sluggish, 500MB Electron network clients that cripple background performance.\n\nMeanwhile, the elite 1% leverage modern Rust architectures.\n\nClash Verge Rev just crossed 165,000+ GitHub stars (and +300 stars today alone). It’s the definitive modern GUI client rebuilt with Tauri for extreme efficiency.\n\nBefore vs After:\n❌ Before: 600MB+ RAM usage, slow UI lag, messy config switching\n✅ After: Instant launch, microscopic memory footprint, sleek native UI\n\nWhy solopreneurs & builders love it:\n- Ultra-lightweight Tauri + Rust engine\n- Native builds for Mac (M-series/Intel), Windows & Linux\n- Custom routing, script extensions & automated proxy switching\n- Fully open-source community revival\n\nExtreme leverage is about killing system drag so you can ship 10x faster.\n\nCheck the repo: https://github.com/clash-verge-rev/clash-verge-rev\n\n#DeveloperTools #RustLang #Tauri #OpenSource #DevOps"
+        "content": "Most devs are still running sluggish, 500MB Electron network clients that cripple background performance.\n\nMeanwhile, the elite 1% leverage modern Rust architectures.\n\nClash Verge Rev just crossed 165,000+ GitHub stars (and +300 stars today alone). It’s the definitive modern GUI client rebuilt with Tauri for extreme efficiency.\n\nBefore vs After:\n❌ Before: 600MB+ RAM usage, slow UI lag, messy config switching\n✅ After: Instant launch, microscopic memory footprint, sleek native UI\n\nWhy solopreneurs & builders love it:\n- Ultra-lightweight Tauri + Rust engine\n- Native builds for Mac (M-series/Intel), Windows & Linux\n- Custom routing, script extensions & automated proxy switching\n- Fully open-source community revival\n\nExtreme leverage is about killing system drag so you can ship 10x faster.\n\nCheck the repo: https://github.com/clash-verge-rev/clash-verge-rev\n\n#DeveloperTools #RustLang #Tauri #OpenSource #DevOps",
+        "thread_ids": [
+          "2134031011596116308"
+        ],
+        "tweet_url": "https://x.com/i/status/2134031011596116308",
+        "posted_at": "2026-12-18T21:00:18.515344+00:00"
       },
       {
         "repo": "yikart/AiToEarn",

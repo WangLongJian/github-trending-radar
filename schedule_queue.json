@@ -2102,10 +2102,15 @@
         "heat_score": 22918395,
         "scheduled_time": "2026-12-17 21:00:00 PST",
         "iso_time": "2026-12-17T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "ElevenLabs just got massive open-source competition, and almost nobody is paying attention.\n\nOmniVoice just dropped, and it supports voice cloning across 600+ languages with zero-shot fidelity.\n\nBefore:\n❌ Paying thousands in SaaS bills for multilingual localization\n❌ Robotic-sounding low-resource dialects\n❌ Painful fine-tuning pipelines\n\nNow:\n✅ 600+ languages out of the box\n✅ Diffusion LM-style architecture for ultra-realistic emotion\n✅ Zero-shot voice cloning with instant inference\n✅ Voice design: create net-new custom personas from scratch\n\nOne solo dev can now build a truly global podcast, news channel, or automated app localized across the entire planet in an afternoon. Pure asymmetric leverage.\n\nRun the Colab right now:\n🔗 https://github.com/k2-fsa/OmniVoice\n\n#AI #OpenSource #BuildInPublic #TechTrends"
+        "content": "ElevenLabs just got massive open-source competition, and almost nobody is paying attention.\n\nOmniVoice just dropped, and it supports voice cloning across 600+ languages with zero-shot fidelity.\n\nBefore:\n❌ Paying thousands in SaaS bills for multilingual localization\n❌ Robotic-sounding low-resource dialects\n❌ Painful fine-tuning pipelines\n\nNow:\n✅ 600+ languages out of the box\n✅ Diffusion LM-style architecture for ultra-realistic emotion\n✅ Zero-shot voice cloning with instant inference\n✅ Voice design: create net-new custom personas from scratch\n\nOne solo dev can now build a truly global podcast, news channel, or automated app localized across the entire planet in an afternoon. Pure asymmetric leverage.\n\nRun the Colab right now:\n🔗 https://github.com/k2-fsa/OmniVoice\n\n#AI #OpenSource #BuildInPublic #TechTrends",
+        "thread_ids": [
+          "2133789434709676212"
+        ],
+        "tweet_url": "https://x.com/i/status/2133789434709676212",
+        "posted_at": "2026-12-18T05:00:21.381191+00:00"
       },
       {
         "repo": "JuliusBrussee/caveman",

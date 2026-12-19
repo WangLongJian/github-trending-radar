@@ -4934,8 +4934,113 @@
       "url": "https://github.com/xzx34/PaperDraw",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "langgenius/dify": {
+      "date": "2026-12-19",
+      "stars": 163311,
+      "url": "https://github.com/langgenius/dify",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "shadcn-ui/ui": {
+      "date": "2026-12-19",
+      "stars": 130989,
+      "url": "https://github.com/shadcn-ui/ui",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "BerriAI/litellm": {
+      "date": "2026-12-19",
+      "stars": 65301,
+      "url": "https://github.com/BerriAI/litellm",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "php/php-src": {
+      "date": "2026-12-19",
+      "stars": 42005,
+      "url": "https://github.com/php/php-src",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "Kilo-Org/kilocode": {
+      "date": "2026-12-19",
+      "stars": 28343,
+      "url": "https://github.com/Kilo-Org/kilocode",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "YishenTu/claudian": {
+      "date": "2026-12-19",
+      "stars": 16326,
+      "url": "https://github.com/YishenTu/claudian",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "0x4m4/hexstrike-ai": {
+      "date": "2026-12-19",
+      "stars": 15328,
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "timschneeb/awesome-shizuku": {
+      "date": "2026-12-19",
+      "stars": 11324,
+      "url": "https://github.com/timschneeb/awesome-shizuku",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "fastrepl/anarlog": {
+      "date": "2026-12-19",
+      "stars": 10675,
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "unitycatalog/unitycatalog": {
+      "date": "2026-12-19",
+      "stars": 4097,
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "NVIDIA/physicsnemo": {
+      "date": "2026-12-19",
+      "stars": 3870,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "digitalsamba/agent-video-toolkit": {
+      "date": "2026-12-19",
+      "stars": 3082,
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "jonathanmuller/NoModem": {
+      "date": "2026-12-19",
+      "stars": 2906,
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "mbillow/localthings": {
+      "date": "2026-12-19",
+      "stars": 1901,
+      "url": "https://github.com/mbillow/localthings",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "vega-org/vega-app": {
+      "date": "2026-12-19",
+      "stars": 1828,
+      "url": "https://github.com/vega-org/vega-app",
+      "source": "Trending (TypeScript)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-18T06:20:19.287982"
+  "last_run": "2026-12-19T05:57:41.306070"
 }

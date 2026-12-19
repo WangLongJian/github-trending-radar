@@ -8,6 +8,812 @@
 
 ---
 
+## 1. [langgenius/dify](https://github.com/langgenius/dify)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **163,311** (69 stars today)
+- **官方介绍**: Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most founders are burning $30k/month hiring engineers just to stitch together LangChain wrappers and vector databases.
+
+That era is officially over.
+
+Meet Dify (163k+ GitHub stars) — the open-source infrastructure turning solo founders into full-scale software factories.
+
+Before:
+❌ Weeks spent debugging RAG pipelines
+❌ Messy glue code breaking across LLM updates
+❌ Zero UI for non-engineers to test prompts
+
+After:
+✅ Visual drag-and-drop Agentic workflows
+✅ Production-ready RAG with zero boilerplates
+✅ One-click deploy as Web App or unified API
+✅ Fully self-hostable via Docker Compose
+
+Stop writing glue code nobody will care about in 6 months. Ship the actual product today.
+
+🔗 https://github.com/langgenius/dify
+
+#AI #OpenSource #Solopreneur #BuildInPublic #DevLeverage
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20building%20AI%20backends%20from%20scratch.%0A%0A%40dify_ai%20just%20hit%20163K%2B%20stars%3A%0A%E2%9A%A1%20Visual%20Agent%20%26%20RAG%20workflows%0A%E2%9A%A1%20Drag-and-drop%20orchestration%0A%E2%9A%A1%20Self-host%20via%20Docker%20or%20VPC%0A%0AYour%2010-person%20dev%20team%20replaced%20by%201%20builder.%0A%0A%F0%9F%94%97%20https%3A//github.com/langgenius/dify)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+击碎一个残酷的真相：
+
+普通人学做AI产品，还在死磕API调用、拼字符串、为写个RAG向量检索熬通宵；而顶级搞钱的一人公司，早用Dify搭建起几套全自动工作流，躺着赚信息差了。
+
+目前在GitHub狂揽16.3万星的开源顶流Dify，就是给超级个体准备的核武器：
+
+❌ 过去：花几万块找外包，折腾两个月写出个易崩溃的玩具demo
+✅ 现在：可视化画布拖拽连线，10分钟搭出企业级Agent和知识库
+
+核心王炸能力：
+✔ 模块化设计：LLM大模型、工具链、代码块像搭乐高一样自由串联
+✔ 工业级RAG：超强文档切片与检索召回，彻底干掉幻觉
+✔ 极速交付：自带精美前端交互界面，也能直接暴露为标准API
+✔ 完全开源自主：一条Docker命令就能自建私有化部署，数据安全0泄露
+
+不需要你成为全栈架构师，只要你有业务理解力，就能把自己的行业经验变成可复现、可变现的自动化数字员工。
+
+🔗 项目地址：https://github.com/langgenius/dify
+
+#一人公司 #搞钱 #独立开发 #AI原生 #出海
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%AE%A4%E7%9F%A5%E5%B7%AE%E6%8B%89%E5%BC%80%E5%B7%AE%E8%B7%9D%EF%BC%9A%E6%9C%89%E4%BA%BA%E8%BF%98%E5%9C%A8%E4%B8%80%E8%A1%8C%E8%A1%8C%E7%A1%AC%E6%95%B2%E4%BB%A3%E7%A0%81%E5%86%99AI%E5%A5%97%E5%A3%B3%EF%BC%8C%E8%81%AA%E6%98%8E%E4%BA%BA%E6%97%A9%E7%94%A8Dify%E6%90%AD%E8%87%AA%E5%8A%A8%E5%8C%96%E6%90%9E%E9%92%B1%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%BA%86%EF%BC%81%0A%0A16.3%E4%B8%87%E6%98%9F%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%E2%9C%85%20%E5%8F%AF%E8%A7%86%E5%8C%96%E6%8B%96%E6%8B%BDAgent%E4%B8%8ERAG%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E5%8F%91%E5%B8%83%E7%8B%AC%E7%AB%8BWeb/API%0A%E2%9C%85%20%E6%94%AF%E6%8C%81Docker%E7%A7%81%E6%9C%89%E5%8C%96%E8%87%AA%E9%83%A8%E7%BD%B2%0A%0A%F0%9F%94%97%20https%3A//github.com/langgenius/dify)**
+
+---
+
+## 2. [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **130,989** (85 stars today)
+- **官方介绍**: Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most founders waste 40 hours building mediocre frontends that scream 'AI prototype'. 
+
+Elite builders steal their stack from shadcn/ui. 130,000+ stars on GitHub.
+
+Here is why it completely broke web dev:
+
+Traditional UI: Install bloated npm packages, fight CSS overrides, cry when dependencies break.
+shadcn way: You don't install a component library. You OWN the code. Zero lock-in.
+
+Why it's insane leverage for solo operators:
+✅ Beautiful Radix primitives + Tailwind CSS
+✅ Accessible, responsive, dark-mode ready out of the box
+✅ Run one CLI command, get pristine UI you can customize 100%
+
+If you're building a SaaS in 2025 without this, you are voluntarily burning runway.
+
+Link: https://github.com/shadcn-ui/ui
+
+#buildinpublic #solopreneur #webdev #react
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20shipping%20ugly%20AI%20wrappers.%20%F0%9F%92%80%0A%0Ashadcn/ui%20just%20crossed%20130k%2B%20stars%20for%20a%20reason%3A%0A%0A%E2%9A%A1%EF%B8%8F%20Copy-paste%2C%20zero%20bloated%20npm%20hell%0A%E2%9A%A1%EF%B8%8F%20100%25%20accessible%20%26%20composable%0A%E2%9A%A1%EF%B8%8F%20Instant%2010x%20visual%20polish%0A%0APure%20leverage%20for%20solo%20founders%3A%0A%F0%9F%91%89%20https%3A//github.com/shadcn-ui/ui)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通独立开发者：花两周调CSS，做出的产品像大厂淘汰的后台系统，上线零转化。
+顶级一人公司：30秒抄下 shadcn/ui 代码，半天上线高转化MVP，疯狂收美刀。
+
+这就是13万Star神级开源库 shadcn/ui 带来的残酷认知差！
+
+它彻底干翻了传统UI组件库的逻辑：
+❌ 不再npm install一堆臃肿不可控的第三方黑盒包
+✅ 真正把代码直接扔进你的项目目录，100%完全归你掌控
+✅ 开箱即用的无障碍交互 + 极简高级审美设计
+✅ 一条CLI命令，按钮、对话框、图表一键搞定
+
+不要再把时间浪费在重复造轮子上了。门槛几乎为零，哪怕是AI生成的代码，套上它瞬间变成价值百万的硅谷级产品质感。
+
+把你的时间花在找用户和搞钱上，UI交给最顶级的开源武器。
+
+源码：https://github.com/shadcn-ui/ui
+
+#独立开发 #一人公司 #前端开发 #出海赚钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%BF%98%E5%9C%A8%E6%89%8B%E6%90%93UI%EF%BC%9F%E9%9A%BE%E6%80%AA%E4%BD%A0%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE%E8%B5%9A%E4%B8%8D%E5%88%B0%E9%92%B1%EF%BC%81%F0%9F%94%A5%0A%0AGitHub%E7%8B%82%E6%8F%BD13%E4%B8%87%E6%98%9F%E7%9A%84%E9%A1%B6%E6%B5%81%E7%A5%9E%E4%BD%9C%EF%BC%9A%0A%E2%9C%85%20%E4%B8%8D%E8%A3%85npm%E5%9E%83%E5%9C%BE%E5%8C%85%EF%BC%8C%E7%9B%B4%E6%8E%A5%E6%8B%A5%E6%9C%89%E6%BA%90%E7%A0%81%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E5%A4%8D%E5%88%B6%E5%B7%A5%E4%B8%9A%E7%BA%A7%E5%85%A8%E5%A5%97UI%0A%E2%9C%85%20%E9%A2%9C%E5%80%BC%E5%8D%B3%E6%AD%A3%E4%B9%89%EF%BC%8C%E6%8A%8AAI%E5%A5%97%E5%A3%B3%E5%81%9A%E5%87%BA%E7%8B%AC%E8%A7%92%E5%85%BD%E8%B4%A8%E6%84%9F%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%BF%85%E5%A4%87%E9%99%8D%E7%BB%B4%E6%AD%A6%E5%99%A8%EF%BC%9A%0A%F0%9F%91%89%20https%3A//github.com/shadcn-ui/ui)**
+
+---
+
+## 3. [BerriAI/litellm](https://github.com/BerriAI/litellm)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **65,301** (74 stars today)
+- **官方介绍**: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI builders are burning 40% of their dev cycles doing pure donkey work: rewriting SDKs, patching rate limits, and praying their multi-model fallbacks don't fail in production.
+
+Smart solopreneurs don't do this. They run a zero-friction AI gateway.
+
+Enter LiteLLM (65k+ stars):
+
+Before LiteLLM:
+- Juggling Anthropic, OpenAI, Bedrock, Vertex SDKs
+- Inconsistent error handling breaking your agent loops
+- No real-time cost observability across models
+
+After LiteLLM:
+- One standard OpenAI format to call 100+ LLMs
+- Blazing Rust core with battle-tested load balancing
+- Automatic failover when an API hangs or rate-limits
+- Built-in spend tracking, guardrails & logging
+
+Extreme leverage means treating model providers like interchangeable commodities.
+
+Repo: https://github.com/BerriAI/litellm
+
+#AI #OpenSource #SoftwareEngineering #Solopreneur #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20rewriting%20API%20clients%20every%20time%20an%20AI%20model%20drops.%0A%0ALiteLLM%20gives%20you%20pure%20100x%20leverage%3A%0A%E2%80%A2%20100%2B%20LLMs%20in%201%20OpenAI%20format%0A%E2%80%A2%20Rust-fast%20core%20%26%20proxy%0A%E2%80%A2%20Built-in%20cost%20tracking%20%26%20fallbacks%0A%0A65k%E2%AD%90%20open-source%20stack%3A%0Ahttps%3A//github.com/BerriAI/litellm)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+做AI产品最蠢的做法，就是每接入一个新模型，就重写一套SDK和报错逻辑。
+
+Claude降价你想切、DeepSeek爆火你想换，结果光改业务代码就折腾三天。API一限流，整个产品直接瘫痪，月底账单超支都不知道钱花在哪。
+
+顶级的“一人AI公司”早就用 LiteLLM 建立技术护城河了：
+
+它本质是一个极速自托管 AI Gateway（Rust核心+Python SDK）：
+
+✅ 抹平认知差：统一用 OpenAI 格式调用 100+ 家大模型（Claude、GPT-4o、DeepSeek、Bedrock、Ollama）
+✅ 极致高可用：自动负载均衡 + 智能失败重试降级，某家挂了用户根本无感知
+✅ 搞钱算清账：内置实时 Token 成本追踪、密钥管理与安全护栏
+
+零迁移门槛，直接把已有代码里的 baseURL 改成代理地址，原地起飞。
+
+不要在重复造轮子上浪费生命，模型只是消耗品，稳定交付才是印钞机。
+
+项目地址：https://github.com/BerriAI/litellm
+
+#独立开发 #AI创业 #大模型 #出海 #副业搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E7%BB%9D%E5%A4%A7%E5%A4%9A%E6%95%B0%E6%90%9EAI%E5%BA%94%E7%94%A8%E7%9A%84%E8%BF%98%E5%9C%A8%E5%82%BB%E5%82%BB%E5%86%99%E5%87%A0%E5%8D%81%E5%A5%97SDK%EF%BC%81%0A%0A%E9%AB%98%E6%89%8B%E6%97%A9%E7%94%A8%20LiteLLM%20%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%E4%BA%86%EF%BC%9A%0A%E2%9C%85%20%E7%BB%9F%E4%B8%80OpenAI%E6%8E%A5%E5%8F%A3%E8%B0%83100%2B%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1%E4%B8%8E%E6%97%A0%E7%BC%9D%E5%AE%B9%E7%81%BE%0A%E2%9C%85%20%E5%AE%9E%E6%97%B6%E6%88%90%E6%9C%AC%E7%9B%91%E6%8E%A7%2B%E5%AE%89%E5%85%A8%E6%8A%A4%E6%A0%8F%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%BF%85%E5%A4%87%E5%9F%BA%E5%BB%BA%EF%BC%9A%0Ahttps%3A//github.com/BerriAI/litellm)**
+
+---
+
+## 4. [php/php-src](https://github.com/php/php-src)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C` | ⭐ **42,005** (24 stars today)
+- **官方介绍**: The PHP Interpreter
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Silicon Valley fell into a trap: spending $50k/mo on microservices and trendy JS frameworks just to serve 1,000 users.
+
+Meanwhile, solo operators and multi-billion-dollar giants are quietly printing cash with PHP.
+
+Before:
+❌ 400 node_modules breaking every Monday
+❌ Infinite serverless latency & insane cloud bills
+❌ Over-architected slop that never ships
+
+Now (The PHP 8+ Reality):
+✅ JIT compiler with blazing raw execution speed
+✅ Modern, strict type system & elegant tooling
+✅ Deploy in 5 seconds without cloud ops headaches
+✅ One founder can run an entire SaaS empire
+
+The web's quiet workhorse is faster and leaner than ever. Strip away the fluff and build real software.
+
+Check out php-src on GitHub:
+https://github.com/php/php-src
+
+#SoftwareEngineering #WebDev #IndieHacker #Solopreneur #PHP
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20overcomplicating%20your%20tech%20stack%20with%20trendy%20bloatware.%0A%0APHP%20still%20quietly%20powers%2075%25%2B%20of%20the%20web%3A%0A%E2%9A%A1%20Pure%20pragmatism%0A%E2%9A%A1%20Zero-BS%20solo%20founder%20leverage%0A%E2%9A%A1%20Built-in%20cashflow%20machine%0A%0ARediscover%20the%20OG%20engine%3A%20https%3A//github.com/php/php-src)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你可能不敢相信：全网都在跟风吹各种高大上的冷门架构，真正闷声数钱的一人公司，底层依然在用PHP！
+
+普通开发者的认知陷阱：
+追求最新最炫的前端全栈框架，配置跑三天，环境配崩两套，产品还没上线热情已熄灭。
+
+顶级独立开发者的超级杠杆：
+把PHP当印钞机——简单、粗暴、稳定、极低维护成本。现代PHP 8引入JIT编译器后，性能直接翻倍，严格类型系统早非吴下阿蒙。
+
+为什么它是单兵作战的终极武器：
+1️⃣ 极简部署：不需要昂贵的K8s容器集群，一台小服务器直接跑起全套业务
+2️⃣ 极高变现：世界上最赚钱的CMS和电商底座依然跑在它之上
+3️⃣ 专注交付：不搞花里胡哨的技术自嗨，当天写完代码，当天上线收款
+
+打破技术鄙视链，把精力花在赚钱和解决问题上，才是破局的核心。
+
+GitHub源码：https://github.com/php/php-src
+
+#程序员 #独立开发 #出海搞钱 #副业 #PHP
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BE%88%E5%A4%9A%E4%BA%BA%E5%A4%A9%E5%A4%A9%E5%98%B2%E8%AE%BDPHP%E8%BF%87%E6%97%B6%EF%BC%8C%E8%81%AA%E6%98%8E%E4%BA%BA%E5%8D%B4%E9%9D%A0%E5%AE%83%E9%97%B7%E5%A3%B0%E5%8F%91%E5%A4%A7%E8%B4%A2%EF%BC%81%0A%E4%BE%9D%E7%84%B6%E7%BB%9F%E6%B2%BB%E5%85%A8%E7%90%83%E8%BF%9180%25%E7%BD%91%E7%AB%99%E7%9A%84%E7%BB%9D%E5%AF%B9%E5%BA%95%E5%BA%A7%EF%BC%9A%0A%E2%9C%85%20%E8%B6%85%E9%AB%98%E7%94%9F%E4%BA%A7%E5%8A%9B%E5%8D%95%E5%85%B5%E5%88%A9%E5%99%A8%0A%E2%9C%85%20%E4%B8%8A%E7%BA%BF%E5%BF%AB%E5%88%B0%E4%B8%8D%E8%AE%B2%E9%81%93%E7%90%86%0A%E2%9C%85%208.x%E6%9E%81%E9%80%9FJIT%E9%87%8D%E5%A1%91%E8%AE%A4%E7%9F%A5%0A%0A%E6%BA%90%E7%A0%81%E7%9B%B4%E8%BE%BE%EF%BC%9Ahttps%3A//github.com/php/php-src)**
+
+---
+
+## 5. [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **28,343** (11 stars today)
+- **官方介绍**: Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The era of hiring 5 junior devs to push boilerplate is officially DEAD.
+
+Meet Kilo Code (28.3k ⭐). It's not another autocomplete gimmick—it's a full-blown agentic engineering platform built for ruthless execution.
+
+Before Kilo:
+❌ Stuck in endless copy-paste prompt loops
+❌ Babysitting context windows & syntax bugs
+❌ Spending 80% of your time fixing hallucinations
+
+With Kilo:
+✅ Autonomous feature implementation across your entire repo
+✅ Iterates, tests, and self-heals in real time
+✅ Turns a solo hacker into an enterprise software factory
+
+Top 1% solopreneurs aren't writing code by hand anymore; they're directing autonomous agents.
+
+v2 branch is cooking fast. Deploy your digital engineering squad now:
+👉 https://github.com/Kilo-Org/kilocode
+
+#AI #SoftwareEngineering #Solopreneur #OpenSource #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20building%20software%20like%20it%27s%202023.%0A%0AKilo%20just%20cracked%2028k%20%E2%AD%90%20on%20GitHub%E2%80%94the%20open-source%20agentic%20coding%20powerhouse.%0A%0A%E2%9A%A1%20Autonomous%20shipping%0A%E2%9A%A1%20Full-repo%20context%0A%E2%9A%A1%2010x%20solo%20founder%20leverage%0A%0AScale%20to%207%20figures%20solo%3A%0A%F0%9F%91%89%20https%3A//github.com/Kilo-Org/kilocode)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是生产力！当普通开发者还在用ChatGPT一行行问代码、复制粘贴改Bug时，顶级的“一人公司”操盘手已经开始用 Agentic 平台直接批量造轮子了。
+
+刚发现狂揽 28k+ 星的超强开源项目：Kilo Code。
+它根本不是什么补全插件，而是一个完整的“自主工程代理平台”。
+
+传统开发痛点：
+- 需求丢给AI，生成一堆语法报错的代码排查半天
+- 上下文不够，改个小功能牵一发崩全盘
+- 每天80%的精力在给AI擦屁股，效率不增反降
+
+Kilo 的降维打击：
+✔️ 深度吃透整个代码库，理解全局依赖
+✔️ 自主推理、分步编码、自动执行并修复错误
+✔️ 真正意义上的全天候无人值守数字工程师
+
+完全开源免费，直接接入你自己的模型API。一个人、一台笔记本、几个Kilo Agent，就能跑通原本需要千万融资研发团队的项目。
+
+技术壁垒正在彻底瓦解，拼的就是杠杆率。
+🔗 https://github.com/Kilo-Org/kilocode
+
+#独立开发 #AI编程 #一人公司 #程序员副业 #开源精选
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%8A%8AAI%E5%BD%93%E8%81%8A%E5%A4%A9%E6%A1%86%E7%94%A8%E4%BA%86%EF%BC%81%E5%BC%80%E6%BA%90%E7%8B%82%E7%A0%8D2.8%E4%B8%87%E6%98%9F%E7%9A%84%20Kilo%20%E5%91%8A%E8%AF%89%E4%BD%A0%E4%BB%80%E4%B9%88%E5%8F%AB%E7%9C%9F%E6%AD%A3%E7%9A%84%E2%80%9C%E5%85%A8%E8%87%AA%E5%8A%A8%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%8E%82%E2%80%9D%EF%BC%9A%0A%0A%E2%9C%85%20%E5%85%A8%E4%BB%93%E8%87%AA%E4%B8%BB%E9%87%8D%E6%9E%84%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%8C%96%E8%B7%91%E6%B5%8B%E4%BF%AEBug%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E9%A1%B6%E4%B8%80%E4%B8%AA%E7%A0%94%E5%8F%91%E9%83%A8%0A%0A%E6%90%9E%E9%92%B1%E8%AE%A4%E7%9F%A5%E5%B7%AE%E6%8B%89%E6%BB%A1%F0%9F%91%87%0Ahttps%3A//github.com/Kilo-Org/kilocode)**
+
+---
+
+## 6. [YishenTu/claudian](https://github.com/YishenTu/claudian)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **16,326** (9 stars today)
+- **官方介绍**: An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop copying and pasting snippets between ChatGPT and your notes. The solo-founder workflow just leveled up forever.
+
+Claudian embeds real coding agents (Claude Code, Codex, Grok Build) directly into Obsidian. Your entire vault is now the agent’s working directory.
+
+Before: Messy notes, fragmented scripts, manual context switching.
+After: You drop an idea into markdown, the agent writes files, runs bash commands, and ships the feature autonomously.
+
+Why this changes everything:
+✅ Native file system read/write
+✅ Autonomous multi-step tool execution
+✅ Works directly within your personal knowledge graph
+✅ Zero AI slop—real terminal execution
+
+16,000+ stars already. Your second brain is now an active engineer.
+
+Check it out: https://github.com/YishenTu/claudian
+
+#Obsidian #ClaudeCode #Solopreneur #BuildInPublic #AIdev
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Obsidian%20isn%27t%20just%20a%20note%20app%20anymore.%20It%E2%80%99s%20an%20AI%20software%20factory.%0A%0AClaudian%20embeds%20Claude%20Code%20%26%20Codex%20right%20inside%20your%20vault%3A%0A%E2%9A%A1%20Full%20file%20read/write%0A%E2%9A%A1%20Built-in%20bash%20execution%0A%E2%9A%A1%20Autonomous%20workflows%0A%0ATurn%20notes%20into%20code%3A%0Ahttps%3A//github.com/YishenTu/claudian)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数人还在拿Obsidian记流水账，真正的超级个体已经用它搭建“一人软件帝国”了。
+
+普通做法：左边开网页复制Prompt，右边开IDE改Bug，来回折腾累成狗，本质还是在做AI苦力。
+顶流打法：直接用Claudian把Claude Code、Codex塞进Obsidian，知识库秒变AI工程师的根目录！
+
+你的笔记就是需求文档，AI直接在后台读取、分析、敲代码、跑终端指令，自动化交付完整项目：
+
+✅ 库内文件原生读写：彻底告别复制粘贴
+✅ 终端Bash闭环：自动运行脚本和构建工具
+✅ 多Agent任选：Claude Code、Codex等随时换
+✅ 门槛极低：Obsidian插件市场一键安装，即插即用
+
+认知差就是生产力。别再浪费你的数字资产，让笔记变成真正能替你搞钱的生产线！
+
+开源地址：https://github.com/YishenTu/claudian
+
+#Obsidian #Claude #一人公司 #独立开发 #AI生产力
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BD%A0%E8%BF%98%E5%9C%A8%E6%8A%8AObsidian%E5%BD%93%E8%AE%B0%E4%BA%8B%E6%9C%AC%EF%BC%9F%E9%AB%98%E6%89%8B%E5%B7%B2%E7%BB%8F%E7%94%A8%E5%AE%83%E5%BB%BA%E4%B8%80%E4%BA%BA%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%8E%82%E4%BA%86%EF%BC%81%0AClaudian%E6%8A%8AClaude%20Code%E7%9B%B4%E6%8E%A5%E7%84%8A%E6%AD%BB%E5%9C%A8%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%9A%0A%E2%9C%85%E8%AF%BB%E5%86%99%E5%85%A8%E5%BA%93%E6%96%87%E4%BB%B6%0A%E2%9C%85%E8%87%AA%E5%8A%A8%E8%B7%91%E7%BB%88%E7%AB%AF%E8%84%9A%E6%9C%AC%0A%E2%9C%85%E7%AC%94%E8%AE%B0%E7%A7%92%E5%8F%98%E4%BB%A3%E7%A0%81%0A%E5%8D%81%E5%80%8D%E6%9D%A0%E6%9D%86%EF%BC%9Ahttps%3A//github.com/YishenTu/claudian)**
+
+---
+
+## 7. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **15,328** (654 stars today)
+- **官方介绍**: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop letting AI write mock scripts. It's time for autonomous execution.
+
+HexStrike AI just turned Claude and GPT into a full-scale offensive security squad with Model Context Protocol (MCP).
+
+Before:
+Manual nmap scans, hand-crafted payloads, endless terminal babysitting.
+
+After:
+Prompt Claude: "Audit this staging target." HexStrike orchestrates 150+ real cybersecurity tools autonomously to find and report zero-days.
+
+Why builders care:
+• 150+ offensive security tools wired via MCP
+• 12+ specialized autonomous AI agents
+• Automated bug bounty & vulnerability research
+• Works with Claude Desktop, Cursor, Copilot
+
+Extreme leverage has arrived in infosec. A solo hacker now carries the firepower of a 10-person Red Team.
+
+🔗 https://github.com/0x4m4/hexstrike-ai
+
+#AI #CyberSecurity #MCP #DevTools #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Give%20Claude%20%26%20GPT%20150%2B%20real%20cyber%20weapons%20%F0%9F%A4%AF%0A%0AHexStrike%20is%20an%20open-source%20MCP%20server%20turning%20LLMs%20into%20autonomous%20pentesting%20beasts%3A%0A%0A%E2%80%A2%20150%2B%20infosec%20tools%0A%E2%80%A2%2012%2B%20autonomous%20agents%0A%E2%80%A2%20Auto%20bug%20bounties%0A%0A15.3k%20%E2%98%85%20already.%0A%0A%F0%9F%94%97%20https%3A//github.com/0x4m4/hexstrike-ai)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差瞬间击穿：普通人还在用大模型写周报，顶级黑客已经让AI拿着150把军工级武器自动挖赏金了。
+
+今天狂砍600+星的 HexStrike-AI 彻底把大模型与真实网络安全打通。
+
+以前做渗透测试：配环境、开终端、手动跑扫描、比对CVE，枯燥且费时。
+现在用 HexStrike：配置成 MCP Server，对 Claude 说一句「审计这个目标」，12个专业 Agent 自动调用 150+ 顶级黑客工具，从侦察、渗透到漏洞报告全自动化完成。
+
+这就是一人公司的终极杠杆——你负责睡大觉，AI 军团在后台扫漏洞抢 Bug Bounty。
+
+技术门槛？完全开源，支持 Python 与各大主流 MCP 客户端，开箱即用。
+
+🔗 项目地址：https://github.com/0x4m4/hexstrike-ai
+
+#网络安全 #AI副业 #开源神器 #MCP
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%AE%A9AI%E6%9B%BF%E4%BD%A0%E6%89%93%E9%BB%91%E5%AE%A2%E5%86%9B%E5%B7%A5%E7%BA%A7%E6%B8%97%E9%80%8F%EF%BC%81HexStrike%E7%9B%B4%E6%8E%A5%E6%8A%8A150%2B%E9%A1%B6%E7%BA%A7%E7%BD%91%E5%AE%89%E5%B7%A5%E5%85%B7%E5%96%82%E8%BF%9BClaude%EF%BC%9A%0A%E2%9C%85%2012%2B%E4%B8%AA%E5%85%A8%E8%87%AA%E5%8A%A8%E6%B8%97%E9%80%8FAgent%0A%E2%9C%85%20%E8%BF%9E%E4%B8%8AMCP%E5%8D%B3%E5%88%BB%E5%85%A8%E8%87%AA%E5%8A%A8%E6%8C%96%E6%B4%9E%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E9%A1%B6%E4%B8%80%E4%B8%AA%E5%AE%89%E5%85%A8%E7%BA%A2%E9%98%9F%0A%0A%E6%BA%90%E7%A0%81%E5%BC%80%E6%BA%90%F0%9F%91%87%0Ahttps%3A//github.com/0x4m4/hexstrike-ai)**
+
+---
+
+## 8. [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **11,324** (18 stars today)
+- **官方介绍**: Curated list of awesome Android apps making use of Shizuku
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Rooting Android in 2025 is dead leverage.
+
+You void warranties, break banking apps, and risk bricking just to freeze bloatware or automate background tasks.
+
+Top builders run on Shizuku instead.
+
+It exposes elevated system APIs directly to regular apps via ADB—zero root required. And this repo curates every S-tier Shizuku app in existence:
+
+• ShizuStore: Open-source app store with background silent installs
+• Deep system tweaking & bloatware freezing
+• Automated backups, permissions, and sensor control
+• Native ADB privileges without connecting to a PC repeatedly
+
+Turn any spare Android into a sovereign server or ultra-efficient daily driver.
+
+Star count: 11.3k+
+Repo: https://github.com/timschneeb/awesome-shizuku
+
+#Android #OpenSource #DevTools #Productivity
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20rooting%20your%20phone%20like%20it%27s%202014.%0A%0AShizuku%20unlocks%20raw%20system-level%20APIs%20on%20non-rooted%20Android%20via%20ADB.%2011k%2B%20stars%20curated%20toolkit%3A%0A%0A%E2%9A%A1%20Silent%20installs%0A%E2%9A%A1%20Freeze%20bloatware%0A%E2%9A%A1%20Full%20automation%0A%0APure%20leverage%3A%20https%3A//github.com/timschneeb/awesome-shizuku)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+99%的人安卓机越用越卡，还在到处找教程冒风险去Root？
+
+真正懂技术杠杆的极客，早就用上了Shizuku。
+
+普通人的折腾：
+刷机解锁、变砖、微信银行App风控闪退，折腾两天心力交瘁。
+
+顶级的破局解法：
+利用ADB权限桥接，不破坏系统原生安全，免Root直接给应用下放系统级API操作权！
+
+而 timschneeb/awesome-shizuku 就是全网最强生态合集（1.1w+标星）：
+• 自带独立开源商店ShizuStore，实现无感静默安装
+• 极简冻结国产流氓全家桶，后台干净得像原生Linux
+• 自动化控制硬件级传感器、权限管理与数据备份
+• 连电脑激活一次或无线调试自启，小白也能5分钟上手
+
+把吃灰备用机变成高效工作流神器，这就是认知差带来的十倍红利。
+
+项目：https://github.com/timschneeb/awesome-shizuku
+
+#开源神器 #Android效率 #极客玩具 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E5%8E%BBRoot%E6%89%8B%E6%9C%BA%E4%BA%86%EF%BC%81%E7%B3%BB%E7%BB%9F%E6%9D%83%E9%99%90%E6%97%A9%E5%B0%B1%E8%A2%AB%E8%AE%A4%E7%9F%A5%E5%B7%AE%E6%89%93%E7%A0%B4%E3%80%82%0A%0AShizuku%E7%9B%B4%E6%8E%A5%E5%85%8DRoot%E8%B0%83%E7%94%A8ADB%E5%BA%95%E5%B1%82%E7%B3%BB%E7%BB%9FAPI%EF%BC%9A%0A%E2%9C%85%20%E9%9D%99%E9%BB%98%E5%90%8E%E5%8F%B0%E8%A3%85%E6%9C%BA%0A%E2%9C%85%20%E6%9A%B4%E5%8A%9B%E5%B9%B2%E6%8E%89%E9%A2%84%E8%A3%85%E6%AF%92%E7%98%A4%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9E%81%E9%80%9F%E6%B5%81%0A%0A%E7%A5%9E%E5%99%A8%E6%B8%85%E5%8D%95%E6%94%B6%E5%A5%BD%EF%BC%9Ahttps%3A//github.com/timschneeb/awesome-shizuku)**
+
+---
+
+## 9. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `Rust` | ⭐ **10,675** (24 stars today)
+- **官方介绍**: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+I refuse to let annoying third-party AI bots join my confidential founder calls.
+
+Granola is sleek, but it's closed-source and keeps your private data in their cloud.
+
+Enter Anarlog: The open-source, local-first meeting AI notepad built with insane craft.
+
+Before:
+❌ A cringe bot joins Zoom/Meet, breaking conversation flow
+❌ Enterprise secrets uploaded to random servers
+❌ Bloated Electron apps hogging 2GB RAM
+
+Now with Anarlog:
+✅ Native Rust + GPUI (lightning fast, practically 0 RAM)
+✅ Bot-free: Captures audio locally directly from your system
+✅ Local-first SQLite: You truly own your transcripts
+✅ Bring Your Own Key (BYOK): Pick Claude 3.5, GPT-4o, or local LLMs
+
+This is peak software engineering for high-leverage builders.
+
+Repo: https://github.com/fastrepl/anarlog
+
+#BuildInPublic #OpenSource #RustLang #AI #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20letting%20awkward%20meeting%20bots%20spy%20on%20your%20private%20calls%20%F0%9F%9B%91%0A%0AMeet%20Anarlog%3A%20An%20open-source%2C%20local-first%20AI%20notepad%20built%20on%20native%20Rust%20%2B%20GPUI.%0A%0A%E2%9A%A1%20Zero%20bots%20invited%0A%F0%9F%94%92%20100%25%20local%20SQLite%0A%F0%9F%94%91%20BYOK%20flexibility%0A%0AClean%20Granola%20alternative%3A%20https%3A//github.com/fastrepl/anarlog)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+还在每次开会都拉一个傻乎乎的 AI 机器人入会？商业机密全被云端看光了！
+
+普通人开会：掏钱订阅昂贵软件，让一堆机器人挤满会议室，客户直接皱眉，隐私全交公。
+顶级一人公司：用本地优先的开源军火库，0 噪音、0 隐私泄露，效率直接拉满 10 倍！
+
+刚刚杀入 GitHub 万星榜的 Anarlog，直接成了 Granola 的终极平替：
+
+🔥 极致克制：无需任何 Bot 入会！原生静默捕获系统音频，开会体面不露怯。
+🔥 原生极速：用 Rust + GPUI 编写（跟 Zed 编辑器同款引擎），毫秒级响应，彻底干掉笨重的 Electron。
+🔥 数据主权：全部数据存在本地 SQLite，支持 BYOK（自带 API 密钥），Claude、GPT 甚至本地模型随意挑。
+
+不管你是做跨境出海、投资尽调还是独立开发，这种能守住商业机密的核武器，越早用越香。
+
+项目开源免费，零门槛一键下载客户端即用：
+👉 https://github.com/fastrepl/anarlog
+
+#独立开发 #AI工具 #出海搞钱 #一人公司 #开源
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BC%80%E4%BC%9A%E8%BF%98%E5%9C%A8%E6%8B%89%E5%B0%B4%E5%B0%AC%E7%9A%84AI%E6%9C%BA%E5%99%A8%E4%BA%BA%EF%BC%9F%E5%95%86%E4%B8%9A%E6%9C%BA%E5%AF%86%E6%97%A9%E6%B3%84%E9%9C%B2%E5%85%89%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Anarlog%20%E5%BD%BB%E5%BA%95%E6%8E%80%E6%A1%8C%20Granola%EF%BC%9A%0A%E2%9C%85%20%E7%BA%AF%E6%9C%AC%E5%9C%B0%20Rust%2BGPUI%20%E6%9E%81%E9%80%9F%E5%BC%80%E5%8F%91%0A%E2%9C%85%20%E6%97%A0%E9%9C%80%E6%8B%89%20Bot%20%E5%85%A5%E4%BC%9A%EF%BC%8C%E9%9D%99%E9%BB%98%E6%9C%AC%E5%9C%B0%E5%BD%95%E5%88%B6%0A%E2%9C%85%20%E6%9C%AC%E5%9C%B0%20SQLite%2B%E8%87%AA%E5%B8%A6%20API%20%E5%AF%86%E9%92%A5%0A%0A%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E8%AE%A2%E9%98%85%E5%89%B2%E9%9F%AD%E8%8F%9C%20%F0%9F%91%89%20https%3A//github.com/fastrepl/anarlog)**
+
+---
+
+## 10. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Java` | ⭐ **4,097** (68 stars today)
+- **官方介绍**: Open, Multi-modal Catalog for Data & AI
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The single biggest bottleneck in building autonomous AI systems isn't model intelligence.
+
+It's context chaos.
+
+Before: You juggle 5 fragmented metastores, loose CSVs, rogue Vector DBs, and pray your AI agents don't hallucinate confidential data.
+
+After: Databricks open-sources Unity Catalog (Apache 2.0). A universal control plane for Data, AI models, and Agent Context.
+
+Why this is pure developer leverage:
+✅ Multi-modal: Governs Delta Lake, Iceberg, Hudi, raw files, and models under ONE API
+✅ Built-in MCP endpoints: Turn your entire enterprise data stack into plug-and-play agent tools
+✅ Unity Ontology: Connects business definitions + external knowledge directly into LLM prompts
+✅ Zero vendor lock-in: LF AI backed with open REST APIs
+
+Stop duct-taping data pipelines for your agents. Go build the factory.
+
+🔗 https://github.com/unitycatalog/unitycatalog
+
+#DataEngineering #AI #OpenSource #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Databricks%20just%20open-sourced%20the%20Holy%20Grail%20for%20AI%20agents%3A%20Unity%20Catalog.%20%F0%9F%94%A5%0A%0AOne%20universal%20catalog%20to%20govern%3A%0A%E2%9A%A1%20Tabular%20data%20%28Iceberg/Delta%29%0A%E2%9A%A1%20AI%20Models%20%26%20MCP%20endpoints%0A%E2%9A%A1%20Knowledge%20%26%20Business%20Context%0A%0ANo%20more%20context%20chaos%3A%0Ahttps%3A//github.com/unitycatalog/unitycatalog)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+为什么很多团队做AI Agent最后全沦为玩具？
+
+不是大模型不够聪明，而是你的企业数据底座就是一团乱麻。普通人还在痛苦地写几十个爬虫、同步脚本、拼凑向量库，顶尖团队早已在用统一上下文资产库吃满AI红利。
+
+Databricks 把核心杀手锏 Unity Catalog 开源了（Apache 2.0），彻底击碎数据孤岛：
+
+🔥 统一资产治理：结构化表格、非结构化文档、AI 模型全部纳管一个控制台
+🔥 天然支持 MCP：直接把整套湖仓暴露为 Agent 可调用的标准化工具
+🔥 格式大一统：打通 Delta Lake、Iceberg、Hudi，再不用重复搬迁数据
+🔥 零技术门槛：兼任 Hive/REST 规范，一行代码平替旧系统
+
+未来属于一人管理千万级数据资产的超级个体，认知差就在这里。
+
+项目地址：https://github.com/unitycatalog/unitycatalog
+
+#AI开发 #开源项目 #一人公司 #数据湖
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E9%9B%B6%E6%95%A3%E8%84%9A%E6%9C%AC%E5%96%82%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%86%EF%BC%81Databricks%E5%BC%80%E6%BA%90%E7%8E%8B%E7%82%B8%EF%BC%9AUnity%20Catalog%20%F0%9F%92%A5%0A%E7%BB%9F%E4%B8%80%E7%AE%A1%E7%90%86%E7%BB%93%E6%9E%84%E5%8C%96%E6%95%B0%E6%8D%AE%E3%80%81AI%E6%A8%A1%E5%9E%8B%E5%92%8CAgent%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%81%0A%E2%9C%85%E6%94%AF%E6%8C%81Iceberg/Delta%0A%E2%9C%85%E5%86%85%E7%BD%AEMCP%E6%9C%8D%E5%8A%A1%0A%E2%9C%85%E5%BC%80%E6%BA%90%E9%9B%B6%E7%BB%91%E6%9E%B6%0A%E7%A0%B4%E9%99%A4%E6%95%B0%E6%8D%AE%E5%AD%A4%E5%B2%9B%E5%88%A9%E5%99%A8%EF%BC%9A%0Ahttps%3A//github.com/unitycatalog/unitycatalog)**
+
+---
+
+## 11. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **3,870** (38 stars today)
+- **官方介绍**: PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop burning millions on traditional physics supercomputing. NVIDIA just changed the game.
+
+Simulating fluid dynamics, heat transfer, or aerodynamics used to mean weeks on massive HPC clusters. That era is over.
+
+NVIDIA PhysicsNeMo brings SOTA Physics-AI straight into PyTorch.
+
+Why this is pure developer alpha:
+⚡️ Drop-in PyTorch workflows—no weird esoteric scientific C++ code
+⚡️ Train PINNs (Physics-Informed Neural Nets) with multi-GPU scaling
+⚡️ Cut days of finite-element simulation down to real-time inference
+⚡️ Unlocks solopreneur deep-tech engineering factories
+
+The future belongs to founders who replace brute-force compute with Physics-AI models.
+
+Star it before your competitors realize it exists 👇
+https://github.com/NVIDIA/physicsnemo
+
+#AI #PyTorch #NVIDIA #PhysicsAI #DeepTech #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=NVIDIA%20just%20made%20industrial%20physics%20simulations%20100x%20faster%20%E2%9A%A1%EF%B8%8F%0A%0AMeet%20PhysicsNeMo%3A%20PyTorch%20framework%20for%20Physics-AI.%0A%0A%E2%80%A2%20Train%20SOTA%20PINNs%20in%20hours%0A%E2%80%A2%20Drop-in%20PyTorch%20scaling%0A%E2%80%A2%20Replaces%20supercomputer%20render%20times%0A%0AInsane%20developer%20leverage%20%F0%9F%91%87%0Ahttps%3A//github.com/NVIDIA/physicsnemo)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数技术人的认知差：以为搞硬核工业仿真，必须买几百万的超算机时。
+
+顶级玩家已经在用英伟达的 Physics-AI 工具搞降维打击了。
+
+NVIDIA 刚刚开源了 PhysicsNeMo，把物理学定律和 PyTorch 深度学习彻底焊死在一起：
+
+❌ 过去：流体、空气动力学、热传导，网格划分算三天，改个参数又得等一周，成本高到窒息。
+✅ 现在：用神经算子（Neural Operators）把物理方程变成实时推理，毫秒级出结果，效率狂飙 100 倍！
+
+它的狠货清单：
+• 原生 PyTorch 体验，写深度学习代码的人零成本迁移
+• 开箱即用的前沿物理模型架构与分布式训练支持
+• 直接抹平中小团队和传统工业巨头之间的算力壁垒
+
+未来的超级个体，绝不是写写 CRUD 的码农，而是用最顶级的开源基建，撬动传统行业数百万级订单的跨界操盘手。
+
+项目地址赶紧收藏👇
+https://github.com/NVIDIA/physicsnemo
+
+#人工智能 #NVIDIA #物理AI #深度学习 #硬核科技 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E8%80%81%E5%8A%9E%E6%B3%95%E6%AD%BB%E7%A3%95%E6%B5%81%E4%BD%93%E5%92%8C%E7%83%AD%E5%8A%9B%E5%AD%A6%E4%BB%BF%E7%9C%9F%E4%BA%86%EF%BC%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%88%9A%E5%BC%80%E6%BA%90%E4%BA%86%20PhysicsNeMo%20%E2%9A%A1%EF%B8%8F%0A%0A%E2%9C%85%20%E5%9F%BA%E4%BA%8E%20PyTorch%20%E7%9A%84%E7%89%A9%E7%90%86AI%E6%A1%86%E6%9E%B6%0A%E2%9C%85%20%E4%BB%BF%E7%9C%9F%E8%80%97%E6%97%B6%E4%BB%8E%E5%87%A0%E5%A4%A9%E7%BC%A9%E7%9F%AD%E5%88%B0%E5%87%A0%E7%A7%92%0A%E2%9C%85%20%E4%B8%80%E4%BA%BA%E6%90%9E%E5%AE%9A%E7%A1%AC%E6%A0%B8%E5%B7%A5%E4%B8%9A%E7%BA%A7%E5%BB%BA%E6%A8%A1%0A%0A%E5%8D%81%E5%80%8D%E6%8A%80%E6%9C%AF%E6%9D%A0%E6%9D%86%EF%BC%8C%E5%85%88%E7%9C%8B%E6%87%82%E7%9A%84%E5%85%88%E5%90%83%E8%82%89%F0%9F%91%87%0Ahttps%3A//github.com/NVIDIA/physicsnemo)**
+
+---
+
+## 12. [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **3,082** (17 stars today)
+- **官方介绍**: Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The solo-founder software factory just got its video department. 🧵
+
+Before: Spend 3 days wrestling with Premiere, paying $50/mo for subscriptions, and dropping $500 on freelance editors just for a product demo.
+
+Now: You type a one-sentence brief into Claude Code or your coding agent, and out comes a production-ready MP4.
+
+Agent Video Toolkit handles the entire pipeline locally:
+✅ Writes the script & generates AI voiceover
+✅ Scores background music & pulls video clips
+✅ Composes & renders full HD video for literally cents
+✅ Perfect for release notes, product demos, explainers & Shorts
+
+Zero video editing skills required. Run it directly from your terminal.
+
+Extreme leverage is here:
+https://github.com/digitalsamba/agent-video-toolkit
+
+#BuildInPublic #AI #OpenSource #SoloFounder #ClaudeCode
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20video%20editors%20%242k/mo.%20%F0%9F%A4%AF%0A%0AAgent%20Video%20Toolkit%20turns%20prompt%20into%20finished%20MP4%20via%20Claude%20Code%3A%0A%E2%80%A2%20Scripting%20%2B%20AI%20Voice%0A%E2%80%A2%20Music%20%2B%20Video%20clips%0A%E2%80%A2%20Full%20render%20for%20pennies%0A%0APure%20solo%20leverage.%0A%F0%9F%94%97%20https%3A//github.com/digitalsamba/agent-video-toolkit)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差正在拉开：普通人还在为剪映、找配音、找素材熬到凌晨两点，顶级的超级个体已经用 Coding Agent 一句话批量出片了。
+
+刚挖到的开源神器：Agent Video Toolkit（支持 Claude Code / Codex）。
+
+你只需要丢给 Agent 一句话需求，它全自动跑完整个流水线：
+• 自动构思分镜并写脚本
+• 开源模型生成逼真 AI 旁白配音
+• 智能匹配背景音乐与视频片段
+• 本地自动化合成渲染出完整 MP4
+
+发版日志、产品 Demo、爆款 Shorts 几分钟搞定，单条视频成本只要几分钱！
+
+没有终端基础也能作为 Agent 工具调用。告别外包与昂贵 SaaS，一人公司的视频部门直接建在终端里。
+
+项目地址：https://github.com/digitalsamba/agent-video-toolkit
+
+#AI工具 #搞钱 #独立开发 #一人公司 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E4%B8%BA%E5%81%9A%E4%BA%A7%E5%93%81%E8%A7%86%E9%A2%91%E7%86%AC%E5%A4%9C%E6%8E%89%E5%A4%B4%E5%8F%91%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Agent%20Video%20Toolkit%20%E8%AE%A9%20AI%20%E5%B8%AE%E4%BD%A0%E5%81%9A%E5%AE%8C%E6%95%B4%E7%89%87%EF%BC%9A%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%86%99%E8%84%9A%E6%9C%AC%0A%E2%9C%85%20%E6%8B%9F%E7%9C%9F%E4%BA%BA%E9%85%8D%E9%9F%B3%2B%E9%85%8D%E4%B9%90%0A%E2%9C%85%20%E7%94%BB%E9%9D%A2%E5%8C%B9%E9%85%8D%2B%E7%9B%B4%E6%8E%A5%E6%B8%B2%E6%9F%93MP4%0A%E6%88%90%E6%9C%AC%E5%8F%AA%E9%9C%80%E5%87%A0%E5%88%86%E9%92%B1%EF%BC%81%0A%0A%F0%9F%94%97%20https%3A//github.com/digitalsamba/agent-video-toolkit)**
+
+---
+
+## 13. [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C` | ⭐ **2,906** (~2906 (7天内新建))
+- **官方介绍**: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Hardware hacking just took a 10x leap. You no longer need expensive LTE modules to build standalone cellular IoT.
+
+Someone literally hacked an ordinary $5 ESP32-S3 Wi-Fi chip into a functional 4G LTE phone—zero modem chip, zero SIM card required.
+
+How the witchcraft works:
+• Turns standard 2.4GHz Wi-Fi radio into a Software-Defined Radio (SDR)
+• Synthesizes and captures raw I/Q samples directly in firmware
+• SoftSIM embedded in code + real IP, UDP & TCP socket stack
+• Includes built-in cell tower scanner
+
+Before: $50+ bulky Quectel modem + custom PCB + carrier fees.
+Now: A bare $5 microcontroller connected directly to cellular towers.
+
+The leverage solo builders have today is insane.
+
+🔗 https://github.com/jonathanmuller/NoModem
+
+#ESP32 #HardwareHacking #IoT #OpenSource #SoftwareDefinedRadio
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Turn%20a%20%245%20ESP32%20into%20a%20full%204G%20LTE%20phone.%20%F0%9F%A4%AF%0A%0A%E2%9D%8C%20No%20cellular%20modem%0A%E2%9D%8C%20No%20physical%20SIM%0A%E2%9C%85%20Software-defined%20LTE%20radio%0A%E2%9C%85%20Real%20IP%20%26%20TCP%20sockets%0A%0AHardware%20hacking%20just%20got%20infinite%20leverage%3A%0Ahttps%3A//github.com/jonathanmuller/NoModem)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级极客的降维打击！传统做物联网硬件，接蜂窝网络得买30-50块的4G模组、画复杂外围电路、配SIM卡槽。现在，一个5美元的ESP32-S3直接把这些全砸碎了。
+
+开源项目 NoModem 刚上线7天斩获近3000星。作者用纯纯的软件定义无线电（SDR）技术，把ESP32自带的Wi-Fi射频芯片生生魔改成了4G手机基带：
+
+✅ 零蜂窝芯片：纯靠固件收发LTE原始I/Q波形
+✅ 零实体SIM：内置SoftSIM直接接入运营商网络
+✅ 完整协议栈：支持真实IP分配、TCP/UDP Socket通讯
+✅ 零门槛复现：任意ESP32-S3开发板刷入即用，附带基站扫描
+
+信息差就是生产力。当别人还在为硬件BOM成本发愁时，顶尖玩家已经用算法把外设成本打成零了。建议每个搞硬件和一人公司的朋友立刻收藏研究！
+
+🔗 https://github.com/jonathanmuller/NoModem
+
+#开源项目 #ESP32 #物联网 #独立开发 #极客
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%AE%A4%E7%9F%A5%E5%BD%BB%E5%BA%95%E8%A2%AB%E5%87%BB%E7%A2%8E%EF%BC%815%E5%9D%97%E9%92%B1%E7%9A%84ESP32%E5%B1%85%E7%84%B6%E8%83%BD%E5%BD%934G%E6%89%8B%E6%9C%BA%E7%94%A8%EF%BC%9F%F0%9F%A4%AF%0A%0A%E2%9D%8C%20%E6%89%94%E6%8E%89%E5%A4%A7%E5%87%A0%E5%8D%81%E5%9D%97%E7%9A%844G%E6%A8%A1%E7%BB%84%0A%E2%9D%8C%20%E5%91%8A%E5%88%AB%E5%AE%9E%E4%BD%93SIM%E5%8D%A1%E6%A7%BD%0A%E2%9C%85%20%E7%BA%AF%E8%BD%AF%E4%BB%B6%E8%B7%91%E9%80%9ALTE%E5%85%A8%E5%A5%97%E5%8D%8F%E8%AE%AE%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6SoftSIM%2B%E7%9C%9F%E5%AE%9EIP%E8%81%94%E7%BD%91%0A%0A%E7%A1%AC%E4%BB%B6%E6%9E%81%E5%AE%A2%E7%8B%82%E5%96%9C%EF%BC%9Ahttps%3A//github.com/jonathanmuller/NoModem)**
+
+---
+
+## 14. [mbillow/localthings](https://github.com/mbillow/localthings)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **1,901** (48 stars today)
+- **官方介绍**: Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Big Tech sold you smart appliances. Then they put them behind a laggy cloud paywall.
+
+Every time Samsung's cloud goes down, your smart home turns into a brick.
+
+Enter LocalThings: complete local control for Samsung appliances directly inside Home Assistant over your local network.
+
+Before:
+❌ Broken automations when internet drops
+❌ Invasive telemetry & mandatory cloud accounts
+❌ 5-second latency to turn off an AC
+
+After:
+✅ Millisecond local LAN response
+✅ 100% air-gapped privacy
+✅ Seamless Home Assistant native integration
+✅ Real device ownership restored
+
+True developer leverage is reclaiming your own infrastructure.
+
+🔗 https://github.com/mbillow/localthings
+
+#HomeAutomation #HomeAssistant #SelfHosted #IoT #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Ditch%20Samsung%27s%20trash%20cloud.%20%F0%9F%94%8C%0A%0ALocalThings%20brings%20local%20LAN%20control%20to%20Samsung%20appliances%20via%20Home%20Assistant%3A%0A%0A%E2%9A%A1%20Zero%20cloud%20lag%0A%F0%9F%94%92%20100%25%20offline%20privacy%0A%F0%9F%9B%91%20No%20API%20rate%20limits%0A%0ATake%20back%20hardware%20ownership%3A%0Ahttps%3A//github.com/mbillow/localthings)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你花上万买的三星智能家电，本质上并不属于你，断网立刻变智障砖头。
+
+普通人家里搞全屋智能，每天在忍受云端服务器抽风、APP疯狂上传隐私、操作延迟几秒钟。真正懂技术的高手，早已用开源武器撕碎这种智商税！
+
+刚刚爆火的开源神器 LocalThings，直接通过局域网把三星家电接入 Home Assistant，彻底干掉云端账号：
+
+💥 0 云端依赖：拔掉外网网线，自动化照样毫秒级响应
+💥 100% 隐私安全：家电数据零外传，杜绝偷窥
+💥 降维级稳定性：告别 API 频控与服务器宕机
+
+安装门槛极低，HACS 一键集成。别再给厂商当云端韭菜，属于极客的硬件主权，今天就拿回来！
+
+🔗 项目地址：https://github.com/mbillow/localthings
+
+#智能家居 #开源项目 #HomeAssistant #物联网 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%8A%B1%E4%B8%8A%E4%B8%87%E4%B9%B0%E7%9A%84%E4%B8%89%E6%98%9F%E6%99%BA%E8%83%BD%E5%AE%B6%E7%94%B5%EF%BC%8C%E6%96%AD%E7%BD%91%E7%9B%B4%E6%8E%A5%E5%8F%98%E7%A0%96%EF%BC%9F%0A%0ALocalThings%20%E5%BD%BB%E5%BA%95%E6%92%95%E7%A2%8E%E4%BA%91%E7%AB%AF%E5%9E%84%E6%96%AD%EF%BC%9A%0A%E2%9C%85%200%E4%BA%91%E7%AB%AF%E8%B4%A6%E5%8F%B7%E4%BE%9D%E8%B5%96%0A%E2%9C%85%20%E5%B1%80%E5%9F%9F%E7%BD%91%E6%AF%AB%E7%A7%92%E7%BA%A7%E5%93%8D%E5%BA%94%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E6%9D%9C%E7%BB%9D%E9%9A%90%E7%A7%81%E6%B3%84%E9%9C%B2%0A%0A%E7%94%A8%20Home%20Assistant%20%E5%A4%BA%E5%9B%9E%E7%A1%AC%E4%BB%B6%E4%B8%BB%E6%9D%83%EF%BC%9A%0Ahttps%3A//github.com/mbillow/localthings)**
+
+---
+
+## 15. [vega-org/vega-app](https://github.com/vega-org/vega-app)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **1,828** (4 stars today)
+- **官方介绍**: A app to Play, Stream or Cast Media for andorid.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most media streaming on Android is broken. You bounce between bloated players, buggy cast apps, and ad-filled downloaders. 
+
+Before: 4 separate subscriptions, failed subtitle casting, locked ecosystems.
+After: One ultra-lean engine built for maximum control.
+
+Meet Vega-App—an open-source Android powerhouse taking media streaming to the next level:
+
+⚡ Google Cast & DLNA with built-in custom remuxer (preserves audio tracks & subtitles seamlessly)
+⚡ Direct stream & download with external downloader support
+⚡ Custom plugin ecosystem: extend it to pull from any source
+⚡ Native desktop sync across your entire rig
+⚡ Minimal overhead, zero corporate bloatware
+
+This is what peak developer leverage looks like. Turn your phone into an unstoppable streaming server.
+
+🔗 https://github.com/vega-org/vega-app
+
+#AndroidDev #OpenSource #SelfHosted #MediaStreaming
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20for%205%20fragmented%20media%20tools.%20%F0%9F%9B%91%0A%0AVega%20turns%20your%20Android%20into%20a%20powerhouse%20media%20hub%3A%0A%E2%80%A2%20Real-time%20streaming%20%26%20DL%0A%E2%80%A2%20DLNA/Google%20Cast%20remuxer%20%28embedded%20subs%21%29%0A%E2%80%A2%20Custom%20plugin%20system%0A%E2%80%A2%20Desktop%20sync%0A%0A100%25%20open-source%20leverage%3A%20https%3A//github.com/vega-org/vega-app)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大部分人在手机看片投屏上浪费了太多时间和金钱。
+
+普通人做法：开一堆平台VIP，忍受投屏丢字幕、音画不同步，手机发烫还必须开着屏幕。
+高手做法：直接用 Vega-App，靠开源技术构建自己的极致流媒体中枢，效率直接翻10倍！
+
+为什么它在 GitHub 悄悄爆火？
+
+🔥 降维打击的投屏引擎：独创 DLNA/Google Cast 自定义混流（Remux），内置音轨、内嵌字幕完美保留，告别黑屏乱码。
+🔥 插件化架构：支持自己编写/引入插件，全网片源随你调用，根本不受平台限制。
+🔥 桌面端无缝协同：手机和 PC 播放进度实时同步，随走随看。
+🔥 极限自由度：无缝调用外部播放器与下载器，干净得没有一行多余广告。
+
+零门槛上手，直接下载 APK 即用。信息差永远是最大的红利，早用早享受。
+
+项目：https://github.com/vega-org/vega-app
+
+#开源神器 #安卓玩机 #生产力工具 #技术破局
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%BF%98%E5%9C%A8%E5%BF%8D%E5%8F%97%E6%8A%95%E5%B1%8F%E5%8D%A1%E9%A1%BF%E3%80%81%E5%AD%97%E5%B9%95%E4%B8%A2%E5%A4%B1%E3%80%81%E8%A2%AB%E6%B5%81%E5%AA%92%E4%BD%93%E5%89%B2%E9%9F%AD%E8%8F%9C%EF%BC%9F%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Vega-App%20%E6%8A%8A%E5%AE%89%E5%8D%93%E8%AE%BE%E5%A4%87%E7%9A%84%E7%94%9F%E4%BA%A7%E5%8A%9B%E7%9B%B4%E6%8E%A5%E6%8B%89%E6%BB%A1%EF%BC%9A%0A%E2%9C%85%20%E8%87%AA%E7%A0%94%20Remux%20%E6%8A%95%E5%B1%8F%EF%BC%8C%E9%9F%B3%E9%A2%91%E5%AD%97%E5%B9%95%E6%97%A0%E6%8D%9F%E5%88%87%E6%8D%A2%0A%E2%9C%85%20%E6%94%AF%E6%8C%81%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8F%92%E4%BB%B6%E6%89%A9%E5%B1%95%0A%E2%9C%85%20%E6%89%8B%E6%9C%BA%2B%E6%A1%8C%E9%9D%A2%E7%AB%AF%E6%97%A0%E7%BC%9D%E5%90%8C%E6%AD%A5%0A%0A%E8%AE%A4%E7%9F%A5%E5%B7%AE%E6%89%93%E7%A0%B4%EF%BC%9Ahttps%3A//github.com/vega-org/vega-app)**
+
+---
+
+
+---
+
+---
+
 ## 1. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
 - **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **165,543** (322 stars today)
 - **官方介绍**: A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience

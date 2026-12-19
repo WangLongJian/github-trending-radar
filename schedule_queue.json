@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 583,
+    "backlog_count": 594,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2185,24 +2185,76 @@
         "posted_at": "2026-12-19T05:00:19.491006+00:00"
       },
       {
-        "repo": "JuliusBrussee/caveman",
-        "url": "https://github.com/JuliusBrussee/caveman",
-        "stars": 120192,
-        "stars_today": "227 stars today",
-        "heat_score": 22820192,
+        "repo": "0x4m4/hexstrike-ai",
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "stars": 15328,
+        "stars_today": "654 stars today",
+        "heat_score": 65415328,
         "scheduled_time": "2026-12-19 09:00:00 PST",
         "iso_time": "2026-12-19T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
+        "content": "Most people still use Claude to write polite emails.\n\nMeanwhile, security researchers just plugged it into 150+ offensive security tools to automate entire penetration testing workflows.\n\nMeet HexStrike AI: an MCP server turning LLMs into autonomous red teams.\n\nBefore:\n- Hours manually firing Nmap, Burp, Metasploit\n- Parsing logs till 3 AM for bug bounty\n- Juggling 20 CLI terminals\n\nNow with MCP Agents:\n⚡ Claude/GPT plan and execute complex attack chains\n⚡ 12+ specialized autonomous agents coordinating in real time\n⚡ 150+ pre-wired pentest tools executed via natural language\n⚡ Automated recon, exploit verification, and report synthesis\n\nExtreme leverage isn't coming—it's already here for solo builders.\n\n👉 https://github.com/0x4m4/hexstrike-ai\n\n#AI #CyberSecurity #MCP #InfoSec #Solopreneur"
+      },
+      {
+        "repo": "JuliusBrussee/caveman",
+        "url": "https://github.com/JuliusBrussee/caveman",
+        "stars": 120192,
+        "stars_today": "227 stars today",
+        "heat_score": 22820192,
+        "scheduled_time": "2026-12-19 13:00:00 PST",
+        "iso_time": "2026-12-19T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
         "content": "Stop paying the \"politeness tax\" on your coding agent API bills. 💸\n\nYour AI doesn't need to write flowery prose when fixing a bug. It burns your runway for zero added value.\n\nEnter Caveman: a proxy & skill that cuts agent tokens by 65% by forcing it to speak like a caveman.\n\nBefore vs After:\n❌ Before: \"Certainly! I'd be delighted to help you refactor this function to improve performance...\"\n✅ After: \"Fix bug. Cache query. Run test pass.\"\n\nThe results speak for themselves:\n⚡ 65% token cost reduction\n⚡ 21% cheaper per solved task than Codex\n⚡ Code output stays 100% exact\n⚡ Zero brain degradation\n⚡ Plug-and-play with your existing keys\n\nSolo-founders: this is how you turn a $1,000/mo agent burn into $350 without losing an ounce of speed.\n\n🔗 https://github.com/JuliusBrussee/caveman\n\n#AI #CodingAgents #DevTools #BuildInPublic #OpenSource"
+      },
+      {
+        "repo": "Usagi-org/ai-goofish-monitor",
+        "url": "https://github.com/Usagi-org/ai-goofish-monitor",
+        "stars": 16820,
+        "stars_today": "228 stars today",
+        "heat_score": 22816820,
+        "scheduled_time": "2026-12-19 17:00:00 PST",
+        "iso_time": "2026-12-19T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most people spend 4 hours a day refreshing marketplace apps hoping to catch mispriced gear.\n\nSmart builders automate the entire arbitrage pipeline in 5 minutes with Docker.\n\nMeet ai-goofish-monitor (16.8k+ ⭐):\nAn automated, multimodal AI snipe bot for second-hand marketplaces.\n\nHere is the unfair leverage:\n• 🤖 Multimodal AI scans photos & flags underpriced deals\n• ⚡️ Headless Playwright engine running 24/7 in Docker\n• 🌐 Full Web UI dashboard for multi-task & prompt tuning\n• 🔔 Instant pushes via Telegram, Bark, Webhooks\n• 🛡️ Built-in proxy pool rotation & multi-account cookies\n\nThis is what solopreneur infrastructure looks like in 2025. Build automated cash machines, not manual busywork.\n\n🔗 https://github.com/Usagi-org/ai-goofish-monitor\n\n#AI #Automation #OpenSource #Solopreneur #Python"
+      },
+      {
+        "repo": "genspark-ai/genoffice",
+        "url": "https://github.com/genspark-ai/genoffice",
+        "stars": 13717,
+        "stars_today": "227 stars today",
+        "heat_score": 22713717,
+        "scheduled_time": "2026-12-19 21:00:00 PST",
+        "iso_time": "2026-12-19T21:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Microsoft charges $30/user/mo for an AI Copilot that barely formats a bullet point.\n\nToday, open source destroyed that entire moat.\n\nMeet GenOffice: the world's first open-source AI Office suite with native agent skills.\n\nBefore:\n- Manually copy-pasting raw text from ChatGPT into blank slides\n- Paying bloated monthly SaaS subscriptions for mediocre AI wrappers\n- Prompting web UIs with zero file-system context\n\nNow with GenOffice:\n✅ Real native editing for .docx, .xlsx, .pptx, and PDF\n✅ Connects directly to Claude Code, Cursor, and Codex CLI\n✅ Autonomous local document generation from terminal to file\n✅ 100% free, runs locally, Bring Your Own Key\n\nThis is maximum solo-founder leverage. Absolute game changer.\n\n🔗 https://github.com/genspark-ai/genoffice\n\n#OpenSource #AI #BuildInPublic #SoftwareEngineering"
+      },
+      {
+        "repo": "Imbad0202/academic-research-skills",
+        "url": "https://github.com/Imbad0202/academic-research-skills",
+        "stars": 56404,
+        "stars_today": "225 stars today",
+        "heat_score": 22556404,
+        "scheduled_time": "2026-12-20 09:00:00 PST",
+        "iso_time": "2026-12-20T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Stop using AI chatbots to write garbage papers.\n\nMost people prompt ChatGPT like a toy, get rejected for AI slop, and waste 6 months debugging formatting.\n\nNow 56k+ stars on GitHub: `academic-research-skills` turns Claude Code into an autonomous research lab.\n\nBefore:\n❌ Weeks lost in literature review\n❌ Hallucinated citations\n❌ Agonizing peer-review revision loops\n\nAfter:\n✅ Full pipeline: research → write → review → revise → finalize\n✅ Socratic outline builder (`/ars-plan`)\n✅ Built-in automated critical reviewer\n✅ Installs in 30s directly inside Claude Code\n\nThe gap between researchers who use autonomous agent pipelines and those who manually draft is becoming insurmountable.\n\nLink: https://github.com/Imbad0202/academic-research-skills\n\n#ClaudeCode #AI #AcademicTwitter #Productivity #TechNews"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 642,
+    "backlog_count": 657,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3838,8 +3890,8 @@
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-18 17:00:00 CST",
-        "iso_time": "2026-12-18T17:00:00+08:00",
+        "scheduled_time": "2026-12-19 17:00:00 CST",
+        "iso_time": "2026-12-19T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3857,8 +3909,8 @@
         "stars": 3110,
         "stars_today": "812 stars today",
         "heat_score": 81203110,
-        "scheduled_time": "2026-12-18 21:00:00 CST",
-        "iso_time": "2026-12-18T21:00:00+08:00",
+        "scheduled_time": "2026-12-19 21:00:00 CST",
+        "iso_time": "2026-12-19T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3872,13 +3924,33 @@
         "content": "还在花几千上万找外包做产品发布视频？普通人还在 AE 里对关键帧掉头发，顶级的一人公司已经在用代码批量生产好莱坞质感的动效大片了。\n\n今天 GitHub 爆火的开源神器 Cinetic，彻底击碎了 motion design 的技能壁垒。\n\n它不是那种一眼假的 AI 抽卡视频，而是为 Cursor、Claude 这类 Coding Agent 打造的动效工作流引擎：\n\n• 输入一句话需求，Agent 自动写分镜剧本\n• 矢量图形代码级精细驱动，完美踩点音乐节拍\n• 最绝的是：不仅给你 1080p60 渲染成片，还给你完整源码！随时改参数微调\n\n安装极其丝滑：终端跑一行 npx skills add Leonxlnx/cinetic 就能挂载到你的 Agent 上。\n\n技术破局的本质就是用极端杠杆消灭中间商。一人公司时代的视觉外包，正式被代码终结了。\n\n开源地址：https://github.com/Leonxlnx/cinetic\n\n#一人公司 #独立开发 #AI工具 #GitHub"
       },
       {
+        "repo": "0x4m4/hexstrike-ai",
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "stars": 15328,
+        "stars_today": "654 stars today",
+        "heat_score": 65415328,
+        "scheduled_time": "2026-12-20 09:00:00 CST",
+        "iso_time": "2026-12-20T09:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "别人还在让AI写周报，顶级极客已经在让Claude自动挖漏洞拿赏金了！GitHub爆火的HexStrike把大模型接入了150+真实渗透工具，一人顶一个红队：https://github.com/0x4m4/hexstrike-ai 🧵",
+          "过去做网络安全审计或漏洞赏金，要手动开几十个黑框敲命令、人肉熬夜盯日志，低效又折磨。认知差就在这里：顶级玩家已经用AI把机械劳动全自动化了。",
+          "HexStrike基于MCP协议，内置12+自主AI Agent。只要用自然语言下指令，AI就会自主规划、调用150+渗透工具完成资产扫描与漏洞验证，极度硬核。",
+          "你不需要自己造轮子，项目完全开源，兼容Claude、GPT等主流大模型，开箱即用。这就是普通开发者撬动10倍人效的杠杆神器。",
+          "AI不再只是聊天玩具，接入真实执行链才是降维打击。赶紧去收藏研究，早一步掌握顶级效率工具！\n\n#AI工具 #网络安全 #独立开发 #MCP"
+        ],
+        "content": "当普通人还在用大模型润色简历时，顶级的技术极客已经用它做出了「一人安全公司」。\n\n今天 GitHub 疯涨的 HexStrike 彻底击碎了认知差——它把 Claude、GPT 通过 MCP 协议，直接连上了 150 多个顶级网络安全与渗透工具。\n\n过去当白帽黑客搞赏金猎人：\n手动开几十个终端、敲 Nmap/Sqlmap、熬夜盯日志、手动复现漏洞，累死累活还容易漏掉关键点。\n\n现在的顶级杠杆：\n直接让 AI 充当全自动攻防专家！内置 12+ 个自主 Agent，下达一句自然语言，AI 自动做资产侦察、漏洞扫描、自动化验证并输出审计报告。\n\n完全开源，通过 MCP 协议即插即用。技术壁垒正在被彻底重构，先用 AI 掌控真实工具链的人，才能吃到这轮最狠的效率红利。\n\n项目地址：https://github.com/0x4m4/hexstrike-ai\n\n#AI工具 #独立开发 #网络安全 #MCP #搞钱"
+      },
+      {
         "repo": "danieldaeschle/rusty-teams",
         "url": "https://github.com/danieldaeschle/rusty-teams",
         "stars": 1720,
         "stars_today": "616 stars today",
         "heat_score": 61601720,
-        "scheduled_time": "2026-12-19 09:00:00 CST",
-        "iso_time": "2026-12-19T09:00:00+08:00",
+        "scheduled_time": "2026-12-20 13:00:00 CST",
+        "iso_time": "2026-12-20T13:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3897,8 +3969,8 @@
         "stars": 32528,
         "stars_today": "576 stars today",
         "heat_score": 57632528,
-        "scheduled_time": "2026-12-19 13:00:00 CST",
-        "iso_time": "2026-12-19T13:00:00+08:00",
+        "scheduled_time": "2026-12-20 17:00:00 CST",
+        "iso_time": "2026-12-20T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3910,26 +3982,6 @@
           "赶紧去 Star 收藏备用，别再做低效的体力活，把杠杆拉满才是一人公司的唯一解！\n\n#AI应用 #独立开发 #效率工具 #GitHub"
         ],
         "content": "很多人的AI Agent还停留在“陪聊玩具”，而顶尖的独角兽玩家已经用它接管整个互联网了！\n\n普通人做法：手写Selenium脚本、买代理IP、被验证码封号折磨到崩溃。\n高手做法：直接用已登录的个人Chrome，把所有网站降维成CLI命令给AI调用！\n\nGitHub斩获3.2万星的超级神器 OpenCLI：\n🔹 170+ 内置网站适配器，开箱即用\n🔹 完美复用真实浏览器Cookie，彻底告别反爬与二次验证\n🔹 原生接入 Claude Code、Cursor 和 MCP 协议\n🔹 自动填表、网页提取、静默执行，一人顶一个外包团队\n\n无需从零配置环境，只要装上配套Chrome插件+Node环境，普通小白也能让AI替你干脏活累活。这就是2025年极客的降维打击！\n\n开源地址：https://github.com/jackwener/OpenCLI\n\n#AI应用 #独立开发 #GitHub #Cursor #效率工具"
-      },
-      {
-        "repo": "xtool-org/xtool",
-        "url": "https://github.com/xtool-org/xtool",
-        "stars": 17285,
-        "stars_today": "531 stars today",
-        "heat_score": 53117285,
-        "scheduled_time": "2026-12-19 17:00:00 CST",
-        "iso_time": "2026-12-19T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "苹果最狠的硬件垄断，被这个开源神器彻底击碎了！xtool 让你直接在 Linux 和 Windows 上编译、签名并发布原生 iOS 应用，彻底甩掉臃肿的 Xcode。一人开发出海门槛降为零：https://github.com/xtool-org/xtool 🧵",
-          "普通人的认知：想做苹果应用赚美金，先掏一两万买 MacBook，忍受 40GB 疯狂卡死的 Xcode。\n顶手的打法：用廉价 Linux 云服务器跑自动化流水线，在 Windows 下开着 VS Code 直接极速出包！",
-          "xtool 到底有多硬核？\n不仅能把 SwiftPM 包直接编译成真实 iOS App，还完全打通了苹果证书签名、真机部署与开发者后台对接。最新 2.0 甚至支持了代码热重载，写界面的效率反超官方！",
-          "零门槛上手：官方提供跨平台一键安装脚本与极简 CLI。你不再需要为团队每人配一台高配 Mac，几台低成本云主机就能搭建工业级 iOS 持续集成系统，省下大笔纯利润！",
-          "一人公司的核心是极度压缩边际成本。别再给硬件巨头交税，用最高效的轮子抢占全球生态位！赶紧 Star 收藏起来开始出海：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #出海 #程序员"
-        ],
-        "content": "苹果构筑了十几年的硬件税，被开源狠人一锅端了！\n\n普通开发者的认知：做 iOS 必须买两万的 Mac，忍受 40GB 卡顿成狗的 Xcode，CI/CD 必须租死贵的 Mac mini。\n顶尖高手的杠杆：用 xtool，直接在 Linux、Windows 或几块钱的云服务器上编译、打包、签名原生 iOS 应用！\n\nxtool 凭什么击碎生态垄断？\n• 全平台跑通：SwiftPM 直出 iOS 原生包，彻底抛弃笨重 IDE\n• 自动化打满：命令行打通苹果开发者账号，无缝签名与真机安装\n• 极客生产力：2.0 甚至支持了代码热重载，VS Code 直接写爽\n\n一人公司的本质是用最小成本撬动最高溢价。没有 Mac 不再是借口，全球 App Store 的美元红利，用你手头的垃圾电脑就能直接收割！\n\n开源地址：https://github.com/xtool-org/xtool\n\n#独立开发 #一人公司 #iOS开发 #开源项目 #出海赚钱"
       }
     ]
   }

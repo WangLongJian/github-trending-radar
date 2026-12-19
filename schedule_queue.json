@@ -2156,10 +2156,15 @@
         "heat_score": 32130056,
         "scheduled_time": "2026-12-18 17:00:00 PST",
         "iso_time": "2026-12-18T17:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The #1 difference between builders who make $0 and those scaling to $50k/mo MRR?\n\nDistribution leverage.\n\nMost founders spend 80% of their energy manually cross-posting, editing clips, and burning out across 5 platforms. That era is dead.\n\nAiToEarn just crossed 30,000+ GitHub stars, and it's basically an automated growth marketing department running on Node.js:\n\n🔥 Autonomous multi-platform AI agent\n🔥 Cross-publishes to TikTok, RedBook, Kuaishou & more\n🔥 Native prompt engineering for virality\n🔥 Self-hostable, zero platform lock-in (MIT license)\n\nStop acting like a manual content hamster. Build the engine once, turn on the agent, and let code print attention.\n\nStar it before your competitors automate your niche:\nhttps://github.com/yikart/AiToEarn\n\n#AI #Solopreneur #BuildInPublic #OpenSource"
+        "content": "The #1 difference between builders who make $0 and those scaling to $50k/mo MRR?\n\nDistribution leverage.\n\nMost founders spend 80% of their energy manually cross-posting, editing clips, and burning out across 5 platforms. That era is dead.\n\nAiToEarn just crossed 30,000+ GitHub stars, and it's basically an automated growth marketing department running on Node.js:\n\n🔥 Autonomous multi-platform AI agent\n🔥 Cross-publishes to TikTok, RedBook, Kuaishou & more\n🔥 Native prompt engineering for virality\n🔥 Self-hostable, zero platform lock-in (MIT license)\n\nStop acting like a manual content hamster. Build the engine once, turn on the agent, and let code print attention.\n\nStar it before your competitors automate your niche:\nhttps://github.com/yikart/AiToEarn\n\n#AI #Solopreneur #BuildInPublic #OpenSource",
+        "thread_ids": [
+          "2134091440141844938"
+        ],
+        "tweet_url": "https://x.com/i/status/2134091440141844938",
+        "posted_at": "2026-12-19T01:00:25.970739+00:00"
       },
       {
         "repo": "truefoundry/trueforge",

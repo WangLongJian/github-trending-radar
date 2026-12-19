@@ -2192,10 +2192,15 @@
         "heat_score": 65415328,
         "scheduled_time": "2026-12-19 09:00:00 PST",
         "iso_time": "2026-12-19T09:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most people still use Claude to write polite emails.\n\nMeanwhile, security researchers just plugged it into 150+ offensive security tools to automate entire penetration testing workflows.\n\nMeet HexStrike AI: an MCP server turning LLMs into autonomous red teams.\n\nBefore:\n- Hours manually firing Nmap, Burp, Metasploit\n- Parsing logs till 3 AM for bug bounty\n- Juggling 20 CLI terminals\n\nNow with MCP Agents:\n⚡ Claude/GPT plan and execute complex attack chains\n⚡ 12+ specialized autonomous agents coordinating in real time\n⚡ 150+ pre-wired pentest tools executed via natural language\n⚡ Automated recon, exploit verification, and report synthesis\n\nExtreme leverage isn't coming—it's already here for solo builders.\n\n👉 https://github.com/0x4m4/hexstrike-ai\n\n#AI #CyberSecurity #MCP #InfoSec #Solopreneur"
+        "content": "Most people still use Claude to write polite emails.\n\nMeanwhile, security researchers just plugged it into 150+ offensive security tools to automate entire penetration testing workflows.\n\nMeet HexStrike AI: an MCP server turning LLMs into autonomous red teams.\n\nBefore:\n- Hours manually firing Nmap, Burp, Metasploit\n- Parsing logs till 3 AM for bug bounty\n- Juggling 20 CLI terminals\n\nNow with MCP Agents:\n⚡ Claude/GPT plan and execute complex attack chains\n⚡ 12+ specialized autonomous agents coordinating in real time\n⚡ 150+ pre-wired pentest tools executed via natural language\n⚡ Automated recon, exploit verification, and report synthesis\n\nExtreme leverage isn't coming—it's already here for solo builders.\n\n👉 https://github.com/0x4m4/hexstrike-ai\n\n#AI #CyberSecurity #MCP #InfoSec #Solopreneur",
+        "thread_ids": [
+          "2134333017728622856"
+        ],
+        "tweet_url": "https://x.com/i/status/2134333017728622856",
+        "posted_at": "2026-12-19T17:00:22.319742+00:00"
       },
       {
         "repo": "JuliusBrussee/caveman",

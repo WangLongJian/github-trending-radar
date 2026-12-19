@@ -2174,10 +2174,15 @@
         "heat_score": 27907243,
         "scheduled_time": "2026-12-18 21:00:00 PST",
         "iso_time": "2026-12-18T21:00:00-08:00",
-        "status": "pending",
+        "status": "posted",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop building AI slop wrappers. An API call to Claude or GPT is NOT an agent.\n\nThe real secret behind 10x solo founders? The runtime layer.\n\nMeet TrueForge: The open-source agent harness that turns bare LLMs into reliable, production-ready autonomous workers.\n\nBefore TrueForge:\n❌ Messy prompt loops breaking on edge cases\n❌ Zero sandboxing or state management\n❌ Fragile scripts disguised as \"agents\"\n\nWith TrueForge:\n✅ Robust runtime execution environment\n✅ Native tool-calling & state harness\n✅ Production-ready out of the box\n✅ True solopreneur leverage\n\n7,200+ stars and skyrocketing. If you're building autonomous software factories in 2025, star this immediately.\n\n🔗 https://github.com/truefoundry/trueforge\n\n#AI #DevTools #OpenSource #SoftwareEngineering #Solopreneur"
+        "content": "Stop building AI slop wrappers. An API call to Claude or GPT is NOT an agent.\n\nThe real secret behind 10x solo founders? The runtime layer.\n\nMeet TrueForge: The open-source agent harness that turns bare LLMs into reliable, production-ready autonomous workers.\n\nBefore TrueForge:\n❌ Messy prompt loops breaking on edge cases\n❌ Zero sandboxing or state management\n❌ Fragile scripts disguised as \"agents\"\n\nWith TrueForge:\n✅ Robust runtime execution environment\n✅ Native tool-calling & state harness\n✅ Production-ready out of the box\n✅ True solopreneur leverage\n\n7,200+ stars and skyrocketing. If you're building autonomous software factories in 2025, star this immediately.\n\n🔗 https://github.com/truefoundry/trueforge\n\n#AI #DevTools #OpenSource #SoftwareEngineering #Solopreneur",
+        "thread_ids": [
+          "2134151814597787906"
+        ],
+        "tweet_url": "https://x.com/i/status/2134151814597787906",
+        "posted_at": "2026-12-19T05:00:19.491006+00:00"
       },
       {
         "repo": "JuliusBrussee/caveman",

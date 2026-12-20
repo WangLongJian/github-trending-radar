@@ -5039,8 +5039,113 @@
       "url": "https://github.com/vega-org/vega-app",
       "source": "Trending (TypeScript)",
       "posted": false
+    },
+    "hoppscotch/hoppscotch": {
+      "date": "2026-12-20",
+      "stars": 81172,
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "openbq-org/OpenBB": {
+      "date": "2026-12-20",
+      "stars": 76617,
+      "url": "https://github.com/openbq-org/OpenBB",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "CloakHQ/CloakBrowser": {
+      "date": "2026-12-20",
+      "stars": 36211,
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "tobi/qmd": {
+      "date": "2026-12-20",
+      "stars": 32152,
+      "url": "https://github.com/tobi/qmd",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "pascalorg/editor": {
+      "date": "2026-12-20",
+      "stars": 26406,
+      "url": "https://github.com/pascalorg/editor",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "antirez/ds4": {
+      "date": "2026-12-20",
+      "stars": 24905,
+      "url": "https://github.com/antirez/ds4",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "seemoo-lab/openhaystack": {
+      "date": "2026-12-20",
+      "stars": 15044,
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "Anil-matcha/open-skydive": {
+      "date": "2026-12-20",
+      "stars": 4299,
+      "url": "https://github.com/Anil-matcha/open-skydive",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "the-shop/mitnc": {
+      "date": "2026-12-20",
+      "stars": 3693,
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "google/GNM": {
+      "date": "2026-12-20",
+      "stars": 3193,
+      "url": "https://github.com/google/GNM",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "westpoint-io/mimik": {
+      "date": "2026-12-20",
+      "stars": 2732,
+      "url": "https://github.com/westpoint-io/mimik",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Bndrwe/bob": {
+      "date": "2026-12-20",
+      "stars": 1542,
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "date": "2026-12-20",
+      "stars": 1442,
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "emberian/swarmholler": {
+      "date": "2026-12-20",
+      "stars": 1402,
+      "url": "https://github.com/emberian/swarmholler",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "51bodila/101-percent-of-astra-6.3": {
+      "date": "2026-12-20",
+      "stars": 1332,
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-19T05:57:41.306070"
+  "last_run": "2026-12-20T05:56:59.774188"
 }

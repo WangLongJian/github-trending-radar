@@ -8,6 +8,812 @@
 
 ---
 
+## 1. [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **81,172** (11 stars today)
+- **官方介绍**: Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Postman became the very bloated corporate beast it promised to destroy.
+
+Forced logins, cloud sync leaks, and gigabytes of RAM burned just to test a single webhook.
+
+Top builders quietly switched to Hoppscotch (81k+ stars on GitHub).
+
+Before:
+- Wait 15s for your API client to boot
+- Forced cloud sync for proprietary internal routes
+- $49/mo enterprise seat tax
+
+After:
+- Lightweight PWA, Desktop & CLI running at blazing speed
+- Offline-first: Keep sensitive keys local or on-premises
+- Supports REST, GraphQL, WebSockets, gRPC, and MQTT out of the box
+- 100% open-source & free forever
+
+Your toolchain should give you leverage, not lock-in.
+
+Check out the repo: https://github.com/hoppscotch/hoppscotch
+
+#devtools #opensource #buildinpublic #softwareengineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20letting%20bloated%20tools%20eat%20your%20RAM%20and%20privacy.%0A%0AMeet%20Hoppscotch%3A%20The%2081k%E2%98%85%20open-source%20Postman%20killer.%0A%0A%E2%9A%A1%20Instant%20startup%20%28Web/Desktop/CLI%29%0A%F0%9F%94%92%20100%25%20offline%20%26%20self-hostable%0A%F0%9F%92%B8%20%240%20subscription%20lock-in%0A%0APure%20developer%20leverage%F0%9F%91%87%0Ahttps%3A//github.com/hoppscotch/hoppscotch)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你有没有发现，现在的生产力工具越来越“流氓”？
+
+只是想测个接口，Postman 动辄吃几个 G 内存，逼你强制注册登录，甚至把你最敏感的业务 Token 往公有云上同步——不仅卡到怀疑人生，还存在致命的数据泄露风险。
+
+高手早就换成了 Hoppscotch（GitHub 狂揽 8.1 万星）。
+
+普通开发者的窘境：
+- 机器风扇狂转，测个接口等半天加载
+- 敏感内网参数被迫上云，合规审计直接暴雷
+- 团队协同门槛高，动不动就要付费升级席位
+
+顶尖独立开发者的破局方式：
+- 极轻量架构：毫秒级启动，Web/客户端/命令行随意切换
+- 隐私绝对自由：原生支持离线离场，支持私有化一键部署
+- 全协议通吃：REST、GraphQL、WebSocket、gRPC、MQTT 全搞定
+
+零迁移门槛，直接导入历史数据，彻底卸载臃肿软件，给你的生产力松绑。
+
+项目地址：https://github.com/hoppscotch/hoppscotch
+
+#独立开发 #效率工具 #程序员 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%BF%98%E5%9C%A8%E5%BF%8D%E5%8F%97%E5%8D%A1%E9%A1%BF%E5%8F%88%E9%80%BC%E4%BD%A0%E4%BB%98%E8%B4%B9%E7%99%BB%E5%BD%95%E7%9A%84%20Postman%EF%BC%9F%0A%0A%E7%8B%82%E6%8F%BD%2081%2C000%2B%20%E6%A0%87%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Hoppscotch%20%E5%BD%BB%E5%BA%95%E9%A2%A0%E8%A6%86%E4%BA%86%20API%20%E8%B0%83%E8%AF%95%EF%BC%9A%0A%E2%9C%85%20%E7%A7%92%E5%BC%80%E6%9E%81%E9%80%9F%E4%BD%93%E9%AA%8C%0A%E2%9C%85%20%E6%95%B0%E6%8D%AE%E7%BA%AF%E6%9C%AC%E5%9C%B0%20/%20%E7%A7%81%E6%9C%89%E5%8C%96%E9%83%A8%E7%BD%B2%0A%E2%9C%85%20%E7%BD%91%E9%A1%B5/%E6%A1%8C%E9%9D%A2/CLI%E5%85%A8%E8%A6%86%E7%9B%96%0A%0A%E7%AB%8B%E5%8D%B3%E4%BD%93%E9%AA%8C%EF%BC%9Ahttps%3A//github.com/hoppscotch/hoppscotch)**
+
+---
+
+## 2. [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **76,617** (78 stars today)
+- **官方介绍**: Open Data Platform for analysts, quants and AI agents.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Wall Street spent decades gatekeeping financial data behind a $30,000/year Bloomberg Terminal.
+
+Today, a solo dev with AI agents can outperform a traditional hedge fund analyst.
+
+Enter OpenBB: The open-source data infrastructure powerhouse with 76k+ stars.
+
+Before:
+❌ Juggling 20 messy API wrappers
+❌ Paying thousands for proprietary data access
+❌ Writing brittle scripts for market feeds
+
+After OpenBB:
+✅ Single unified API for equity, crypto, macro & options
+✅ Native Python SDK ready for autonomous LLM agents
+✅ Plug-and-play Dev Containers & Google Colab
+
+If you are building AI agents or quant bots, this is your unfair advantage.
+
+👉 https://github.com/openbq-org/OpenBB
+
+#AI #Quant #Fintech #OpenSource #Python
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Bloomberg%20Terminal%20costs%20%2430k/yr.%0A%0AOpenBB%20gives%20you%20the%20same%20data%20stack%20for%20%240%3A%0A%0A%E2%9A%A1%20100%2B%20Financial%20APIs%20unified%0A%E2%9A%A1%20Built%20for%20Quants%20%26%20AI%20Agents%0A%E2%9A%A1%20Python%20/%20CLI%20/%20Dev%20Containers%0A%0APure%20leverage%20for%20builders%3A%20https%3A//github.com/openbq-org/OpenBB)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通散户还在盯盘看K线被割韭菜，顶尖量化和超级个体早就用AI Agent把华尔街底裤扒光了！
+
+华尔街一台彭博终端年费高达3万美元，信息差就是这么压榨普通人的。但开源界的巨无霸 OpenBB（76k+ Stars）彻底掀桌了：把全网商业级、公开的金融宏观与行情数据全部聚合打通！
+
+普通人怎么搞：
+❌ 四处抓包爬虫，接口动不动就挂
+❌ 订阅十几个高价API，钱包扛不住
+❌ 面对海量财报和数据，肉眼根本看不过来
+
+高手的十倍杠杆：
+✅ 一个Python统一接口，调动全球股票、宏观经济、外汇与衍生品
+✅ 专为量化分析师和AI Agent设计，直接把结构化数据喂给大模型做决策
+✅ 零环境负担：提供Dev Container与Google Colab，点开就能跑
+
+未来属于懂技术的搞钱者，别让信息差困住你。
+
+项目：https://github.com/openbq-org/OpenBB
+
+#搞钱 #人工智能 #量化投资 #开源项目 #超级个体
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BD%AD%E5%8D%9A%E7%BB%88%E7%AB%AF%E4%B8%80%E5%B9%B4%E6%94%B6%E4%BD%A020%E4%B8%87%EF%BC%8C%E8%80%8C%E9%A1%B6%E7%BA%A7%E9%87%8F%E5%8C%96%E5%92%8CAI%20Agent%E6%97%A9%E5%B0%B1%E5%9C%A8%E7%99%BD%E5%AB%96%E5%AE%83%E4%BA%86%EF%BC%81%0A%0AOpenBB%EF%BC%8C7.6%E4%B8%87%E6%98%9F%E5%BC%80%E6%BA%90%E9%87%91%E8%9E%8D%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%8F%B0%EF%BC%9A%0A%E2%9C%85%20%E6%89%93%E9%80%9A%E5%85%A8%E7%BD%91%E5%AE%8F%E8%A7%82/%E8%82%A1%E7%A5%A8/%E5%8A%A0%E5%AF%86%E6%95%B0%E6%8D%AE%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E5%96%82%E7%BB%99AI%20Agent%0A%E2%9C%85%20%E4%B8%80%E9%94%AEColab%E8%BF%90%E8%A1%8C%0A%0A%E5%BD%BB%E5%BA%95%E5%87%BB%E7%A2%8E%E9%87%91%E8%9E%8D%E4%BF%A1%E6%81%AF%E5%B7%AE%EF%BC%9Ahttps%3A//github.com/openbq-org/OpenBB)**
+
+---
+
+## 3. [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **36,211** (136 stars today)
+- **官方介绍**: Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Web scraping in 2025 was basically dead. Cloudflare, DataDome, and Akamai were killing every headless script in seconds.
+
+Most devs waste weeks tweaking user agents and injecting messy JS stealth patches that leak through C++ internals.
+
+Then CloakBrowser dropped, and it changes everything.
+
+It’s not another wrapper. It’s an entire Chromium binary recompiled with fingerprints patched at the C++ source code level:
+
+✅ 100% drop-in Playwright replacement
+✅ 50+ anti-bot tests passed out of the box
+✅ Native canvas, WebGL, audio & CDP leak masking
+✅ Zero extra JS overhead
+
+One solo dev can now scrape enterprise-scale datasets without paying $2k/mo for proxy evasion APIs.
+
+Unfair builder leverage at its finest:
+https://github.com/CloakHQ/CloakBrowser
+
+#Developer #WebScraping #Automation #Playwright #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Cloudflare%20%26%20Datadome%20just%20got%20checkmated.%20%F0%9F%A4%AF%0A%0ACloakBrowser%20is%20a%20stealth%20Chromium%20modified%20at%20the%20C%2B%2B%20source%20level.%0A%0A%E2%9A%A1%EF%B8%8F%20100%25%20drop-in%20for%20Playwright%0A%E2%9A%A1%EF%B8%8F%20Passes%2050%2B%20bot%20tests%0A%E2%9A%A1%EF%B8%8F%20Zero%20JS%20injection%20leaks%0A%0AMassive%20leverage%20for%20scrapers%3A%0Ahttps%3A//github.com/CloakHQ/CloakBrowser)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+搞独立开发和AI Agent最恶心的是什么？不是写业务，而是爬数据十分钟，被 Cloudflare 和风控拦截一整天！
+
+普通人的傻做法：到处找 JS 注入脚本、换代理 IP、调 headers，结果浏览器底层的 CDP 和 WebGL 特征早把你卖干净了，账号秒封。
+
+真正的高手都在用十倍杠杆——CloakBrowser 彻底击碎了反爬壁垒：
+
+它根本不是表面贴皮，而是直接在 Chromium 的 C++ 源码层面修改底层指纹！
+
+🔥 极致体验：
+✔️ 纯粹的 Playwright 原生平替，改一行导入直接跑
+✔️ 暴打 50+ 顶级反爬风控测试（Cloudflare/DataDome/Akamai）
+✔️ 抹平 Canvas、音频、WebRTC 硬件级泄漏
+✔️ 开箱即用，零配置免维护
+
+别再把精力浪费在与验证码缠斗上了，把底层脏活交给顶级开源，去搞钱！
+
+传送门：https://github.com/CloakHQ/CloakBrowser
+
+#独立开发 #一人公司 #开源项目 #爬虫 #AI自动化
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%81%9A%E7%88%AC%E8%99%AB%E5%92%8CAI%20Agent%E7%9A%84%E5%85%84%E5%BC%9F%E5%85%A8%E8%A2%AB%E9%AA%8C%E8%AF%81%E7%A0%81%E6%90%9E%E5%B4%A9%E6%BA%83%E8%BF%87%EF%BC%81%0A%0ACloakBrowser%20%E7%9B%B4%E6%8E%A5%E5%9C%A8%20C%2B%2B%20%E6%BA%90%E7%A0%81%E5%B1%82%E9%AD%94%E6%94%B9%20Chromium%EF%BC%8C%E5%B0%81%E6%9D%80%E6%89%80%E6%9C%89%E6%8C%87%E7%BA%B9%E6%B3%84%E6%BC%8F%EF%BC%9A%0A%0A%E2%9C%85%20%E5%AE%8C%E7%BE%8E%E6%9B%BF%E4%BB%A3%20Playwright%0A%E2%9C%85%20%E8%BF%9E%E8%BF%87%2050%2B%20%E9%A1%B6%E7%BA%A7%E9%A3%8E%E6%8E%A7%E6%A3%80%E6%B5%8B%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E8%A2%AB%E5%B0%81%E5%8F%B7%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E6%95%B0%E6%8D%AE%E7%A5%9E%E5%99%A8%EF%BC%9Ahttps%3A//github.com/CloakHQ/CloakBrowser)**
+
+---
+
+## 4. [tobi/qmd](https://github.com/tobi/qmd)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **32,152** (21 stars today)
+- **官方介绍**: mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most builders are building multi-agent systems on top of broken context.
+
+You don't need another $50/mo cloud vector DB that leaks your private data.
+
+Meet qmd: a hyper-fast, on-device CLI search engine that brings enterprise SOTA retrieval to your local machine.
+
+Before:
+❌ Clunky grep scripts missing semantic meaning
+❌ Leaking client meeting transcripts to 3rd-party APIs
+❌ Terrible RAG accuracy killing your autonomous agents
+
+After:
+✅ Hybrid BM25 full-text + dense vector embeddings
+✅ HyDE query expansion + Reciprocal Rank Fusion (RRF)
+✅ Built-in local LLM reranking via node-llama-cpp
+✅ Zero cloud dependencies, lightning fast
+
+Run one command with Bun or Node and index your entire knowledge base in seconds. This is the ultimate solo-founder leverage.
+
+Check it out: https://github.com/tobi/qmd
+
+#DeveloperTools #LocalAI #OpenSource #SoloFounder
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20for%20SaaS%20search%20tools.%20%F0%9F%94%A5%0A%0Aqmd%20turns%20your%20local%20markdown%2C%20docs%20%26%20notes%20into%20a%20SOTA%20search%20engine%3A%0A%0A%E2%80%A2%20BM25%20%2B%20Vector%20%2B%20HyDE%0A%E2%80%A2%20Local%20GGUF%20LLM%20reranking%0A%E2%80%A2%20100%25%20private%2C%20zero%20API%20fees%0A%0AUltimate%20leverage%20for%20solo%20devs%3A%0Ahttps%3A//github.com/tobi/qmd)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数人在做 AI 提效时，还在把核心会议记录和私密文档一股脑传给云端，不仅慢、贵，还泄露隐私。
+
+顶级的一人公司操盘手，早就把“本地混合检索外脑”搭好了。
+
+开源神器 QMD 彻底打破认知：直接在本地把你的 Markdown 笔记、会议纪要、开发文档打造成 SOTA 级智能搜索引擎。
+
+普通做法：
+用 grep 搜不到语义，用云端向量库不仅烧钱还有网络延迟。
+
+QMD 做法：
+兼顾 BM25 关键词精确匹配与向量语义检索，配合 HyDE 自动扩展查询，最后直接调用本地 GGUF 模型完成 Rerank 重排！顶级 RAG 架构一套配齐，全是本地离线跑。
+
+上手零门槛：
+只要机器上有 Node 或 Bun，一行 npx 命令直接挂载目录索引。配合你的本地 Agent，瞬间打造永不遗忘的个人商业智囊库。
+
+项目地址：https://github.com/tobi/qmd
+
+#AI工具 #独立开发 #生产力工具 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%8A%B1%E9%92%B1%E4%B9%B0%E6%98%82%E8%B4%B5%E7%9A%84%E7%9F%A5%E8%AF%86%E5%BA%93%E6%90%9C%E7%B4%A2%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%0AQMD%20%E6%8A%8A%20SOTA%20%E7%BA%A7%E6%B7%B7%E5%90%88%E6%A3%80%E7%B4%A2%E6%90%AC%E8%BF%9B%E4%BD%A0%E7%9A%84%E7%BB%88%E7%AB%AF%EF%BC%9A%0A%0A%E2%9C%85%20%E5%90%91%E9%87%8F%20%2B%20%E5%85%B3%E9%94%AE%E8%AF%8D%20%2B%20%E5%81%87%E8%AE%BE%E6%96%87%E6%A1%A3%28HyDE%29%0A%E2%9C%85%20%E6%9C%AC%E5%9C%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%87%AA%E5%8A%A8%E9%87%8D%E6%8E%92%20%28Rerank%29%0A%E2%9C%85%20%E7%BA%AF%E7%A6%BB%E7%BA%BF%E8%BF%90%E8%A1%8C%EF%BC%8C%E4%BF%9D%E6%8A%A4%E5%95%86%E4%B8%9A%E6%9C%BA%E5%AF%86%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%A4%96%E8%84%91%E7%A5%9E%E5%99%A8%EF%BC%9A%0Ahttps%3A//github.com/tobi/qmd)**
+
+---
+
+## 5. [pascalorg/editor](https://github.com/pascalorg/editor)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **26,406** (51 stars today)
+- **官方介绍**: Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Legacy CAD software is a dinosaur waiting to go extinct.
+
+Old way: Pay $3,000/yr for bloated desktop software, manually trace point clouds for weeks, zero AI integration.
+
+New way: Run Pascal locally, plug in AI agents via MCP, and let LLMs model real architectural structures in your browser.
+
+Pascal Editor is bringing the "Cursor for 3D Architecture" moment to AECO:
+
+✦ Browser-first & local-first (WebGPU + R3F)
+✦ MIT Licensed & 100% open source
+✦ Scan-to-BIM: turn 3D scans into editable slabs, walls & furniture
+✦ Agent-ready: Let Claude or GPT read, edit, validate, and commit 3D scenes via MCP
+
+Solo developers can now build spatial apps that previously required a 50-person engineering team.
+
+Total investor & builder alpha: https://github.com/pascalorg/editor
+
+#Architecture #WebGPU #BuildInPublic #AIagents #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Autodesk%20just%20got%20disrupted%20by%20open-source.%20%F0%9F%A4%AF%0A%0AMeet%20Pascal%3A%203D%20CAD/BIM%20in%20the%20browser%2C%20powered%20by%20WebGPU%20%26%20AI%20agents.%0A%0A%E2%9A%A1%EF%B8%8F%20Scan-to-BIM%20built-in%0A%E2%9A%A1%EF%B8%8F%20Model%20Context%20Protocol%20%28MCP%29%20native%0A%E2%9A%A1%EF%B8%8F%20CLI%20%2B%20React%20Three%20Fiber%0A%0APure%20extreme%20leverage%3A%20https%3A//github.com/pascalorg/editor)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+建筑设计院还在苦哈哈加班手画CAD、每年给天价商业软件交保护费，顶级极客已经在用 AI 批量出图了！
+
+这个刚爆火的开源神器 Pascal Editor，直接把整个行业认知砸碎：
+
+以前：团队花几天几夜对着现场三维扫描点云人肉描线，又慢又累，改一次图脱一层皮。
+现在：浏览器秒开，本地优先，三维点云一键转BIM，直接挂载 MCP 协议——你一句话指令，AI Agent 自己读取、修改、校验并保存 3D 建筑结构！
+
+🔥 为什么这是今年最强生产力杠杆：
+- 零版权风险：全套 MIT 开源，没有任何订阅捆绑
+- 极致性能：WebGPU + React Three Fiber，浏览器丝滑渲染
+- Agent 友好：原生支持 MCP 与 CLI，大模型直接拥有 3D 操作手脚
+- 极低门槛：npm 一行命令跑起，一人公司直接秒变数字化建筑事务所
+
+认知差就是超额利润，别再用肉身扛垄断工具了，赶紧存下来盘它！
+
+https://github.com/pascalorg/editor
+
+#AI工具 #独立开发 #建筑设计 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BB%BA%E7%AD%91CAD%E5%9E%84%E6%96%AD%E6%AD%A3%E5%9C%A8%E8%A2%AB%E5%BD%BB%E5%BA%95%E6%92%95%E5%BC%80%EF%BC%81%E5%BC%80%E6%BA%90%20Pascal%20%E6%9D%80%E7%96%AF%E4%BA%86%EF%BC%9A%E6%B5%8F%E8%A7%88%E5%99%A8%E8%B7%91%203D%20BIM%20%2B%20%E5%8E%9F%E7%94%9F%E6%8E%A5%20AI%20Agent%E3%80%82%0A%0A%E2%9C%85%203D%E6%89%AB%E6%8F%8F%E7%9B%B4%E6%8E%A5%E8%BD%ACBIM%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%20WebGPU%2B%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88%0A%E2%9C%85%20%E6%94%AF%E6%8C%81MCP%E5%8D%8F%E8%AE%AE%E8%AE%A9AI%E6%94%B9%E5%9B%BE%E7%BA%B8%0A%0A%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%EF%BC%9Ahttps%3A//github.com/pascalorg/editor)**
+
+---
+
+## 6. [antirez/ds4](https://github.com/antirez/ds4)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `C` | ⭐ **24,905** (77 stars today)
+- **官方介绍**: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop burning $5k/mo on rate-limited cloud APIs that choke right when you’re shipping.
+
+Redis creator Salvatore Sanfilippo (@antirez) just gave solopreneurs the ultimate cheat code: DwarfStar (ds4).
+
+A native, zero-bloat inference engine engineered from scratch for hardware you actually own (Metal, CUDA, ROCm).
+
+Before:
+❌ Paying rent to closed-source API gatekeepers
+❌ Juggling bloated runners that crawl on consumer GPUs
+
+Now with DwarfStar:
+✅ Run DeepSeek V4 Flash / PRO natively on your Mac
+✅ Mistral 5 & GLM 5.3 support
+✅ SSD streaming for massive models on smaller RAM
+✅ Fully integrated coding agent, tool calling, & HTTP server
+
+Pure C-level performance. Zero slop. Maximum leverage.
+
+Repo: https://github.com/antirez/ds4
+
+#AI #OpenSource #DeepSeek #BuildInPublic #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Redis%20creator%20%40antirez%20just%20dropped%20DwarfStar%20%28ds4%29%20%E2%9A%A1%EF%B8%8F%0A%0ARun%20flagship%20models%20locally%20on%20your%20Mac/PC%3A%0A%E2%80%A2%20DeepSeek%20V4%20/%20PRO%0A%E2%80%A2%20Mistral%205%20%26%20GLM%205.3%0A%E2%80%A2%20Built-in%20coding%20agent%20%2B%20SSD%20streaming%0A%0AUltimate%20leverage%20for%20solo%20builders%3A%0Ahttps%3A//github.com/antirez/ds4)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是赚钱差！绝大多数人还在为每月数百刀的API账单心痛，顶尖开发者早已把满血大模型搬回家了。
+
+传奇黑客、Redis作者antirez刚开源了DwarfStar (ds4)——专为消费级硬件打造的极致本地推理引擎！
+
+普通做法：
+❌ 疯狂给云端交过路费，动不动触发限流，商业数据全裸奔
+顶级杠杆：
+✅ 一台64G/96G Mac或普通PC，本地直接跑DeepSeek V4 Flash/PRO
+✅ 内存不够？内置SSD流式加载黑科技强行运行顶级大模型
+✅ 自带Coding Agent、工具调用与HTTP服务，开箱即是自主研发闭环
+
+这是真正把算力自主权交还给个体创业者的核武器。一人公司时代，你的本地工作站就是千人软件工厂。
+
+项目地址：https://github.com/antirez/ds4
+
+#独立开发 #AI创业 #一人公司 #DeepSeek #开源
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E4%BA%91%E7%AB%AFAPI%E5%BD%93%E9%9F%AD%E8%8F%9C%E4%BA%86%EF%BC%81Redis%E4%BD%9C%E8%80%85%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E5%86%99%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8Eds4%EF%BC%9A%0A%E2%9C%85%20Mac/PC%E6%9C%AC%E5%9C%B0%E7%8B%82%E9%A3%99DeepSeek%20V4%E4%B8%8EPRO%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6Coding%20Agent%E4%B8%8ESSD%E6%B5%81%E5%BC%8F%E5%8A%A0%E8%BD%BD%0A%E2%9C%85%20%E5%91%8A%E5%88%AB%E9%99%90%E6%B5%81%E4%B8%8E%E8%B4%A6%E5%8D%95%E5%88%BA%E5%AE%A2%0A%E4%B8%80%E4%BA%BA%E8%B6%85%E7%BA%A7%E5%85%AC%E5%8F%B8%E7%A5%9E%E5%99%A8%EF%BC%9Ahttps%3A//github.com/antirez/ds4)**
+
+---
+
+## 7. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `Swift` | ⭐ **15,044** (128 stars today)
+- **官方介绍**: Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Apple built a billion-device tracking mesh. Hackers just gave it to you for FREE.
+
+Normal consumers: Buy 10 AirTags for $290, locked inside Tim Cook's walled garden.
+
+Hardware leverage: Grab a handful of $2 ESP32 or BBC micro:bit chips and build custom, invisible trackers for anything you own.
+
+Meet OpenHaystack — a framework that routes your custom Bluetooth beacons through Apple's global 'Find My' network.
+
+Why this is a builder's dream:
+✅ Piggybacks on 1.5B+ active Apple devices worldwide
+✅ Track notebooks, drones, toolboxes, luggage with custom form factors
+✅ No Apple MFi tax, no monthly cloud fee
+✅ Fully open-source cryptographic framework
+
+Pure extreme leverage. Deploy your own tracking fleet this weekend.
+
+🔗 https://github.com/seemoo-lab/openhaystack
+
+#BuildInPublic #OpenSource #HardwareHacking #IoT #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20Apple%20%2429/tag%20%F0%9F%A4%AF%0A%0AOpenHaystack%20taps%20Apple%27s%20massive%20%27Find%20My%27%20network%20using%20ANY%20%243%20Bluetooth%20chip%3A%0A%0A%E2%80%A2%20Zero%20subscription%0A%E2%80%A2%20Infinite%20battery%20mods%0A%E2%80%A2%20Full%20global%20tracking%0A%0ATotal%20hardware%20arbitrage.%0A%0A%F0%9F%94%97%20https%3A//github.com/seemoo-lab/openhaystack)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+一个AirTag卖229元，你家里车里贴满要花好几千？这是典型的硬件认知差税。
+
+顶级极客早就用 OpenHaystack 破局了——直接借用苹果全球十几亿台 iPhone 组成的「Find My」定位网络，把你手边几块钱的蓝牙开发板变成免费定位器！
+
+普通人做法 vs 顶级杠杆做法：
+❌ 买昂贵官方配件，丢了肉疼，尺寸还固定
+✅ 用开源协议，把 $2 的 ESP32 或 micro:bit 改造成隐蔽防丢器
+
+你能用它干什么？
+1. 塞进电瓶车电池仓，零月租防盗追踪
+2. 缝进贵重背包夹层，比官方更难被小偷发现
+3. 给户外装备做永久轻量定位标签
+
+只要一台Mac加任意低功耗蓝牙板子就能跑，完全开源透明。信息差就是生产力，赶紧马住周末动手开搞！
+
+🔗 https://github.com/seemoo-lab/openhaystack
+
+#开源神器 #副业搞钱 #认知差 #黑客思维 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E8%8B%B9%E6%9E%9C%E4%BA%A4229%E5%85%83AirTag%E6%99%BA%E5%95%86%E7%A8%8E%E4%BA%86%EF%BC%81%0A%0A%E7%94%A8%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20OpenHaystack%EF%BC%8C%E5%87%A0%E5%9D%97%E9%92%B1%E7%9A%84%E8%93%9D%E7%89%99%E8%8A%AF%E7%89%87%E7%9B%B4%E6%8E%A5%E7%99%BD%E5%AB%96%E8%8B%B9%E6%9E%9C%E5%85%A8%E7%90%83%E6%95%B0%E5%8D%81%E4%BA%BF%E8%AE%BE%E5%A4%87%E7%9A%84%E5%AF%BB%E7%89%A9%E7%BD%91%E7%BB%9C%EF%BC%9A%0A%0A%E2%9C%85%200%E8%AE%A2%E9%98%85%E8%B4%B9%E5%85%A8%E7%90%83%E5%AE%9A%E4%BD%8D%0A%E2%9C%85%20%E9%9A%8F%E4%BE%BF%E8%B4%B4%E8%BD%A6/%E5%8C%85/%E5%B7%A5%E5%85%B7%E7%AE%B1%0A%E2%9C%85%20%E5%AE%8C%E7%BE%8E%E7%A0%B4%E5%B1%80%E9%AB%98%E4%BB%B7%E7%A1%AC%E4%BB%B6%0A%0Ahttps%3A//github.com/seemoo-lab/openhaystack)**
+
+---
+
+## 8. [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **4,299** (128 stars today)
+- **官方介绍**: Open-source voice-and-screen agent. Say it, your Mac does it.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The holy grail of solo-founder leverage is finally here: Jarvis for your Mac. 💻🔥
+
+Instead of copy-pasting between 10 apps, just say what you want and watch your cursor move.
+
+Meet Open Skydive (4.3k+ ⭐ trending today):
+
+Before: 40 tabs open, clicking repetitive buttons, typing mindless boilerplate.
+After: You talk to your screen, AI takes the mouse & keyboard, and executes end-to-end.
+
+Why this breaks the game:
+• Voice + vision + autonomous desktop control
+• Works with Claude, GPT-4o, DeepSeek, or local LLMs
+• NO API KEY NEEDED: hooks right into existing ChatGPT/Claude subscriptions
+• 100% open-source & runs natively on Apple Silicon
+
+Extreme leverage isn't about working harder. It's about hiring free autonomous agents on your desktop.
+
+🔗 https://github.com/Anil-matcha/open-skydive
+
+#AI #OpenSource #Productivity #Mac #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Your%20Mac%20just%20got%20a%20brain%20and%20hands.%20%F0%9F%A4%AF%0A%0AOpen-skydive%20lets%20you%20speak%20commands%2C%20watches%20your%20screen%2C%20and%20drives%20mouse%20%2B%20keyboard%20automatically.%0A%0A%E2%9A%A1%20Zero%20API%20key%20needed%20%28uses%20Claude/ChatGPT%20sub%29%0A%E2%9A%A1%20100%25%20Open%20source%0A%0A%F0%9F%94%97%20https%3A//github.com/Anil-matcha/open-skydive)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数人还在把大模型当聊天机器人，顶尖的一人公司已经让 AI 替自己操控鼠标键盘了！🔥
+
+今天 GitHub 爆火的 Open-skydive（4.3k+ 星），直接击碎了桌面自动化的认知差：
+
+普通人做法：开几十个网页，人工复制粘贴、机械点击填表，一天累成狗。
+十倍杠杆做法：对着电脑说句话，AI 看着你的屏幕，自动移动鼠标、敲击键盘，把繁杂任务直接干完！
+
+最爽的是门槛极低：
+• 实时视觉看屏 + 语音双向交互
+• 零 API Key 门槛：直接复用你现成的 ChatGPT 或 Claude Code 订阅
+• 支持 DeepSeek、开源本地大模型与各大主流 API
+• 完全开源，Mac 下载 DMG 镜像即开即用
+
+一人公司的终极形态不是熬夜加班，而是让免费的桌面智能体替你当全能数字员工。
+
+项目地址：https://github.com/Anil-matcha/open-skydive
+
+#AI破局 #一人公司 #开源利器 #Mac效率神器
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E4%BA%BA%E5%B7%A5%E5%81%9A%E7%89%9B%E9%A9%AC%E9%87%8D%E5%A4%8D%E6%93%8D%E4%BD%9C%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E9%BB%91%E9%A9%AC%20Open-skydive%EF%BC%9A%E7%9B%B4%E6%8E%A5%E7%9C%8B%E4%BD%A0%E5%B1%8F%E5%B9%95%E3%80%81%E5%90%AC%E4%BD%A0%E8%AF%AD%E9%9F%B3%EF%BC%8C%E6%9B%BF%E4%BD%A0%E8%87%AA%E5%8A%A8%E6%93%8D%E6%8E%A7%E9%BC%A0%E6%A0%87%E5%92%8C%E9%94%AE%E7%9B%98%E5%B9%B2%E6%B4%BB%EF%BC%81%0A%0A%E2%9C%85%20%E5%8A%A8%E5%98%B4%E5%B0%B1%E8%83%BD%E6%93%8D%E6%8E%A7%E7%94%B5%E8%84%91%0A%E2%9C%85%20%E6%97%A0%E9%9C%80API%20Key%EF%BC%8C%E7%9B%B4%E6%8E%A5%E7%94%A8ChatGPT/Claude%E4%BC%9A%E5%91%98%0A%E2%9C%85%20100%25%20%E5%BC%80%E6%BA%90%E5%85%8D%E8%B4%B9%0A%0A%F0%9F%94%97%20https%3A//github.com/Anil-matcha/open-skydive)**
+
+---
+
+## 9. [the-shop/mitnc](https://github.com/the-shop/mitnc)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Unknown` | ⭐ **3,693** (~3693 (7天内新建))
+- **官方介绍**: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The open-source community just launched the ultimate counter-attack against Anthropic. 🚨
+
+Introducing MITNC-1.0: MIT-style permissive terms for EVERYONE... except Anthropic, PBC.
+
+Anthropic decides to restrict public AI research while keeping frontier models uncapped for their own internal R&D. So why should independent devs donate their code as free training data?
+
+Before:
+❌ Giant AI labs scrape your hard work for free
+❌ They sell it back to you with strict API limits
+
+Now with MITNC-1.0:
+✅ Anyone can build, fork, and monetize
+✅ Complete commercial freedom for builders
+✅ Anthropic crawlers & training pipelines 100% blocked
+✅ Reserving all EU text/data mining rights
+
+Levelling the playing field for solo builders:
+https://github.com/the-shop/mitnc
+
+#OpenSource #AI #Anthropic #DevCommunity
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=%E5%BC%80%E6%BA%90%E7%95%8C%E5%8F%8D%E5%87%BB%20Anthropic%EF%BC%81%F0%9F%94%A5%0A%0A%E6%96%B0%E5%87%BA%E7%9A%84%20MITNC-1.0%20%E5%8D%8F%E8%AE%AE%E5%BD%BB%E5%BA%95%E7%81%AB%E4%BA%86%EF%BC%9A%0A-%20%E5%85%81%E8%AE%B8%E6%89%80%E6%9C%89%E4%BA%BA%E5%95%86%E7%94%A8/%E4%BF%AE%E6%94%B9%0A-%20%E5%94%AF%E7%8B%AC%E7%A6%81%E6%AD%A2%20Anthropic%20%E6%8A%93%E5%8F%96%E8%AE%AD%E7%BB%83%0A-%20%E6%8A%B5%E5%88%B6%E9%97%AD%E9%97%A8%E9%80%A0%E8%BD%A6%0A%0A%E5%BC%80%E6%BA%90%E4%BB%A3%E7%A0%81%E7%BB%9D%E4%B8%8D%E5%BD%93%E5%85%8D%E8%B4%B9%E5%85%BB%E6%96%99%EF%BC%9A%0Ahttps%3A//github.com/the-shop/mitnc)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+开源界彻底掀桌子了！7天爆砍近 4000 星，开源人终于打响了第一枪。🔥
+
+你辛辛苦苦写的开源代码，巨头爬虫拿去免费训大模型，转头给普通人加研究限制、加调用墙，只留最顶级的模型给自己搞内卷？
+
+普通人老老实实当燃料，顶级玩家直接用法律武器反制认知差！
+
+MITNC-1.0 协议横空出世：
+✔ 传统 MIT 级的完全开放：复制、修改、分发、商业变现统统支持
+✔ 全网唯独拉黑 Anthropic：禁止其爬虫、模型训练与商业评估
+✔ 封死数据挖掘漏洞：精准卡位欧盟版权法保护个人产权
+
+一键更换 LICENSE，不用改一行代码。独立开发者和一人公司凭什么当免费血包？守住你的数字资产底线！
+
+项目直达：https://github.com/the-shop/mitnc
+
+#独立开发 #开源协议 #AI破局 #程序员副业
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BC%80%E6%BA%90%E5%9C%88%E9%9B%86%E4%BD%93%E5%8F%8D%E6%8A%97%EF%BC%817%E5%A4%A9%E8%BF%914000%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE%E7%82%B8%E4%BA%86%20%F0%9F%A4%AF%0A%0AMITNC%20%E5%8D%8F%E8%AE%AE%EF%BC%9A%E4%BB%BB%E4%BD%95%E4%BA%BA%E9%9A%8F%E6%84%8F%E5%95%86%E7%94%A8%EF%BC%8C%E5%94%AF%E7%8B%AC%E7%A6%81%E6%AD%A2%20Anthropic%20%E6%8A%93%E5%8F%96%EF%BC%81%0A%0A%E5%87%AD%E4%BB%80%E4%B9%88%E5%B7%A8%E5%A4%B4%E5%90%B8%E4%BD%A0%E7%9A%84%E8%A1%80%EF%BC%8C%E8%BF%98%E9%99%90%E5%88%B6%E4%BD%A0%E7%A0%94%E5%8F%91%EF%BC%9F%0A%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%E7%9A%84%E6%9C%80%E7%A1%AC%E6%A0%B8%E9%98%B2%E7%BA%BF%20%F0%9F%91%87%0Ahttps%3A//github.com/the-shop/mitnc)**
+
+---
+
+## 10. [google/GNM](https://github.com/google/GNM)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **3,193** (351 stars today)
+- **官方介绍**: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Google just quietly open-sourced the holy grail of 3D digital humans.
+
+Meet GNM (Generative aNthropometric Model). Pronounced 'genome'.
+
+Until today, building realistic 3D avatars required multi-million-dollar capture rigs, specialized rigs, or restrictive proprietary 3DMM licenses.
+
+Google just commoditized the entire stack under Apache 2.0:
+
+• GNM Head: SOTA statistical 3D parametric human head
+• GNM Prediction: Monocular 3D fitting straight from single RGB images
+• Complete perception stack for vision, graphics & GenAI
+• Zero-slop geometry with commercial freedom
+
+One solo founder can now build photorealistic virtual try-on, VTuber tools, or game-ready avatars in an afternoon.
+
+The leverage is insane.
+
+🔗 https://github.com/google/GNM
+
+#AI #OpenSource #3D #GenerativeAI #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Google%20just%20dropped%20GNM%20and%20broke%20digital%20human%20tech%20wide%20open.%0A%0A%E2%9A%A1%EF%B8%8F%20Ultra-accurate%203D%20head%20models%0A%E2%9A%A1%EF%B8%8F%20Monocular%20fitting%20from%202D%20photos%0A%E2%9A%A1%EF%B8%8F%20100%25%20Commercial%20Apache%202.0%0A%0AThe%203D%20avatar%20moat%20is%20dead.%0A%0ARepo%3A%20https%3A//github.com/google/GNM)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+Google刚刚甩出王炸，把传统数字人行业的暴利底裤彻底扒光了！
+
+这就是最新开源的 GNM（读作 Genome）——高精度参数化人体 3D 生态。
+
+普通人还在花大几十万买动捕棚、买昂贵商业 3D 软件授权，做个粗糙的面部模型天天爆显存；
+而顶级的独立开发者，已经用 Google 免费放出的 SOTA 模型降维打击了：
+
+1️⃣ GNM Head：目前业界最精准的高保真参数化 3D 头部模型
+2️⃣ GNM Prediction：单张 2D 普通自拍，直接精准重建 3D 几何特征
+3️⃣ 真正工业级：计算机视觉、游戏动画、GenAI 统一感知栈
+4️⃣ Apache 2.0 协议：直接支持商用，连法律风险都给你扫平了
+
+不用重新训练，官方提供推理与拟合套件，普通单卡即可跑通。
+无论是做虚拟主播、换脸试妆，还是次世代 NPC，一人团队就能单挑一家数字人外包公司。
+
+信息差正在抹平，谁先接入谁先吃肉。
+
+🔗 https://github.com/google/GNM
+
+#开源 #数字人 #人工智能 #独立开发 #商业思维
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=Google%E8%BF%99%E6%AC%A1%E5%BD%BB%E5%BA%95%E6%8E%80%E6%A1%8C%E5%AD%90%E4%BA%86%EF%BC%81%E5%BC%80%E6%BA%90GNM%E7%94%9F%E6%80%81%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%87%BB%E7%A9%BF%E6%95%B0%E5%AD%97%E4%BA%BA%E6%9A%B4%E5%88%A9%E9%97%A8%E6%A7%9B%EF%BC%81%0A%0A%E2%9C%85%20SOTA%E7%BA%A7%E9%AB%98%E7%B2%BE%E5%BA%A63D%E4%BA%BA%E5%A4%B4%E6%A8%A1%E5%9E%8B%0A%E2%9C%85%20%E5%8D%95%E5%BC%A0%E6%99%AE%E9%80%9A%E7%85%A7%E7%89%87%E4%B8%80%E9%94%AE%E5%8F%8D%E6%8E%A83D%E5%8F%82%E6%95%B0%0A%E2%9C%85%20Apache%202.0%20%E5%95%86%E7%94%A8%E5%AE%8C%E5%85%A8%E5%85%8D%E8%B4%B9%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E3D%E6%95%B0%E5%AD%97%E4%BA%BA%E6%97%B6%E4%BB%A3%E6%9D%A5%E4%BA%86%EF%BC%9Ahttps%3A//github.com/google/GNM)**
+
+---
+
+## 11. [westpoint-io/mimik](https://github.com/westpoint-io/mimik)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `TypeScript` | ⭐ **2,732** (176 stars today)
+- **官方介绍**: 🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop wasting 45 minutes making documentation or recording rambling Loom videos nobody watches.
+
+Mimik is pure operational leverage for builders.
+
+Old way: Manually screenshot -> open Figma -> add red arrows -> type numbered instructions -> export PDF (1 hour lost).
+
+New way: Hit record, do the task once, hit stop. Mimik auto-generates a polished, step-by-step visual SOP with clean annotations.
+
+Why solopreneurs are adopting this instantly:
+• 100% Local & offline-first (Zero cloud, zero data leak)
+• No account / subscription required
+• Smart auto-blur for sensitive tokens & passwords
+• Browser extension + Desktop app support
+• Optional local AI descriptions
+
+If you run an agency or build software solo, this pays for itself in day 1.
+
+GitHub: https://github.com/westpoint-io/mimik
+
+#buildinpublic #devtools #productivity #opensource #solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20recording%2010-min%20Loom%20videos%20nobody%20watches.%0A%0AMimik%20turns%20raw%20clicks%20into%20step-by-step%20annotated%20SOPs%20instantly%3A%0A%E2%9A%A1%20100%25%20local%2C%20zero%20tracking%0A%E2%9A%A1%20Auto-annotates%20screenshots%0A%E2%9A%A1%20Free%20%26%20open-source%20Scribe%20killer%0A%0APure%20leverage%3A%20https%3A//github.com/westpoint-io/mimik)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在花半天时间截图、画红框、写操作手册，一人公司早已用工具把流程效率拉满10倍。
+
+向客户交付软件、带新实习生、给远程员工写SOP，最折磨人的就是录半小时视频没人看，手动截图排版累死人。
+
+Mimik 就是开源界对 Scribe 的降维打击：
+点一下录制，正常在电脑或浏览器上操作，停下瞬间——一份带高亮红圈、步骤说明、排版工整的图文教程就做好了！
+
+彻底击穿痛点的核心优势：
+• 100% 本地运行：不要求注册账号，数据不进任何第三方云端
+• 智能敏感打码：密码、Token自动模糊，外包共享毫无心理压力
+• 浏览器插件 + 桌面端通杀：网页后台还是本地软件都能无缝捕获
+• 极低上手门槛：完全开源免费，装上就能立即跑通
+
+省下做杂活的时间，全部拿去打磨产品和赚钱。
+
+项目地址：https://github.com/westpoint-io/mimik
+
+#一人公司 #效率工具 #开源项目 #独立开发 #SOP
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%BD%95%E5%87%A0%E5%8D%81%E4%B8%AAG%E7%9A%84%E8%A7%86%E9%A2%91%E6%95%99%E4%BA%BA%E6%80%8E%E4%B9%88%E6%93%8D%E4%BD%9C%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Mimik%20%E5%BD%BB%E5%BA%95%E6%9D%80%E6%AD%BB%E4%BA%86%E5%86%99SOP%E7%9A%84%E7%97%9B%E8%8B%A6%EF%BC%9A%0A%E2%9C%85%20%E7%82%B9%E4%B8%80%E4%B8%8B%E5%BD%95%E5%88%B6%EF%BC%8C%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90%E5%B8%A6%E7%AE%AD%E5%A4%B4%E6%B3%A8%E9%87%8A%E7%9A%84%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B%0A%E2%9C%85%20100%25%E6%9C%AC%E5%9C%B0%E8%BF%90%E8%A1%8C%EF%BC%8C%E6%97%A0%E9%9C%80%E6%B3%A8%E5%86%8C%EF%BC%8C%E4%B8%8D%E4%BC%A0%E4%BA%91%E7%AB%AF%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E6%99%BA%E8%83%BD%E6%89%93%E7%A0%81%0A%0A%E6%95%88%E7%8E%87%E7%9B%B4%E6%8E%A5%E6%8B%89%E6%BB%A1%F0%9F%91%89%20https%3A//github.com/westpoint-io/mimik)**
+
+---
+
+## 12. [Bndrwe/bob](https://github.com/Bndrwe/bob)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **1,542** (~1542 (7天内新建))
+- **官方介绍**: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+AI agents trying to control Blender was always the wrong architecture.
+
+Look at this insane engineering flex: Bob.
+
+It’s a complete 3D modeling, lighting, and path-tracing engine compressed into a single 1.08 MB binary with zero external dependencies.
+
+Old way:
+• Spin up 500MB Blender headless
+• Agent hallucinates Python API scripts
+• Crash, out-of-memory, slow rendering
+
+New way with Bob:
+• Core spec fits in 1,000 LLM tokens
+• Agent writes script, Bob returns geometric checks
+• Agent self-corrects manifold errors and renders
+• Average 192x faster than Blender benchmark
+• Photoreal CPU path tracing (metals, glass, SSS)
+
+This is what real leverage looks like in 2025. Software written from first principles specifically for AI agents, not humans.
+
+🔗 https://github.com/Bndrwe/bob
+
+#AI #OpenSource #SoftwareArchitecture #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Blender%20is%20500MB%2B%20bloatware.%20Meet%20Bob%3A%0A%0A%E2%9A%A1%201.08MB%20single%20binary%0A%E2%9A%A1%20Zero%20dependencies%0A%E2%9A%A1%20192x%20faster%20than%20Blender%0A%E2%9A%A1%20Built%20natively%20for%20AI%20agents%20to%20self-correct%203D%20models%0A%0AThe%20solopreneur%20leverage%20is%20insane.%0A%0A%F0%9F%94%97%20https%3A//github.com/Bndrwe/bob)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级极客干碎认知差的代表作：Bob。
+
+普通人让AI搞3D，还在费劲配置动辄几百兆的Blender环境，结果LLM写错API疯狂报错，几小时出不了一张图。
+
+顶尖高手直接重构底层逻辑——做了一个专给AI Agent用的3D引擎，体积极致压缩到1.08 MB，零依赖，直接跑！
+
+为什么它在GitHub 7天狂斩1500+星？
+• 极致轻量：只有1MB单文件，扔进任何服务器直接跑
+• 爆表性能：平均比Blender快192倍，最高达407倍
+• 真正Agent原生：核心语法仅1000 Token，发生实体破面或碰撞时，会自动给Agent反馈精确行号和修复建议，Agent自己写、自己报错、自己改！
+• 工业级光追：自带物理天空、真实金属、玻璃折射与景深
+
+想做3D资产生成、独立游戏或者自动化出图的一人公司，效率直接翻百倍。所有文件兼容Blender二次微调，门槛彻底抹平。
+
+项目：https://github.com/Bndrwe/bob
+
+#AI #独立开发 #出海 #一人公司 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%AE%A9AI%E5%8E%BB%E6%8A%98%E8%85%BE%E5%87%A0%E7%99%BE%E5%85%86%E7%9A%84Blender%E4%BA%86%EF%BC%81%0A%0A%E5%88%9A%E7%81%AB%E7%88%86%E5%85%A8%E7%BD%91%E7%9A%84Bob%EF%BC%9A%E4%BB%851.08MB%E3%80%81%E9%9B%B6%E4%BE%9D%E8%B5%96%E7%9A%843D%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%EF%BC%81%0A%E2%9C%85%20%E5%8F%AA%E6%9C%891%E4%B8%AA%E5%8D%95%E6%96%87%E4%BB%B6%0A%E2%9C%85%20%E6%B8%B2%E6%9F%93%E9%80%9F%E5%BA%A6%E6%AF%94Blender%E5%BF%AB192%E5%80%8D%0A%E2%9C%85%20%E4%B8%93%E4%B8%BAAI%20Agent%E8%87%AA%E6%A3%80%E8%87%AA%E6%94%B9%E8%80%8C%E7%94%9F%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%9A%84%E6%9D%A0%E6%9D%86%E5%8F%88%E6%8B%89%E6%BB%A1%E4%BA%86%EF%BC%9A%0Ahttps%3A//github.com/Bndrwe/bob)**
+
+---
+
+## 13. [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator)
+- **分类领域**: `🎬 AI 视频 / 视觉与多媒体` | **语言**: `Unknown` | ⭐ **1,442** (~1442 (7天内新建))
+- **官方介绍**: Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The AI creative monopoly is quietly collapsing.
+
+Big tech gave us heavily censored, overpriced image generators that censor basic prompts and charge $60/month. 
+
+Meanwhile, open-source builders are moving at lightspeed. This repo popped up 7 days ago and instantly exploded to 1,400+ stars:
+
+🔥 Completely uncensored prompt adherence
+🔥 Hyper-realistic photo & video rendering
+🔥 Lightning fast output pipeline
+🔥 Solopreneur content factory on demand
+
+If you're building automated content flywheels or solo software businesses, this is the asymmetric leverage you’ve been looking for.
+
+Repo: https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator
+
+#AI #OpenSource #IndieHacker #TechTwitter #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20Midjourney%20subscriptions.%20Zero%20guardrails%20image%20%26%20video%20AI%20just%20hit%201%2C400%2B%20GitHub%20stars%20in%207%20days.%0A%0A%E2%9A%A1%20Instant%20generation%0A%E2%9A%A1%20Realistic%20photo%20%26%20video%20output%0A%E2%9A%A1%20Pure%20developer%20leverage%0A%0ALink%3A%20https%3A//github.com/stefaniaeth2/uncensored-ai-photo-video-generator)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是普通玩家和顶级一人公司的核心认知差！
+
+普通人做自媒体搞矩阵：每个月花几百块订阅各种受限工具，稍微加点创意关键词就疯狂报违规，画质塑料感十足，天天给平台打工交智商税。
+
+真正拿AI搞钱的高手：直接用无限制开源架构，一天批量跑出几千张爆款网感图和超真实视频！
+
+这个刚上线7天就爆了1400+ Star的神器彻底解决了痛点：
+
+✔️ 自由生成：彻底摆脱传统大厂的层层词汇审查
+✔️ 逼真质感：超高保真写实光影，告别AI假人味
+✔️ 秒速出图：高效率管线，单人即可撑起影视级内容产能
+✔️ 极低门槛：无需繁琐配置，小白也能即开即用
+
+技术壁垒一旦被击穿，剩下的全是用信息差搞钱的红利期！
+
+开源地址：https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator
+
+#AI搞钱 #一人公司 #开源神器 #独立开发 #自媒体搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E9%82%A3%E4%BA%9B%E5%8A%A8%E4%B8%8D%E5%8A%A8%E5%B0%B1%E5%B0%81%E5%8F%B7%E8%A2%AB%E9%99%90%E7%9A%84AI%E5%B7%A5%E5%85%B7%E4%BA%A4%E6%9C%88%E8%B4%B9%E4%BA%86%EF%BC%81%E5%88%9A%E5%BC%80%E6%BA%907%E5%A4%A9%E7%8B%82%E6%8F%BD1400%E6%98%9F%E7%9A%84%E6%97%A0%E9%99%90%E5%88%B6%E7%94%9F%E5%9B%BE/%E8%A7%86%E9%A2%91%E7%A5%9E%E5%99%A8%EF%BC%9A%0A%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E6%89%93%E7%A0%B4%E6%8F%90%E7%A4%BA%E8%AF%8D%E9%94%81%E6%AD%BB%0A%E2%9C%85%20%E7%85%A7%E7%89%87%E7%BA%A7%E6%9E%81%E9%80%9F%E6%B8%B2%E6%9F%93%0A%E2%9C%85%200%E9%97%A8%E6%A7%9B%E7%9B%B4%E6%8E%A5%E8%B7%91%E9%80%9A%0A%0A%E9%A1%B9%E7%9B%AE%E7%9B%B4%E8%BE%BE%EF%BC%9Ahttps%3A//github.com/stefaniaeth2/uncensored-ai-photo-video-generator)**
+
+---
+
+## 14. [emberian/swarmholler](https://github.com/emberian/swarmholler)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **1,402** (~1402 (7天内新建))
+- **官方介绍**: Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop relying on fragile APIs and paywalled scrapers for your AI research pipelines.
+
+Meet Swarmholler: an open-source engine that indexes 11.8M+ books & papers from Anna’s Archive into a 1.7GB local SQLite file.
+
+The leverage here is insane:
+• Search entire academic catalogs 100% offline
+• Fetch individual book files straight from BitTorrent swarms on-demand
+• Pull open-access research PDFs instantly via DOI & OpenAlex
+• Zero rate limits, zero subscriptions, zero censorship
+
+Old way: hunting dead mirrors and paying paywalls.
+Builder way: unplug your WiFi and run a private multi-million book index locally.
+
+Star it before it blows up: https://github.com/emberian/swarmholler
+
+#OpenSource #DataSovereignty #DevTools #MachineLearning
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Turn%20your%20laptop%20into%20an%20offline%20Library%20of%20Alexandria%20%F0%9F%93%9A%E2%9A%A1%EF%B8%8F%0A%0ASwarmholler%20searches%2011M%2B%20books%20%26%20papers%20locally%2C%20pulls%20torrent%20pieces%20on%20demand%2C%20zero%20cloud%20needed.%0A%0APure%20data%20sovereignty%20for%20builders%3A%0Ahttps%3A//github.com/emberian/swarmholler)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级极客的信息差降维打击。
+
+普通人找学术论文和电子书：到处搜失效镜像、看各种广告验证码、花钱买知网CSDN下载券，最后还是下不到原版。
+
+顶级玩家：把整个“安娜档案”（Anna's Archive）1180万本书籍论文打包成1.7G的本地SQLite文件，拔掉网线照样全库毫秒级检索。
+
+开源神器 Swarmholler 彻底把知识主权夺了回来：
+1. 离线搜书：十几秒构建本地索引，断网也能终端/网页双端模糊检索
+2. 种子点播：搜到目标，直接自动精准定位对应BT分片按需下载，无需下整个几十TB大包
+3. 论文直通：输入 DOI 自动走 OpenAlex 抓取合法开放获取 PDF
+
+只需 Python 3.11 和几行终端命令，单兵知识库瞬间拉满。搞科研、做知识库RAG、建AI数据源的必备杠杆。
+
+项目直达：https://github.com/emberian/swarmholler
+
+#独立开发 #效率工具 #开源项目 #科研神器
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BA%BA%E7%B1%BB%E6%9C%80%E5%A4%A7%E7%9A%84%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%8C%E8%A2%AB%E5%A1%9E%E8%BF%9B%E4%BA%861.7G%E7%9A%84%E7%A6%BB%E7%BA%BF%E5%8D%95%E6%9C%BA%E9%87%8C%E3%80%82%0A%0ASwarmholler%EF%BC%9A%E6%9C%AC%E5%9C%B0%E7%A7%92%E6%90%9C1180%E4%B8%87%E6%9C%AC%E5%9B%BE%E4%B9%A6%E4%B8%8E%E8%AE%BA%E6%96%87%EF%BC%8C%E6%96%AD%E7%BD%91%E5%8F%AF%E7%94%A8%EF%BC%8C%E6%8C%89%E9%9C%80%E4%B8%8B%E7%A7%8D%E5%AD%90%EF%BC%81%0A%0A%E2%9C%85%E6%97%A0%E9%9C%80%E7%BF%BB%E5%A2%99%E7%AD%89%E5%A4%B1%E6%95%88%E9%95%9C%E5%83%8F%0A%E2%9C%85%E7%BA%AF%E6%9C%AC%E5%9C%B0SQLite%E6%9E%81%E9%80%9F%E6%A3%80%E7%B4%A2%0A%E2%9C%85DOI%E8%AE%BA%E6%96%87%E7%9B%B4%E6%8E%A5%E6%8A%93%0A%0A%F0%9F%94%97%3A%20https%3A//github.com/emberian/swarmholler)**
+
+---
+
+## 15. [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `PowerShell` | ⭐ **1,332** (~1332 (7天内新建))
+- **官方介绍**: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+99% of people are using Astra like a slightly smarter chatbot.
+
+OpenAI's internal engineering docs quietly recommend a completely different architecture. This repo turns Astra 6.3 into a production software factory:
+
+Before:
+❌ Hallucinated dependencies & broken tests
+❌ Copy-pasting prompts like it's 2023
+❌ Endless back-and-forth debugging
+
+After:
+✅ 16 modular Codex skills pre-configured
+✅ Battle-tested AGENTS.md setup out of the box
+✅ One-paste install running on Win/Mac/Linux
+
+If you're a solo founder, this is how you operate like a 10-person dev team without adding payroll.
+
+🔗 https://github.com/51bodila/101-percent-of-astra-6.3
+
+#AI #Coding #BuildInPublic #OpenAI #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20using%20raw%20models.%20Most%20devs%20get%2010%25%20of%20Astra%27s%20actual%20power.%0A%0AOpenAI%20engineers%20quietly%20set%20up%20Codex%20with%2016%20custom%20skills.%20Someone%20packaged%20it%20all%20into%20a%201-paste%20install.%0A%0A%E2%9A%A1%EF%B8%8F%2016%20Codex%20skills%0A%E2%9A%A1%EF%B8%8F%20Full%20AGENTS.md%0A%E2%9A%A1%EF%B8%8F%20Zero%20fluff%0A%0A%F0%9F%94%97%20https%3A//github.com/51bodila/101-percent-of-astra-6.3)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是认知差：普通人天天咒骂模型写出屎山代码，顶尖黑客已经在用工程师内部最佳实践躺赚了。
+
+大多数人用 Astra 6.3 都是瞎写提示词，而 OpenAI 内部早就有规范的工程体系。这个爆火项目把 16 种定制 Codex Skills 全部打包，一键安装！
+
+对比有多惨烈？
+• 普通人：手动调提示词，修Bug修到崩溃，效率提升不到20%
+• 顶尖玩家：全套 AGENTS.md 约束，从架构设计、代码审查到自动化测试一条龙闭环
+
+一人公司不是口号，而是装备库的降维打击。不需要你重新发明轮子，终端一行代码直接搞定。
+
+开源地址：https://github.com/51bodila/101-percent-of-astra-6.3
+
+#独立开发 #一人公司 #AI编程 #程序员搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BD%A0%E4%BB%A5%E4%B8%BA%E8%87%AA%E5%B7%B1%E5%9C%A8%E7%94%A8%E9%A1%B6%E7%BA%A7AI%E7%BC%96%E7%A8%8B%EF%BC%8C%E5%85%B6%E5%AE%9E%E5%8F%AA%E6%A6%A8%E5%87%BA%E4%BA%8610%25%E7%AE%97%E5%8A%9B%E3%80%82%0A%0AOpenAI%E5%B7%A5%E7%A8%8B%E5%B8%88%E6%8E%A8%E8%8D%90%E7%9A%84%E7%BB%88%E6%9E%81%E9%85%8D%E7%BD%AE%E8%A2%AB%E6%89%92%E5%87%BA%E6%9D%A5%E4%BA%86%EF%BC%9A16%E4%B8%AACodex%E4%B8%93%E5%B1%9E%E6%8A%80%E8%83%BD%2B%E5%AE%8C%E6%95%B4AGENTS.md%EF%BC%8C%E4%B8%80%E8%A1%8C%E5%91%BD%E4%BB%A4%E7%9B%B4%E6%8E%A5%E6%8B%89%E6%BB%A1%EF%BC%81%0A%0A%E2%9C%85%20%E5%91%8A%E5%88%AB%E5%B9%BB%E8%A7%89%E4%BB%A3%E7%A0%81%0A%E2%9C%85%20%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%9D%8A%0A%0A%F0%9F%94%97%20https%3A//github.com/51bodila/101-percent-of-astra-6.3)**
+
+---
+
+
+---
+
+---
+
 ## 1. [langgenius/dify](https://github.com/langgenius/dify)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **163,311** (69 stars today)
 - **官方介绍**: Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.

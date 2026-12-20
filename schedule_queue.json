@@ -2210,12 +2210,12 @@
         "heat_score": 22820192,
         "scheduled_time": "2026-12-19 21:00:00 PST",
         "iso_time": "2026-12-19T21:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Stop paying the \"politeness tax\" on your coding agent API bills. 💸\n\nYour AI doesn't need to write flowery prose when fixing a bug. It burns your runway for zero added value.\n\nEnter Caveman: a proxy & skill that cuts agent tokens by 65% by forcing it to speak like a caveman.\n\nBefore vs After:\n❌ Before: \"Certainly! I'd be delighted to help you refactor this function to improve performance...\"\n✅ After: \"Fix bug. Cache query. Run test pass.\"\n\nThe results speak for themselves:\n⚡ 65% token cost reduction\n⚡ 21% cheaper per solved task than Codex\n⚡ Code output stays 100% exact\n⚡ Zero brain degradation\n⚡ Plug-and-play with your existing keys\n\nSolo-founders: this is how you turn a $1,000/mo agent burn into $350 without losing an ounce of speed.\n\n🔗 https://github.com/JuliusBrussee/caveman\n\n#AI #CodingAgents #DevTools #BuildInPublic #OpenSource",
-        "fail_count": 2,
-        "last_error_at": "2026-12-20T01:00:36.247685+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-20T05:00:36.588156+00:00"
       },
       {
         "repo": "Usagi-org/ai-goofish-monitor",

@@ -2210,12 +2210,12 @@
         "heat_score": 35103193,
         "scheduled_time": "2026-12-20 17:00:00 PST",
         "iso_time": "2026-12-20T17:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Google just quietly open-sourced the holy grail for 3D avatars, and 99% of devs haven't noticed yet.\n\nMeet GNM (pronounced Genome) — a state-of-the-art parametric 3D human model + perception stack.\n\nBefore:\n❌ Patching together broken 3DMM pipelines\n❌ Painful licensing restrictions\n❌ Uncanny valley AI slop with zero mesh control\n\nNow with GNM:\n✅ SOTA 3D head geometry & appearance\n✅ Monocular fitting directly from single images\n✅ Full Apache 2.0 license (built for commercial SaaS!)\n\nIf you're building virtual humans, game assets, or next-gen AR, your production stack just shrunk by 10x.\n\nExtreme leverage for solo founders.\n\nRepo: https://github.com/google/GNM\n\n#AI #OpenSource #IndieHacker #MachineLearning #BuildInPublic",
-        "fail_count": 2,
-        "last_error_at": "2026-12-20T21:00:31.192800+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-21T01:00:35.898065+00:00"
       },
       {
         "repo": "JuliusBrussee/caveman",

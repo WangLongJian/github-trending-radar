@@ -5144,8 +5144,113 @@
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "cline/cline": {
+      "date": "2026-12-21",
+      "stars": 72267,
+      "url": "https://github.com/cline/cline",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "supermemoryai/supermemory": {
+      "date": "2026-12-21",
+      "stars": 32271,
+      "url": "https://github.com/supermemoryai/supermemory",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "1jehuang/jcode": {
+      "date": "2026-12-21",
+      "stars": 23206,
+      "url": "https://github.com/1jehuang/jcode",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "adobe/react-spectrum": {
+      "date": "2026-12-21",
+      "stars": 16164,
+      "url": "https://github.com/adobe/react-spectrum",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "livekit/agents": {
+      "date": "2026-12-21",
+      "stars": 15920,
+      "url": "https://github.com/livekit/agents",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "pytest-dev/pytest": {
+      "date": "2026-12-21",
+      "stars": 14962,
+      "url": "https://github.com/pytest-dev/pytest",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "flowsint/flowsint": {
+      "date": "2026-12-21",
+      "stars": 10418,
+      "url": "https://github.com/flowsint/flowsint",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "kalil0321/reverse-api-engineer": {
+      "date": "2026-12-21",
+      "stars": 6512,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "mistralai/mistral-vibe": {
+      "date": "2026-12-21",
+      "stars": 5688,
+      "url": "https://github.com/mistralai/mistral-vibe",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "khanhduytran0/3uFPSync": {
+      "date": "2026-12-21",
+      "stars": 1770,
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "TiElixir/blender-anything": {
+      "date": "2026-12-21",
+      "stars": 1681,
+      "url": "https://github.com/TiElixir/blender-anything",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "tiestorekeeperclient/Lossless-Scaling-Desktop": {
+      "date": "2026-12-21",
+      "stars": 1529,
+      "url": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+      "date": "2026-12-21",
+      "stars": 1386,
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Sudhendra/pretrain-index": {
+      "date": "2026-12-21",
+      "stars": 1241,
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "web-casa/divemakeup": {
+      "date": "2026-12-21",
+      "stars": 1214,
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-20T05:56:59.774188"
+  "last_run": "2026-12-21T06:58:33.363519"
 }

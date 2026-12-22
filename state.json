@@ -5249,8 +5249,113 @@
       "url": "https://github.com/web-casa/divemakeup",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "wilsonfreitas/awesome-quant": {
+      "date": "2026-12-22",
+      "stars": 31621,
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "invoke-ai/InvokeAI": {
+      "date": "2026-12-22",
+      "stars": 29445,
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "anomalyco/rune": {
+      "date": "2026-12-22",
+      "stars": 13708,
+      "url": "https://github.com/anomalyco/rune",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "MengTo/Skills": {
+      "date": "2026-12-22",
+      "stars": 12706,
+      "url": "https://github.com/MengTo/Skills",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "NVIDIA/garak": {
+      "date": "2026-12-22",
+      "stars": 12113,
+      "url": "https://github.com/NVIDIA/garak",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "deepseek-ai/3FS": {
+      "date": "2026-12-22",
+      "stars": 11806,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "4gray/iptvnator": {
+      "date": "2026-12-22",
+      "stars": 8156,
+      "url": "https://github.com/4gray/iptvnator",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "microsoft/agent-governance-toolkit": {
+      "date": "2026-12-22",
+      "stars": 6830,
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "NVIDIA/NOCA": {
+      "date": "2026-12-22",
+      "stars": 6769,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "Pouzor/homelable": {
+      "date": "2026-12-22",
+      "stars": 6012,
+      "url": "https://github.com/Pouzor/homelable",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "scenario-labs/skills": {
+      "date": "2026-12-22",
+      "stars": 5858,
+      "url": "https://github.com/scenario-labs/skills",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "qixing-jk/all-api-hub": {
+      "date": "2026-12-22",
+      "stars": 5367,
+      "url": "https://github.com/qixing-jk/all-api-hub",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "jo-duchan/tapflow": {
+      "date": "2026-12-22",
+      "stars": 2592,
+      "url": "https://github.com/jo-duchan/tapflow",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "julianpatrick73/Anime-AI-Image-Video-Generator": {
+      "date": "2026-12-22",
+      "stars": 2226,
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Bennettxai/FounderOS": {
+      "date": "2026-12-22",
+      "stars": 2104,
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "source": "Trending (TypeScript)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-21T06:58:33.363519"
+  "last_run": "2026-12-22T07:22:26.792693"
 }

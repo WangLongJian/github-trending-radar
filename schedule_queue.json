@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 623,
+    "backlog_count": 638,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2203,82 +2203,76 @@
         "posted_at": "2026-12-19T17:00:22.319742+00:00"
       },
       {
-        "repo": "google/GNM",
-        "url": "https://github.com/google/GNM",
-        "stars": 3193,
-        "stars_today": "351 stars today",
-        "heat_score": 35103193,
-        "scheduled_time": "2026-12-21 17:00:00 PST",
-        "iso_time": "2026-12-21T17:00:00-08:00",
-        "status": "failed",
-        "account": "Alpha John",
-        "copy_source": "gemini_v2",
-        "content": "Google just open-sourced the holy grail for 3D digital humans, and almost nobody noticed.\n\nMeet GNM (Genome) — their parametric human ecosystem.\n\nBefore:\n❌ Spending $10k+ on multi-camera photogrammetry rigs\n❌ Clunky 3DMM pipelines with bad facial topology\n❌ Restrictive research-only licenses blocking commercial apps\n\nNow with GNM:\n✅ Turn a single photo into an expressive, SOTA 3D human head\n✅ Complete monocular perception stack included (GNM Prediction)\n✅ 100% Apache 2.0 license — ship it in your SaaS today\n\nSolo founders can now build virtual influencer platforms, next-gen gaming avatars, and real-time facial capture pipelines from a laptop.\n\nMassive tech leverage is here. Stop sleeping on this:\nhttps://github.com/google/GNM\n\n#AI #OpenSource #IndieHacker #BuildInPublic",
-        "fail_count": 3,
-        "last_error_at": "2026-12-22T01:00:37.280917+00:00"
-      },
-      {
-        "repo": "kalil0321/reverse-api-engineer",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "stars": 6512,
-        "stars_today": "277 stars today",
-        "heat_score": 27706512,
+        "repo": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "stars": 6769,
+        "stars_today": "3282 stars today",
+        "heat_score": 328206769,
         "scheduled_time": "2026-12-22 09:00:00 PST",
         "iso_time": "2026-12-22T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "The ultimate unfair advantage for solo builders just dropped.\n\nMost devs waste 3 days writing brittle BeautifulSoup scrapers or begging SaaS sales for private API keys.\n\nNow? Reverse engineer ANY website into a typed API client in 60 seconds flat.\n\nHere’s the breakthrough workflow:\n1. Give it a target site + goal (\"fetch Steam charts\")\n2. AI agent (or you) browses the web app\n3. Captures raw network traffic into HAR\n4. Generates a production-ready, typed Python/TS client automatically\n\nNative support for Cursor, Claude Code, & OpenCode.\n\nZero scraping pain. Pure developer leverage.\n\n👉 https://github.com/kalil0321/reverse-api-engineer\n\n#DeveloperTools #AI #OpenSource #SoloFounder #BuildInPublic",
-        "fail_count": 1,
-        "last_error_at": "2026-12-22T05:00:31.186370+00:00"
+        "content": "Stop building toy AI wrappers. NVIDIA just open-sourced the Holy Grail for solo founders:\n\nMeet NOCA (Open Computer Agent).\n\nBefore: You waste hours babysitting brittle browser scripts and praying agents don't mess up your production system.\n\nNow: One single CLI orchestrates fully autonomous AI agents controlling isolated desktops, browsers, and terminal workflows simultaneously.\n\nWhat this unlocks:\n• Multi-desktop agent orchestration from 1 terminal\n• Native browser, desktop GUI, and CLI automation\n• Hardened sandbox security controls built by NVIDIA Labs\n• The foundation for a true 1-person software factory\n\nThis isn't just computer-use; this is infinite engineering leverage.\n\nStar it before it hits 20k:\nhttps://github.com/NVIDIA/NOCA\n\n#AI #DevTools #OpenSource #NVIDIA #SoftwareEngineering"
       },
       {
-        "repo": "JuliusBrussee/caveman",
-        "url": "https://github.com/JuliusBrussee/caveman",
-        "stars": 120192,
-        "stars_today": "227 stars today",
-        "heat_score": 22820192,
+        "repo": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "stars": 12113,
+        "stars_today": "678 stars today",
+        "heat_score": 67812113,
         "scheduled_time": "2026-12-22 13:00:00 PST",
         "iso_time": "2026-12-22T13:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most devs are bleeding thousands every month on AI coding agents regurgitating polite corporate fluff.\n\n\"Certainly! I'd be happy to help you refactor this function...\" Stop paying for pleasantries.\n\nEnter Caveman: the viral proxy that cuts 65% of tokens by forcing models to talk like cavemen. Code stays exact, intelligence stays high, fluff goes to zero.\n\nBefore:\n💸 $1.52 per solved task on Terminal-Bench\n⏳ Slower context bloat & rate limits\n\nWith Caveman:\n⚡ 21% cheaper than Codex\n🧠 Matches Opus 5.5 capability at a fraction of input/output costs\n🛠️ Works across all existing keys and subscriptions\n\nWhy use many token when few token do trick?\n\nhttps://github.com/JuliusBrussee/caveman\n\n#AI #CodingAgents #DevTools #BuildInPublic",
-        "fail_count": 1,
-        "last_error_at": "2026-12-21T05:00:35.491968+00:00"
+        "content": "Shipping LLM wrappers without security checks is pure reckless suicide in 2025. 💀\n\nMost devs wait until a random user jailbreaks their bot or leaks system prompts to realize they're exposed.\n\nNVIDIA just handed builders the ultimate cheat code: garak.\n\nThink of it as Metasploit/Nmap, built exclusively for Generative AI.\n\nWhy every solo founder needs this in CI/CD:\n✅ 190+ built-in vulnerability probes\n✅ Tests prompt injection, jailbreaks, data leakage & hallucinations\n✅ Works on bare models or complex tool-calling agents\n✅ 100% open-source & enterprise battle-tested\n\n1 command tells you whether your AI app is production-ready or a liability waiting to explode.\n\nRun it before your competitors find your leaks:\n🔗 https://github.com/NVIDIA/garak\n\n#AI #CyberSecurity #MachineLearning #OpenSource #DevTools"
       },
       {
-        "repo": "Usagi-org/ai-goofish-monitor",
-        "url": "https://github.com/Usagi-org/ai-goofish-monitor",
-        "stars": 16820,
-        "stars_today": "228 stars today",
-        "heat_score": 22816820,
+        "repo": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "stars": 12706,
+        "stars_today": "505 stars today",
+        "heat_score": 50512706,
         "scheduled_time": "2026-12-22 17:00:00 PST",
         "iso_time": "2026-12-22T17:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most people spend 4 hours a day refreshing marketplace apps hoping to catch mispriced gear.\n\nSmart builders automate the entire arbitrage pipeline in 5 minutes with Docker.\n\nMeet ai-goofish-monitor (16.8k+ ⭐):\nAn automated, multimodal AI snipe bot for second-hand marketplaces.\n\nHere is the unfair leverage:\n• 🤖 Multimodal AI scans photos & flags underpriced deals\n• ⚡️ Headless Playwright engine running 24/7 in Docker\n• 🌐 Full Web UI dashboard for multi-task & prompt tuning\n• 🔔 Instant pushes via Telegram, Bark, Webhooks\n• 🛡️ Built-in proxy pool rotation & multi-account cookies\n\nThis is what solopreneur infrastructure looks like in 2025. Build automated cash machines, not manual busywork.\n\n🔗 https://github.com/Usagi-org/ai-goofish-monitor\n\n#AI #Automation #OpenSource #Solopreneur #Python"
+        "content": "Most devs use Cursor and Claude to generate mid, soulless boilerplate.\n\nThe top 1% are using Agent Skills to build AAA-level interactive experiences in hours.\n\n@MengTo (DesignCode) just dropped a goldmine repository that turns your AI coding assistant into a senior creative technologist.\n\nInstead of praying for a good prompt, you feed these curated SKILL.md files into Cursor or Claude Code:\n\n✨ 3D robot interfaces that track your cursor\n✨ Dynamic rain collecting and dripping off UI controls\n✨ Interactive ink landscapes and particle dissolve effects\n✨ Full-stack 3D landing pages done in hours, not weeks\n\nThis is what real leverage looks like in 2025. Solo builders now have the firepower of an entire design agency.\n\nFork it before your competitors do:\nhttps://github.com/MengTo/Skills\n\n#AI #Cursor #WebDev #BuildInPublic #IndieHacker"
       },
       {
-        "repo": "genspark-ai/genoffice",
-        "url": "https://github.com/genspark-ai/genoffice",
-        "stars": 13717,
-        "stars_today": "227 stars today",
-        "heat_score": 22713717,
+        "repo": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "stars": 11806,
+        "stars_today": "396 stars today",
+        "heat_score": 39611806,
         "scheduled_time": "2026-12-22 21:00:00 PST",
         "iso_time": "2026-12-22T21:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Microsoft charges $30/user/mo for an AI Copilot that barely formats a bullet point.\n\nToday, open source destroyed that entire moat.\n\nMeet GenOffice: the world's first open-source AI Office suite with native agent skills.\n\nBefore:\n- Manually copy-pasting raw text from ChatGPT into blank slides\n- Paying bloated monthly SaaS subscriptions for mediocre AI wrappers\n- Prompting web UIs with zero file-system context\n\nNow with GenOffice:\n✅ Real native editing for .docx, .xlsx, .pptx, and PDF\n✅ Connects directly to Claude Code, Cursor, and Codex CLI\n✅ Autonomous local document generation from terminal to file\n✅ 100% free, runs locally, Bring Your Own Key\n\nThis is maximum solo-founder leverage. Absolute game changer.\n\n🔗 https://github.com/genspark-ai/genoffice\n\n#OpenSource #AI #BuildInPublic #SoftwareEngineering"
+        "content": "Silicon Valley spent $100B buying H100 clusters.\n\nDeepSeek rewrote the underlying file system and humiliated everyone with raw engineering efficiency.\n\nMeet 3FS (Fire-Flyer File System)—the distributed storage backbone powering DeepSeek's AI training & inference:\n\n❌ Before: Storage bottlenecks, wasted GPU cycles, tedious dataloader prefetching & sharding hacks.\n✅ After: Disaggregated architecture pooling thousands of SSDs via RDMA with CRAQ strong consistency.\n\nWhat makes 3FS insane:\n• Raw throughput of hundreds of nodes aggregated\n• FoundationDB-backed stateless metadata\n• Standard POSIX-like file interface (zero API lock-in)\n• Eliminates dataloader shuffling overhead entirely\n\nPure leverage. The era of brute-force compute is dead.\n\nCheck the repo: https://github.com/deepseek-ai/3FS\n\n#AI #OpenSource #DeepSeek #SystemDesign #TechAlpha"
+      },
+      {
+        "repo": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "stars": 3193,
+        "stars_today": "351 stars today",
+        "heat_score": 35103193,
+        "scheduled_time": "2026-12-23 09:00:00 PST",
+        "iso_time": "2026-12-23T09:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Google quietly dropped a nuclear bomb on 3D computer graphics today.\n\nMeet GNM (Generative aNthropometric Model) — an open-source parametric human ecosystem that completely levels the playing field.\n\nBEFORE:\n- Spending months licensing hyper-restrictive academic models\n- Clunky pipelines stitching FLAME / SMPL together\n- High computing barriers just to fit a single face\n\nNOW (With GNM):\n✅ SOTA statistical 3D head model (GNM Head)\n✅ Full body + hands unified preview (GNM Body)\n✅ Monocular inference & fitting stack ready out-of-the-box\n✅ 100% Apache 2.0 (commercial use greenlighted)\n\nSolo founders can now build Hollywood-grade avatars, virtual try-on, and spatial AI apps from their bedroom.\n\nStop rebuilding the wheel. Grab the leverage:\n👉 https://github.com/google/GNM\n\n#AI #OpenSource #SoloFounder #BuildInPublic #ComputerVision"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 687,
+    "backlog_count": 702,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3909,13 +3903,33 @@
         "posted_at": "2026-12-13T09:01:10.237950+00:00"
       },
       {
+        "repo": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "stars": 6769,
+        "stars_today": "3282 stars today",
+        "heat_score": 328206769,
+        "scheduled_time": "2026-12-22 17:00:00 CST",
+        "iso_time": "2026-12-22T17:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "英伟达刚开源了核武级项目 NOCA：通过一个终端，直接驱使 AI 跨多台隔离机器操控桌面、浏览器和命令行。真正意义上的数字分身军团来了：https://github.com/NVIDIA/NOCA 🧵",
+          "普通人的痛苦：写一堆脆弱的爬虫脚本，页面一改全废；想用 AI 操控电脑，又怕它在本地瞎删文件。现在的差距不是会不会写代码，而是能不能给 Agent 搭建安全的操作环境。",
+          "NOCA 核心干了什么？它把电脑操作彻底标准化。从单个 CLI 命令调度多台虚拟沙盒桌面，点鼠标、敲命令、查网页一气呵成。脏活累活全丢给沙箱，主机稳如泰山。",
+          "门槛低到超乎想象：无需自研底层驱动，英伟达直接给出了开箱即用的框架与安全限制白名单。一个人就能快速拉起一个永不休眠的自动化执行工厂。",
+          "未来属于懂得放大杠杆的人。把死板流程自动化，省下时间去抓核心资产。建议立刻 Star 跑通 Demo，搭建你的超级一人公司。\n\n#人工智能 #独立开发 #生产力工具 #GitHub"
+        ],
+        "content": "认知差再次被拉开！当普通人还在教 AI 润色小作文时，英伟达已经开源了能接管整套生产力系统的超级核武：NOCA。\n\n大部分人在搞自动化时的死穴：\n❌ 脚本跑一半崩掉，天天修网页选择器\n❌ 不敢放权给本地 Agent，生怕删库跑路\n❌ 只能单点调用，无法规模化并发\n\n英伟达交出的答卷是真正的“一人公司十倍杠杆”：\n✅ 跨机调度：一个终端控制多台隔离桌面\n✅ 全能操作：桌面 GUI、浏览器、终端命令行通吃\n✅ 工业级安全：NVIDIA 官方五重风控体系，锁死执行边界\n\n零门槛上手，直接拉取官方镜像即可跑起来。这不是玩具，是把数字员工批量扔进沙盒为你24小时干活的底座。\n\n别在低效卷代码了，武装起自己的 Agent 军团：\nhttps://github.com/NVIDIA/NOCA\n\n#人工智能 #独立开发者 #一人公司 #自动化 #GitHub"
+      },
+      {
         "repo": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-21 17:00:00 CST",
-        "iso_time": "2026-12-21T17:00:00+08:00",
+        "scheduled_time": "2026-12-22 21:00:00 CST",
+        "iso_time": "2026-12-22T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3933,8 +3947,8 @@
         "stars": 3110,
         "stars_today": "812 stars today",
         "heat_score": 81203110,
-        "scheduled_time": "2026-12-21 21:00:00 CST",
-        "iso_time": "2026-12-21T21:00:00+08:00",
+        "scheduled_time": "2026-12-23 09:00:00 CST",
+        "iso_time": "2026-12-23T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3948,13 +3962,33 @@
         "content": "还在花几千上万找外包做产品发布视频？普通人还在 AE 里对关键帧掉头发，顶级的一人公司已经在用代码批量生产好莱坞质感的动效大片了。\n\n今天 GitHub 爆火的开源神器 Cinetic，彻底击碎了 motion design 的技能壁垒。\n\n它不是那种一眼假的 AI 抽卡视频，而是为 Cursor、Claude 这类 Coding Agent 打造的动效工作流引擎：\n\n• 输入一句话需求，Agent 自动写分镜剧本\n• 矢量图形代码级精细驱动，完美踩点音乐节拍\n• 最绝的是：不仅给你 1080p60 渲染成片，还给你完整源码！随时改参数微调\n\n安装极其丝滑：终端跑一行 npx skills add Leonxlnx/cinetic 就能挂载到你的 Agent 上。\n\n技术破局的本质就是用极端杠杆消灭中间商。一人公司时代的视觉外包，正式被代码终结了。\n\n开源地址：https://github.com/Leonxlnx/cinetic\n\n#一人公司 #独立开发 #AI工具 #GitHub"
       },
       {
+        "repo": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "stars": 12113,
+        "stars_today": "678 stars today",
+        "heat_score": 67812113,
+        "scheduled_time": "2026-12-23 13:00:00 CST",
+        "iso_time": "2026-12-23T13:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "认知差就是真金白银：普通人还在手搓Prompt测Bug，顶尖团队已经用英伟达开源的军火库一键自动红队测试了！\ngarak 就是大模型时代的 Nmap 漏洞扫描器，上线前扫一扫，把安全风险扼杀在摇篮里。传送门：https://github.com/NVIDIA/garak 🧵",
+          "做AI应用最怕什么？辛辛苦苦写好的Agent上线第一天，就被用户用几句提示词套走内部System Prompt，或者诱导输出敏感内容，甚至发生数据越权。手动测试不仅耗时几十小时，而且漏判率极高。",
+          "英伟达 garak 怎么破局？它内置了 190+ 种自动化攻击探针！不仅能测Prompt注入和越狱，还能精准扫描幻觉率、数据投毒和隐蔽泄露，全面模拟真实黑客攻击手法，彻底替代人工测试。",
+          "最爽的是极低门槛：不管你测的是单体开源模型、商用API，还是挂了Guardrails和复杂Tools的商业系统，garak 都能一键接入流水线，直接跑出量化安全报告，一人公司也能拥有大厂级防御。",
+          "2025年做AI产品，安全审计就是你的核心护城河。别再让你的大模型应用在公网裸奔了，建议收藏并部署到你的工作流中！\n#AI应用 #独立开发 #大模型 #网络安全"
+        ],
+        "content": "认知差就是真金白银：普通人还在手搓Prompt测Bug，顶尖团队已经用英伟达的军火库一键全自动红队测试了！💥\n\n做AI应用最怕什么？辛辛苦苦做出来的Agent，上线第一天就被用户套出System Prompt、诱导输出违规内容甚至内网逃逸。一旦出事，直接产品暴毙。\n\n英伟达开源的 garak（Generative AI Red-teaming & Assessment Kit），就是大模型时代的 Metasploit 和 Nmap！\n\n它是怎么给你十倍杠杆的？\n👉 190+ 动态攻击探针：涵盖越狱、幻觉、提示词注入、数据越权泄漏\n👉 适配一切架构：裸模型、RAG知识库、带Tool的复杂智能体通杀\n👉 自动化安全审计：CI/CD流水线一行命令接入，直接出评估报告\n\n完全免费开源，无论做一人公司还是大厂架构师，别再让你的AI应用裸奔了。\n\n传送门：https://github.com/NVIDIA/garak\n\n#AI破局 #独立开发 #出海搞钱 #大模型 #GitHub"
+      },
+      {
         "repo": "0x4m4/hexstrike-ai",
         "url": "https://github.com/0x4m4/hexstrike-ai",
         "stars": 15328,
         "stars_today": "654 stars today",
         "heat_score": 65415328,
-        "scheduled_time": "2026-12-22 09:00:00 CST",
-        "iso_time": "2026-12-22T09:00:00+08:00",
+        "scheduled_time": "2026-12-23 17:00:00 CST",
+        "iso_time": "2026-12-23T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3966,46 +4000,6 @@
           "AI不再只是聊天玩具，接入真实执行链才是降维打击。赶紧去收藏研究，早一步掌握顶级效率工具！\n\n#AI工具 #网络安全 #独立开发 #MCP"
         ],
         "content": "当普通人还在用大模型润色简历时，顶级的技术极客已经用它做出了「一人安全公司」。\n\n今天 GitHub 疯涨的 HexStrike 彻底击碎了认知差——它把 Claude、GPT 通过 MCP 协议，直接连上了 150 多个顶级网络安全与渗透工具。\n\n过去当白帽黑客搞赏金猎人：\n手动开几十个终端、敲 Nmap/Sqlmap、熬夜盯日志、手动复现漏洞，累死累活还容易漏掉关键点。\n\n现在的顶级杠杆：\n直接让 AI 充当全自动攻防专家！内置 12+ 个自主 Agent，下达一句自然语言，AI 自动做资产侦察、漏洞扫描、自动化验证并输出审计报告。\n\n完全开源，通过 MCP 协议即插即用。技术壁垒正在被彻底重构，先用 AI 掌控真实工具链的人，才能吃到这轮最狠的效率红利。\n\n项目地址：https://github.com/0x4m4/hexstrike-ai\n\n#AI工具 #独立开发 #网络安全 #MCP #搞钱"
-      },
-      {
-        "repo": "danieldaeschle/rusty-teams",
-        "url": "https://github.com/danieldaeschle/rusty-teams",
-        "stars": 1720,
-        "stars_today": "616 stars today",
-        "heat_score": 61601720,
-        "scheduled_time": "2026-12-22 13:00:00 CST",
-        "iso_time": "2026-12-22T13:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "微软Teams开机占4G内存、打字卡成PPT的罪，今天终于被救赎了。极客用Rust爆改的原生客户端Rusty Teams彻底火了，秒开极速体验：https://github.com/danieldaeschle/rusty-teams 🧵",
-          "普通人忍受每天被Electron臃肿框架折磨，开个会风扇狂转电脑发烫；而高手直接用Rust加GPUI重构UI，渲染速度拉到120帧，把资源开销降到冰点。",
-          "最爽的是零上手门槛。它直接对接官方Web接口，不用额外注册，用你的公司账号直接登录。本地先读缓存秒开，再通过Socket实时同步，丝滑无感。",
-          "完全不碰你的账号密码，安全合规。Windows、Mac、Linux全平台覆盖，下载解压就能直接跑，瞬间拯救老电脑。",
-          "告别卡顿就是给自己抢时间。建议每个受够了原版Teams的打工人和开发者立刻替换体验。#程序员 #独立开发 #效率工具 #Rust"
-        ],
-        "content": "每一个用企业微信和Microsoft Teams的打工人，每天都在为微软的Electron技术债买单。\n\n开个会占4G内存，发条消息转圈3秒，风扇狂转电脑烫得像铁板烧——普通人只能默默忍受，而顶级极客直接用Rust把它爆改成原生客户端：Rusty Teams！\n\n这是近期最让我兴奋的效率破局项目：\n\n1️⃣ 极致轻量：用Rust + GPUI（Zed同款渲染引擎）打造，告别几百兆Chromium内核打包。\n2️⃣ 毫秒级唤醒：本地缓存极速启动，后台通过实时Socket同步，丝滑得不像在开会。\n3️⃣ 零配置门槛：直接拿公司企业账号登录，底层复用原生Web接口，不存任何个人密码。\n4️⃣ 全平台打通：Mac、Windows、Linux全部支持，双击即用。\n\n真正的高手，从不把时间浪费在等待卡顿上。解放你那台昂贵电脑的最后一步，就是换掉臃肿的垃圾客户端。\n\n项目直达：https://github.com/danieldaeschle/rusty-teams\n\n#程序员 #独立开发 #效率工具 #Rust #GitHub"
-      },
-      {
-        "repo": "jackwener/OpenCLI",
-        "url": "https://github.com/jackwener/OpenCLI",
-        "stars": 32528,
-        "stars_today": "576 stars today",
-        "heat_score": 57632528,
-        "scheduled_time": "2026-12-22 17:00:00 CST",
-        "iso_time": "2026-12-22T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "普通人的AI还在聊天，高手的AI已经在接管互联网了！OpenCLI 直接把任意网页变成命令行，让 Claude/Cursor 直接操控你已登录的浏览器：https://github.com/jackwener/OpenCLI 🧵",
-          "痛点太真实了：手写爬虫要对抗反爬、破验证码、天天被封号。而 OpenCLI 直接复用你本地 Chrome 的登录态和 Cookie，免登录无痛调用，降维打击所有脏活累活！",
-          "它能做什么？内置 170+ 主流网站适配器，从自动化抓取、表单提交到跨网页协同，全部打包成极其轻量的 CLI 原语，甚至完美支持 MCP 协议供大模型无缝调度。",
-          "门槛低到发指：只需装一个 Chrome 扩展配合 Node 命令，不需要搞复杂的无头浏览器配置。一人公司直接省掉数万元的外包成本与维护时间。",
-          "赶紧去 Star 收藏备用，别再做低效的体力活，把杠杆拉满才是一人公司的唯一解！\n\n#AI应用 #独立开发 #效率工具 #GitHub"
-        ],
-        "content": "很多人的AI Agent还停留在“陪聊玩具”，而顶尖的独角兽玩家已经用它接管整个互联网了！\n\n普通人做法：手写Selenium脚本、买代理IP、被验证码封号折磨到崩溃。\n高手做法：直接用已登录的个人Chrome，把所有网站降维成CLI命令给AI调用！\n\nGitHub斩获3.2万星的超级神器 OpenCLI：\n🔹 170+ 内置网站适配器，开箱即用\n🔹 完美复用真实浏览器Cookie，彻底告别反爬与二次验证\n🔹 原生接入 Claude Code、Cursor 和 MCP 协议\n🔹 自动填表、网页提取、静默执行，一人顶一个外包团队\n\n无需从零配置环境，只要装上配套Chrome插件+Node环境，普通小白也能让AI替你干脏活累活。这就是2025年极客的降维打击！\n\n开源地址：https://github.com/jackwener/OpenCLI\n\n#AI应用 #独立开发 #GitHub #Cursor #效率工具"
       }
     ]
   }

@@ -2210,12 +2210,12 @@
         "heat_score": 35103193,
         "scheduled_time": "2026-12-21 17:00:00 PST",
         "iso_time": "2026-12-21T17:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Google just open-sourced the holy grail for 3D digital humans, and almost nobody noticed.\n\nMeet GNM (Genome) — their parametric human ecosystem.\n\nBefore:\n❌ Spending $10k+ on multi-camera photogrammetry rigs\n❌ Clunky 3DMM pipelines with bad facial topology\n❌ Restrictive research-only licenses blocking commercial apps\n\nNow with GNM:\n✅ Turn a single photo into an expressive, SOTA 3D human head\n✅ Complete monocular perception stack included (GNM Prediction)\n✅ 100% Apache 2.0 license — ship it in your SaaS today\n\nSolo founders can now build virtual influencer platforms, next-gen gaming avatars, and real-time facial capture pipelines from a laptop.\n\nMassive tech leverage is here. Stop sleeping on this:\nhttps://github.com/google/GNM\n\n#AI #OpenSource #IndieHacker #BuildInPublic",
-        "fail_count": 2,
-        "last_error_at": "2026-12-21T21:00:33.119220+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-22T01:00:37.280917+00:00"
       },
       {
         "repo": "kalil0321/reverse-api-engineer",

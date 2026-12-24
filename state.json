@@ -5459,8 +5459,113 @@
       "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "golang/go": {
+      "date": "2026-12-24",
+      "stars": 138448,
+      "url": "https://github.com/golang/go",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "electron/electron": {
+      "date": "2026-12-24",
+      "stars": 124577,
+      "url": "https://github.com/electron/electron",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "mrdoob/three.js": {
+      "date": "2026-12-24",
+      "stars": 122411,
+      "url": "https://github.com/mrdoob/three.js",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "gohugoio/hugo": {
+      "date": "2026-12-24",
+      "stars": 90983,
+      "url": "https://github.com/gohugoio/hugo",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "nocodb/nocodb": {
+      "date": "2026-12-24",
+      "stars": 65814,
+      "url": "https://github.com/nocodb/nocodb",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "ultralytics/ultralytics": {
+      "date": "2026-12-24",
+      "stars": 64509,
+      "url": "https://github.com/ultralytics/ultralytics",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "streamlit/streamlit": {
+      "date": "2026-12-24",
+      "stars": 46946,
+      "url": "https://github.com/streamlit/streamlit",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "jestjs/jest": {
+      "date": "2026-12-24",
+      "stars": 45474,
+      "url": "https://github.com/jestjs/jest",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "deepspeedai/DeepSpeed": {
+      "date": "2026-12-24",
+      "stars": 43503,
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "outline/outline": {
+      "date": "2026-12-24",
+      "stars": 41672,
+      "url": "https://github.com/outline/outline",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "evanw/esbuild": {
+      "date": "2026-12-24",
+      "stars": 40359,
+      "url": "https://github.com/evanw/esbuild",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "directus/directus": {
+      "date": "2026-12-24",
+      "stars": 39378,
+      "url": "https://github.com/directus/directus",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "keycloak/keycloak": {
+      "date": "2026-12-24",
+      "stars": 38675,
+      "url": "https://github.com/keycloak/keycloak",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "apache/kafka": {
+      "date": "2026-12-24",
+      "stars": 34503,
+      "url": "https://github.com/apache/kafka",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "numpy/numpy": {
+      "date": "2026-12-24",
+      "stars": 33745,
+      "url": "https://github.com/numpy/numpy",
+      "source": "Trending (Python)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-23T06:56:13.549314"
+  "last_run": "2026-12-24T07:08:08.939635"
 }

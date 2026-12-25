@@ -2225,12 +2225,12 @@
         "heat_score": 67812113,
         "scheduled_time": "2026-12-24 21:00:00 PST",
         "iso_time": "2026-12-24T21:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Shipping LLM wrappers without security checks is pure reckless suicide in 2025. 💀\n\nMost devs wait until a random user jailbreaks their bot or leaks system prompts to realize they're exposed.\n\nNVIDIA just handed builders the ultimate cheat code: garak.\n\nThink of it as Metasploit/Nmap, built exclusively for Generative AI.\n\nWhy every solo founder needs this in CI/CD:\n✅ 190+ built-in vulnerability probes\n✅ Tests prompt injection, jailbreaks, data leakage & hallucinations\n✅ Works on bare models or complex tool-calling agents\n✅ 100% open-source & enterprise battle-tested\n\n1 command tells you whether your AI app is production-ready or a liability waiting to explode.\n\nRun it before your competitors find your leaks:\n🔗 https://github.com/NVIDIA/garak\n\n#AI #CyberSecurity #MachineLearning #OpenSource #DevTools",
-        "fail_count": 2,
-        "last_error_at": "2026-12-24T05:00:31.870155+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-25T05:00:38.813404+00:00"
       },
       {
         "repo": "MengTo/Skills",

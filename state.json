@@ -5564,8 +5564,113 @@
       "url": "https://github.com/numpy/numpy",
       "source": "Trending (Python)",
       "posted": false
+    },
+    "f/prompts.chat": {
+      "date": "2026-12-25",
+      "stars": 181360,
+      "url": "https://github.com/f/prompts.chat",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "microsoft/playwright": {
+      "date": "2026-12-25",
+      "stars": 103377,
+      "url": "https://github.com/microsoft/playwright",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "docling-project/docling": {
+      "date": "2026-12-25",
+      "stars": 72425,
+      "url": "https://github.com/docling-project/docling",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "better-auth/better-auth": {
+      "date": "2026-12-25",
+      "stars": 31216,
+      "url": "https://github.com/better-auth/better-auth",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "onlook-dev/onlook": {
+      "date": "2026-12-25",
+      "stars": 28656,
+      "url": "https://github.com/onlook-dev/onlook",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "wanshuiyin/Auto-claude-code-research-in-sleep": {
+      "date": "2026-12-25",
+      "stars": 21307,
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "confident-ai/deepeval": {
+      "date": "2026-12-25",
+      "stars": 20472,
+      "url": "https://github.com/confident-ai/deepeval",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "Effect-TS/effect": {
+      "date": "2026-12-25",
+      "stars": 18042,
+      "url": "https://github.com/Effect-TS/effect",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "makecindy/cindy": {
+      "date": "2026-12-25",
+      "stars": 11536,
+      "url": "https://github.com/makecindy/cindy",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "pydantic/monty": {
+      "date": "2026-12-25",
+      "stars": 9955,
+      "url": "https://github.com/pydantic/monty",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "google-gemini/demolab": {
+      "date": "2026-12-25",
+      "stars": 9637,
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "anthropics/sandbox-runtime": {
+      "date": "2026-12-25",
+      "stars": 8504,
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "yetone/alma": {
+      "date": "2026-12-25",
+      "stars": 2775,
+      "url": "https://github.com/yetone/alma",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "PycKamil/skyfall": {
+      "date": "2026-12-25",
+      "stars": 2764,
+      "url": "https://github.com/PycKamil/skyfall",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "sgl-project/sglang-omni": {
+      "date": "2026-12-25",
+      "stars": 2437,
+      "url": "https://github.com/sgl-project/sglang-omni",
+      "source": "Trending (Python)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-24T07:08:08.939635"
+  "last_run": "2026-12-25T07:28:57.781890"
 }

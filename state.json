@@ -5669,8 +5669,113 @@
       "url": "https://github.com/sgl-project/sglang-omni",
       "source": "Trending (Python)",
       "posted": false
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "date": "2026-12-26",
+      "stars": 78388,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "pydantic/pydantic": {
+      "date": "2026-12-26",
+      "stars": 30465,
+      "url": "https://github.com/pydantic/pydantic",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "mlflow/mlflow": {
+      "date": "2026-12-26",
+      "stars": 30402,
+      "url": "https://github.com/mlflow/mlflow",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "TanStack/table": {
+      "date": "2026-12-26",
+      "stars": 28874,
+      "url": "https://github.com/TanStack/table",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "BabylonJS/Babylon.js": {
+      "date": "2026-12-26",
+      "stars": 26811,
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "clauderic/dnd-kit": {
+      "date": "2026-12-26",
+      "stars": 18098,
+      "url": "https://github.com/clauderic/dnd-kit",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "rmyndharis/OpenWA": {
+      "date": "2026-12-26",
+      "stars": 18075,
+      "url": "https://github.com/rmyndharis/OpenWA",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "scipy/scipy": {
+      "date": "2026-12-26",
+      "stars": 15355,
+      "url": "https://github.com/scipy/scipy",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "TencentCloud/Octop": {
+      "date": "2026-12-26",
+      "stars": 14033,
+      "url": "https://github.com/TencentCloud/Octop",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "apple-aiml-research/ml-sharp": {
+      "date": "2026-12-26",
+      "stars": 9878,
+      "url": "https://github.com/apple-aiml-research/ml-sharp",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "ccch1mneyyy/dsh-TUI": {
+      "date": "2026-12-26",
+      "stars": 9743,
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "sergebulaev/linkedin-skills": {
+      "date": "2026-12-26",
+      "stars": 6859,
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "future-agi/future-agi": {
+      "date": "2026-12-26",
+      "stars": 5948,
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "googlecolab/google-colab-cli": {
+      "date": "2026-12-26",
+      "stars": 5151,
+      "url": "https://github.com/googlecolab/google-colab-cli",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "nv-tlabs/kimodo": {
+      "date": "2026-12-26",
+      "stars": 4827,
+      "url": "https://github.com/nv-tlabs/kimodo",
+      "source": "Trending (Python)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-25T07:28:57.781890"
+  "last_run": "2026-12-26T07:01:53.847319"
 }

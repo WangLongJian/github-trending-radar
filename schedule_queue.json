@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 683,
+    "backlog_count": 698,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2208,14 +2208,38 @@
         "stars": 6769,
         "stars_today": "3282 stars today",
         "heat_score": 328206769,
-        "scheduled_time": "2026-12-25 17:00:00 PST",
-        "iso_time": "2026-12-25T17:00:00-08:00",
-        "status": "failed",
+        "scheduled_time": "2026-12-26 09:00:00 PST",
+        "iso_time": "2026-12-26T09:00:00-08:00",
+        "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Stop building single-threaded AI wrappers. NVIDIA just open-sourced the blueprint for true autonomous agent fleets.\n\nMeet NOCA (NVIDIA Open Computer Agent).\n\nBefore:\n- Babysitting one brittle browser agent\n- Terrified an agent nukes your root directory\n- Stuck in toy sandbox playgrounds\n\nNow:\n- Orchestrate AI across MULTIPLE remote desktops from one single terminal\n- Full desktop + browser + terminal workflow execution\n- Hardened security controls on isolated target environments\n- Built specifically for high-leverage solo builders\n\nThis isn't another chatbot. This is your personal software factory running 24/7 on remote rigs.\n\nOver 3.2k stars in under 24 hours for a reason.\n\nCheck the repo: https://github.com/NVIDIA/NOCA\n\n#AI #NVIDIA #OpenSource #SoftwareEngineering #BuildInPublic",
-        "fail_count": 3,
-        "last_error_at": "2026-12-26T01:00:34.192954+00:00"
+        "content": "NVIDIA just dropped the ultimate cheat code for solopreneurs.\n\nForget brittle browser wrappers. NOCA (Open Computer Agent) lets you run autonomous AI agents across multiple isolated desktops, browsers, and terminal workflows simultaneously—straight from a single CLI.\n\nBefore:\n• Trapped clicking through tabs yourself\n• Terrified of giving agents access to your main OS\n• Sticking to API-only workflows that miss 90% of real work\n\nNow:\n⚡ Run armies of agents on sandbox machines\n⚡ Full desktop, terminal & web execution\n⚡ Built-in security controls by NVIDIA Research\n⚡ True 100x leverage for solo builders\n\nOne person now wields the operational bandwidth of a 50-person ops team.\n\nCheck the repo: https://github.com/NVIDIA/NOCA\n\n#AI #OpenSource #SoftwareEngineering #Automation #NVIDIA"
+      },
+      {
+        "repo": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "stars": 78388,
+        "stars_today": "2375 stars today",
+        "heat_score": 237578388,
+        "scheduled_time": "2026-12-26 13:00:00 PST",
+        "iso_time": "2026-12-26T13:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The 'desktop-bound engineer' era is officially over.\n\nWhile most founders stay glued to their dual-monitor setup to review PRs, elite solopreneurs are literally shipping full-stack features from an Uber using their phone.\n\nMeet dsh-Go (trending at 78k+ stars).\n\nIt packs DeepSeek Harness, Claude Code, and Codex into your pocket:\n\n• Native iOS, Android & HarmonyOS support\n• Run AI coding agents locally or remotely control your dev machine\n• Fix production bugs while walking your dog\n• Zero complex VPN setups or SSH terminal lag\n\nBefore: Chained to your desk just to watch Claude execute terminal loops.\nAfter: Deploy microservices with a thumb tap from the gym.\n\nThis isn't an AI toy. It's an entire software factory inside your pocket.\n\n🔗 https://github.com/ccch1mneyyy/dsh-Go\n\n#DevTools #BuildInPublic #AI #OpenSource #DeepSeek"
+      },
+      {
+        "repo": "future-agi/future-agi",
+        "url": "https://github.com/future-agi/future-agi",
+        "stars": 5948,
+        "stars_today": "1180 stars today",
+        "heat_score": 118005948,
+        "scheduled_time": "2026-12-26 17:00:00 PST",
+        "iso_time": "2026-12-26T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "Most AI founders are flying completely blind.\n\nThey ship an agent, it hallucinates silently in production, burns OpenAI credits, and users churn. No logs. No evals. Pure AI slop.\n\nTop 1% builders don't guess. They run automated evaluation flywheels.\n\nFuture AGI just dropped on GitHub (+1,180 stars today) and it's a game-changer:\n\n• End-to-end OpenTelemetry Tracing\n• Automated Evals & Multi-agent Simulations\n• Unified AI Gateway + Built-in Guardrails\n• Curate synthetic datasets right from production edge cases\n• 100% Open-source (Apache 2.0) & self-hostable\n\nInstead of paying insane SaaS tax on 5 different monitoring tools, you get the entire infrastructure to make your agents self-improving.\n\nSolo devs are building enterprise-grade AI with this.\n\n🔗 https://github.com/future-agi/future-agi\n\n#AI #OpenSource #SoftwareEngineering #DevTools"
       },
       {
         "repo": "NVIDIA/garak",
@@ -2223,8 +2247,8 @@
         "stars": 12113,
         "stars_today": "678 stars today",
         "heat_score": 67812113,
-        "scheduled_time": "2026-12-26 09:00:00 PST",
-        "iso_time": "2026-12-26T09:00:00-08:00",
+        "scheduled_time": "2026-12-26 21:00:00 PST",
+        "iso_time": "2026-12-26T21:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
@@ -2238,45 +2262,19 @@
         "stars": 9637,
         "stars_today": "560 stars today",
         "heat_score": 56009637,
-        "scheduled_time": "2026-12-26 13:00:00 PST",
-        "iso_time": "2026-12-26T13:00:00-08:00",
+        "scheduled_time": "2026-12-27 09:00:00 PST",
+        "iso_time": "2026-12-27T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Most devs write 500-word prompt essays begging AI not to generate generic UI slop.\n\nMeanwhile, Google's Gemini internal team uses modular \"Agent Skills\" that plug directly into coding workflows on demand.\n\nToday, they dropped the entire vault:\n\nBefore: Messy context windows, hallucinated data, amateur CSS layouts.\nAfter: Reusable craft directives injected precisely when a sub-agent executes.\n\nWhat’s inside demolab:\n• deep-research: Autonomous multi-agent pipelines running verified primary-source audits\n• gemini-frontend-design: Polished motion, layout, color, and bespoke typography\n• nano-banana-parallax: Scroll-driven 4K 2.5D spatial storytelling\n• research-visuals: Auto-generated SVG hardware cutaways & editorial diagrams\n\nSolo builders are shipping enterprise-grade interactive software in an afternoon.\n\n👉 https://github.com/google-gemini/demolab\n\n#AI #Gemini #BuildInPublic #SoftwareEngineering"
-      },
-      {
-        "repo": "MengTo/Skills",
-        "url": "https://github.com/MengTo/Skills",
-        "stars": 12706,
-        "stars_today": "505 stars today",
-        "heat_score": 50512706,
-        "scheduled_time": "2026-12-26 17:00:00 PST",
-        "iso_time": "2026-12-26T17:00:00-08:00",
-        "status": "pending",
-        "account": "Alpha John",
-        "copy_source": "gemini_v2",
-        "content": "Most devs use Cursor and Claude to generate mid, soulless boilerplate.\n\nThe top 1% are using Agent Skills to build AAA-level interactive experiences in hours.\n\n@MengTo (DesignCode) just dropped a goldmine repository that turns your AI coding assistant into a senior creative technologist.\n\nInstead of praying for a good prompt, you feed these curated SKILL.md files into Cursor or Claude Code:\n\n✨ 3D robot interfaces that track your cursor\n✨ Dynamic rain collecting and dripping off UI controls\n✨ Interactive ink landscapes and particle dissolve effects\n✨ Full-stack 3D landing pages done in hours, not weeks\n\nThis is what real leverage looks like in 2025. Solo builders now have the firepower of an entire design agency.\n\nFork it before your competitors do:\nhttps://github.com/MengTo/Skills\n\n#AI #Cursor #WebDev #BuildInPublic #IndieHacker"
-      },
-      {
-        "repo": "anthropics/sandbox-runtime",
-        "url": "https://github.com/anthropics/sandbox-runtime",
-        "stars": 8504,
-        "stars_today": "435 stars today",
-        "heat_score": 43508504,
-        "scheduled_time": "2026-12-26 21:00:00 PST",
-        "iso_time": "2026-12-26T21:00:00-08:00",
-        "status": "pending",
-        "account": "Alpha John",
-        "copy_source": "gemini_v2",
-        "content": "Stop spinning up bloated Docker containers just to let an AI agent run bash commands.\n\nAnthropic quietly open-sourced the secret engine behind Claude Code: `sandbox-runtime` (srt).\n\nIf you build autonomous agents or run local MCP servers, your biggest fear is an LLM running `rm -rf ~` or stealing your `~/.ssh/id_rsa`.\n\nBefore:\n❌ Clunky Docker spins & high RAM usage\n❌ Slow startup killing agent loops\n❌ Security blindspots in local scripts\n\nNow with `srt`:\n✅ Native OS sandbox (`sandbox-exec` on Mac, `bubblewrap` on Linux)\n✅ Strict filesystem & network whitelist filtering\n✅ Millisecond startup speed with zero container bloat\n✅ 1 line to install: `npm i -g @anthropic-ai/sandbox-runtime`\n\nThis is how solo builders run 10x autonomous agents without nuking their machines.\n\n🔗 https://github.com/anthropics/sandbox-runtime\n\n#AI #DevTools #ClaudeCode #IndieHacker"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 747,
+    "backlog_count": 762,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3912,8 +3910,8 @@
         "stars": 6769,
         "stars_today": "3282 stars today",
         "heat_score": 328206769,
-        "scheduled_time": "2026-12-25 17:00:00 CST",
-        "iso_time": "2026-12-25T17:00:00+08:00",
+        "scheduled_time": "2026-12-26 17:00:00 CST",
+        "iso_time": "2026-12-26T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3927,13 +3925,33 @@
         "content": "认知差再次被拉开！当普通人还在教 AI 润色小作文时，英伟达已经开源了能接管整套生产力系统的超级核武：NOCA。\n\n大部分人在搞自动化时的死穴：\n❌ 脚本跑一半崩掉，天天修网页选择器\n❌ 不敢放权给本地 Agent，生怕删库跑路\n❌ 只能单点调用，无法规模化并发\n\n英伟达交出的答卷是真正的“一人公司十倍杠杆”：\n✅ 跨机调度：一个终端控制多台隔离桌面\n✅ 全能操作：桌面 GUI、浏览器、终端命令行通吃\n✅ 工业级安全：NVIDIA 官方五重风控体系，锁死执行边界\n\n零门槛上手，直接拉取官方镜像即可跑起来。这不是玩具，是把数字员工批量扔进沙盒为你24小时干活的底座。\n\n别在低效卷代码了，武装起自己的 Agent 军团：\nhttps://github.com/NVIDIA/NOCA\n\n#人工智能 #独立开发者 #一人公司 #自动化 #GitHub"
       },
       {
+        "repo": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "stars": 78388,
+        "stars_today": "2375 stars today",
+        "heat_score": 237578388,
+        "scheduled_time": "2026-12-26 21:00:00 CST",
+        "iso_time": "2026-12-26T21:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "击碎认知的时刻到了：你还在为了盯AI写代码，整天被死死焊在电脑前？狂揽7.8万星的开源神作 dsh-Go，把 DeepSeek、Claude Code 等顶尖 Agent 直接装进手机，随时随地遥控电脑干活！https://github.com/ccch1mneyyy/dsh-Go 🧵",
+          "痛点太真实了！以前出门聚会只要线上出Bug，就得火急火燎找网吧掏笔记本。而真正懂杠杆的独立开发者，早就在地铁、健身房里用手机单手指挥AI修代码、跑测试了。人不在电脑前，生产力丝毫不停。",
+          "dsh-Go 绝非简陋的Web套壳，而是纯正的口袋级控制中枢。全面支持 iOS、安卓、鸿蒙。你既可以在手机本机运行轻量 Agent，也能低延迟遥控家里的工作站，直接让顶级大模型当你的全天候数字打工人。",
+          "上手毫无门槛，不需要折腾繁琐的内网穿透或复杂的SSH脚本，开箱即用。一人公司的本质从来不是加班，而是靠极致工具把单人产能放大10倍，把时间留给思考和生活。",
+          "赶紧把你的手机变成移动软件工厂，别再用肉身拼工时了。点赞收藏防走丢，速去体验开源核武器：https://github.com/ccch1mneyyy/dsh-Go\n\n#独立开发 #AI编程 #一人公司 #开源项目"
+        ],
+        "content": "击碎认知的时刻到了：你还在为了盯AI写代码，整天被死死焊在工位电脑前？\n\n真正会搞钱的独立开发者，早就把“软件工厂”塞进裤兜里了！\n\n刚刚在GitHub狂揽7.8万星的开源神器 dsh-Go，直接把 DeepSeek Harness、Claude Code、Codex 等王炸 Agent 全部搬进了手机端：\n\n❌ 普通人：出门聚会心惊肉跳，服务器崩了必须狂奔回家开笔记本。\n✅ 顶流玩家：健身、吃饭、陪家人时，掏出手机单手下达Prompt，手机直接遥控家里电脑写代码、跑测试、部署上线！\n\n它不是阉割版的Web套壳，而是货真价实的工程级终端调度：\n- 支持 Android、iOS、鸿蒙全生态\n- 既能手机本机跑轻量Agent，又能无缝无感遥控你的桌面主机\n- 零网络配置门槛，随时随地化身一人军团\n\n不要拿肉身去拼工时，学会用最顶级的开源工具放大杠杆。\n\n🔗 传送门：https://github.com/ccch1mneyyy/dsh-Go\n\n#独立开发 #一人公司 #AI编程 #DeepSeek #开源项目"
+      },
+      {
         "repo": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-25 21:00:00 CST",
-        "iso_time": "2026-12-25T21:00:00+08:00",
+        "scheduled_time": "2026-12-27 09:00:00 CST",
+        "iso_time": "2026-12-27T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3946,13 +3964,33 @@
         "content": "剪映和PR用户彻底被降维打击了。你还在熬夜逐帧剪片子，顶尖黑客已经在用代码批量收割流量。\n\nHeyGen刚刚开源了超级重磅神器：HyperFrames。\n\n核心逻辑极其暴力：Write HTML, render MP4。\n\n普通人的傻做法：\n❌ 找素材、切时间轴、调关键帧，折腾3小时做1条视频。\n\n顶级高手的十倍杠杆：\n✅ 直接把需求甩给 Claude Code 或 Codex\n✅ 用写网页代码的直觉写视频排版和动效\n✅ 终端一键并发渲染出成百上千条高清MP4\n✅ 附带免费 Studio 桌面端，无代码也能玩\n\n这不是工具升级，这是内容工业化对传统手艺人的彻底碾压！一人公司做矩阵号的核武器来了。\n\n开源地址：https://github.com/heygen-com/hyperframes\n\n#AI剪辑 #一人公司 #独立开发 #开源项目"
       },
       {
+        "repo": "future-agi/future-agi",
+        "url": "https://github.com/future-agi/future-agi",
+        "stars": 5948,
+        "stars_today": "1180 stars today",
+        "heat_score": 118005948,
+        "scheduled_time": "2026-12-27 13:00:00 CST",
+        "iso_time": "2026-12-27T13:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "大部分人做 AI Agent 都在盲开，今天开源圈杀出一款颠覆级神器 Future AGI：端到端 AI Agent 评估与自我进化平台，单日狂揽 1100+ 星！\n\n开源地址：https://github.com/future-agi/future-agi 🧵",
+          "痛点太真实了：普通人上线 Agent，出幻觉只能抓瞎猜，Token 猛扣找不出死循环，全是无效成本。顶级团队靠的是可观测性，把每次踩坑自动变成优化燃料。",
+          "Future AGI 把工业级护城河全包了：\n1. 全链路调用追踪（精确到每一条 Prompt）\n2. 自动化评测与环境模拟（发布前压测死角）\n3. 统一网关与安全护栏，彻底拦截翻车风险。",
+          "最爽的是完全没有门槛：Apache 2.0 协议，官方提供 Docker 镜像，支持完全私有化部署。一人公司不用花钱买昂贵 SaaS，直接享受大厂级 AI 基建。",
+          "别再让你的 AI 跑裸奔了。把基础设施搭好，Agent 才能真正稳定帮你干活赚钱。赶紧克隆体验一波！\n\n#开源项目 #AI应用 #独立开发 #GitHub"
+        ],
+        "content": "很多人做 AI Agent 根本是在碰运气：\n\n写完 Prompt 上线，用户反馈胡说八道，后台 Token 猛烧，除了抓瞎不知道哪里出错。这不是做产品，这是做慈善给大模型送钱。\n\n顶尖团队的十倍杠杆，是让 Agent 自己“自我进化”：\n\n今天 GitHub 爆火的 Future AGI（单日狂涨 1180+ 星），直接把大厂级别的 AI 评测与可观测性基础设施完全开源：\n\n• 全链路调用追踪（Tracing）：精准抓出哪一步死循环、哪句话幻觉\n• 仿真模拟（Simulations）：上线前批量对抗测试，击穿死角\n• 护栏与网关（Guardrails & Gateway）：拦截违规输入，省下巨额调用费\n• 数据集自动回流：把线上失败案例变成专属评测集，反哺调优\n\nApache 2.0 协议，Docker 一键私有化部署。不再受制于昂贵的第三方商业平台，一人公司也能直接拉起工业级 AI 军火库。\n\n🔗 https://github.com/future-agi/future-agi\n\n#人工智能 #开源项目 #独立开发 #搞钱"
+      },
+      {
         "repo": "Leonxlnx/cinetic",
         "url": "https://github.com/Leonxlnx/cinetic",
         "stars": 3110,
         "stars_today": "812 stars today",
         "heat_score": 81203110,
-        "scheduled_time": "2026-12-26 09:00:00 CST",
-        "iso_time": "2026-12-26T09:00:00+08:00",
+        "scheduled_time": "2026-12-27 17:00:00 CST",
+        "iso_time": "2026-12-27T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3964,46 +4002,6 @@
           "技术破局的本质就是用极致杠杆干掉冗余环节。一人公司的超级个体时代，视觉设计的技术壁垒已经被彻底踏平。速去 Star 收藏防走丢！\n\n#独立开发 #一人公司 #AI编程 #出海"
         ],
         "content": "还在花几千上万找外包做产品发布视频？普通人还在 AE 里对关键帧掉头发，顶级的一人公司已经在用代码批量生产好莱坞质感的动效大片了。\n\n今天 GitHub 爆火的开源神器 Cinetic，彻底击碎了 motion design 的技能壁垒。\n\n它不是那种一眼假的 AI 抽卡视频，而是为 Cursor、Claude 这类 Coding Agent 打造的动效工作流引擎：\n\n• 输入一句话需求，Agent 自动写分镜剧本\n• 矢量图形代码级精细驱动，完美踩点音乐节拍\n• 最绝的是：不仅给你 1080p60 渲染成片，还给你完整源码！随时改参数微调\n\n安装极其丝滑：终端跑一行 npx skills add Leonxlnx/cinetic 就能挂载到你的 Agent 上。\n\n技术破局的本质就是用极端杠杆消灭中间商。一人公司时代的视觉外包，正式被代码终结了。\n\n开源地址：https://github.com/Leonxlnx/cinetic\n\n#一人公司 #独立开发 #AI工具 #GitHub"
-      },
-      {
-        "repo": "NVIDIA/garak",
-        "url": "https://github.com/NVIDIA/garak",
-        "stars": 12113,
-        "stars_today": "678 stars today",
-        "heat_score": 67812113,
-        "scheduled_time": "2026-12-26 13:00:00 CST",
-        "iso_time": "2026-12-26T13:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "认知差就是真金白银：普通人还在手搓Prompt测Bug，顶尖团队已经用英伟达开源的军火库一键自动红队测试了！\ngarak 就是大模型时代的 Nmap 漏洞扫描器，上线前扫一扫，把安全风险扼杀在摇篮里。传送门：https://github.com/NVIDIA/garak 🧵",
-          "做AI应用最怕什么？辛辛苦苦写好的Agent上线第一天，就被用户用几句提示词套走内部System Prompt，或者诱导输出敏感内容，甚至发生数据越权。手动测试不仅耗时几十小时，而且漏判率极高。",
-          "英伟达 garak 怎么破局？它内置了 190+ 种自动化攻击探针！不仅能测Prompt注入和越狱，还能精准扫描幻觉率、数据投毒和隐蔽泄露，全面模拟真实黑客攻击手法，彻底替代人工测试。",
-          "最爽的是极低门槛：不管你测的是单体开源模型、商用API，还是挂了Guardrails和复杂Tools的商业系统，garak 都能一键接入流水线，直接跑出量化安全报告，一人公司也能拥有大厂级防御。",
-          "2025年做AI产品，安全审计就是你的核心护城河。别再让你的大模型应用在公网裸奔了，建议收藏并部署到你的工作流中！\n#AI应用 #独立开发 #大模型 #网络安全"
-        ],
-        "content": "认知差就是真金白银：普通人还在手搓Prompt测Bug，顶尖团队已经用英伟达的军火库一键全自动红队测试了！💥\n\n做AI应用最怕什么？辛辛苦苦做出来的Agent，上线第一天就被用户套出System Prompt、诱导输出违规内容甚至内网逃逸。一旦出事，直接产品暴毙。\n\n英伟达开源的 garak（Generative AI Red-teaming & Assessment Kit），就是大模型时代的 Metasploit 和 Nmap！\n\n它是怎么给你十倍杠杆的？\n👉 190+ 动态攻击探针：涵盖越狱、幻觉、提示词注入、数据越权泄漏\n👉 适配一切架构：裸模型、RAG知识库、带Tool的复杂智能体通杀\n👉 自动化安全审计：CI/CD流水线一行命令接入，直接出评估报告\n\n完全免费开源，无论做一人公司还是大厂架构师，别再让你的AI应用裸奔了。\n\n传送门：https://github.com/NVIDIA/garak\n\n#AI破局 #独立开发 #出海搞钱 #大模型 #GitHub"
-      },
-      {
-        "repo": "0x4m4/hexstrike-ai",
-        "url": "https://github.com/0x4m4/hexstrike-ai",
-        "stars": 15328,
-        "stars_today": "654 stars today",
-        "heat_score": 65415328,
-        "scheduled_time": "2026-12-26 17:00:00 CST",
-        "iso_time": "2026-12-26T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "别人还在让AI写周报，顶级极客已经在让Claude自动挖漏洞拿赏金了！GitHub爆火的HexStrike把大模型接入了150+真实渗透工具，一人顶一个红队：https://github.com/0x4m4/hexstrike-ai 🧵",
-          "过去做网络安全审计或漏洞赏金，要手动开几十个黑框敲命令、人肉熬夜盯日志，低效又折磨。认知差就在这里：顶级玩家已经用AI把机械劳动全自动化了。",
-          "HexStrike基于MCP协议，内置12+自主AI Agent。只要用自然语言下指令，AI就会自主规划、调用150+渗透工具完成资产扫描与漏洞验证，极度硬核。",
-          "你不需要自己造轮子，项目完全开源，兼容Claude、GPT等主流大模型，开箱即用。这就是普通开发者撬动10倍人效的杠杆神器。",
-          "AI不再只是聊天玩具，接入真实执行链才是降维打击。赶紧去收藏研究，早一步掌握顶级效率工具！\n\n#AI工具 #网络安全 #独立开发 #MCP"
-        ],
-        "content": "当普通人还在用大模型润色简历时，顶级的技术极客已经用它做出了「一人安全公司」。\n\n今天 GitHub 疯涨的 HexStrike 彻底击碎了认知差——它把 Claude、GPT 通过 MCP 协议，直接连上了 150 多个顶级网络安全与渗透工具。\n\n过去当白帽黑客搞赏金猎人：\n手动开几十个终端、敲 Nmap/Sqlmap、熬夜盯日志、手动复现漏洞，累死累活还容易漏掉关键点。\n\n现在的顶级杠杆：\n直接让 AI 充当全自动攻防专家！内置 12+ 个自主 Agent，下达一句自然语言，AI 自动做资产侦察、漏洞扫描、自动化验证并输出审计报告。\n\n完全开源，通过 MCP 协议即插即用。技术壁垒正在被彻底重构，先用 AI 掌控真实工具链的人，才能吃到这轮最狠的效率红利。\n\n项目地址：https://github.com/0x4m4/hexstrike-ai\n\n#AI工具 #独立开发 #网络安全 #MCP #搞钱"
       }
     ]
   }

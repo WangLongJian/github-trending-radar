@@ -2210,12 +2210,12 @@
         "heat_score": 328206769,
         "scheduled_time": "2026-12-25 17:00:00 PST",
         "iso_time": "2026-12-25T17:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Stop building single-threaded AI wrappers. NVIDIA just open-sourced the blueprint for true autonomous agent fleets.\n\nMeet NOCA (NVIDIA Open Computer Agent).\n\nBefore:\n- Babysitting one brittle browser agent\n- Terrified an agent nukes your root directory\n- Stuck in toy sandbox playgrounds\n\nNow:\n- Orchestrate AI across MULTIPLE remote desktops from one single terminal\n- Full desktop + browser + terminal workflow execution\n- Hardened security controls on isolated target environments\n- Built specifically for high-leverage solo builders\n\nThis isn't another chatbot. This is your personal software factory running 24/7 on remote rigs.\n\nOver 3.2k stars in under 24 hours for a reason.\n\nCheck the repo: https://github.com/NVIDIA/NOCA\n\n#AI #NVIDIA #OpenSource #SoftwareEngineering #BuildInPublic",
-        "fail_count": 2,
-        "last_error_at": "2026-12-25T21:00:37.072334+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-26T01:00:34.192954+00:00"
       },
       {
         "repo": "NVIDIA/garak",

@@ -2210,12 +2210,12 @@
         "heat_score": 328206769,
         "scheduled_time": "2026-12-26 17:00:00 PST",
         "iso_time": "2026-12-26T17:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "NVIDIA just dropped the ultimate cheat code for solopreneurs.\n\nForget brittle browser wrappers. NOCA (Open Computer Agent) lets you run autonomous AI agents across multiple isolated desktops, browsers, and terminal workflows simultaneously—straight from a single CLI.\n\nBefore:\n• Trapped clicking through tabs yourself\n• Terrified of giving agents access to your main OS\n• Sticking to API-only workflows that miss 90% of real work\n\nNow:\n⚡ Run armies of agents on sandbox machines\n⚡ Full desktop, terminal & web execution\n⚡ Built-in security controls by NVIDIA Research\n⚡ True 100x leverage for solo builders\n\nOne person now wields the operational bandwidth of a 50-person ops team.\n\nCheck the repo: https://github.com/NVIDIA/NOCA\n\n#AI #OpenSource #SoftwareEngineering #Automation #NVIDIA",
-        "fail_count": 2,
-        "last_error_at": "2026-12-26T21:00:30.890158+00:00"
+        "fail_count": 3,
+        "last_error_at": "2026-12-27T01:00:34.856484+00:00"
       },
       {
         "repo": "ccch1mneyyy/dsh-Go",

@@ -5774,8 +5774,113 @@
       "url": "https://github.com/nv-tlabs/kimodo",
       "source": "Trending (Python)",
       "posted": false
+    },
+    "opendatalab/MinerU": {
+      "date": "2026-12-27",
+      "stars": 86555,
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "reactive-resume/reactive-resume": {
+      "date": "2026-12-27",
+      "stars": 46985,
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Dokploy/dokploy": {
+      "date": "2026-12-27",
+      "stars": 39224,
+      "url": "https://github.com/Dokploy/dokploy",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "microsoft/graphrag": {
+      "date": "2026-12-27",
+      "stars": 37515,
+      "url": "https://github.com/microsoft/graphrag",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "google/or-tools": {
+      "date": "2026-12-27",
+      "stars": 15476,
+      "url": "https://github.com/google/or-tools",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "agegr/pi-web": {
+      "date": "2026-12-27",
+      "stars": 9381,
+      "url": "https://github.com/agegr/pi-web",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "fursonek/smooth": {
+      "date": "2026-12-27",
+      "stars": 6839,
+      "url": "https://github.com/fursonek/smooth",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "FxEmbed/FxEmbed": {
+      "date": "2026-12-27",
+      "stars": 6752,
+      "url": "https://github.com/FxEmbed/FxEmbed",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "RxinnotRstar/Rxinns-video-museum": {
+      "date": "2026-12-27",
+      "stars": 6462,
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "gptme/gptme": {
+      "date": "2026-12-27",
+      "stars": 4593,
+      "url": "https://github.com/gptme/gptme",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "UKGovernmentBEIS/inspect_ai": {
+      "date": "2026-12-27",
+      "stars": 3678,
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "frappe/lms": {
+      "date": "2026-12-27",
+      "stars": 3570,
+      "url": "https://github.com/frappe/lms",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "anomalyco/bloodshot": {
+      "date": "2026-12-27",
+      "stars": 3345,
+      "url": "https://github.com/anomalyco/bloodshot",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "dgunning/edgartools": {
+      "date": "2026-12-27",
+      "stars": 3080,
+      "url": "https://github.com/dgunning/edgartools",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "context-dot-dev/blood-browser": {
+      "date": "2026-12-27",
+      "stars": 2391,
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-26T07:01:53.847319"
+  "last_run": "2026-12-27T06:54:21.270578"
 }

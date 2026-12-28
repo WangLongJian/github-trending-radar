@@ -8,7 +8,7 @@
   "alpha_john": {
     "timezone": "America/Los_Angeles (PT)",
     "next_24h_count": 5,
-    "backlog_count": 713,
+    "backlog_count": 728,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -2231,13 +2231,26 @@
         "content": "The 'desktop-bound engineer' era is officially over.\n\nWhile most founders stay glued to their dual-monitor setup to review PRs, elite solopreneurs are literally shipping full-stack features from an Uber using their phone.\n\nMeet dsh-Go (trending at 78k+ stars).\n\nIt packs DeepSeek Harness, Claude Code, and Codex into your pocket:\n\n• Native iOS, Android & HarmonyOS support\n• Run AI coding agents locally or remotely control your dev machine\n• Fix production bugs while walking your dog\n• Zero complex VPN setups or SSH terminal lag\n\nBefore: Chained to your desk just to watch Claude execute terminal loops.\nAfter: Deploy microservices with a thumb tap from the gym.\n\nThis isn't an AI toy. It's an entire software factory inside your pocket.\n\n🔗 https://github.com/ccch1mneyyy/dsh-Go\n\n#DevTools #BuildInPublic #AI #OpenSource #DeepSeek"
       },
       {
+        "repo": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "stars": 15378,
+        "stars_today": "1529 stars today",
+        "heat_score": 152915378,
+        "scheduled_time": "2026-12-28 17:00:00 PST",
+        "iso_time": "2026-12-28T17:00:00-08:00",
+        "status": "pending",
+        "account": "Alpha John",
+        "copy_source": "gemini_v2",
+        "content": "The wildest open-source moonshot in tech just dropped.\n\nSomeone is literally rebuilding the entire proprietary software world from scratch in a single repo.\n\nOld way:\n• Pay $50/mo for Adobe\n• Pay $15/user for Slack\n• Pay $20/mo for Microsoft 365\n• Locked into bloated SaaS walled gardens\n\nNew way:\n• Clone repo\n• Run `npm install && npm run dev`\n• Free, local-first, open-source alternatives\n\nWhat's already inside:\n✅ Photoshop & Creative tools\n✅ Slack & Team collaboration\n✅ Office suite & Productivity apps\n✅ CAD & Engineering software\n\n15,000+ stars and exploding. The leverage for solo builders and indie hackers here is insane. You now have an entire software factory at your fingertips.\n\nExplore the code:\nhttps://github.com/HeyPuter/everything\n\n#OpenSource #IndieHacker #WebDev #BuildInPublic #SoftwareEngineering"
+      },
+      {
         "repo": "future-agi/future-agi",
         "url": "https://github.com/future-agi/future-agi",
         "stars": 5948,
         "stars_today": "1180 stars today",
         "heat_score": 118005948,
-        "scheduled_time": "2026-12-28 17:00:00 PST",
-        "iso_time": "2026-12-28T17:00:00-08:00",
+        "scheduled_time": "2026-12-28 21:00:00 PST",
+        "iso_time": "2026-12-28T21:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
@@ -2249,34 +2262,19 @@
         "stars": 6462,
         "stars_today": "930 stars today",
         "heat_score": 93006462,
-        "scheduled_time": "2026-12-28 21:00:00 PST",
-        "iso_time": "2026-12-28T21:00:00-08:00",
-        "status": "pending",
-        "account": "Alpha John",
-        "copy_source": "gemini_v2",
-        "content": "The wildest GitHub repo trending right now isn’t an AI agent or LLM wrapper.\n\nIt’s a decentralized digital archive built by internet archeologists rescuing \"extinct\" viral culture from algorithmic erasure.\n\nRxinns-video-museum just crossed 6,400+ stars (+930 today) and its tech stack is raw hacker leverage:\n\n• GitHub Actions as a real-time indexing pipeline\n• Bypassing hard file constraints with split-chunk rar pipelines\n• Zero-cost serverless frontend streaming source media on demand\n• 100% community-driven curation engine\n\nBefore: Classic internet lore wiped forever by copyright strikes & platform bans.\nAfter: Immutable, version-controlled meme heritage hosted entirely on git.\n\nProof that the best projects solve real emotional human problems using minimal infrastructure.\n\nCheck the repo: https://github.com/RxinnotRstar/Rxinns-video-museum\n\n#DevTools #BuildInPublic #OpenSource #TechCulture"
-      },
-      {
-        "repo": "NVIDIA/garak",
-        "url": "https://github.com/NVIDIA/garak",
-        "stars": 12113,
-        "stars_today": "678 stars today",
-        "heat_score": 67812113,
         "scheduled_time": "2026-12-29 09:00:00 PST",
         "iso_time": "2026-12-29T09:00:00-08:00",
         "status": "pending",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
-        "content": "Most builders are shipping AI wrappers straight into production with zero security testing. \n\nOne prompt injection, and your entire database or API keys get dumped on Twitter.\n\nNVIDIA just dropped the ultimate cheat code: garak.\n\nThink of it as Nmap or Metasploit, but built specifically for Generative AI red-teaming.\n\nBefore garak:\n❌ Spending 40 hours manual red-teaming\n❌ Praying your system prompt doesn't get leaked\n❌ Living in constant fear of jailbreaks & toxic outputs\n\nWith garak:\n✅ Automated vulnerability scans across 190+ attack vectors\n✅ Real-time detection of data leakage, hallucination, & injection\n✅ Works on bare models or complex multi-agent architectures\n✅ 100% free, open-source leverage\n\nSolo founders can now run enterprise-grade penetration tests in minutes.\n\nLink: https://github.com/NVIDIA/garak\n\n#AI #CyberSecurity #BuildInPublic #OpenSource #DevTools",
-        "fail_count": 1,
-        "last_error_at": "2026-12-26T05:00:30.270215+00:00"
+        "content": "The wildest GitHub repo trending right now isn’t an AI agent or LLM wrapper.\n\nIt’s a decentralized digital archive built by internet archeologists rescuing \"extinct\" viral culture from algorithmic erasure.\n\nRxinns-video-museum just crossed 6,400+ stars (+930 today) and its tech stack is raw hacker leverage:\n\n• GitHub Actions as a real-time indexing pipeline\n• Bypassing hard file constraints with split-chunk rar pipelines\n• Zero-cost serverless frontend streaming source media on demand\n• 100% community-driven curation engine\n\nBefore: Classic internet lore wiped forever by copyright strikes & platform bans.\nAfter: Immutable, version-controlled meme heritage hosted entirely on git.\n\nProof that the best projects solve real emotional human problems using minimal infrastructure.\n\nCheck the repo: https://github.com/RxinnotRstar/Rxinns-video-museum\n\n#DevTools #BuildInPublic #OpenSource #TechCulture"
       }
     ]
   },
   "wangkun_pas": {
     "timezone": "Asia/Shanghai (CST)",
     "next_24h_count": 5,
-    "backlog_count": 777,
+    "backlog_count": 792,
     "queue": [
       {
         "repo": "HKUDS/DeepTutor",
@@ -3912,8 +3910,8 @@
         "stars": 6769,
         "stars_today": "3282 stars today",
         "heat_score": 328206769,
-        "scheduled_time": "2026-12-27 17:00:00 CST",
-        "iso_time": "2026-12-27T17:00:00+08:00",
+        "scheduled_time": "2026-12-28 17:00:00 CST",
+        "iso_time": "2026-12-28T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3932,8 +3930,8 @@
         "stars": 78388,
         "stars_today": "2375 stars today",
         "heat_score": 237578388,
-        "scheduled_time": "2026-12-27 21:00:00 CST",
-        "iso_time": "2026-12-27T21:00:00+08:00",
+        "scheduled_time": "2026-12-28 21:00:00 CST",
+        "iso_time": "2026-12-28T21:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3952,8 +3950,8 @@
         "stars": 101399,
         "stars_today": "2142 stars today",
         "heat_score": 214301399,
-        "scheduled_time": "2026-12-28 09:00:00 CST",
-        "iso_time": "2026-12-28T09:00:00+08:00",
+        "scheduled_time": "2026-12-29 09:00:00 CST",
+        "iso_time": "2026-12-29T09:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3966,13 +3964,33 @@
         "content": "剪映和PR用户彻底被降维打击了。你还在熬夜逐帧剪片子，顶尖黑客已经在用代码批量收割流量。\n\nHeyGen刚刚开源了超级重磅神器：HyperFrames。\n\n核心逻辑极其暴力：Write HTML, render MP4。\n\n普通人的傻做法：\n❌ 找素材、切时间轴、调关键帧，折腾3小时做1条视频。\n\n顶级高手的十倍杠杆：\n✅ 直接把需求甩给 Claude Code 或 Codex\n✅ 用写网页代码的直觉写视频排版和动效\n✅ 终端一键并发渲染出成百上千条高清MP4\n✅ 附带免费 Studio 桌面端，无代码也能玩\n\n这不是工具升级，这是内容工业化对传统手艺人的彻底碾压！一人公司做矩阵号的核武器来了。\n\n开源地址：https://github.com/heygen-com/hyperframes\n\n#AI剪辑 #一人公司 #独立开发 #开源项目"
       },
       {
+        "repo": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "stars": 15378,
+        "stars_today": "1529 stars today",
+        "heat_score": 152915378,
+        "scheduled_time": "2026-12-29 13:00:00 CST",
+        "iso_time": "2026-12-29T13:00:00+08:00",
+        "status": "pending",
+        "account": "王坤PAS",
+        "copy_source": "gemini_v2",
+        "thread": [
+          "你还在每个月给巨头交几百刀的SaaS订阅费？今天GitHub彻底炸了！HeyPuter发起了神级项目：从零重构并开源全世界所有的商业软件，1天狂揽1500星！彻底打破软件垄断 🧵\nhttps://github.com/HeyPuter/everything",
+          "击碎认知差的时候到了：普通人还在老老实实买Office套件、续费Adobe全家桶、给协作软件按人头掏钱；而极客们已经开始把全网闭源软件搬进自己的单体仓库，本地跑起来全是白嫖。",
+          "这个仓库里到底有什么？从Office办公三件套，到Slack协作沟通，甚至连Photoshop修图工具、AutoCAD工程建模都在里面逐个被重写！一个仓库囊括整个数字化世界的工具箱。",
+          "没有任何故弄玄虚的门槛！环境要求极低，只要电脑装了Node.js，克隆仓库后进入对应目录，直接 npm install 和 npm run dev 就能跑。一人公司和独立开发者的终极弹药库！",
+          "不要只当吃瓜群众，收藏学习它的前端架构和交互实现，省下软件费就是纯利润！赶快去Star防失联，加入这场开源反垄断风暴！\n\n#开源项目 #一人公司 #独立开发 #生产力工具"
+        ],
+        "content": "你还在按月给巨头交高昂的SaaS订阅费？真正的高手已经开始偷家了！\n\nGitHub今天彻底炸锅：HeyPuter 发布了 everything 项目，直接放出豪言——从零开始重构并开源全世界所有的商业软件！\n\n看看普通人 vs 顶级极客的认知差：\n• 普通人：每年几千块买Office、每月50刀续费Adobe、给Slack掏人头费\n• 顶级玩家：直接Git Clone，本地一键启动全套替代品！\n\n这个超神仓库包含什么？\n✅ 办公三件套（平替 Microsoft Office）\n✅ 团队协作IM（平替 Slack）\n✅ 设计修图工具（平替 Photoshop）\n✅ 工业工程制图（平替 AutoCAD）\n\n零门槛上手：只要装了 Node 22，进子目录一行 npm run dev 直接跑起来。不论是做独立开发、跑一人公司，还是学习顶尖现代Web架构，这都是核弹级生产力武器！\n\n开源地址：https://github.com/HeyPuter/everything\n\n#开源项目 #一人公司 #独立开发 #程序员 #效率工具"
+      },
+      {
         "repo": "future-agi/future-agi",
         "url": "https://github.com/future-agi/future-agi",
         "stars": 5948,
         "stars_today": "1180 stars today",
         "heat_score": 118005948,
-        "scheduled_time": "2026-12-28 13:00:00 CST",
-        "iso_time": "2026-12-28T13:00:00+08:00",
+        "scheduled_time": "2026-12-29 17:00:00 CST",
+        "iso_time": "2026-12-29T17:00:00+08:00",
         "status": "pending",
         "account": "王坤PAS",
         "copy_source": "gemini_v2",
@@ -3984,26 +4002,6 @@
           "别再让你的 AI 跑裸奔了。把基础设施搭好，Agent 才能真正稳定帮你干活赚钱。赶紧克隆体验一波！\n\n#开源项目 #AI应用 #独立开发 #GitHub"
         ],
         "content": "很多人做 AI Agent 根本是在碰运气：\n\n写完 Prompt 上线，用户反馈胡说八道，后台 Token 猛烧，除了抓瞎不知道哪里出错。这不是做产品，这是做慈善给大模型送钱。\n\n顶尖团队的十倍杠杆，是让 Agent 自己“自我进化”：\n\n今天 GitHub 爆火的 Future AGI（单日狂涨 1180+ 星），直接把大厂级别的 AI 评测与可观测性基础设施完全开源：\n\n• 全链路调用追踪（Tracing）：精准抓出哪一步死循环、哪句话幻觉\n• 仿真模拟（Simulations）：上线前批量对抗测试，击穿死角\n• 护栏与网关（Guardrails & Gateway）：拦截违规输入，省下巨额调用费\n• 数据集自动回流：把线上失败案例变成专属评测集，反哺调优\n\nApache 2.0 协议，Docker 一键私有化部署。不再受制于昂贵的第三方商业平台，一人公司也能直接拉起工业级 AI 军火库。\n\n🔗 https://github.com/future-agi/future-agi\n\n#人工智能 #开源项目 #独立开发 #搞钱"
-      },
-      {
-        "repo": "RxinnotRstar/Rxinns-video-museum",
-        "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-        "stars": 6462,
-        "stars_today": "930 stars today",
-        "heat_score": 93006462,
-        "scheduled_time": "2026-12-28 17:00:00 CST",
-        "iso_time": "2026-12-28T17:00:00+08:00",
-        "status": "pending",
-        "account": "王坤PAS",
-        "copy_source": "gemini_v2",
-        "thread": [
-          "普通人还在被算法信息茧房支配，极客已经用 GitHub 给互联网记忆建数字避难所了！《Rxinns视频博物馆》一天狂揽近千星，打捞全网失传的初代狠活记忆，纯黑客浪漫：https://github.com/RxinnotRstar/Rxinns-video-museum 🧵",
-          "痛点太真实了：那些年爆火全网的野性文化，在各大平台被洗劫一空，甚至搜都搜不到。普通人只能叹息遗忘，高手却选择用 Git 版本控制把整个时代的草根记忆做永久冷备份。",
-          "这个项目把白嫖杠杆拉到了极致！不需要自建昂贵服务器，纯靠 GitHub Actions 自动跑目录索引，用分卷切片直接干碎平台上传大小限制，网页前端按需拉流，零成本跑通大容量分发。",
-          "完全没有任何上手门槛。作者直接搭好了在线预览网页，不用克隆代码，打开浏览器就能直接翻阅那些失传的历史名场面。人人还能提 PR 添砖加瓦，全民共建数字档案馆。",
-          "平台会倒闭，视频会被删，但开源社区的共识永远抹不掉。赶紧 Star 收藏防走丢，去看看十年前野蛮生长的互联网到底有多精彩！\n\n#开源项目 #独立开发 #数字遗产"
-        ],
-        "content": "普通人还在为算法推送的信息茧房买单，高手已经开始用 GitHub 给整个互联网时代的记忆做“冷备份”了！\n\n今天 GitHub 热榜彻底炸了：一个名为《Rxinns视频博物馆》的项目一天飙升近千星，Star 破 6400！它不搞花哨 AI，只做一件事——打捞那些被全网封禁、下架、失传的远古互联网“狠活”。\n\n为什么这个项目能瞬间爆火？\n1. 击碎认知：你以为那些初代网红文化彻底死了？开源极客直接把它们做成免部署、按需调用的数字化馆藏！\n2. 降维杠杆：零服务器成本，仅靠 GitHub Actions 自动索引路径 + 分卷压缩绕过上传壁垒，纯纯的黑客工程美学。\n3. 门槛归零：自带网页端在线直播，不用下代码，开箱即览十年前的野性时代。\n\n文化会消逝，但开源代码永存。这是一场草根对平台封锁的降维打击！\n\n项目直达：https://github.com/RxinnotRstar/Rxinns-video-museum\n\n#开源项目 #数字遗产 #独立开发 #认知破局"
       }
     ]
   }

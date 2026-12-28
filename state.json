@@ -5879,8 +5879,113 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "typeorm/typeorm": {
+      "date": "2026-12-28",
+      "stars": 36742,
+      "url": "https://github.com/typeorm/typeorm",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "microsoft/agent-lightning": {
+      "date": "2026-12-28",
+      "stars": 19358,
+      "url": "https://github.com/microsoft/agent-lightning",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "HeyPuter/everything": {
+      "date": "2026-12-28",
+      "stars": 15378,
+      "url": "https://github.com/HeyPuter/everything",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "goldmansachs/gs-quant": {
+      "date": "2026-12-28",
+      "stars": 15204,
+      "url": "https://github.com/goldmansachs/gs-quant",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "seerr-team/seerr": {
+      "date": "2026-12-28",
+      "stars": 13650,
+      "url": "https://github.com/seerr-team/seerr",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "WhiskeySockets/Baileys": {
+      "date": "2026-12-28",
+      "stars": 12132,
+      "url": "https://github.com/WhiskeySockets/Baileys",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "NVIDIA/warp": {
+      "date": "2026-12-28",
+      "stars": 8341,
+      "url": "https://github.com/NVIDIA/warp",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "DenisSergeevitch/ex-ussr-kinship-research": {
+      "date": "2026-12-28",
+      "stars": 3656,
+      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+      "date": "2026-12-28",
+      "stars": 3125,
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "User-fpj/-NSFW-AI-Image-Video-Generator": {
+      "date": "2026-12-28",
+      "stars": 2615,
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "bex-co/beancount-io": {
+      "date": "2026-12-28",
+      "stars": 2454,
+      "url": "https://github.com/bex-co/beancount-io",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "LodyAI/Lody": {
+      "date": "2026-12-28",
+      "stars": 2237,
+      "url": "https://github.com/LodyAI/Lody",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "lusor-ai/lusor": {
+      "date": "2026-12-28",
+      "stars": 2053,
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "rysana-os/ftlc": {
+      "date": "2026-12-28",
+      "stars": 1742,
+      "url": "https://github.com/rysana-os/ftlc",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "ThornMinister31/Lossless-Scaling-Desktop": {
+      "date": "2026-12-28",
+      "stars": 1645,
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-27T06:54:21.270578"
+  "last_run": "2026-12-28T07:50:04.696162"
 }

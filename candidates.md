@@ -8,6 +8,815 @@
 
 ---
 
+## 1. [iptv-org/iptv](https://github.com/iptv-org/iptv)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **147,920** (141 stars today)
+- **官方介绍**: Collection of publicly available IPTV channels from all over the world
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Cable companies extract billions while open protocols sit in plain sight.
+
+Most people spend $80/mo on bloated TV bundles packed with ads.
+
+Builders just pull the public stream:
+
+Meet iptv-org (147,900+ ⭐ on GitHub).
+
+A massive community-maintained index of 30,000+ publicly available IPTV broadcasts worldwide.
+
+What makes this an unfair advantage:
+• 1 single .m3u link gives you instant global streaming
+• Works out-of-the-box with VLC, IINA, Kodi, or TiviMate
+• Automated EPG (Electronic Program Guide) included
+• Categorized by country, language, and genre
+• 100% legal, open-source, and zero accounts needed
+
+Throw the link into your media server or local player and you're done.
+
+Decentralized media distribution always wins.
+
+https://github.com/iptv-org/iptv
+
+#OpenSource #IPTV #SelfHosted #TechLeverage
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20for%20overpriced%20TV%20subscriptions.%20%F0%9F%93%BA%0A%0A147K%2B%20stars%20on%20GitHub%3A%2030%2C000%2B%20free%20live%20channels%20worldwide.%0A%0A%E2%80%A2%20Zero%20login%0A%E2%80%A2%20Works%20in%20VLC%20/%20Kodi%0A%E2%80%A2%20Complete%20EPG%20guide%0A%E2%80%A2%20Open%20source%0A%0APure%20leverage.%20%F0%9F%A7%B5%F0%9F%91%87%0Ahttps%3A//github.com/iptv-org/iptv)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+信息差永远是最大的隐形税收。
+
+普通人每个月为电视盒子、有线电视、套娃式会员交几百块，看个新闻直播还要忍受开机广告和层层套路；而懂技术的人，早就靠一个开源项目白嫖了全球流媒体。
+
+GitHub 上 14.7 万星的 iptv-org，彻底击碎了这个认知壁垒：
+
+它整理了全球数万个完全合法的公开 IPTV 频道直播源，全部打包成一条标准的 m3u 链接。
+
+看看顶级的十倍杠杆怎么玩：
+• 复制一个链接，丢进 VLC、PotPlayer 或 Apple TV 播放器
+• 全球新闻、体育、纪录片、音乐台秒级载入
+• 社区每天自动化测活更新，告别失效死链
+• 配套完整的 EPG 电视节目单，体验吊打收费盒子
+
+零门槛上手，不需要配任何复杂环境，老人小孩打开就能看。
+
+真正值钱的资源，往往早在开源世界里免费共享了，只是你从来没去搜过。
+
+项目直达：https://github.com/iptv-org/iptv
+
+#开源神器 #认知差 #黑科技 #实用工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%BB%99%E6%9C%89%E7%BA%BF%E7%94%B5%E8%A7%86%E5%92%8C%E5%A5%97%E5%A8%83%E4%BC%9A%E5%91%98%E4%BA%A4%E6%99%BA%E5%95%86%E7%A8%8E%E4%BA%86%EF%BC%81%0A%0AGitHub%E6%96%A9%E8%8E%B714.7%E4%B8%87%E6%98%9F%E7%9A%84%E7%A5%9E%E7%BA%A7%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%94%B6%E5%BD%95%E5%85%A8%E7%90%83%E6%95%B0%E4%B8%87%E4%B8%AA%E5%85%8D%E8%B4%B9%E5%85%AC%E5%BC%80%E7%9B%B4%E6%92%AD%E9%A2%91%E9%81%93%EF%BC%81%0A%0A%E2%9C%85%20%E5%A4%8D%E5%88%B6%E9%93%BE%E6%8E%A5%E5%8D%B3%E6%92%AD%0A%E2%9C%85%20%E6%94%AF%E6%8C%81VLC/PotPlayer/%E7%94%B5%E8%A7%86%E7%9B%92%E5%AD%90%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6%E8%8A%82%E7%9B%AE%E5%8D%95EPG%0A%E2%9C%85%20%E9%9B%B6%E5%B9%BF%E5%91%8A%E3%80%81%E5%85%A8%E5%BC%80%E6%BA%90%0A%0A%E9%93%BE%E6%8E%A5%F0%9F%91%87%0Ahttps%3A//github.com/iptv-org/iptv)**
+
+---
+
+## 2. [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **48,919** (99 stars today)
+- **官方介绍**: Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The tech job market is brutal right now, but the top 1% aren’t refreshing LinkedIn like NPCs.
+
+They’re using developer leverage.
+
+Simplify & Pitt CSC just dropped their Summer 2027 tech internship tracker (48,900+ ⭐ on GitHub), and it’s essentially an insider database updated every single day.
+
+Before vs After:
+❌ Manually digging job boards, hitting expired links, retyping resumes 50x
+✅ Pulling directly from a live repo with 1,797+ verified tech roles
+
+What’s inside:
+🤖 788 Data Science & AI/ML roles
+💻 557 Software Engineering spots
+🔧 289 Hardware Engineering postings
+📱 121 Product Management openings
+📈 42 Top-tier Quant Finance roles
+
+Speed is the only unfair advantage left in recruiting. Early applicants get interviewed; late ones get filtered by ATS.
+
+Fork and star it before everyone else does: https://github.com/SimplifyJobs/Summer2027-Internships
+
+#TechCareers #Coding #SoftwareEngineering #AI #Quant
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=48k%2B%20stars%20can%27t%20be%20wrong%3A%20the%20ultimate%20cheat%20code%20for%202027%20tech%20internships%20just%20dropped.%0A%0A%F0%9F%94%A5%201%2C797%2B%20verified%20roles%0A%F0%9F%A4%96%20788%20AI%20%26%20ML%20spots%0A%F0%9F%92%BB%20SWE%2C%20Quant%20%26%20PM%20tracking%0A%E2%9A%A1%20Updated%20daily%0A%0AStop%20doom-scrolling%20LinkedIn.%0A%0ABookmark%20now%3A%20https%3A//github.com/SimplifyJobs/Summer2027-Internships)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是顶级极客和普通求职者之间难以逾越的认知差。
+
+普通人找实习找工作：天天在招聘网站盲目海投、填几百次重复表单、收到一堆HR已读不回。
+顶尖玩家的做法：直接上GitHub扒第一手自动化开源库，用最顶级的杠杆打信息战。
+
+Pitt CSC 联合 Simplify 开源的这个项目斩获近 5 万 Stars，直接把 2027 全球顶尖科技公司的招募底牌全掀了：
+
+⚡ 1797+ 真实在招技术岗位，每日自动化更新
+🤖 788 个 AI、大模型与机器学习核心席位
+💻 557 个硬核软件工程与全栈开发职位
+📈 42 个顶尖高薪 Quant 量化金融职位
+🔧 289 个尖端硬件工程与系统岗位
+
+完全开源、没有任何割韭菜套路，所有大厂直聘链接点开即申。在这个AI重塑就业市场的时代，速度和信息差就是你最值钱的护城河！建议先Star收藏备用。
+
+项目直达：https://github.com/SimplifyJobs/Summer2027-Internships
+
+#程序员 #求职 #开源项目 #人工智能 #搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E5%88%B7%E6%8B%9B%E8%81%98%E7%BD%91%E7%AB%99%E4%BA%86%EF%BC%81GitHub%E8%A2%AB%E6%98%9F%E7%88%864.8%E4%B8%87%E6%98%9F%E7%9A%84%E9%A1%B6%E7%BA%A7%E6%B1%82%E8%81%8C%E5%A4%96%E6%8C%82%E5%BC%80%E6%BA%90%EF%BC%9A%0A%0A%E2%9C%85%201797%2B%E4%B8%AA%E5%85%A8%E7%90%83%E9%A1%B6%E7%BA%A7%E5%B2%97%E4%BD%8D%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0%0A%E2%9C%85%20788%E4%B8%AA%E7%88%86%E6%AC%BEAI/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%93%E5%B1%9E%E5%9D%91%E4%BD%8D%0A%E2%9C%85%20%E6%B6%B5%E7%9B%96%E9%87%8F%E5%8C%96/%E6%9E%B6%E6%9E%84/%E8%BD%AF%E7%A1%AC%E4%BB%B6%E9%80%9A%E5%90%83%0A%0A%E5%87%BB%E7%A2%8E%E4%BF%A1%E6%81%AF%E5%B7%AE%EF%BC%8C%E6%97%A9%E6%8A%95%E6%8B%BFOffer%EF%BC%9Ahttps%3A//github.com/SimplifyJobs/Summer2027-Internships)**
+
+---
+
+## 3. [HeyPuter/puter](https://github.com/HeyPuter/puter)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **44,465** (40 stars today)
+- **官方介绍**: 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Big Tech charges you monthly just to access fragmented web tools.
+
+Now look at Puter. It just crossed 44,000 GitHub stars and it's basically the "Linux of the Browser Era".
+
+Before:
+❌ Paying for 5 cloud subscriptions
+❌ Storing files across 4 walled gardens
+❌ Complex deployment just to test simple web apps
+
+After Puter:
+✅ Entire desktop OS running smoothly inside your browser
+✅ Built-in AI Builder + complete Office suite
+✅ Free cloud storage, auth, and hosting for your web apps
+✅ 100% open-source & self-hostable on your own box
+
+This is peak leverage for solo developers and technical founders. Turn any screen into your personal cloud computer.
+
+🔗 https://github.com/HeyPuter/puter
+
+#DevTools #OpenSource #SoftwareEngineering #Solopreneur #CloudComputing
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20renting%20your%20digital%20OS.%20%F0%9F%A4%AF%0A%0APuter%20turns%20any%20browser%20into%20a%20full%20personal%20cloud%20desktop%20with%20native%20AI%3A%0A%0A%E2%80%A2%20100%25%20Open-source%20%26%20self-hostable%0A%E2%80%A2%20Built-in%20AI%20builder%20%26%20Office%0A%E2%80%A2%20Instant%20web%20app%20hosting%0A%0A44k%2B%20stars%3A%0Ahttps%3A//github.com/HeyPuter/puter)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在为云桌面和一堆乱七八糟的SaaS会员付费，顶尖极客早就在浏览器里跑起自己的私人操作系统了。
+
+Puter 狂揽 44,000+ GitHub Stars，直接把「云端桌面」和「超级工作台」免费开源开源给你。
+
+绝大多数人的痛点：
+换台电脑就丢环境，存文件到处开网盘，搭个小应用不仅要租服务器，还得配置复杂的鉴权和存储。心力全耗光了。
+
+而 Puter 的十倍杠杆是：
+只要开个浏览器标签页，你就能拥有一个完整、极速的桌面环境。更恐怖的是它的开发者生态：
+- 自带完整的 Office 套件与富文本工具
+- 原生集成 AI Builder，随手搓AI应用
+- 一键托管你的 Web 游戏与微型 SaaS
+- 100% 开源，完全支持在私人 VPS 上私有化部署
+
+零硬件绑定，任何屏幕打开就是你的数字资产库。
+打破大厂垄断，一人公司的底层生产力利器。
+
+🔗 https://github.com/HeyPuter/puter
+
+#开源 #独立开发 #生产力工具 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%AE%A4%E7%9F%A5%E5%B7%AE%E5%BE%80%E5%BE%80%E5%B8%A6%E6%9D%A5%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%EF%BC%81%E6%8A%8A%E6%95%B4%E4%B8%AA%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E8%A3%85%E8%BF%9B%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%9A%0A%0A%E2%9C%85%20%E5%AE%8C%E5%85%A8%E5%BC%80%E6%BA%90%EF%BC%8C%E6%94%AF%E6%8C%81%E8%87%AA%E6%89%98%E7%AE%A1%0A%E2%9C%85%20%E8%87%AA%E5%B8%A6AI%E6%9E%84%E5%BB%BA%E5%99%A8%2B%E5%8A%9E%E5%85%AC%E5%A5%97%E4%BB%B6%0A%E2%9C%85%20%E9%9B%B6%E9%85%8D%E7%BD%AE%E5%8F%91%E5%B8%83Web%E5%BA%94%E7%94%A8%0A%0AGitHub%E7%8B%82%E6%8F%BD4.4%E4%B8%87%E6%98%9F%E7%A5%9E%E5%99%A8%EF%BC%9A%0Ahttps%3A//github.com/HeyPuter/puter)**
+
+---
+
+## 4. [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **10,952** (228 stars today)
+- **官方介绍**: The open source AI research agent.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most founders waste 15 hours a week reading dense papers and synthesising research.
+
+Top 1% builders just automate the entire research department from their terminal.
+
+Meet Feynman (11,000 ⭐ on GitHub):
+An open-source AI research agent that turns the hardest academic/technical questions into synthesis in minutes.
+
+Before:
+❌ 20 browser tabs open
+❌ Hallucinated summaries from vanilla ChatGPT
+❌ Days lost doing manual literature reviews
+
+After Feynman:
+✅ Parallel multi-agent deep research (`feynman deepresearch`)
+✅ Automated literature mapping (`feynman lit`)
+✅ Connects to local models or any LLM provider
+✅ Clean CLI tool for instant workflow integration
+
+One line install: `curl -fsSL https://feynman.is/install | bash`
+
+Insane developer leverage.
+
+🔗 https://github.com/Companion-Inc/feynman
+
+#OpenSource #AI #Productivity #Developers #MachineLearning
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20drowning%20in%2040-page%20papers.%0A%0AMeet%20Feynman%3A%20the%20open-source%20CLI%20deep%20research%20agent%20blowing%20up%20right%20now%20%2810k%2B%20%E2%AD%90%29%3A%0A%0A%E2%9A%A1%EF%B8%8F%20Multi-threaded%20deep%20research%0A%E2%9A%A1%EF%B8%8F%20Literature%20review%20in%20seconds%0A%E2%9A%A1%EF%B8%8F%20Works%20with%20local%20models%20%26%20CLI%0A%0APure%20leverage.%20%F0%9F%A7%B5%F0%9F%91%87%0Ahttps%3A//github.com/Companion-Inc/feynman)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在为读不懂几十页的技术论文掉头发，顶级搞钱玩家已经在用终端跑自己的AI研究军团了。
+
+今天挖到这个刚破万星的开源神器：Feynman（开源 AI Research Agent）。
+
+看看两种人的认知差：
+❌ 傻瓜做法：开30个网页标签页，挨个复制喂给GPT，得到一堆车轱辘话和幻觉。
+✅ 高手做法：直接在终端打一行 `feynman deepresearch 你的课题`，后台数十个Agent自动并发调研、文献对比、交叉印证，10分钟输出深度洞察报告！
+
+它的离谱之处：
+1. 极简上手：一行 curl 命令装完，直接集成 Zed/终端
+2. 深度调研：支持 `lit`（文献综述）与 `deepresearch`（复杂课题拆解）
+3. 掌控自由：开源免费，不仅支持主流模型，还能挂本地私有大模型
+
+未来属于懂极客杠杆的一人公司。认知差就是现金流，别再当人肉搬砖工了！
+
+传送门：https://github.com/Companion-Inc/feynman
+
+#AI工具 #搞钱 #独立开发 #Github开源 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E8%BF%98%E5%9C%A8%E6%89%8B%E5%8A%A8%E5%95%83%E8%AE%BA%E6%96%87%E8%AF%BB%E9%95%BF%E6%96%87%EF%BC%9FAI%E7%A7%91%E7%A0%94Agent%E5%BD%BB%E5%BA%95%E5%8F%98%E5%A4%A9%E4%BA%86%EF%BC%81%F0%9F%94%A5%0A%0AGitHub%E6%96%A9%E8%8E%B71.1%E4%B8%87%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20Feynman%EF%BC%9A%0A%E2%9C%85%20%E4%B8%80%E8%A1%8C%E5%91%BD%E4%BB%A4%E6%B7%B1%E5%BA%A6%E6%8C%96%E6%8E%98%E9%A2%86%E5%9F%9F%E5%89%8D%E6%B2%BF%0A%E2%9C%85%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%96%87%E7%8C%AE%E6%A2%B3%E7%90%86%E4%B8%8E%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81%0A%E2%9C%85%20%E7%BB%88%E7%AB%AF%E5%8D%B3%E7%94%A8/%E6%94%AF%E6%8C%81%E6%9C%AC%E5%9C%B0%E7%A7%81%E6%9C%89%E6%A8%A1%E5%9E%8B%0A%0A%E6%99%AE%E9%80%9A%E4%BA%BA%E6%8B%89%E5%BC%80%E8%AE%A4%E7%9F%A5%E5%B7%AE%E7%9A%84%E5%8D%81%E5%80%8D%E6%9D%A0%E6%9D%86%F0%9F%91%87%0Ahttps%3A//github.com/Companion-Inc/feynman)**
+
+---
+
+## 5. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Rust` | ⭐ **4,390** (841 stars today)
+- **官方介绍**: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+WeChat has been the ultimate walled garden for solo devs and AI agents.
+
+Before:
+❌ Clunky RPA clicking pixels
+❌ Janky memory DLL hooks breaking every patch
+❌ Heavy VNC containers eating 4GB RAM
+
+Now: Agent WeChat just changed the game.
+
+Written completely in native Rust, it talks straight to WeChat's protocol without running the official client at all.
+
+What this unlocks for builders:
+✅ Pure headless CLI & HTTP API access
+✅ Plug AI Agents (like OpenClaw) straight into WeChat chats
+✅ Native desktop client without the official bloatware
+✅ Rock-solid stability that won't break on updates
+
+This is how 1-person software factories dominate 1B+ active users.
+
+Check the repo: https://github.com/thisnick/agent-wechat
+
+#AI #OpenSource #DevTools #Automation #Rust
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=WeChat%20automation%20is%20finally%20fixed%20%F0%9F%94%A5%0A%0ANo%20GUI%20clicking.%20No%20fragile%20hooks.%0A%0A%E2%9A%A1%20Native%20Rust%20client%0A%E2%9A%A1%20Clean%20CLI%20%26%20HTTP%20API%0A%E2%9A%A1%20Plug%20AI%20Agents%20directly%0A%0AExtreme%20leverage%20unlocked%3A%0Ahttps%3A//github.com/thisnick/agent-wechat)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+微信生态里最大的认知差，今天被彻底击碎了！
+
+普通人做微信私域自动化：
+雇好几个客服手动回、用极其脆弱的 Windows 内存 Hook，或者搭个笨重的 RPA 模拟鼠标点点点。微信一更新，系统全崩溃，号被封得一干二净。
+
+顶级的十倍杠杆玩家怎么玩？
+直接用 Agent WeChat。不装官方微信，底层纯 Rust 直接走官方协议通信：
+
+✅ 彻底告别客户端：命令行（CLI）+ 标准 HTTP API 全套就绪
+✅ AI 智能体秒接入：原生支持 OpenClaw，私聊/群聊自动变成你的 AI 超级分身
+✅ 极致轻量：无需显卡挂机，无需臃肿模拟器，一个服务器跑几十个实例
+✅ 告别维护噩梦：不再依赖脆弱的屏幕抓取和内存补丁
+
+门槛直接降到零：有手就能部署，甚至还带跨平台原生桌面端。
+
+如果你在做一人公司、社群运营、私域矩阵，赶紧把这个开源神器收藏起来：
+👉 https://github.com/thisnick/agent-wechat
+
+#AI智能体 #微信生态 #一人公司 #独立开发 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BE%AE%E4%BF%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E7%BB%88%E4%BA%8E%E5%8F%98%E5%A4%A9%E4%BA%86%EF%BC%81%E5%BD%BB%E5%BA%95%E5%B9%B2%E6%8E%89%E7%AC%A8%E9%87%8D%E7%9A%84%E5%AE%98%E6%96%B9%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%92%8C%E8%84%86%E5%BC%B1Hook%E3%80%82%0A%0A%E7%BA%AF%20Rust%20%E9%87%8D%E5%86%99%EF%BC%9A%0A%E2%9C%85%20%E5%91%BD%E4%BB%A4%E8%A1%8C/HTTP%20API%E5%85%A8%E6%89%93%E9%80%9A%0A%E2%9C%85%20%E7%9B%B4%E6%8E%A5%E6%8E%A5%E5%85%A5AI%E6%99%BA%E8%83%BD%E4%BD%93%28OpenClaw%29%0A%E2%9C%85%20%E5%91%8A%E5%88%ABRPA%E7%82%B9%E5%87%BB%E4%B8%8E%E5%B0%81%E5%8F%B7%E9%A3%8E%E6%9A%B4%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E9%92%B1%E6%96%B0%E6%9D%A0%E6%9D%86%EF%BC%9Ahttps%3A//github.com/thisnick/agent-wechat)**
+
+---
+
+## 6. [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **2,740** (~2740 (7天内新建))
+- **官方介绍**: 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Anthropic folded in 33 hours. Here is the wild story developers aren't talking about enough.
+
+A few days ago, Anthropic quietly rolled out `umber-finch` inside the Claude Desktop app—a stealthy device inspection and telemetry module.
+
+One solo hacker reverse-engineered it, published full proof, and within 33 hours Anthropic purged it from version 20.3155.2.
+
+The tool born from this battle? LiteLoaderCC.
+
+It turns the closed Claude Desktop client into a fully extensible, modular super-app:
+
+• Inject custom plugins & external workflows
+• Built-in anti-detection & privacy protection
+• Built with Tauri for near-zero memory footprint
+• Full community-driven control over desktop AI
+
+2,700+ stars in under a week. Stop letting closed AI giants dictate how your local desktop tools behave. True developer leverage means owning your local stack.
+
+Check the repo: https://github.com/LiteLoaderCC/LiteloaderCC
+
+#AI #OpenSource #Claude #CyberSecurity #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Anthropic%20secretly%20tracked%20users%20via%20Claude%20Desktop%20until%20one%20dev%20exposed%20them%20in%2033h.%0A%0ANow%20meet%20LiteLoaderCC%3A%20the%20open-source%20plugin%20framework%20Claude%20doesn%27t%20want%20you%20to%20run.%0A%0A%E2%9A%A1%20Inject%20custom%20scripts%0A%F0%9F%9B%A1%20Bypass%20telemetry%0A%E2%AD%90%202.7k%20stars%20in%207d%0A%0Ahttps%3A//github.com/LiteLoaderCC/LiteloaderCC)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+Anthropic最怕的事情发生了：被开源社区33小时彻底击穿。
+
+普通人还在老老实实交订阅费，忍受Claude三天两头的封号、风控和后台静默扫描。甚至不知道Anthropic在桌面端偷偷塞了设备检查模块 `umber-finch`。
+
+直到国内开发者WJZ_P扒出底裤，公开反编译报告，逼得官方33小时内火速发版剔除该模块！随后直接开源了终极核武：LiteLoaderCC。
+
+这不仅是一个避坑工具，更是一套「Claude桌面端插件框架」：
+
+✅ 桌面端外挂生态：自由挂载自定义扩展，彻底释放Claude潜能
+✅ 内置反检测机制：斩断后台搞小动作的黑手，保护账号安全
+✅ 一键极简安装：基于Tauri轻量架构，零多余内存开销
+
+降维打击从打破黑盒开始。搞钱的一人公司，绝不能把生产力命脉完全交到巨头喜怒无常的风控手里。给你的Claude装上铠甲！
+
+开源地址：https://github.com/LiteLoaderCC/LiteloaderCC
+
+#Claude #独立开发 #出海搞钱 #黑客技术
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=Anthropic%E5%81%B7%E5%81%B7%E7%BB%99Claude%E6%A1%8C%E9%9D%A2%E7%AB%AF%E5%A1%9E%E5%8F%8D%E4%BD%9C%E5%BC%8A%E9%A3%8E%E6%8E%A7%EF%BC%8C%E8%A2%AB%E4%B8%AD%E5%9B%BD%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%8533%E5%B0%8F%E6%97%B6%E6%89%93%E5%9B%9E%E5%8E%9F%E5%BD%A2%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20LiteLoaderCC%20%E5%B0%81%E7%A5%9E%EF%BC%9A%0A%E2%9C%85%20%E7%BB%99Claude%20Desktop%E8%A3%85%E6%8F%92%E4%BB%B6%0A%E2%9C%85%20%E5%B1%8F%E8%94%BD%E9%9D%99%E9%BB%98%E9%A3%8E%E6%8E%A7%E4%B8%8A%E6%8A%A5%0A%E2%9C%85%207%E5%A4%A92700%E6%98%9F%0A%0A%E7%9B%B4%E8%BE%BE%EF%BC%9Ahttps%3A//github.com/LiteLoaderCC/LiteloaderCC)**
+
+---
+
+## 7. [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `JavaScript` | ⭐ **1,959** (~1959 (7天内新建))
+- **官方介绍**: Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop building generic AI chatbots. The real money & leverage is in hyper-vertical micro-app suites.
+
+Someone just launched Canada One and pulled nearly 2,000 GitHub stars in under 7 days. It’s an open-source powerhouse of 9 zero-install mini-apps tackling the brutal reality of immigration:
+
+• Offline-first bilingual medical triage cards (show doctors exactly what hurts)
+• Province-specific settlement checklist & progress tracking
+• 7-day dual-city comparative weather & transit engines
+• 100% client-side, zero sign-in required, MIT licensed
+
+Before: Scouring 50 dead government portals and confusing forums.
+Now: A single modular client that runs offline on any device.
+
+This is a masterclass in shipping software that solves deep human pain points without bloated cloud infra.
+
+Check the repo: https://github.com/canaone-ca/canada-one
+
+#OpenSource #BuildInPublic #IndieHacker #WebDev
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=7%20days%2C%201.9k%20stars.%20Someone%20open-sourced%209%20turnkey%20micro-apps%20for%20newcomers%20to%20Canada%20%F0%9F%87%A8%F0%9F%87%A6%0A%0A%E2%80%A2%20Zero-login%20offline%20PWA%0A%E2%80%A2%20Dual-language%20medical%20triage%0A%E2%80%A2%20Province-by-province%20survival%20engine%0A%0APure%20solo-builder%20leverage%3A%0Ahttps%3A//github.com/canaone-ca/canada-one)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在为润人社群付费买废纸指南，顶尖黑客直接开源了一整套“数字落地生存舱”。
+
+刚上线7天暴涨近2000星的 canada-one，狠狠击碎了新移民的信息茧房与认知差。作者把繁琐庞杂的官方公文拆解成 9 款纯前端轻量级微应用：
+
+• 全省份落地通关清单：自动追踪办事进度，不遗漏任何身份节点
+• 极简双语看病卡：一键调出医疗专有名词对照，甚至支持全离线即开即用
+• 双城实时气候比对：温度差、降水概率一目了然，穿衣租房不再踩坑
+• 找工找房一网打尽：彻底终结几十个混乱政务窗口的反复跳转
+
+完全免登录、零安装成本、开箱即用，代码全 MIT 开源。无论你是打算润、已经在海外，还是在寻找独立开发做垂类落地的灵感，这都是今年最值得解剖的高杠杆案例！
+
+项目地址：https://github.com/canaone-ca/canada-one
+
+#独立开发 #开源项目 #出海 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E6%96%B0%E5%BB%BA7%E5%A4%A9%E7%8B%82%E6%8F%BD%E8%BF%912000%E6%98%9F%EF%BC%81%E7%97%9B%E7%82%B9%E6%89%93%E9%80%8F%E7%9A%84%E6%95%99%E7%A7%91%E4%B9%A6%E7%BA%A7%E4%BA%A7%E5%93%81%EF%BC%9Acanada-one%20%F0%9F%87%A8%F0%9F%87%A6%0A%E6%97%A0%E9%9C%80%E7%99%BB%E5%BD%95%E3%80%81%E7%A6%BB%E7%BA%BF%E5%8F%AF%E7%94%A8%EF%BC%8C%E6%89%93%E5%8C%859%E4%B8%AA%E8%90%BD%E5%9C%B0%E5%BE%AE%E5%BA%94%E7%94%A8%E5%87%BB%E7%A2%8E%E6%B6%A6%E5%8A%A0%E4%BF%A1%E6%81%AF%E5%B7%AE%EF%BC%81%0A%E2%9C%85%20%E7%9C%81%E4%BB%BD%E7%94%9F%E5%AD%98%E6%B8%85%E5%8D%95%0A%E2%9C%85%20%E5%8F%8C%E8%AF%AD%E7%9C%8B%E7%97%85%E8%87%AA%E6%95%91%E5%8D%A1%0A%E2%9C%85%20%E8%B7%A8%E5%9F%8E%E6%B0%94%E5%80%99%E4%BA%A4%E9%80%9A%E5%AF%B9%E6%AF%94%0A%E5%BC%80%E6%BA%90%E8%87%AA%E5%8F%96%EF%BC%9Ahttps%3A//github.com/canaone-ca/canada-one)**
+
+---
+
+## 8. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **1,903** (532 stars today)
+- **官方介绍**: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The dirty secret of running AI agent swarms?
+
+Cloudflare & bot detectors ban your automated scripts in 30 seconds flat. Puppeteer and regular Chrome just don't cut it anymore.
+
+Enter Moltskin Browser — a gamechanger for solopreneurs running multi-account operations.
+
+It's a completely open-source anti-detect browser built on deeply patched Chromium, tailored for AI Agents:
+
+• Isolated Fingerprints: Zero cross-contamination
+• Built-in Proxies: Per-profile routing
+• Native AI Runtime: Ready for Claude, Codex & MCP agents
+• Cross-platform: macOS arm64, Windows, Linux
+
+No subscriptions. No shady proprietary telemetry. Just pure developer leverage.
+
+Star it before your competitors automate your entire playbook:
+https://github.com/yushui2022/Moltskin-Browser
+
+#AIAgents #OpenSource #DevTools #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20%24200/mo%20for%20AdsPower.%0A%0AMeet%20Moltskin%3A%20An%20open-source%20anti-detect%20fingerprint%20browser%20engineered%20specifically%20for%20AI%20Agents%20%28Claude%2C%20GPT%2C%20MCP%29.%0A%0A%E2%9A%A1%20Patched%20Chromium%0A%E2%9A%A1%20Multi-proxy%20routing%0A%E2%9A%A1%20Fully%20local%20runtime%0A%0A100%25%20free%20%26%20MIT%3A%0Ahttps%3A//github.com/yushui2022/Moltskin-Browser)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是一人公司和普通打工人的致命认知差。
+
+普通人想搞矩阵或自动化，用 Playwright 裸跑，5分钟就被封号封 IP；或者每月咬牙给商业指纹浏览器上供几千块。
+
+顶级玩家早就在用开源工具降维打击了：Moltskin-Browser 刚开源就爆火，今天狂飙 500+ Stars！
+
+它不是普通的浏览器套壳，而是基于魔改 Chromium 底层的防关联防检测浏览器，专为 AI Agent（Claude、GPT、MCP）量身定制：
+
+• 硬件指纹级隔离：Canvas、WebGL、Audio 彻底防关联
+• 独立代理路由：每个 Profile 独立网络环境，防风控连坐
+• Agent 自动化支持：无缝对接 MCP 协议与本地 AI 脚本
+• 100% 开源免费：MIT 协议，macOS/Windows/Linux 全支持
+
+零成本搭建你的全自动打金/矩阵兵工厂，真正的技术杠杆。
+
+开源地址：https://github.com/yushui2022/Moltskin-Browser
+
+#AI工具 #搞钱 #独立开发 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%AF%8F%E6%9C%88%E7%BB%99%E6%8C%87%E7%BA%B9%E6%B5%8F%E8%A7%88%E5%99%A8%E4%BA%A4%E5%87%A0%E7%99%BE%E5%88%80%E6%99%BA%E5%95%86%E7%A8%8E%E4%BA%86%EF%BC%81%0A%0AMoltskin%20%E5%BD%BB%E5%BA%95%E5%BC%80%E6%BA%90%EF%BC%9A%E4%B8%93%E9%97%A8%E7%BB%99%20AI%20Agent%20%E6%89%93%E9%80%A0%E7%9A%84%E9%98%B2%E5%85%B3%E8%81%94%E6%8C%87%E7%BA%B9%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%81%0A%0A%E2%9C%85%20%E6%B7%B1%E5%BA%A6%E9%AD%94%E6%94%B9%20Chromium%20%E5%BA%95%E5%B1%82%0A%E2%9C%85%20%E5%A4%9A%E8%B4%A6%E5%8F%B7/%E7%8B%AC%E7%AB%8B%E4%BB%A3%E7%90%86%E7%8E%AF%E5%A2%83%E9%9A%94%E7%A6%BB%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E6%94%AF%E6%8C%81%20Claude/MCP%20%E8%87%AA%E5%8A%A8%E5%8C%96%0A%0A%E5%BC%80%E6%BA%90%E7%99%BD%E5%AB%96%EF%BC%9A%0Ahttps%3A//github.com/yushui2022/Moltskin-Browser)**
+
+---
+
+## 9. [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `C++` | ⭐ **1,877** (~1877 (7天内新建))
+- **官方介绍**: Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Holy shit, someone just built a user-mode Windows NT kernel inside Android.
+
+No Virtual Machine. No clunky QEMU emulation. No cloud streaming.
+
+Meet PocketNT: it injects Windows binaries and official Microsoft DLLs directly into standard Android processes.
+
+Why this completely changes mobile developer leverage:
+• ARM64 Windows apps execute natively at 100% phone CPU speed
+• x64 & 32-bit x86 binaries run through Windows 11 Prism translator
+• Intercepts & handles NT syscalls on the fly in user space
+• Already booting Visual Studio, full installers, and desktop software on Pixel devices
+
+We went from "you need a heavy laptop to compile C++" to running desktop dev toolchains in your pocket.
+
+The line between desktop and mobile just evaporated.
+
+Check the repo: https://github.com/everettjf/PocketNT
+
+#Developer #Android #Windows11 #OpenSource #SoftwareEngineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20Windows%20apps%20on%20Android%20WITHOUT%20a%20VM%20is%20crazy%20leverage%20%F0%9F%A4%AF%0A%0APocketNT%20implements%20a%20user-mode%20NT%20kernel%20inside%20Android%20processes%3A%0A%E2%80%A2%20ARM64%20runs%20native%0A%E2%80%A2%20x64/x86%20via%20Prism%0A%E2%80%A2%20Zero%20VM%20overhead%0A%0APure%20engineering%20magic%3A%0Ahttps%3A//github.com/everettjf/PocketNT)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差瞬间被击碎：谁说在手机上跑Windows必须开卡成PPT的虚拟机？
+
+刚看到开源界一颗核弹级新星「PocketNT」，发布几天狂揽近2000星。它没有走传统的虚拟机或容器套娃老路，而是干了一件天才般的壮举：在安卓普通进程里，直接手搓了一个用户态NT内核！
+
+普通人的折腾：买昂贵的远程云电脑，或者装卡顿到发烫的QEMU虚拟机，电量瞬间清空，根本干不成事。
+极客的降维打击：直接把Windows原版DLL和程序加载进安卓进程，手机CPU原生执行ARM64指令！至于x64/x86程序，直接调Windows 11自带的Prism转译器搞定。
+
+🔥 为什么这是移动端生产力的十倍杠杆：
+✅ 纯原生性能，完全榨干骁龙/天玑芯片算力
+✅ 已经跑通Visual Studio编译、桌面软件与经典游戏
+✅ 手机摇身一变就是揣在口袋里的便携工作站
+
+未来的超级个体不需要背笨重笔记本，一部手机就能掌控所有生产力工具。
+
+项目地址：https://github.com/everettjf/PocketNT
+
+#独立开发 #开源精选 #技术破局 #程序员日常
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E9%A2%A0%E8%A6%86%E8%AE%A4%E7%9F%A5%EF%BC%81%E5%AE%89%E5%8D%93%E7%AB%9F%E7%84%B6%E8%83%BD%E5%85%8D%E8%99%9A%E6%8B%9F%E6%9C%BA%E7%9B%B4%E6%8E%A5%E8%B7%91Windows%E8%BD%AF%E4%BB%B6%20%F0%9F%A4%AF%0A%0APocketNT%E5%81%9A%E5%88%B0%E4%BA%86%EF%BC%9A%0A%E2%9C%85%20%E9%9B%B6%E8%99%9A%E6%8B%9F%E6%9C%BA/%E9%9B%B6%E4%BA%91%E7%AB%AF%EF%BC%8C%E7%BA%AF%E7%94%A8%E6%88%B7%E6%80%81NT%E5%86%85%E6%A0%B8%0A%E2%9C%85%20ARM64%E6%8C%87%E4%BB%A4%E7%9C%9F%E5%8E%9F%E7%94%9F%E8%BF%90%E8%A1%8C%EF%BC%8C%E4%B8%8D%E5%8D%A1%E9%A1%BF%0A%E2%9C%85%20x64/x86%E7%9B%B4%E6%8E%A5%E8%B5%B0Prism%E8%BD%AC%E8%AF%91%0A%0A%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%E9%A1%B9%E7%9B%AE%EF%BC%9Ahttps%3A//github.com/everettjf/PocketNT)**
+
+---
+
+## 10. [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Swift` | ⭐ **1,557** (~1557 (7天内新建))
+- **官方介绍**: Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Everyone is burning millions trying to build "AI agent wrappers".
+
+Meanwhile, a solo builder just dropped a pixel-art cat that chases your cursor across macOS and Windows — and racked up 1,500+ stars in under a week.
+
+Never underestimate the extreme leverage of pure micro-delight:
+
+Before: Staring at a static black arrow 12 hours a day while burning out on code.
+After: A tiny cat, fox, or bunny sprinting after your clicks with zero lag.
+
+Why it’s blowing up:
+✅ Fully offline, 0 network calls (zero tracking)
+✅ Asks for zero invasive system permissions
+✅ Hotkey toggle: Instant on/off whenever you need focus
+✅ DIY custom sprites supported
+
+The ultimate dopamine injection for your setup. Simplicity still prints.
+
+https://github.com/brocketdesign/cat-cursor #indiehackers #buildinpublic #solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=The%20boring%20mouse%20pointer%20is%20dead.%20%F0%9F%94%A5%0A%0AA%20solo%20dev%20built%20animated%20cat/fox/bunny%20cursors%20and%20went%20from%200%20to%201%2C500%2B%20stars%20in%207%20days%3A%0A%0A%E2%80%A2%20Zero%20permissions%0A%E2%80%A2%20100%25%20offline%0A%E2%80%A2%20Pure%20delight%20%26%20dopamine%0A%0AProof%20novelty%20always%20wins%3A%0Ahttps%3A//github.com/brocketdesign/cat-cursor)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+每天对着电脑敲代码写方案10个小时，屏幕里唯一的动态竟然是光标那一成不变的黑白色黑箭头？太压抑了！
+
+普通人忍受枯燥，顶级的数字游民早就懂得用情绪价值拉满生产力。
+
+GitHub刚刚杀出一匹黑马：上线7天星标暴涨1500+的开源项目 Cat Cursor，直接把系统指针换成了一只跟着你疯狂追逐狂奔的小猫（或者狐狸、兔子）！
+
+为什么全网自媒体都在推？
+1. 极致纯粹：不搞任何AI噱头，纯纯的视觉快乐与治愈感
+2. 隐私安全拉满：完全断网离线运行，0权限索取，干净得像白纸
+3. 门槛极低：Mac拖进应用就能跑，Windows双击即开，一键快捷键隐藏
+4. 支持自定义：想用什么皮肤自己做，可玩性爆棚
+
+极简工具才是撬动超级流量的杠杆，赶紧给你的电脑装一只小猫！
+
+项目地址：https://github.com/brocketdesign/cat-cursor
+#开源神器 #效率工具 #程序员日常 #一人公司
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E7%B3%BB%E7%BB%9F%E8%87%AA%E5%B8%A6%E7%9A%84%E6%AD%BB%E6%9D%BF%E5%85%89%E6%A0%87%E4%BA%86%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD1500%2B%E6%98%9F%E7%9A%84%E6%A1%8C%E9%9D%A2%E7%A5%9E%E5%99%A8%E7%88%86%E7%81%AB%EF%BC%9A%0A%0A%E2%9C%94%20%E9%BC%A0%E6%A0%87%E5%8F%98%E6%88%90%E7%8B%82%E5%A5%94%E7%9A%84%E5%B0%8F%E7%8C%AB/%E7%8B%90%E7%8B%B8/%E5%85%94%E5%85%94%0A%E2%9C%94%200%E6%9D%83%E9%99%90%E8%B0%83%E7%94%A8%E3%80%81%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E3%80%81%E7%BB%9D%E6%97%A0%E9%9A%90%E7%A7%81%E6%B3%84%E9%9C%B2%0A%E2%9C%94%20%E5%BF%AB%E6%8D%B7%E9%94%AE%E4%B8%80%E9%94%AE%E7%A7%92%E5%85%B3%EF%BC%8C%E5%BC%80%E4%BC%9A%E4%B8%8D%E5%B0%B4%E5%B0%AC%0A%0A%E4%BB%A3%E7%A0%81%E5%B7%B2%E5%BC%80%E6%BA%90%EF%BC%9Ahttps%3A//github.com/brocketdesign/cat-cursor)**
+
+---
+
+## 11. [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **1,506** (~1506 (7天内新建))
+- **官方介绍**: 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Solo founders: stop burning $50k on 3D animators and motion capture studios.
+
+Someone just open-sourced the ultimate fitness engine: 682 exercises in full 3D, entirely written in code.
+
+BEFORE:
+- GBs of heavy video files choking bandwidth
+- Hiring mocap studios or animators for every variation
+- Impossible to rotate angles or highlight individual muscles
+
+NOW (talktofit-3d-exercises):
+✅ ~160 KB per exercise (renders natively in real-time)
+✅ Male & female body models included
+✅ Toggle between perfect form & 3 common mistakes live
+✅ Built-in players for Web, iOS, and Android
+✅ 100% open-source under MIT
+
+You could wrap this with an AI camera form-checker this weekend and launch a killer micro-SaaS by Monday.
+
+Insane dev leverage: https://github.com/cihataykas/talktofit-3d-exercises
+
+#buildinpublic #solopreneur #indiehackers #opensource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Someone%20just%20open-sourced%20680%2B%203D%20workout%20animations%20as%20CODE.%0A%0A%E2%9A%A1%EF%B8%8F%20No%20bulky%20videos%2C%20only%20~160KB%20motion%20files%0A%E2%9A%A1%EF%B8%8F%20Full%20male/female%203D%20models%0A%E2%9A%A1%EF%B8%8F%20Real-time%20wrong%20vs%20correct%20form%0A%E2%9A%A1%EF%B8%8F%20Web%2C%20iOS%20%26%20Android%20players%0A%0AInstant%20fitness%20app%20stack%20%F0%9F%91%87%0Ahttps%3A//github.com/cihataykas/talktofit-3d-exercises)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通人还在花几万块请动捕团队拍视频，顶尖极客已经用代码降维打击了！
+
+刚刚 GitHub 爆火的 talktofit-3d-exercises，一口气开源了 682 个完整的 3D 健身动作库，把行业认知差打得粉碎。
+
+普通做法：
+录制上千个 GB 的视频，CDN 流量费贵得肉疼，用户卡顿掉线，想加个“错误动作示范”还得重新找演员拍。
+
+顶级十倍杠杆：
+它完全没有视频，所有动作全是用代码写的骨骼运动，每个动作仅 160KB！实时在客户端渲染，随手就能：
+- 360° 无死角旋转身体、放慢动作、透视单块发力肌肉
+- 实时一键切换“标准姿势”与“2~3 种常见错误动作”
+- 开箱自带 Web、iPhone、Android 全平台播放器
+- MIT 协议完全开源，商业级代码直接免费拿走
+
+配合现在的 AI 姿态识别或者做一个小而美的出海健身独立产品，这就是一人公司的军火库。
+
+传送门：https://github.com/cihataykas/talktofit-3d-exercises
+
+#独立开发 #出海 #副业搞钱 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%81%A5%E8%BA%AB%E8%B5%9B%E9%81%93%E4%BF%A1%E6%81%AF%E5%B7%AE%E8%A2%AB%E5%BD%BB%E5%BA%95%E5%87%BB%E7%A2%8E%EF%BC%81%0A%E5%85%A8%E7%BD%91%E5%BC%80%E6%BA%90%E9%A6%96%E4%B8%AA%E2%80%9C%E7%BA%AF%E4%BB%A3%E7%A0%81%E9%A9%B1%E5%8A%A8%E2%80%9D%E7%9A%84%20680%2B%20%E5%A5%97%203D%20%E5%8A%A8%E4%BD%9C%E5%BA%93%EF%BC%9A%0A%0A%E2%9C%85%20%E4%BB%85%20160KB%20%E6%9E%81%E8%BD%BB%E6%96%87%E4%BB%B6%EF%BC%8C%E5%BC%83%E7%94%A8%E6%AD%BB%E9%87%8D%E8%A7%86%E9%A2%91%0A%E2%9C%85%20%E7%94%B7%E5%A5%B3%E5%8F%8C%E6%A8%A1%2B360%E5%BA%A6%E6%97%8B%E8%BD%AC%2B%E9%94%99%E5%AF%B9%E5%A7%BF%E5%8A%BF%E5%AF%B9%E6%AF%94%0A%E2%9C%85%20%E9%99%84%E5%B8%A6%20Web/iOS/%E5%AE%89%E5%8D%93%E6%92%AD%E6%94%BE%E5%99%A8%0A%E4%B8%80%E4%BA%BA%E5%81%9A%E5%87%BA%E4%B8%93%E4%B8%9A%E7%BA%A7%E5%81%A5%E8%BA%ABApp%F0%9F%91%87%0Ahttps%3A//github.com/cihataykas/talktofit-3d-exercises)**
+
+---
+
+## 12. [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **1,264** (~1264 (7天内新建))
+- **官方介绍**: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most solo founders leave thousands on the table because they misread A/B tests.
+
+Conversion dropped from 8.0% to 7.1%? Panic roll back.
+Revenue spiked on day 2? Ship it immediately.
+
+Both are dead wrong.
+
+Adapty just open-sourced `paywall-expert` — a dedicated Claude Code skill that stops the pricing guesswork cold:
+
+• Feeds real sample sizes directly into Claude
+• Computes net revenue per user (factoring in the 15% store fee cut)
+• Tells you clearly: SHIP, HOLD, or ROLL BACK with statistical confidence intervals
+• Installs in seconds via `/plugin` or Cursor/Codex
+
+Extreme leverage for independent developers. Stop vibe-pricing your software factory.
+
+Repo: https://github.com/adaptyteam/paywall-expert
+
+#buildinpublic #indiehackers #ai #saas
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20guessing%20your%20pricing%20in%20the%20dark%20%F0%9F%93%89%0A%0APaywall%20Expert%20gives%20Claude%20Code%20the%20power%20to%20decide%3A%20Ship%2C%20Hold%2C%20or%20Roll%20Back%20based%20on%20net%20revenue%20math.%0A%0A%E2%9A%A1%EF%B8%8F%201%2C200%2B%20stars%20in%207%20days%0A%E2%9A%A1%EF%B8%8F%20Deducts%2015%25%20app%20fee%20automatically%0A%0ARun%20it%3A%20https%3A//github.com/adaptyteam/paywall-expert)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多一人公司改客单价全凭感觉：转化率一跌就吓得回滚，收入一涨就盲目全量，直接把摇钱树砍成了柴火。
+
+顶级的搞钱玩家，只看扣除抽成后的每个用户净收入（Net RPU）和置信区间。
+
+Adapty 刚刚开源了 paywall-expert，把定价决策直接装进了 Claude Code / Cursor：
+
+• 输入两组测试数据，自动剔除 15% 商店抽成
+• 算清样本量：还要跑多少千用户才算真正胜出
+• 斩钉截铁的指令：SHIP（上线）、HOLD（等待）、还是 ROLL BACK（回滚）
+• 纯 Python 3.8+ 零额外依赖，一条命令挂载
+
+代码写完不是终点，把变现漏斗堵死才叫真正的十倍杠杆。强烈建议所有做 App 出海与独立开发的兄弟加到工作流里！
+
+🔗 项目地址：https://github.com/adaptyteam/paywall-expert
+
+#独立开发 #一人公司 #出海搞钱 #Claude #AI编程
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=90%25%E5%87%BA%E6%B5%B7%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%E9%83%BD%E5%9C%A8%E9%9D%A0%E7%9B%B4%E8%A7%89%E4%B9%B1%E6%94%B9%E5%86%85%E8%B4%AD%E5%AE%9A%E4%BB%B7%F0%9F%92%B8%0A%0AAdapty%E5%BC%80%E6%BA%90%E7%9A%84%20Claude%20%E6%8F%92%E4%BB%B6%20paywall-expert%EF%BC%9A%0A%E2%9C%85%20%E8%BE%93%E5%85%A5AB%E6%B5%8B%E8%AF%95%E6%A0%B7%E6%9C%AC%0A%E2%9C%85%20%E6%89%A3%E9%99%A415%25%E8%8B%B9%E6%9E%9C%E7%A8%8E%0A%E2%9C%85%20%E7%AE%97%E6%B3%95%E7%9B%B4%E6%8E%A5%E8%BE%93%E5%87%BA%EF%BC%9A%E5%8F%91%E5%B8%83/%E7%AD%89%E5%BE%85/%E5%9B%9E%E6%BB%9A%0A%0A%E6%90%9E%E9%92%B1%E5%88%A9%E5%99%A8%EF%BC%9Ahttps%3A//github.com/adaptyteam/paywall-expert)**
+
+---
+
+## 13. [imetn/homelab-os](https://github.com/imetn/homelab-os)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Go` | ⭐ **1,164** (~1164 (7天内新建))
+- **官方介绍**: OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+OpenWrt's default LuCI interface felt like configuring an IBM mainframe in 1998.
+
+Now a single Go binary just gave your home gateway the sleekest UI on the planet.
+
+HomeLab OS went viral (1,100+ stars in a week) because it solves the ultimate homelab headache without cloud bloat:
+
+• Zero external databases. Zero SaaS accounts.
+• Auto network rollback daemon so you never lock yourself out.
+• Live topology, real-time device traffic & Mihomo proxy routing.
+• Docker & Samba disk health dashboards.
+• Native MCP endpoint (`/mcp`): let your local AI agents manage your router.
+
+Pure developer leverage. Turn your x86 mini-PC into an enterprise-grade NOC.
+
+🔗 https://github.com/imetn/homelab-os
+
+#Homelab #OpenWrt #SelfHosted #Golang #Networking
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=OpenWrt%20router%20UI%20finally%20got%20dragged%20into%202025%20%F0%9F%94%A5%0A%0AMeet%20HomeLab%20OS%3A%0A%E2%80%A2%20Real-time%20network%20topology%0A%E2%80%A2%20nftables%20device%20limits%0A%E2%80%A2%20Mihomo%20proxy%20routing%0A%E2%80%A2%20Zero%20cloud%20/%20zero%20external%20DB%0A%E2%80%A2%20Built-in%20MCP%20interface%20for%20AI%20agents%0A%0A1%2C100%2B%20%E2%AD%90%20in%20days%3A%0Ahttps%3A//github.com/imetn/homelab-os)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通折腾软路由：装一堆乱七八糟的插件，改错一个配置直接断网变砖，哭着找网线直连重刷系统。
+
+高手降维打击：用最底层的确定性，换来极致的可控感。
+
+刚开源7天就爆了1100+星的 HomeLab OS，把折腾软路由的认知差直接击碎：
+• 单一 Go 二进制跑在网关，不需要外部数据库，不依赖任何第三方云端
+• 实时设备测速、户型拓扑、nftables 秒级管控限速，网络发生过什么一目了然
+• 自带独立回滚守护进程 + 救援端口，改崩了没确认就自动回滚，永不失联
+• 甚至内置了无状态 MCP 接口，直接让你的本地 AI Agent 接管家庭网络排障！
+
+代码开源且完全透明，软路由从此变成生产力中枢。
+
+🔗 源码直达：https://github.com/imetn/homelab-os
+
+#软路由 #OpenWrt #自建服务 #Homelab #AI工具
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%AF%B9%E7%9D%80%E7%AE%80%E9%99%8B%E7%9A%84%E8%BD%AF%E8%B7%AF%E7%94%B1%E5%90%8E%E5%8F%B0%E6%8A%93%E7%8B%82%E4%BA%86%EF%BC%81%0A%0A7%E5%A4%A9%E6%96%A9%E8%8E%B71100%2B%E6%98%9F%E7%9A%84%20HomeLab%20OS%20%E6%8A%8A%20OpenWrt%20%E5%81%9A%E6%88%90%E4%BA%86%E7%A7%91%E5%B9%BB%E6%8E%A7%E5%88%B6%E5%8F%B0%EF%BC%9A%0A%E2%9C%85%20%E5%8D%95%E4%B8%80%20Go%20%E6%96%87%E4%BB%B6%EF%BC%8C%E9%9B%B6%E4%BA%91%E7%AB%AF%E7%BB%91%E5%AE%9A%0A%E2%9C%85%20%E5%AE%9E%E6%97%B6%E6%8B%93%E6%89%91%2B%E9%99%90%E9%80%9F%E6%96%AD%E7%BD%91%0A%E2%9C%85%20%E6%94%B9%E5%9D%8F%E8%87%AA%E5%8A%A8%E5%9B%9E%E6%BB%9A%E4%B8%8D%E6%80%95%E5%A4%B1%E8%81%94%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E6%94%AF%E6%8C%81%20MCP%20%E6%8E%A5%E5%85%A5%20AI%0A%0A%F0%9F%94%97%20https%3A//github.com/imetn/homelab-os)**
+
+---
+
+## 14. [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **1,120** (~1120 (7天内新建))
+- **官方介绍**: Efficient KV-Cache & Fast-Weight Prefill for coding and language
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The physical limit of LLM coding agents just got pulverized.
+
+Historically, running a 128K context window across multiple code repos meant either burning $50k/mo on clusters or watching your 48GB GPU explode instantly from KV-cache bloat.
+
+This open-source repo just changed the physics for solo devs:
+
+Meet HKV-CUDA-L4 — serving a 35B hybrid model at 128K on a single NVIDIA L40S.
+
+How it works:
+• Constant-VRAM NVMe L4 storage: 0 B GPU memory for idle repos
+• Flat ~109 MiB active state whether you pass 16K or 133K tokens
+• 1,371.65 tok/s throughput (B=32)
+• 116×–220× faster incremental repo diff updates
+• Zero VRAM drift
+
+One box. Entire enterprise-scale codebases. Zero cloud bloat.
+
+Repo: https://github.com/Symbolia-Assurance/hybrid-cls-v2
+
+#AI #OpenSource #MachineLearning #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Running%20128K%20context%20usually%20melts%20your%20VRAM.%20Not%20anymore.%0A%0Ahkv-cuda-l4%20runs%2035B%20models%20flat%20on%20ONE%20L40S%20GPU%20%2848GB%29%3A%0A%0A%E2%9A%A1%20~109%20MiB%20active%20state%20for%20133K%20tokens%0A%E2%9A%A1%200%20B%20GPU%20memory%20per%20idle%20repo%0A%E2%9A%A1%201%2C371%20tok/s%0A%0APure%20builder%20leverage%3A%0Ahttps%3A//github.com/Symbolia-Assurance/hybrid-cls-v2)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多做AI代码助手的朋友被算力成本逼上绝路：跑个128K超长上下文，几万行代码丢进去，几万块的显存瞬间被KV Cache吃爆，只能眼睁睁看云账单飙血。
+
+顶级高手的打法早就变了：用架构创新彻底干翻物理显存限制！
+
+刚开源的 hybrid-cls-v2 (HKV-CUDA-L4) 堪称神级杠杆：单张48G L40S显卡，直接跑通35B大模型的128K全量推理。
+
+颠覆认知的核心数据：
+• 闲置代码库：显存占用直降到 0 Byte
+• 16K到133K上下文：活跃显存死死锁在 ~109 MiB
+• 增量代码更新：提速 116x - 220x
+• 吞吐速度：直接干到 1371.65 tok/s
+
+门槛其实极低，基于vLLM v1和Triton，开箱即用。一人软件工场的超大代码库理解底座，今天起正式平民化！
+
+开源地址：https://github.com/Symbolia-Assurance/hybrid-cls-v2
+
+#独立开发 #AI工具 #一人公司 #技术出海
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E7%A7%9F8%E5%8D%A1H100%E8%B7%91%E9%95%BF%E6%96%87%E6%9C%AC%E4%BA%86%EF%BC%81%0A%0A%E6%96%B0%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%E7%9B%B4%E6%8E%A5%E6%8A%8A35B%E6%A8%A1%E5%9E%8B128K%E4%B8%8A%E4%B8%8B%E6%96%87%E5%8E%8B%E8%BF%9B%E5%8D%95%E5%BC%A048G%E6%98%BE%E5%8D%A1%EF%BC%9A%0A%E2%9C%85%20%E9%97%B2%E7%BD%AE%E4%BB%A3%E7%A0%81%E5%BA%930%E6%98%BE%E5%AD%98%E5%8D%A0%E7%94%A8%0A%E2%9C%85%20133K%E4%B8%8A%E4%B8%8B%E6%96%87%E4%BB%85%E5%8D%A0109M%E6%98%BE%E5%AD%98%0A%E2%9C%85%20%E5%90%9E%E5%90%90%E9%AB%98%E8%BE%BE1371%20tok/s%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E7%AE%97%E5%8A%9B%E6%9D%A0%E6%9D%86%E6%8B%89%E6%BB%A1%EF%BC%9A%0Ahttps%3A//github.com/Symbolia-Assurance/hybrid-cls-v2)**
+
+---
+
+## 15. [rahilp/second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **1,087** (43 stars today)
+- **官方介绍**: One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The biggest productivity tax in AI today? Retyping your tech stack, preferences, and context into 4 different chat windows.
+
+Claude doesn't know what Cursor did.
+ChatGPT forgot your coding rules.
+Codex has zero context.
+
+This open-source tool just solved unified AI memory forever.
+
+Meet Second Brain:
+⚡️ One single memory layer across Claude, Cursor, ChatGPT & MCP tools
+⚡️ Store a preference or snippet once — recalled everywhere automatically
+⚡️ Self-hosted entirely on Cloudflare's free tier (zero server costs)
+⚡️ 100% private: your data stays in your own KV/D1 database
+
+Stop paying the context tax. Solo founders need extreme leverage, not manual sync.
+
+🔗 https://github.com/rahilp/second-brain-cloudflare
+
+#DeveloperTools #AI #Cloudflare #Cursor #Claude #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20re-explaining%20context%20to%20every%20AI%20tool%20you%20use%20%F0%9F%A4%A6%E2%80%8D%E2%99%82%EF%B8%8F%0A%0ASecond%20Brain%20gives%20Claude%2C%20Cursor%2C%20%26%20ChatGPT%20unified%20shared%20memory.%0A%0A%E2%80%A2%20Store%20once%2C%20recall%20anywhere%0A%E2%80%A2%20Native%20MCP%20protocol%0A%E2%80%A2%20100%25%20free%20on%20Cloudflare%20Workers%0A%0AInstant%20leverage%3A%20https%3A//github.com/rahilp/second-brain-cloudflare)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这是我今年见过最痛快的 AI 提效神器，没有之一。
+
+普通人玩 AI：在 ChatGPT 里发一遍代码库架构，切到 Claude 又得粘一遍，打开 Cursor 还得重置配置，效率全耗在“上下文搬运”上。
+
+高手做一人公司：直接上一套统一大脑。今天在 GitHub 爆火的 second-brain-cloudflare 把所有孤岛全砸碎了！
+
+它的底层逻辑太性感：
+🔹 全局记忆互通：Cursor 写过的业务规范，Claude、ChatGPT 自动秒懂
+🔹 标准 MCP 协议：原生接入主流大模型，毫无兼容阻碍
+🔹 零成本白嫖：直接跑在 Cloudflare 免费层，免服务器、抗高并发
+🔹 数据自托管：代码和隐私全部落在自己的 Cloudflare 库，不泄露任何商业机密
+
+把时间浪费在重复喂 Prompt 上是最愚蠢的内耗。降维打击从统一上下文开始。
+
+传送门：https://github.com/rahilp/second-brain-cloudflare
+
+#AI工具 #独立开发 #Cursor #Claude #一人公司 #开源项目
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BD%A0%E8%BF%98%E5%9C%A8%E6%AF%8F%E4%B8%AAAI%E7%AA%97%E5%8F%A3%E9%87%8D%E5%A4%8D%E6%95%B2%E8%83%8C%E6%99%AF%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E8%A0%A2%E5%93%AD%E4%BA%86%EF%BC%81%0A%0A%E5%BC%80%E6%BA%90%E5%88%A9%E5%99%A8%E6%8A%8A%20Claude%E3%80%81Cursor%E3%80%81ChatGPT%20%E8%AE%B0%E5%BF%86%E5%BD%BB%E5%BA%95%E6%89%93%E9%80%9A%EF%BC%9A%0A%E2%9C%85%20%E5%BD%95%E5%85%A5%E4%B8%80%E6%AC%A1%EF%BC%8C%E5%85%A8%E7%AB%AF%E8%87%AA%E5%8A%A8%E5%90%8C%E6%AD%A5%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E6%94%AF%E6%8C%81%20MCP%20%E5%8D%8F%E8%AE%AE%0A%E2%9C%85%20%E9%83%A8%E7%BD%B2%E5%9C%A8%20Cloudflare%20%E6%B0%B8%E4%B9%85%E7%99%BD%E5%AB%96%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%9D%A0%E6%9D%86%E6%8B%89%E6%BB%A1%EF%BC%9Ahttps%3A//github.com/rahilp/second-brain-cloudflare)**
+
+---
+
+
+---
+
+---
+
 ## 1. [typeorm/typeorm](https://github.com/typeorm/typeorm)
 - **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **36,742** (10 stars today)
 - **官方介绍**: TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.

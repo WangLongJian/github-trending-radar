@@ -6299,8 +6299,113 @@
       "url": "https://github.com/Keven-Crick/esp32-space-observatory",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "OpenBMB/MiniCPM-o": {
+      "date": "2027-01-01",
+      "stars": 28148,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "nocobase/nocobase": {
+      "date": "2027-01-01",
+      "stars": 25507,
+      "url": "https://github.com/nocobase/nocobase",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "nexu-io/openmotion": {
+      "date": "2027-01-01",
+      "stars": 21893,
+      "url": "https://github.com/nexu-io/openmotion",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "huggingface/speech-to-speech": {
+      "date": "2027-01-01",
+      "stars": 14408,
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "hatchet-dev/hatchet": {
+      "date": "2027-01-01",
+      "stars": 8851,
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "cloudflare/kitesurf": {
+      "date": "2027-01-01",
+      "stars": 3389,
+      "url": "https://github.com/cloudflare/kitesurf",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Akkudoktor-EOS/EOS": {
+      "date": "2027-01-01",
+      "stars": 2068,
+      "url": "https://github.com/Akkudoktor-EOS/EOS",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "mino-minomushi/NatuPy": {
+      "date": "2027-01-01",
+      "stars": 1835,
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "anomalyco/bleed": {
+      "date": "2027-01-01",
+      "stars": 1276,
+      "url": "https://github.com/anomalyco/bleed",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "farrashaykar/not-just-x": {
+      "date": "2027-01-01",
+      "stars": 1182,
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "xraymemory/shrooms.md": {
+      "date": "2027-01-01",
+      "stars": 1103,
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "34306/jinsb": {
+      "date": "2027-01-01",
+      "stars": 1037,
+      "url": "https://github.com/34306/jinsb",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "destacalestari56/wan-motion-review": {
+      "date": "2027-01-01",
+      "stars": 996,
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Dafenxz0/blooddesk": {
+      "date": "2027-01-01",
+      "stars": 880,
+      "url": "https://github.com/Dafenxz0/blooddesk",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "indahcajames65/wan-video-cost-comparison": {
+      "date": "2027-01-01",
+      "stars": 863,
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2026-12-31T07:45:04.055127"
+  "last_run": "2027-01-01T07:56:00.968939"
 }

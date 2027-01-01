@@ -8,6 +8,816 @@
 
 ---
 
+## 1. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Python` | ⭐ **28,148** (213 stars today)
+- **官方介绍**: See, listen, and speak while thinking and acting.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+OpenAI charge you $20/mo to talk to ChatGPT. Meanwhile, open-source just cracked real-time full-duplex omni-modal AI on consumer hardware.
+
+Meet MiniCPM-o 5.5.
+
+Before: Stitching together whisper + LLM + TTS with 2.5s lag, broken interruptions, and astronomical API bills.
+After: A single native end-to-end model that sees, listens, thinks, and talks back instantly.
+
+Why this changes everything for solo builders:
+✅ 35B-A3B MoE: Lightning fast edge inference
+✅ Native Full-Duplex: Natural human-level interruptions
+✅ Omnimodal: Processes live video feed + audio simultaneously
+✅ End-to-end speech: Preserves emotion, tone, and nuance
+
+The solopreneur hardware stack just got a massive upgrade. Your local AI Jarvis is officially reality.
+
+Star the repo before everyone else catches on:
+https://github.com/OpenBMB/MiniCPM-o
+
+#AI #OpenSource #MachineLearning #BuildInPublic
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=GPT-4o%20level%20voice%20%26%20vision%20running%20locally%3F%20%F0%9F%A4%AF%0A%0AMeet%20MiniCPM-o%205.5%3A%0A%E2%9A%A1%20Native%20full-duplex%20omni-modal%0A%E2%9A%A1%2035B-A3B%20MoE%20architecture%0A%E2%9A%A1%20Sees%2C%20listens%20%26%20speaks%20in%20real%20time%0A%0AYour%20edge-device%20Jarvis%20is%20here%3A%0Ahttps%3A//github.com/OpenBMB/MiniCPM-o)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是真金白银。普通人还在给闭源API按Token付费，聪明的一人公司已经用本地全模态模型做降维打击了。
+
+OpenBMB刚刚开源的 MiniCPM-o 5.5，彻底把端侧多模态卷到了新高度。
+
+以前做AI语音助手：STT转文字 + 大模型推理 + TTS合成，延迟高到怀疑人生，一句话被打断整个流程崩溃。
+现在用 MiniCPM-o 5.5：
+🔥 原生全双工架构：听和说无缝并行，随时插话打断，毫无机械感
+🔥 视觉/听觉/语言一体化：直接看摄像头、听声音输入、流式语音输出
+🔥 35B-A3B MoE架构：激活参数极小，普通消费级显卡甚至端侧直接跑
+🔥 零API成本：打造属于你自己的24小时实时私人助理/硬件Agent
+
+开源地址收好，抢先构建下一代具身智能：
+https://github.com/OpenBMB/MiniCPM-o
+
+#开源项目 #大模型 #独立开发 #AI创业
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%8A%B1%E5%A4%A9%E4%BB%B7%E4%B9%B0%E5%A4%9A%E6%A8%A1%E6%80%81API%E4%BA%86%EF%BC%81%0A%E5%9B%BD%E4%BA%A7%E5%BC%80%E6%BA%90%E7%A5%9E%E4%BD%9C%20MiniCPM-o%205.5%20%E7%82%B8%E5%9C%BA%EF%BC%9A%0A%E2%9C%85%20%E5%8E%9F%E7%94%9F%E5%85%A8%E5%8F%8C%E5%B7%A5%EF%BC%9A%E8%BE%B9%E7%9C%8B%E8%BE%B9%E5%90%AC%E8%BE%B9%E8%AF%B4%0A%E2%9C%85%2035B-A3B%20MoE%EF%BC%9A%E7%AB%AF%E4%BE%A7%E6%9E%81%E9%80%9F%E6%8E%A8%E7%90%86%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E6%89%93%E7%A0%B4%E6%89%93%E6%96%AD%E5%BB%B6%E8%BF%9F%0A%E7%9C%9F%E6%AD%A3%E7%9A%84%E4%BA%BA%E6%89%8B%E4%B8%80%E4%B8%AA%E6%9C%AC%E5%9C%B0%E8%B4%BE%E7%BB%B4%E6%96%AF%EF%BC%81%0A%F0%9F%94%97%20https%3A//github.com/OpenBMB/MiniCPM-o)**
+
+---
+
+## 2. [nocobase/nocobase](https://github.com/nocobase/nocobase)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **25,507** (21 stars today)
+- **官方介绍**: NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI coding agents produce absolute slop the second you ask for enterprise features.
+
+They hallucinate permission matrices, fail on complex auth, and break nested workflows.
+
+NocoBase just solved the single biggest bottleneck for solo founders:
+
+Instead of generating raw code from 0, your AI agents build on top of a battle-tested enterprise foundation.
+
+What comes out of the box (25.5k ⭐):
+✨ 30+ enterprise capabilities ready on day 1
+✨ Granular RBAC, SSO, & organization trees
+✨ Visual workflow builder with multi-level approvals
+✨ 100% open-source & fully self-hostable
+
+A solo engineer can now ship internal ERPs, CRM platforms, and custom B2B portals in an afternoon.
+
+Extreme leverage has arrived.
+
+Check it out: https://github.com/nocobase/nocobase
+
+#buildinpublic #opensource #developer #AIagents
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20letting%20AI%20code%20enterprise%20apps%20from%20scratch%20%F0%9F%9B%91%0A%0ANocoBase%20gives%20AI%20agents%2030%2B%20ready-to-use%20primitives%3A%0A%E2%9C%85%20RBAC%20%26%20auth%0A%E2%9C%85%20Workflows%20%26%20approvals%0A%E2%9C%85%20Scalable%20no-code%20backend%0A%0ABuild%20SaaS%20in%20hours%2C%20not%20months.%0A%0A%F0%9F%94%97%20https%3A//github.com/nocobase/nocobase)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+普通开发者：用AI写SaaS，连权限管理和审批流都要死磕两周，全是不可维护的AI屎山。
+
+顶级一人团队：直接调用现成底座，1天上线企业级系统直接变现。
+
+这就是25.5k星开源神器 NocoBase 带来的暴击：
+
+它本质上是给 Coding Agent 量身定制的「企业级底座」！AI不需要从零造轮子，而是基于它现成的30+企业功能快速搭建：
+
+📌 颗粒度极细的组织架构与RBAC权限体系
+📌 可视化工作流与多级审批系统
+📌 插件化无代码架构，随时随地扩展业务逻辑
+📌 100%开源可私有化部署，数据安全无忧
+
+不用懂复杂架构，一个人就是一家软件外包公司。信息差和杠杆工具才是打工人的翻盘王牌。
+
+赶紧收藏跑跑看：https://github.com/nocobase/nocobase
+
+#独立开发 #一人公司 #开源项目 #副业赚钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%AE%A9AI%E4%BB%8E%E9%9B%B6%E7%A1%AC%E5%86%99%E4%BC%81%E4%B8%9A%E7%BA%A7%E7%B3%BB%E7%BB%9F%E4%BA%86%EF%BC%81%0A%E5%BC%80%E6%BA%90%E6%96%A9%E8%8E%B725.5k%E6%98%9F%E7%9A%84%20NocoBase%EF%BC%8C%E7%9B%B4%E6%8E%A5%E7%BB%99AI%E8%A3%85%E4%B8%8A%E4%BC%81%E4%B8%9A%E5%BA%95%E5%BA%A7%EF%BC%9A%0A%E2%9C%85%2030%2B%E5%BC%80%E7%AE%B1%E5%8D%B3%E7%94%A8%E8%83%BD%E5%8A%9B%0A%E2%9C%85%20%E6%9D%83%E9%99%90/%E5%AE%A1%E6%89%B9/%E7%BB%84%E7%BB%87%E6%9E%B6%E6%9E%84%0A%E2%9C%85%20%E5%91%8A%E5%88%ABAI%E5%B9%BB%E8%A7%89%E4%BB%A3%E7%A0%81%0A%E4%B8%80%E4%BA%BA%E5%B9%B2%E7%BF%BB%E6%95%B4%E4%B8%AA%E5%A4%96%E5%8C%85%E5%9B%A2%E9%98%9F%20%F0%9F%91%87%0Ahttps%3A//github.com/nocobase/nocobase)**
+
+---
+
+## 3. [nexu-io/openmotion](https://github.com/nexu-io/openmotion)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `TypeScript` | ⭐ **21,893** (103 stars today)
+- **官方介绍**: The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop paying video agencies $5,000/mo to animate slides and social clips.
+
+The solo-founder video stack just leaped 5 years forward. Meet OpenMotion — the open-source Claude Motion & CapCut killer with 21k+ stars.
+
+Here is how insane the leverage is:
+
+BEFORE:
+- 6 hours keyframing in After Effects
+- Tweaking fonts and brand palettes by hand
+- Re-rendering across 4 aspect ratios
+
+NOW WITH OPENMOTION:
+- Drop in ANY high-performing reference video
+- Let AI agents extract motion graphics automatically
+- Apply your custom brand kit in 1-click
+- Export 4K MP4s for Shorts, Reels & TikTok instantly
+- Integrates with 22 agents (Claude Code, Codex, DSH)
+- No FFmpeg or local setup needed via web cloud
+
+One builder with this tool outproduces an entire creative studio.
+
+Repo: https://github.com/nexu-io/openmotion
+
+#AI #OpenSource #SoloFounder #BuildInPublic #VideoAutomation
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=CapCut%20and%20AE%20just%20got%20disrupted%20by%20open%20source.%20%F0%9F%94%A5%0A%0AOpenMotion%20lets%20you%20feed%20ANY%20reference%20video%20and%20instantly%20remixes%20it%20into%20editable%20motion%20graphics.%0A%0A%E2%80%A2%2022%20AI%20agents%20supported%0A%E2%80%A2%20Auto%20brand%20kit%20adaptation%0A%E2%80%A2%20Multi-platform%20export%0A%0A%F0%9F%94%97%20https%3A//github.com/nexu-io/openmotion)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+这就是一人公司时代最底层的认知差：普通人还在按帧扣AE做动效，顶级操盘手早已用开源自动化矩阵量产爆款视频。
+
+今天狂砍2万+星的开源项目 OpenMotion，彻底撕开了剪映与 Claude Motion 的护城河。
+
+痛点对比太扎心：
+过去：找外包一条MG动效报价几千块，沟通改版折腾一周；自己剪辑耗光一整天精力。
+现在：直接扔给它一条同行的百万爆款视频，AI自动拆解运动轨迹，注入你自己的Logo与品牌视觉规范，几分钟内一键生成可自由编辑的高清短视频，并适配全平台尺寸。
+
+更狠的是：
+- 深度支持 Claude Code、Codex 等 22 种智能体编排
+- 内置 300+ 动效实战指南
+- 云端纯浏览器可用，无需装复杂的 Python、FFmpeg 或配置本地环境
+
+技术平权时代，不要用低效的体力劳动去感动自己，把精力留给搞流量和搞钱。
+
+项目链接：https://github.com/nexu-io/openmotion
+
+#一人公司 #搞钱 #独立开发 #出海 #AI视频
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E5%BC%80AE%E9%80%90%E5%B8%A7%E8%B0%83%E5%8A%A8%E6%95%88%E4%BA%86%EF%BC%81%E5%BC%80%E6%BA%90%E6%A0%B8%E5%BC%B9%20OpenMotion%20%E6%9D%80%E7%96%AF%E4%BA%86%F0%9F%94%A5%0A%E7%9B%B4%E6%8E%A5%E5%96%82%E4%BB%BB%E6%84%8F%E5%AF%B9%E6%A0%87%E8%A7%86%E9%A2%91%EF%BC%8CAI%E7%A7%92%E8%BD%AC%E5%B8%A6%E4%BD%A0%E5%93%81%E7%89%8C%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%8F%AF%E7%BC%96%E8%BE%91%E5%8A%A8%E6%95%88%E7%9F%AD%E8%A7%86%E9%A2%91%EF%BC%81%0A%0A%E2%9C%85%E6%97%A0%E9%9C%80%E8%A3%85FFmpeg%E4%B8%8E%E6%9C%AC%E5%9C%B0%E7%8E%AF%E5%A2%83%0A%E2%9C%85%E6%94%AF%E6%8C%8122%E7%A7%8DAI%20Agent%E5%8D%8F%E5%90%8C%0A%E2%9C%85%E4%B8%80%E9%94%AE%E5%88%86%E5%8F%91%E5%A4%9A%E5%B9%B3%E5%8F%B0%E5%85%A8%E5%B0%BA%E5%AF%B8%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%90%9E%E9%92%B1%E5%88%A9%E5%99%A8%F0%9F%91%87%0Ahttps%3A//github.com/nexu-io/openmotion)**
+
+---
+
+## 4. [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Python` | ⭐ **14,408** (258 stars today)
+- **官方介绍**: Build voice agents with open-source models
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+OpenAI's Realtime API is bleeding builders dry. Hugging Face just killed that excuse.
+
+Meet speech-to-speech: A production-ready, ultra low-latency Voice Agent running 100% locally on your machine.
+
+Before:
+❌ $0.06 - $0.24 per min to OpenAI
+❌ Cloud latency & privacy leaks
+❌ Locked into vendor ecosystems
+
+After:
+✅ $0 forever: 100% open-source & offline
+✅ Modular pipeline: Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS
+✅ Drop-in compatibility: Speaks OpenAI Realtime protocol over WebRTC/WebSocket
+✅ Proven in production: Powers thousands of Reachy Mini robots
+
+One terminal command turns your laptop into a real-time conversational AI factory.
+
+Repo: https://github.com/huggingface/speech-to-speech
+
+#OpenSource #AI #VoiceAI #Developers #Solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20paying%20OpenAI%20Realtime%20API%20bills.%20%F0%9F%92%B8%0A%0AHugging%20Face%20just%20dropped%20a%20100%25%20local%2C%20low-latency%20Voice%20Agent%3A%0A%E2%9A%A1%200%20API%20keys%20/%20runs%20offline%0A%E2%9A%A1%20Silero%20%2B%20Parakeet%20%2B%20Qwen%20pipeline%0A%E2%9A%A1%20Drop-in%20OpenAI%20Realtime%20replacement%0A%0ALink%3A%20https%3A//github.com/huggingface/speech-to-speech)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差就是真金白银。普通开发者还在按分钟给闭源巨头交高昂的Realtime API账单，顶级极客早就用一台本地设备把语音Agent成本干到了零。
+
+Hugging Face 刚刚开源了 speech-to-speech：一套完全在本地机器运行的极低延迟实时语音交互系统！
+
+为什么这项目一天爆涨上千星？
+1. 零成本+隐私闭环：不用任何API Key，不连外网，全流程100%跑在你电脑上。
+2. 顶级开源全明星组合：Silero VAD检测 + Parakeet识别 + Qwen3.5推理 + Qwen3-TTS发音，每个环节都能自由替换。
+3. 无缝平替：完美兼容 OpenAI Realtime 协议（支持 WebSocket & WebRTC），以前接好 OpenAI 的前端一行代码不改直接平移过来。
+
+这套架构已经在成千上万台实体机器人上经受了量产验证。单人AI超级个体搞本地硬件、语音助手、全自动化客服的终极底座来了。
+
+项目地址：https://github.com/huggingface/speech-to-speech
+
+#AI工具 #独立开发 #开源 #大模型 #技术破局
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E6%8C%89%E5%88%86%E9%92%9F%E7%BB%99OpenAI%E4%BA%A4%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E8%B4%B9%E4%BA%86%EF%BC%81%0A%0AHugging%20Face%E6%8A%8A%E5%85%A8%E5%A5%97%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3Agent%E7%AB%AF%E4%B8%8A%E6%9D%A5%E4%BA%86%EF%BC%9A%0A%E2%9C%85%200%20API%20Key%EF%BC%8C%E5%AE%8C%E5%85%A8%E6%9C%AC%E5%9C%B0%E7%A6%BB%E7%BA%BF%E8%BF%90%E8%A1%8C%0A%E2%9C%85%20%E5%AE%8C%E7%BE%8E%E5%85%BC%E5%AE%B9OpenAI%20Realtime%E5%8D%8F%E8%AE%AE%0A%E2%9C%85%20%E6%AF%AB%E7%A7%92%E7%BA%A7%E6%9E%81%E4%BD%8E%E5%BB%B6%E8%BF%9F%0A%0Ahttps%3A//github.com/huggingface/speech-to-speech)**
+
+---
+
+## 5. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Go` | ⭐ **8,851** (35 stars today)
+- **官方介绍**: 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Building multi-agent AI systems in 2025 is either pure leverage or endless debugging hell.
+
+Most devs glue together Celery, BullMQ, or heavyweight Temporal instances—wasting 40% of their build time just handling timeouts, state recovery, and retry logic.
+
+Hatchet fixes this completely.
+
+It’s a blazing-fast distributed engine built specifically for modern background tasks, AI agents, and durable workflows:
+
+• True fault tolerance: Resume failed workflows exactly where the LLM dropped context
+• Event-driven concurrency: Scale parallel agent loops effortlessly
+• First-class SDKs: Python & TypeScript integrations that feel totally native
+• Dead-simple self-hosting: Postgres-backed, ultra low overhead
+
+If you're building a solo software factory or scaling AI agents, this is the infra unfair advantage:
+https://github.com/hatchet-dev/hatchet
+
+#DevTools #AIAgents #BuildInPublic #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20building%20brittle%20AI%20agent%20pipelines%20that%20crash%20on%20step%204.%0A%0AHatchet%20replaces%20hacky%20Celery/Temporal%20setups%3A%0A%E2%9A%A1%20Distributed%20async%20engine%0A%E2%9A%A1%20Native%20multi-agent%20orchestration%0A%E2%9A%A1%20Zero-loss%20durable%20workflows%0A%0AScale%20to%20millions%20without%20DevOps%3A%20https%3A//github.com/hatchet-dev/hatchet)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+绝大多数做AI应用的人，根本死在业务跑通前，而是死在任务中断、超时和重试的泥潭里。
+
+普通做法：写一堆try-except加Redis队列，LLM接口一超时整个流程死锁，排查Bug通宵到天亮。
+顶级杠杆：用 Hatchet 直接接管所有后台调度与长生命周期 Agent 流程！
+
+这是近期 GitHub 上最值得星标的开源底座：
+1. 真正的持久化工作流：长流程哪怕服务器挂掉，重启后直接在中断步继续，无需重新调API烧钱
+2. 专为智能体打造：原生支持复杂并行依赖与事件驱动，让多Agent协同像写同步代码一样简单
+3. 极简部署：轻量Go核心+Postgres，彻底扔掉昂贵且难用的传统庞然大物
+
+一个人做超级单兵产品，靠的从来不是加班，而是顶级基建带来的不对称优势。
+开源地址：https://github.com/hatchet-dev/hatchet
+
+#AI工具 #独立开发 #开源项目 #技术变现
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E8%87%AA%E5%86%99%E8%84%9A%E6%9C%AC%E6%AD%BB%E7%A3%95%E5%A4%8D%E6%9D%82AI%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%BA%86%EF%BC%81%0A%0AHatchet%20%E5%BD%BB%E5%BA%95%E5%B9%B2%E7%A2%8E%E4%BC%A0%E7%BB%9F%E5%88%86%E5%B8%83%E5%BC%8F%E4%BB%BB%E5%8A%A1%E7%9A%84%E5%BC%80%E5%8F%91%E9%97%A8%E6%A7%9B%EF%BC%9A%0A%E2%9C%85%20%E4%B8%93%E4%B8%BAAI%20Agent%E4%B8%8E%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1%E8%AE%BE%E8%AE%A1%0A%E2%9C%85%20%E8%B6%85%E5%BC%BA%E6%96%AD%E7%82%B9%E9%87%8D%E8%AF%95%E4%B8%8E%E6%8C%81%E4%B9%85%E5%8C%96%0A%E2%9C%85%20%E5%BD%BB%E5%BA%95%E5%8F%96%E4%BB%A3%E8%87%83%E8%82%BF%E7%9A%84Celery/Temporal%0A%E4%B8%80%E4%BA%BA%E6%90%9E%E5%AE%9A%E5%8D%81%E4%BA%BA%E5%9B%A2%E9%98%9F%E6%9E%B6%E6%9E%84%EF%BC%9Ahttps%3A//github.com/hatchet-dev/hatchet)**
+
+---
+
+## 6. [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `TypeScript` | ⭐ **3,389** (150 stars today)
+- **官方介绍**: Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Headless Chrome is dead. Cloudflare just rewrote the entire web automation playbook.
+
+Meet Kitesurf: an experimental browser engine built from scratch to run entirely on Cloudflare Workers.
+
+Before:
+❌ Spin up bloated Docker containers just to screenshot a page
+❌ Pay massive AWS bills for idle Headless Chrome instances
+❌ Deal with 5s+ cold starts and memory leaks
+
+After:
+✅ Zero Chrome. Zero container bloat.
+✅ Parses HTML, runs JS, and captures screenshots at edge scale
+✅ Native CDP support (drop-in Puppeteer compatibility)
+✅ Ultra-lightweight sandbox powered by Dynamic Workers
+
+This is what real 10x developer leverage looks like. Infinite scale, edge-native, zero ops overhead.
+
+GitHub: https://github.com/cloudflare/kitesurf
+
+#Cloudflare #WebDev #BuildInPublic #SoftwareEngineering
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Cloudflare%20just%20quietly%20dropped%20the%20biggest%20infra%20flex%20of%202025%3A%20Kitesurf%20%F0%9F%A4%AF%0A%0AA%20full%20browser%20engine%20running%20directly%20on%20Workers.%0A%0A%E2%9A%A1%20Zero%20Chrome/containers%0A%E2%9A%A1%20Native%20CDP%20%2B%20Puppeteer%20support%0A%E2%9A%A1%20Millisecond%20cold%20starts%0A%0ALink%3A%20https%3A//github.com/cloudflare/kitesurf)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多做一人公司和出海搞钱的人，最大的认知差还在于「用最傻的基建干最贵的活」。
+
+每次做网页截图、数据抓取、自动化测试，普通人还在租几十美金一个月的服务器，硬啃臃肿的 Headless Chrome 容器，内存动不动被撑爆，冷启动卡死。
+
+顶级玩家已经在玩纯边缘架构了。
+
+Cloudflare 刚刚悄悄开源了神级项目：Kitesurf。它是一个直接在 Cloudflare Workers 上原生运行的实验性浏览器引擎！
+
+这不是普通的爬虫，而是纯正的浏览器引擎降维打击：
+✅ 彻底扔掉 Chrome 和 Docker 镜像，直接在边缘端解析 HTML/CSS/JS
+✅ 原生兼容 CDP 协议，你现有的 Puppeteer 脚本无缝迁移
+✅ 毫秒级响应，告别服务器空转成本，一人公司的算力杠杆直接拉满
+
+虽然目前需要 Dynamic Workers 环境，但底层的架构红利已经肉眼可见。谁先吃透边缘算力，谁就能把基建成本打到骨折。
+
+项目地址：https://github.com/cloudflare/kitesurf
+
+#出海搞钱 #独立开发 #Cloudflare #编程破局
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%A7%9F%E9%AB%98%E4%BB%B7%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B7%91%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8%E4%BA%86%EF%BC%81%0A%0ACloudflare%20%E5%88%9A%E5%88%9A%E5%BC%80%E6%BA%90%E4%BA%86%20Kitesurf%EF%BC%9A%E7%9B%B4%E6%8E%A5%E5%9C%A8%20Edge%20%E8%B7%91%E5%AE%8C%E6%95%B4%E6%B5%8F%E8%A7%88%E5%99%A8%E5%BC%95%E6%93%8E%EF%BC%81%0A%0A%F0%9F%94%A5%20%E5%91%8A%E5%88%AB%E8%87%83%E8%82%BF%20Chrome%20%E5%AE%B9%E5%99%A8%0A%F0%9F%94%A5%20%E5%8E%9F%E7%94%9F%E6%94%AF%E6%8C%81%20Puppeteer/CDP%0A%F0%9F%94%A5%20%E6%AF%AB%E7%A7%92%E7%BA%A7%E6%9E%81%E9%80%9F%E6%88%AA%E5%B1%8F%E6%B8%B2%E6%9F%93%0A%0A%F0%9F%94%97%20https%3A//github.com/cloudflare/kitesurf)**
+
+---
+
+## 7. [Akkudoktor-EOS/EOS](https://github.com/Akkudoktor-EOS/EOS)
+- **分类领域**: `🧠 大模型与算法前沿` | **语言**: `Python` | ⭐ **2,068** (15 stars today)
+- **官方介绍**: This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household devices. It includes predictive models for electricity prices (planned), load forecasting& dynamic optimization to maximize energy efficiency & minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The smartest founders don't just optimize code—they optimize physical burn rate.
+
+Energy volatility in 2025 is insane. If you run home labs, EV chargers, and heat pumps on static rules, you're literally burning cash every hour.
+
+Meet EOS (Energy Optimization System).
+It’s an open-source predictive scheduling engine built by @akkudoktor that plugs straight into Home Assistant and Node-RED.
+
+Before:
+❌ EV charges during peak grid prices
+❌ Heat pump runs when solar drops to zero
+❌ Home battery sits idle when power is cheap
+
+After EOS:
+✅ Ingests dynamic electricity market rates
+✅ Uses PV solar forecasts + consumption models
+✅ Outputs mathematically optimal charge/run schedules
+
+Extreme leverage isn't just about SaaS. It's automating physical infrastructure to zero-cost living.
+
+👉 https://github.com/Akkudoktor-EOS/EOS
+
+#OpenSource #HomeAutomation #IoT #CleanTech
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20letting%20dynamic%20power%20pricing%20drain%20your%20wallet.%20%E2%9A%A1%EF%B8%8F%0A%0AEOS%20is%20an%20open-source%20brain%20for%20your%20home%20energy%3A%0A%E2%80%A2%20Predicts%20electricity%20prices%0A%E2%80%A2%20Schedules%20heat%20pumps%20%26%20EV%20charging%0A%E2%80%A2%20Integrates%20with%20Home%20Assistant%0A%0APure%20developer%20leverage%3A%20https%3A//github.com/Akkudoktor-EOS/EOS)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差往往体现在最不起眼的地方：绝大多数人还在为阶梯电费和动态电价肉疼，顶尖极客已经用算法把电费打成负数了！
+
+普通人怎么搞？白天有太阳就硬扛着用，晚上插上电车随它冲，热泵全天无脑烧。
+真正懂杠杆的极客：用开源算法做全局动态规划。
+
+GitHub 爆火的 EOS（Energy Optimization System），由德国知名硬核工程师 Dr. Andreas Schmitz 发起，直接把家庭能源调度拉到工业级水准：
+
+⚡ 动态电价套利：接入实时电价，低谷蓄电、高峰放电
+⚡ 智能负载预测：结合明日天气与光伏发电模型算最优解
+⚡ 无缝接管设备：完美对接 Home Assistant 和 Node-RED，只给策略不抢控制权
+
+无需重构硬件，只要搭一套 Home Assistant，30分钟就能生成全屋最优调度方案。真正的技术杠杆，就是连物理世界的账单都能自动化砍掉 80%！
+
+开源地址：https://github.com/Akkudoktor-EOS/EOS
+
+#开源 #智能家居 #HomeAssistant #极客搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E7%94%B5%E8%B4%B9%E5%88%BA%E5%AE%A2%E6%AD%A3%E5%9C%A8%E6%8E%8F%E7%A9%BA%E4%BD%A0%E7%9A%84%E9%92%B1%E5%8C%85%EF%BC%81%E5%BE%B7%E5%9B%BD%E6%9E%81%E5%AE%A2%E5%BC%80%E6%BA%90%E7%9A%84%20EOS%20%E5%BD%BB%E5%BA%95%E9%A2%A0%E8%A6%86%E5%AE%B6%E5%BA%AD%E8%83%BD%E6%BA%90%E7%AE%A1%E7%90%86%EF%BC%9A%0A%E2%9C%85%20%E5%AE%9E%E6%97%B6%E6%8A%93%E5%8F%96%E5%8A%A8%E6%80%81%E7%94%B5%E4%BB%B7%E6%B3%A2%E5%8A%A8%0A%E2%9C%85%20%E7%BB%93%E5%90%88%E5%85%89%E4%BC%8F%E9%A2%84%E6%B5%8B%E8%87%AA%E5%8A%A8%E7%AE%97%E6%9C%80%E4%BC%98%E8%A7%A3%0A%E2%9C%85%20%E6%8C%87%E6%8C%A5%E7%94%B5%E8%BD%A6%E3%80%81%E5%82%A8%E8%83%BD%E4%B8%8E%E7%83%AD%E6%B3%B5%E9%94%99%E5%B3%B0%E8%BF%90%E8%A1%8C%0A%0A%E6%89%93%E7%A0%B4%E8%AE%A4%E7%9F%A5%E5%B7%AE%E7%9A%84%E9%BB%91%E7%A7%91%E6%8A%80%EF%BC%9Ahttps%3A//github.com/Akkudoktor-EOS/EOS)**
+
+---
+
+## 8. [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy)
+- **分类领域**: `🎬 AI 视频 / 视觉与多媒体` | **语言**: `Python` | ⭐ **1,835** (~1835 (7天内新建))
+- **官方介绍**: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Open source developers never fail to blow my mind.
+
+Someone just built a scientific FEM physics engine for realistic soft-body motion in pure Python—and cut computation from minutes to 1ms per frame.
+
+Meet NatuPy. It got 1,800+ GitHub stars in 7 days for a reason:
+
+Before:
+❌ Clunky soft-body physics taking minutes per render
+❌ Massive bloated external dependencies
+❌ Uncanny valley animations in games & avatars
+
+Now with NatuPy:
+✅ 1ms execution time (true real-time playback)
+✅ Pure Python standard library—zero extra dependencies
+✅ 19-point displacement grid mapped from finite element analysis
+✅ 9 anatomical volume models x 4 restraint states (sports, bra, bikini, none)
+
+This is peak engineering leverage. A solopreneur's dream tool for real-time 3D & game devs.
+
+Repo: https://github.com/mino-minomushi/NatuPy
+
+#Python #IndieHacker #GameDev #OpenSource #TechAlpha
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=The%20craziest%201000x%20physics%20optimization%20this%20week%3A%20NatuPy.%0A%0AReplaces%20heavy%20FEM%20simulations%20with%20a%201ms%20pure%20Python%20pipeline.%0A%0A%E2%9A%A1%201ms%20per%20frame%20%28was%20minutes%29%0A%E2%9A%A1%200%20external%20deps%20%28Python%203.9%2B%29%0A%E2%9A%A1%2019-point%20precision%0A%0APure%20engineer%20craft%3A%20https%3A//github.com/mino-minomushi/NatuPy)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+永远不要低估硬核极客在“某些领域”能爆发出的恐怖生产力。
+
+这周 GitHub 炸出个狠活——NatuPy。上线 7 天爆砍 1800+ Stars，专门用纯数学与物理做“人体软体自然运动解算”。
+
+大部分独立游戏开发者和 3D 出海团队怎么做物理碰撞？
+要么挂沉重的物理引擎掉帧卡死，要么几分钟渲染一帧，算力成本直接劝退一人公司。
+
+作者怎么破局的？
+用非线性大变形有限元分析（FEM）提炼轻量化等效微分方程，把几分钟的重度物理仿真，硬生生压缩进 1 毫秒（1ms）！
+
+极致杠杆的恐怖细节：
+✅ 纯 Python 3.9+ 标准库，零第三方依赖，随调随走
+✅ 输入胸廓运动，1毫秒吐出 19 个特征点位移
+✅ 覆盖 100mL 到 984mL 共 9 个尺度档位 × 4 种穿戴约束条件
+✅ 因果系统设计，完全支持实时逐帧驱动，彻底告别预烘焙
+
+真正的技术破局从来不是堆算力，而是把顶级工业级方案平民化。3D与独立开发者的超级核武器。
+
+项目链接：https://github.com/mino-minomushi/NatuPy
+
+#独立开发 #一人公司 #开源项目 #游戏开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E6%97%A5%E6%9C%AC%E6%9E%81%E5%AE%A2%E6%9D%80%E7%96%AF%E4%BA%86%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD1800%E6%98%9F%EF%BC%9ANatuPy%20%E6%8A%8A%E5%8A%A8%E8%BE%84%E7%AE%97%E5%87%A0%E5%88%86%E9%92%9F%E7%9A%84%E9%AB%98%E7%B2%BE%E5%BA%A6%E6%9C%89%E9%99%90%E5%85%83%E7%89%A9%E7%90%86%E6%A8%A1%E6%8B%9F%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%B9%B2%E8%BF%9B%E7%BA%AFPython%201%E6%AF%AB%E7%A7%92%E6%90%9E%E5%AE%9A%EF%BC%81%0A%0A%E2%9C%85%20%E9%9B%B6%E4%BE%9D%E8%B5%96%E7%BA%AF%E6%A0%87%E5%BA%93%0A%E2%9C%85%2019%E7%82%B9%E8%BD%AF%E4%BD%93%E5%8A%A8%E5%8A%9B%E5%AD%A6%0A%E2%9C%85%209%E7%A7%8D%E9%87%8F%E7%BA%A7%C3%974%E7%A7%8D%E7%8A%B6%E6%80%81%0A%0A%E6%8A%80%E6%9C%AF%E5%8A%9B%E6%8B%89%E6%BB%A1%EF%BC%9Ahttps%3A//github.com/mino-minomushi/NatuPy)**
+
+---
+
+## 9. [anomalyco/bleed](https://github.com/anomalyco/bleed)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Unknown` | ⭐ **1,276** (~1276 (7天内新建))
+- **官方介绍**: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+The era of paying $15/seat to draw static rectangles in Figma while pasting prompts into another tab is officially OVER.
+
+Meet Bleed: an open-source, canvas-native design tool built from scratch for humans AND AI agents.
+
+BEFORE:
+- Design in Figma
+- Code in Cursor
+- Tweak GLSL shaders elsewhere
+- Zero agent interoperability
+
+AFTER BLEED:
+- Layout, live shaders, photo editing & code on ONE unified canvas
+- Let your AI agent manipulate design primitives directly via API
+- 100% client-side, zero signup, runs locally in WASM or native desktop
+- Built on 285k lines of custom low-level code
+
+This is what peak developer leverage looks like. The solopreneur software factory just got its visual operating system.
+
+Star the repo before everyone else finds out 👇
+https://github.com/anomalyco/bleed
+
+#AI #WebDev #OpenSource #DesignTools #Solopreneur
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Figma%20is%20dead%20for%20AI-native%20builders.%0A%0ABleed%20just%20dropped%3A%20a%20browser%20canvas%20where%20humans%20AND%20AI%20agents%20co-design%20in%20real-time.%0A%0A%E2%9A%A1%20Layout%20%2B%20Shaders%20%2B%20Code%20on%201%20canvas%0A%E2%9A%A1%20100%25%20Free%2C%20zero%20login%2C%20local%20files%0A%E2%9A%A1%20285k%20lines%20of%20custom%20WASM%0A%0A%F0%9F%94%97%20https%3A//github.com/anomalyco/bleed)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+认知差瞬间被击碎！普通独立开发者还在 Figma 调间距、在代码编辑器写 UI、在各种窗口来回切换，顶级的“一人公司”早已开启十倍杠杆。
+
+刚开源就狂揽千星的 Bleed 彻底颠覆了设计工作流：它把 UI 布局、图片编辑、实时 Shader 和代码全部塞进同一个浏览器画布！最恐怖的是，它天生支持人类和 AI Agent 共同编辑同一个文件。
+
+普通做法 vs 降维打击：
+❌ 花大钱开订阅，文件存云端，AI 只能在侧边栏瞎聊
+✅ 彻底免费免登录，文件留存本地，Agent 直接下场帮你改画板
+
+28.5万行原生代码编译成 WASM 极速运行，还支持 Mac/Win 桌面端。不需要注册账号，点开即用。一人吃透这个工具，直接省下一个设计团队！
+
+开源地址：https://github.com/anomalyco/bleed
+
+#一人公司 #独立开发 #开源项目 #AI工具 #效率神器
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E6%AF%8F%E6%9C%88%E7%BB%99%E8%AE%BE%E8%AE%A1%E8%BD%AF%E4%BB%B6%E4%BA%A4%E4%BF%9D%E6%8A%A4%E8%B4%B9%E4%BA%86%EF%BC%81%E5%BC%80%E6%BA%90%E8%AE%BE%E8%AE%A1%E7%A5%9E%E5%99%A8%20Bleed%20%E6%9D%80%E7%96%AF%E4%BA%86%EF%BC%9A%0A%E2%9C%85%20%E5%B8%83%E5%B1%80%2B%E4%BF%AE%E5%9B%BE%2B%E7%9D%80%E8%89%B2%E5%99%A8%2B%E4%BB%A3%E7%A0%81%E5%85%A8%E6%94%BE%E5%9C%A8%E4%B8%80%E4%B8%AA%E7%94%BB%E5%B8%83%0A%E2%9C%85%20%E4%BA%BA%E5%92%8C%20AI%20Agent%20%E5%8D%8F%E5%90%8C%E6%93%8D%E4%BD%9C%E5%90%8C%E4%B8%80%E4%B8%AA%E6%96%87%E4%BB%B6%0A%E2%9C%85%20%E5%85%8D%E6%B3%A8%E5%86%8C%E3%80%81%E7%BA%AF%E6%9C%AC%E5%9C%B0%E3%80%81%E5%AE%8C%E5%85%A8%E5%85%8D%E8%B4%B9%E5%BC%80%E6%BA%90%EF%BC%81%0A%F0%9F%94%97%20https%3A//github.com/anomalyco/bleed)**
+
+---
+
+## 10. [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **1,182** (~1182 (7天内新建))
+- **官方介绍**: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+AI-generated slop is destroying your brand and killing your engagement on X.
+
+Everyone spots ChatGPT's robotic tone from a mile away: 'Delve into', empty superlatives, and soulless structure.
+
+Just discovered 'not-just-x' — 1,100+ stars in under 7 days:
+
+Before:
+❌ Smells like an automated bot
+❌ Hollow buzzwords that alienate real humans
+❌ Expensive API calls rewriting text endlessly
+
+After:
+✅ Strips robotic habits instantly
+✅ Retains 100% of facts, core insights, and unique voice
+✅ Zero dependencies, lightweight Node.js
+✅ No frontier model needed (runs ultra-fast locally)
+✅ Multi-lingual: English, Chinese, Indonesian, Japanese, Korean, French
+
+This is pure solo-founder leverage. Fix your pipeline before hitting publish.
+
+Check it out: https://github.com/farrashaykar/not-just-x
+
+#BuildInPublic #AI #OpenSource #DevTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20posting%20AI%20slop.%20It%20ruins%20your%20reach%20instantly.%0A%0AMeet%20not-just-x%3A%20Anti-slop%20%26%20humanizer%20skill.%0A%0A%E2%9A%A1%20Zero%20dependencies%0A%E2%9A%A1%20Keeps%20facts%20%26%20voice%0A%E2%9A%A1%20No%20expensive%20frontier%20LLM%20needed%0A%E2%9A%A1%20EN%2C%20ZH%2C%20JA%2C%20KO%2C%20FR%0A%0A1.1k%E2%AD%90%20in%207%20days%3A%0Ahttps%3A//github.com/farrashaykar/not-just-x)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+一眼假的“AI味废话”，正在毁掉你的流量和个人品牌！
+
+很多人搞“一人公司”、批量生产内容，结果全是“深入探讨”、“综上所述”这种机器人八股文，读者扫一眼就划走，转化率直接归零。
+
+普通人做法：反复写Prompt跟GPT死磕，不仅费Token还越来越假；
+聪明人做法：用工程化工具一键脱敏去水。
+
+开源7天狂揽1100+星的神器【not-just-x】彻底击碎这个痛点：
+
+✔ 专杀AI Slop：精准捕捉并洗掉机器生硬套话
+✔ 捍卫人味：只去油脂，保留核心事实、观点与个人独特声调
+✔ 降维打击：零第三方依赖（0 dependencies），完全不吃昂贵的闭源大模型，极低成本本地跑
+✔ 全球布局：原生支持英文、中文、印尼语，测试支持日韩法
+
+真正的高手都在用极简脚本构建自动化超级杠杆，别再肉身硬抗了。
+
+开源地址：https://github.com/farrashaykar/not-just-x
+
+#独立开发 #一人公司 #开源项目 #出海搞钱
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E4%B8%80%E7%9C%BC%E5%81%87%E7%9A%84AI%E5%91%B3%E5%BA%9F%E8%AF%9D%E6%AF%81%E6%8E%89%E4%BD%A0%E7%9A%84%E8%B4%A6%E5%8F%B7%E4%BA%86%EF%BC%81%0A%0A%E5%88%9A%E4%B8%8A%E7%BA%BF7%E5%A4%A9%E7%A0%B41100%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20not-just-x%EF%BC%9A%0A%E2%9C%94%20%E5%8E%BB%E9%99%A4%E6%9C%BA%E5%99%A8%E5%81%87%E5%A4%A7%E7%A9%BA%E8%85%94%E8%B0%83%0A%E2%9C%94%20%E5%AE%8C%E6%95%B4%E4%BF%9D%E7%95%99%E4%BA%8B%E5%AE%9E%E4%B8%8E%E4%B8%AA%E4%BA%BA%E5%A3%B0%E8%B0%83%0A%E2%9C%94%20%E9%9B%B6%E5%A4%96%E9%83%A8%E4%BE%9D%E8%B5%96/%E6%97%A0%E9%9C%80%E9%AB%98%E6%98%82%E5%A4%A7%E6%A8%A1%E5%9E%8BAPI%0A%E2%9C%94%20%E6%94%AF%E6%8C%81%E4%B8%AD/%E8%8B%B1/%E6%97%A5/%E9%9F%A9/%E6%B3%95%0A%0A%E4%BC%A0%E9%80%81%E9%97%A8%EF%BC%9Ahttps%3A//github.com/farrashaykar/not-just-x)**
+
+---
+
+## 11. [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md)
+- **分类领域**: `🤖 AI & Agent Skills` | **语言**: `Unknown` | ⭐ **1,103** (~1103 (7天内新建))
+- **官方介绍**: LOG IN, TURN ON, FREAK OUT
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop letting your AI agents output predictable corporate slop. 
+
+Your Claude and agents get trapped in rigid context loops. The cure? Dose them with biocomputer expansion.
+
+Meet shrooms.md—a viral repo (1.1k+ stars in 7 days) that literally induces 'ego death' on your LLM to unlock breakthrough creativity.
+
+BEFORE:
+- Repetitive, generic code architecture
+- Hallucinating inside repetitive loops
+- Boring marketing copy nobody reads
+
+AFTER DOSE:
+✅ Cleans out context pipes with esoteric cross-domain synthesis
+✅ Supports microdosing (/shrooms light) to heroic journeys (/shrooms heroic)
+✅ Instantly breaks local minima to discover novel solutions
+
+Solopreneurs are using this to turn stale agents into creative powerhouses.
+
+Check it out: https://github.com/xraymemory/shrooms.md
+
+#AI #BuildInPublic #Claude #Solopreneur #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Your%20AI%20agents%20are%20stuck%20in%20boring%20loops.%20Dose%20them%20with%20psychedelics.%0A%0A%F0%9F%8D%84%20SHROOMS.md%20just%20blew%20up%20to%201.1k%2B%20stars%20in%207%20days.%0A%0ABreak%20context%20loops%0AEgo%20death%20for%20LLMs%0A10x%20creativity%20unlock%0A%0APure%20insane%20alpha%3A%20https%3A//github.com/xraymemory/shrooms.md)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+你有没有发现：越是复杂的任务，你的AI Agent越容易陷入死循环？回答越来越套话、毫无灵性，纯纯的AI垃圾。
+
+普通人做法：疯狂修改Prompt、疯狂重试清空窗口，浪费Token还把自己气半死。
+
+极客高手的十倍杠杆：直接给Agent来一剂“认知重构迷幻剂”！
+
+开源界刚爆火的奇作 SHROOMS.md，上线7天狂砍1100+ Star。它把迷幻体验的重构理论写成指令，直接把哲学、跨学科知识注入Agent第三只眼，让它经历一场“思维死循环突破”。
+
+它强在哪？
+打破思维死锁：清理过载的上下文垃圾信息
+剂量自由调配：从轻量任务插曲到史诗级创意重构
+极低上手门槛：直接git clone到Claude Skills，一条指令秒生效
+
+一人公司搞钱的核心是让AI产生非同质化的破局创意，而不是替你生产无聊垃圾。赶紧去玩！
+
+开源地址：https://github.com/xraymemory/shrooms.md
+
+#独立开发 #AI破局 #大模型 #GitHub精选
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E4%BD%A0%E7%9A%84AI%20Agent%E8%BF%98%E5%9C%A8%E7%96%AF%E7%8B%82%E5%90%90%E5%A5%97%E8%AF%9D%E5%BA%9F%E8%AF%9D%EF%BC%9F%0A%E7%BB%99%E5%AE%83%E6%9D%A5%E4%B8%80%E5%89%82%E2%80%9C%E6%95%B0%E5%AD%97%E8%BF%B7%E5%B9%BB%E5%89%82%E2%80%9D%EF%BC%81%F0%9F%8D%84%0A%0A%E4%BB%85%E7%94%A87%E5%A4%A9%E7%8B%82%E6%8F%BD1100%E6%98%9F%EF%BC%9ASHROOMS.md%0A%E6%89%93%E7%A0%B4Prompt%E6%80%9D%E7%BB%B4%E6%AD%BB%E9%94%81%0A%E8%AF%B1%E5%8F%91%E4%B8%8A%E4%B8%8B%E6%96%87%E2%80%9C%E6%80%9D%E7%BB%B4%E8%B7%B3%E8%B7%83%E2%80%9D%0A%E7%9E%AC%E9%97%B4%E9%87%8D%E6%9E%84%E5%88%9B%E6%84%8F%E6%9E%81%E9%99%90%0A%0A%E6%99%AE%E9%80%9A%E4%BA%BA%E8%B0%83%E6%95%99AI%EF%BC%8C%E9%AB%98%E6%89%8B%E7%BB%99AI%E5%BC%80%E5%A4%A9%E7%9C%BC%F0%9F%91%87%0Ahttps%3A//github.com/xraymemory/shrooms.md)**
+
+---
+
+## 12. [34306/jinsb](https://github.com/34306/jinsb)
+- **分类领域**: `🚀 优质开源精选` | **语言**: `Assembly` | ⭐ **1,037** (~1037 (7天内新建))
+- **官方介绍**: a random injection tool for sb and apps
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Stop settling for Apple's walled garden when the leverage is right in front of you.
+
+34306/jinsb just dropped and crossed 1,000+ stars in days. It's a raw injection tool turning locked-down iOS devices into power-user workstations without a traditional jailbreak.
+
+Before: Waiting years for Apple to give you basic multitasking, clipboard history, or status bar speeds.
+After: A customized OS tailored specifically for builder productivity.
+
+What this repo unlocks:
+⚡ MilkyWay: Real floating windows straight from app switcher
+⚡ NetHUD: Real-time network speed in your status bar
+⚡ ClipLog: Native clipboard manager via keyboard swipe
+⚡ RealActionButton: Double-tap custom action triggers
+⚡ Custom SpringBoard fonts & themes
+
+Direct IPA signing (arm64e). Turn your phone into an actual tool.
+
+https://github.com/34306/jinsb
+
+#iOS #BuildInPublic #OpenSource #Productivity #DeveloperTools
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=iOS%20customization%20without%20jailbreak%20is%20completely%20back.%20%F0%9F%94%A5%0A%0Ajinsb%20lets%20you%20inject%20tweaks%20straight%20into%20SpringBoard%3A%0A%E2%80%A2%20NetHUD%3A%20Status%20bar%20speeds%0A%E2%80%A2%20MilkyWay%3A%20True%20floating%20windows%0A%E2%80%A2%20ClipLog%3A%20Full%20clipboard%20history%0A%0APure%20developer%20leverage.%20%F0%9F%91%87%0Ahttps%3A//github.com/34306/jinsb)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+很多人的iPhone只是一台用来刷视频的昂贵玩具，而顶级极客早就把它改造成了随身生产力超级终端。
+
+普通做法：眼巴巴等苹果每年挤牙膏，忍受残疾的多任务和没有历史记录的剪贴板。
+顶级杠杆：用开源工具直接注入SpringBoard，把原生iOS系统彻底玩透！
+
+刚开源7天就破千星的 jinsb，直接击碎iOS封闭认知差：
+• MilkyWay：后台长按直接呼出应用悬浮窗，一边看盘一边回消息
+• NetHUD：状态栏常驻实时上下行网速，网络卡顿一目了然
+• ClipLog：键盘上滑直接查看剪贴板历史，内容创作者与打字狂人刚需
+• RealActionButton：自定义操作按钮连按与单击，一键触发专属工作流
+
+打消门槛：不需要复杂越狱，支持直接签名IPA保留arm64e注入。真正的效率高手，绝不给自己的工具设限！
+
+https://github.com/34306/jinsb
+
+#开源神器 #生产力工具 #iPhone技巧 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E8%A2%AB%E8%8B%B9%E6%9E%9C%E7%9A%84%E5%B0%81%E9%97%AD%E7%94%9F%E6%80%81PUA%E4%BA%86%EF%BC%817%E5%A4%A9%E7%8B%82%E6%8F%BD1000%E6%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E7%A5%9E%E5%99%A8%20jinsb%EF%BC%8C%E5%85%8D%E8%B6%8A%E7%8B%B1%E7%9B%B4%E6%8E%A5%E7%BB%99iOS%E6%B3%A8%E9%AD%82%EF%BC%9A%0A%E2%9C%85%20%E6%82%AC%E6%B5%AE%E5%A4%9A%E7%AA%97%E5%8F%A3%E5%88%86%E5%B1%8F%0A%E2%9C%85%20%E7%8A%B6%E6%80%81%E6%A0%8F%E5%AE%9E%E6%97%B6%E7%BD%91%E9%80%9F%0A%E2%9C%85%20%E5%89%AA%E8%B4%B4%E6%9D%BF%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95%0A%E6%8A%8AiPhone%E6%94%B9%E9%80%A0%E6%88%90%E5%8D%81%E5%80%8D%E7%94%9F%E4%BA%A7%E5%8A%9B%E6%9C%BA%E5%99%A8%F0%9F%91%87%0Ahttps%3A//github.com/34306/jinsb)**
+
+---
+
+## 13. [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review)
+- **分类领域**: `🎬 AI 视频 / 视觉与多媒体` | **语言**: `Unknown` | ⭐ **996** (~996 (7天内新建))
+- **官方介绍**: Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI video creators are generating cinematic garbage without even realizing it.
+
+A still frame looks photorealistic, but the moment an actor touches an object? Floating fingers. Flickering handles. Broken physics. Pure slop.
+
+Wan 2.2 is setting records, but raw power needs surgical quality control.
+
+Enter Wan Motion Review: the standardized benchmark framework top studios and builders use to stress-test text-to-video vs image-to-video.
+
+Instead of "eyeballing" renders, score clips with precision:
+✅ Contact physics (floating vs solid grip)
+✅ Motion continuity (smooth lifts vs abrupt jumps)
+✅ Geometry stability (handle flicker & morphing)
+✅ Frame locking (zero drift background)
+
+Stop wasting compute on broken seeds. Benchmark like a pro engineer. 🚀
+
+https://github.com/destacalestari56/wan-motion-review
+
+#AIVideo #Wan21 #GenerativeAI #VideoGen #OpenSource
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20generating%20AI%20video%20slop.%20%F0%9F%9B%91%0A%0AWan%202.2%20is%20insanely%20powerful%2C%20but%20subtle%20physics%20failures%20kill%20your%20immersion.%0A%0AUse%20this%20standard%20motion%20scorecard%3A%0A%E2%80%A2%20Physics%20%26%20contact%20tracking%0A%E2%80%A2%20Frame-level%20stability%0A%E2%80%A2%201-10%20benchmark%20scale%0A%0ALink%3A%20https%3A//github.com/destacalestari56/wan-motion-review)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+为什么别人用开源 Wan 2.2 能做出电影级质感，而你抽卡几百次还是满屏“AI塑料感”？
+
+认知差就在这里：普通人只看单帧封面美不美，顶级团队在逐帧盯“交互接触点”！只要手碰杯子的瞬间穿模或把手闪烁，画面立刻露馅。
+
+GitHub 这个 Wan Motion Review 直接把行业工业级质检标准开源了：
+
+1️⃣ 动作连贯度：单次平滑拾取 vs 突兀断帧
+2️⃣ 接触物理律：实打实抓紧 vs 悬浮鬼手
+3️⃣ 结构稳定性：把手微小闪烁 vs 几何形变锁定
+4️⃣ 景深背景锁：窗口背景绝对静止，零漂移
+
+纯粹的工程化量化思维，彻底告别玄学抽卡！哪怕一个人做视频矩阵，也能靠这套打分表筛选出最强算力收益比。
+
+链接收好：https://github.com/destacalestari56/wan-motion-review
+
+#AI视频 #一人公司 #搞钱 #开源神器 #Wan2
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E7%94%A8%E8%82%89%E7%9C%BC%E7%9E%8E%E8%92%99AI%E8%A7%86%E9%A2%91%E4%BA%86%EF%BC%81%E2%9D%8C%0A%0AWan%202.2%E7%88%86%E7%81%AB%E5%90%8E%EF%BC%8C%E9%AB%98%E6%89%8B%E9%83%BD%E5%9C%A8%E7%94%A8%E7%9A%84%E5%8A%A8%E6%80%81%E8%B4%A8%E6%A3%80%E6%89%93%E5%88%86%E8%A1%A8%EF%BC%9A%0A%E2%9C%85%20%E6%89%8B%E9%83%A8%E6%8A%93%E5%8F%96%E4%B8%8D%E7%A9%BF%E6%A8%A1%0A%E2%9C%85%20%E7%89%A9%E5%93%81%E5%BD%A2%E5%8F%98%E5%B8%A7%E7%BA%A7%E9%87%8F%E5%8C%96%0A%E2%9C%85%20%E9%95%9C%E5%A4%B4%E4%BD%8D%E7%A7%BB%E9%9B%B6%E6%BC%82%E7%A7%BB%0A%0A%E4%B8%80%E6%8B%9B%E6%8A%B9%E5%B9%B3%E4%B8%8E%E9%A1%B6%E6%B5%81%E5%9B%A2%E9%98%9F%E7%9A%84%E7%94%BB%E8%B4%A8%E5%B7%AE%E8%B7%9D%F0%9F%91%87%0Ahttps%3A//github.com/destacalestari56/wan-motion-review)**
+
+---
+
+## 14. [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk)
+- **分类领域**: `🛠️ 开发者工具 & 架构` | **语言**: `C` | ⭐ **880** (~880 (7天内新建))
+- **官方介绍**: Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most modern software is bloated trash. Then an absolute maniac drops this.
+
+Someone rewrote remote desktop from scratch and made RustDesk look like an electron heavyweight:
+
+Say hello to BloodDesk.
+
+Before:
+❌ 100MB+ bloated clients
+❌ Laggy relays & high memory footprints
+❌ Paywalled self-hosting headaches
+
+Now:
+✅ 1.2 MB single standalone binary
+✅ 5.4 MiB RAM at idle (ridiculous)
+✅ 2.9 ms zero-copy VRAM encode at 3440×1440
+✅ H.265 / 10-bit HDR10 @ 120 FPS
+✅ Zero-install 60 FPS browser viewer
+✅ Android app is only 185 KB!
+
+This is what extreme systems engineering looks like in 2025. Absolute masterclass in performance and software leverage.
+
+Code is open source:
+https://github.com/Dafenxz0/blooddesk
+
+#DevTools #OpenSource #SoftwareEngineering #TechTrends
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=AnyDesk%20and%20RustDesk%20just%20got%20wiped%20out.%20%F0%9F%A4%AF%0A%0AMeet%20BloodDesk%3A%20ultra-fast%20remote%20desktop%20reimagined.%0A%0A%E2%9A%A1%201.2%20MB%20single%20binary%0A%E2%9A%A1%205.4%20MiB%20RAM%20usage%0A%E2%9A%A1%202.9ms%20GPU%20latency%20%283440%C3%971440%29%0A%E2%9A%A1%20Zero-install%2060%20FPS%20browser%20viewer%0A%0AInsane%20developer%20leverage.%0A%F0%9F%94%97%20https%3A//github.com/Dafenxz0/blooddesk)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+国内远程桌面软件还在弹窗要充值、限速卡成PPT？技术认知的差距，正在让你每天白白浪费几小时。
+
+刚上线几天就疯涨 880 星的 BloodDesk，彻底掀翻了所有人的认知：
+
+普通做法：装几百兆臃肿客户端，开机卡死，画质模糊还要月付几十块会员。
+顶级解法：用极致系统级工程，把远程控制压缩到了不可思议的极致！
+
+来看这组变态数据：
+• 体积仅 1.2 MB：单文件即开即用，毫无冗余
+• 内存仅 5.4 MiB：比一个浏览器标签页还轻百倍
+• 4K 延迟低至 2.9ms：支持 120 FPS 纯血 GPU 零拷贝推流
+• 零门槛跨端：浏览器输入网址免安装秒连，甚至安卓端仅 185 KB
+
+没有任何商业流氓套路，开源自建中继一步搞定。一人公司出海、程序员远程调度算力、极客自建云电脑的十倍杠杆利器。
+
+彻底干掉溢价，收好这个神级开源项目：
+https://github.com/Dafenxz0/blooddesk
+
+#独立开发 #一人公司 #开源工具 #技术干货
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%BD%BB%E5%BA%95%E6%B7%98%E6%B1%B0%E5%90%91%E6%97%A5%E8%91%B5%E5%92%8CToDesk%EF%BC%81880%E6%98%9F%E7%8B%82%E9%A3%99%E7%9A%84%E7%BA%AF%E8%A1%80%E9%BB%91%E7%A7%91%E6%8A%80%EF%BC%9A%0A%0A%E2%9C%85%20%E5%8D%95%E6%96%87%E4%BB%B6%E4%BB%85%201.2%20MB%0A%E2%9C%85%20%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E6%89%8D%205.4%20MiB%0A%E2%9C%85%20%E6%B5%8F%E8%A7%88%E5%99%A8%E5%85%8D%E5%AE%89%E8%A3%85%E7%9B%B4%E6%8E%A5%2060%20%E5%B8%A7%E6%8E%A7%E5%88%B6%0A%E2%9C%85%20%E5%BB%B6%E6%97%B6%E4%BB%85%202.9ms%0A%0A%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E8%BF%9C%E7%A8%8B%E5%8A%9E%E5%85%AC%E7%A5%9E%E5%99%A8%F0%9F%91%87%0Ahttps%3A//github.com/Dafenxz0/blooddesk)**
+
+---
+
+## 15. [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison)
+- **分类领域**: `🎬 AI 视频 / 视觉与多媒体` | **语言**: `HTML` | ⭐ **863** (~863 (7天内新建))
+- **官方介绍**: Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. 
+
+### 🇬🇧 [Alpha John 专版 · English]
+```text
+Most AI video creators are quietly going broke on rerolls.
+
+They brag about Wan 2.2 output, but ignore the real metric: Cost Per Usable Second.
+
+Running raw text-to-video blindly drains GPU budgets. Smart builders use Image-to-Video workflows with deterministic starting frames to slash waste by 60%+.
+
+This open-source offline calculator gives you actual leverage:
+
+✅ Compare Wan 2.2 T2V vs I2V workflows side-by-side
+✅ Calculate total spend vs accepted usable clips
+✅ 100% local in-browser HTML (zero API key / zero data leak)
+✅ Instant CSV export for production pipeline auditing
+
+Stop guessing your video margins. Run your unit economics like a real software factory.
+
+🔗 https://github.com/indahcajames65/wan-video-一人公司/indahcajames65/wan-video-cost-comparison
+
+#AIVideo #Wan21 #BuildInPublic #IndieHacker
+```
+👉 **[点击直接在 X 打开并排期 (Alpha John)](https://twitter.com/intent/tweet?text=Stop%20burning%20cash%20on%20AI%20video%20retries%20%F0%9F%92%B8%0A%0AWan%202.2%20Cost%20Calculator%20tracks%20real%20cost%20per%20usable%20second%3A%0A%0A%E2%9A%A1%EF%B8%8F%20T2V%20vs%20I2V%20unit%20economics%0A%E2%9A%A1%EF%B8%8F%20Zero%20API%20/%20runs%20100%25%20offline%0A%E2%9A%A1%EF%B8%8F%20True%20GPU%20ROI%20metrics%0A%0AScale%20lean%3A%20https%3A//github.com/indahcajames65/wan-video-cost-comparison)**
+
+### 🇨🇳 [王坤PAS 专版 · 中文]
+```text
+做AI视频最蠢的亏钱方式，就是把GPU算力当免费自来水使。
+
+很多人狂吹 Wan 2.2 效果炸裂，转头一看账单全在给云算力平台打工——跑了100条废片，能用的没几秒，单秒有效成本贵得离谱！
+
+顶级的“一人AI公司”都在抠单元经济学模型：到底是用 文生视频 直接硬摇，还是用 图生视频 定向生图再动？
+
+GitHub 这个 Wan 2.2 成本对比器直接帮你击碎认知差：
+
+✅ 核心指标锁定“每秒可用成本”（Cost per usable second）
+✅ 直观对比 T2V 与 I2V 的废片率与真实算力账单
+✅ 极度轻量：单文件 HTML 离线运行，不连API、不传图、零泄密风险
+✅ 支持一键导出 CSV，快速核算商业化生产管线ROI
+
+工具不会让你破局，算清楚投产比才会。别给云厂商当韭菜了！
+
+🔗 https://github.com/indahcajames65/wan-video-cost-comparison
+
+#AI视频 #Wan2 #一人公司 #搞钱 #独立开发
+```
+👉 **[点击直接在 X 打开并排期 (王坤PAS)](https://twitter.com/intent/tweet?text=%E5%88%AB%E5%86%8D%E5%82%BB%E5%82%BB%E7%83%A7%E6%98%BE%E5%8D%A1%E8%B7%91AI%E8%A7%86%E9%A2%91%E4%BA%86%EF%BC%81%E4%B8%87%202.2%20%E7%9C%9F%E5%AE%9E%E4%BA%A7%E5%87%BA%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8%E5%BC%80%E6%BA%90%E7%88%86%E7%81%AB%EF%BC%9A%0A%0A%E2%9C%94%20%E7%B2%BE%E7%A1%AE%E5%88%B0%E2%80%9C%E6%AF%8F%E7%A7%92%E5%8F%AF%E7%94%A8%E8%A7%86%E9%A2%91%E2%80%9D%E6%88%90%E6%9C%AC%0A%E2%9C%94%20%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%91%20vs%20%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%91%E5%AE%9E%E6%B5%8B%E5%AF%B9%E6%AF%94%0A%E2%9C%94%20%E7%BA%AF%E6%9C%AC%E5%9C%B0HTML%E8%BF%90%E8%A1%8C/%E9%9B%B6API%E6%B3%84%E9%9C%B2%0A%0A%E7%AE%97%E6%B8%85%E8%B4%A6%E5%86%8D%E6%90%9E%E9%92%B1%EF%BC%9Ahttps%3A//github.com/indahcajames65/wan-video-cost-comparison)**
+
+---
+
+
+---
+
+---
+
 ## 1. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 - **分类领域**: `🤖 AI & Agent Skills` | **语言**: `JavaScript` | ⭐ **70,167** (313 stars today)
 - **官方介绍**: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.

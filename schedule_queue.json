@@ -2225,12 +2225,12 @@
         "heat_score": 237578388,
         "scheduled_time": "2026-12-31 21:00:00 PST",
         "iso_time": "2026-12-31T21:00:00-08:00",
-        "status": "pending",
+        "status": "failed",
         "account": "Alpha John",
         "copy_source": "gemini_v2",
         "content": "Stop chaining yourself to a 3-monitor desk just to watch coding agents run.\n\nThe real 100x developer endgame is pocket leverage.\n\ndsh-Go just blew up GitHub (78k+ stars, +2k today) for a reason: It puts top-tier agentic workflows directly inside your mobile phone.\n\nBefore:\n• Chained to your laptop waiting on Claude Code PRs\n• Frantic SSH terminal sessions when prod breaks on the go\n• Zero mobility during heavy AI compilation cycles\n\nNow with dsh-Go:\n✅ DeepSeek Harness, Claude Code, and Codex in your pocket\n✅ Native on iOS, Android, macOS, Win, and Linux\n✅ Full remote-control orchestration over your workstation\n✅ Review agent diffs and trigger full-stack deployments from the gym or coffee shop\n\nSolo-founders are now managing 24/7 autonomous software factories from a smartphone.\n\nRepo: https://github.com/ccch1mneyyy/dsh-Go\n\n#AI #DevTools #SoftwareEngineering #Solopreneur #DeepSeek",
-        "fail_count": 2,
-        "last_error_at": "2027-01-01T01:00:29.167500+00:00"
+        "fail_count": 3,
+        "last_error_at": "2027-01-01T05:00:29.293265+00:00"
       },
       {
         "repo": "HeyPuter/everything",

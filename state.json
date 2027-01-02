@@ -6404,8 +6404,113 @@
       "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
       "source": "Search API (New Spikes)",
       "posted": false
+    },
+    "LadybirdBrowser/ladybird": {
+      "date": "2027-01-02",
+      "stars": 73716,
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "DavidHDev/react-bits": {
+      "date": "2027-01-02",
+      "stars": 56956,
+      "url": "https://github.com/DavidHDev/react-bits",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "zhayujie/CowAgent": {
+      "date": "2027-01-02",
+      "stars": 48686,
+      "url": "https://github.com/zhayujie/CowAgent",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "stanfordnlp/dspy": {
+      "date": "2027-01-02",
+      "stars": 40174,
+      "url": "https://github.com/stanfordnlp/dspy",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "lucide-icons/lucide": {
+      "date": "2027-01-02",
+      "stars": 26948,
+      "url": "https://github.com/lucide-icons/lucide",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "google/osv-scanner": {
+      "date": "2027-01-02",
+      "stars": 12745,
+      "url": "https://github.com/google/osv-scanner",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "t8y2/motty": {
+      "date": "2027-01-02",
+      "stars": 7107,
+      "url": "https://github.com/t8y2/motty",
+      "source": "Trending (All)",
+      "posted": false
+    },
+    "awarexone/Agentic-Bug-Hunter": {
+      "date": "2027-01-02",
+      "stars": 6474,
+      "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "HarnessRouter/harnessrouter": {
+      "date": "2027-01-02",
+      "stars": 4938,
+      "url": "https://github.com/HarnessRouter/harnessrouter",
+      "source": "Trending (Python)",
+      "posted": false
+    },
+    "paper-design/shaders": {
+      "date": "2027-01-02",
+      "stars": 4386,
+      "url": "https://github.com/paper-design/shaders",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "Kaos599/Maglev": {
+      "date": "2027-01-02",
+      "stars": 2290,
+      "url": "https://github.com/Kaos599/Maglev",
+      "source": "Trending (TypeScript)",
+      "posted": false
+    },
+    "yasirnoori/unslop-dashboard": {
+      "date": "2027-01-02",
+      "stars": 1451,
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "iagoesteevezz/toysRust": {
+      "date": "2027-01-02",
+      "stars": 1320,
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Accio-org/SkyCUA": {
+      "date": "2027-01-02",
+      "stars": 1310,
+      "url": "https://github.com/Accio-org/SkyCUA",
+      "source": "Search API (New Spikes)",
+      "posted": false
+    },
+    "Momentumicompact/Lossless-Scaling-Desktop": {
+      "date": "2027-01-02",
+      "stars": 1150,
+      "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "source": "Search API (New Spikes)",
+      "posted": false
     }
   },
   "posted": {},
-  "last_run": "2027-01-01T07:56:00.968939"
+  "last_run": "2027-01-02T07:35:21.762514"
 }
